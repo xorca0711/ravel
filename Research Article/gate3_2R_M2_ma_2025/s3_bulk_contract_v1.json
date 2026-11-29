@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Ma25-P01.s3_bulk_v1",
+  "owner": "Ma25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Does the source of nuclear acetyl-CoA change which gene programs remain accessible to an antigen-experienced CD8 cell?",
+  "decision": "Describe Deposited gene-level FPKM per column and difference of two column means per arm. on qualified GEO deposits.",
+  "strongest_rival": "Different cell mixtures, mark-specific enrichment and pooling can mimic a within-cell change in chromatin signal.",
+  "discriminator": "Compare EV and ACSS2NLS only at frozen intervals within matched mark and comparable scale. Preserve every available pool and list missing loci.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_M2_ma_2025/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_M2_ma_2025/README.md",
+    "docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "The study, figure directions and public metadata were read before this source inventory was frozen.",
+  "biological_unit": "One deposited track, bulk pool column, or MC38 accession per displayed series.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Independence and linkage of published pools across modalities remain unresolved.",
+  "population_and_selection": "Prespecified source marker loci or all deposited MC38 barcodes, as applicable.",
+  "contrast": "EV and ACSS2NLS within each mark or bulk assay; MC38 accessions shown separately.",
+  "endpoint": "Deposited gene-level FPKM per column and difference of two column means per arm.",
+  "methods": "Deposited gene-level FPKM per column and difference of two column means per arm. Script performs source and shape checks and preserves every declared label.",
+  "missingness_and_exclusions": "Report incomplete arms and missing comparisons. Preserve a published-panel readback separately when biological unit values cannot be qualified.",
+  "multiplicity": "Descriptive; no hypothesis tests or multiplicity-adjusted inference.",
+  "precision_status": "unknown",
+  "precision_basis": "Available independent preparations and their crosswalk remain unqualified at construction.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Descriptive pooled expression. No tests, independent-mouse inference or composition adjustment.",
+  "stop_rule": "Stop on failed source hashes, invalid headers, symbols or accession mismatches.",
+  "inputs": [
+    {
+      "path": "raw_data/ma25/deposits/GSE235006_Acss2OE_fpkm.txt.gz",
+      "sha256": "caf9652d640a9f748c88a200bd05b6da70ab57771bd71246687bd9d933087b0c",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493095",
+        "GSM7493096",
+        "GSM7493097",
+        "GSM7493098"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/marker_sets_v1.tsv",
+      "sha256": "36c494a4cfd77808b900f15462911b2f06ef6cd9cf0164fb45b97e60e4f00823",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493095.soft",
+      "sha256": "21a889bcc2e8b6b9ae51c45ad5a25bfd32324d76089f265a5c56d7ed827ba48e",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493096.soft",
+      "sha256": "e7b6c516171ee27fd976413858c2c7ba0d056386af341070ba500495c129a408",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493097.soft",
+      "sha256": "5943b6c2a314e588f51f5dfb50d96e0c246ccf678b5c30d59c245a2ce1db37ab",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493098.soft",
+      "sha256": "259a45b2a49288e1325a339d167b39e576095d02bbc31c512d4c3f221c5ba31b",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/replay_v1.py",
+      "sha256": "e16f97373931254332ee91e08079169933352d8e6bbce0d7674e8ca74734de62"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_M2_ma_2025/replay_v1.py",
+  "arguments": [
+    "rna",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "bulk_fpkm.tsv",
+    "bulk_contrasts.tsv",
+    "bulk_fpkm.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": ""
+}
