@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mn24-P01.crc_context_v1",
+  "owner": "Mn24-P01",
+  "contract": "Research Article/gate3_2R_M1_mann_2024/crc_context_v1.json",
+  "contract_sha256": "03fc9babea8d78abe0f759dba1a1116f000cd7ce195493defac83ea0b98f4d87",
+  "git_commit": "02aac5033d2e6b0180169e6f9929ee592d65c2e6",
+  "started_at": "2026-11-29T07:58:39.818529+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_M1_mann_2024/scripts/crc_context_v1.py",
+    "raw_data/second_round/M1/crc_meta.tsv.gz",
+    "raw_data/second_round/M1/crc_tpm.tsv.gz",
+    "analysis/research/runs/m1_mann_2024_crc_context_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/second_round/M1/crc_meta.tsv.gz",
+      "sha256": "0c5b081252167c9ec41fdb6d996fcf7c5c8fface2578b2be2c1c06fbe8b3f284",
+      "study_id": "GSE146771",
+      "unit_ids": [
+        "P0305",
+        "P0309",
+        "P0411",
+        "P0413",
+        "P0720",
+        "P0728",
+        "P0825",
+        "P1212",
+        "P1228"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/second_round/M1/crc_tpm.tsv.gz",
+      "sha256": "9b23259ccfa9d0201e5b6f3ba055d996da5e0f03da0b5168eb8342e096940d83",
+      "study_id": "GSE146771",
+      "unit_ids": [
+        "P0305",
+        "P0309",
+        "P0411",
+        "P0413",
+        "P0720",
+        "P0728",
+        "P0825",
+        "P1212",
+        "P1228"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_M1_mann_2024/scripts/crc_context_v1.py",
+      "sha256": "3710136fb535cb4e786d1aefdda35456f6e3ac762abbc385224b3d95ee46004c"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/m1_mann_2024_crc_context_v1/cell_values.tsv",
+      "sha256": "38d6ca2bc36bea5fc8ff65f2cbe94e644c2caf36e8a7c5b2d831368091475ec3"
+    },
+    {
+      "path": "analysis/research/runs/m1_mann_2024_crc_context_v1/sample_summary.tsv",
+      "sha256": "f81e790c8107eed5e571e31977f00c3dd5adbd60aefa6cc6c5e949bffb8cdc3d"
+    },
+    {
+      "path": "analysis/research/runs/m1_mann_2024_crc_context_v1/paired_contrasts.tsv",
+      "sha256": "d7685fe87a1133d9c02612534a340ce7f060ad5f07853f905100f54a5782ffe7"
+    },
+    {
+      "path": "analysis/research/runs/m1_mann_2024_crc_context_v1/crc_paired_tpm.png",
+      "sha256": "b9f20bb1858ce785a81212bcfceee630a122a50c82141d8aa138f0f7e1e07791"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-11-29T07:58:46.999268+00:00"
+}

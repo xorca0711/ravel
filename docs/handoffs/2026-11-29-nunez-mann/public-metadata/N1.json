@@ -1,0 +1,79 @@
+{
+  "paper": "N1",
+  "records": [
+    {
+      "source": "GSE168012",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168012&targ=self&form=text&view=brief",
+      "retrieved": "2026-11-29T07:26:14.564785+00:00",
+      "response_sha256": "a3a9f7c2ff6283eba56f55809ea23dbf6ca53a017de5156d6212e81f5d259362",
+      "fields": {
+        "title": "Genome-wide Programmable Transcriptional Memory by CRISPR-based Epigenome Editing",
+        "samples": [
+          "GSM5123374",
+          "GSM5123375",
+          "GSM5123376",
+          "GSM5123377",
+          "GSM5123378",
+          "GSM5123379",
+          "GSM5123380",
+          "GSM5123381",
+          "GSM5123382",
+          "GSM5123383",
+          "GSM5123384",
+          "GSM5123385",
+          "GSM5123386",
+          "GSM5123387",
+          "GSM5123388",
+          "GSM5123389",
+          "GSM5123390",
+          "GSM5123391",
+          "GSM5123392",
+          "GSM5123393",
+          "GSM5123394",
+          "GSM5123395",
+          "GSM5123396",
+          "GSM5123397",
+          "GSM5123398",
+          "GSM5123399",
+          "GSM5123400",
+          "GSM5123401",
+          "GSM5123402",
+          "GSM5123403",
+          "GSM5123404",
+          "GSM5123405",
+          "GSM5123406",
+          "GSM5123407",
+          "GSM5123408",
+          "GSM5123409",
+          "GSM5123410",
+          "GSM5123411",
+          "GSM5123412",
+          "GSM5123413",
+          "GSM5123414",
+          "GSM5123415",
+          "GSM5123416",
+          "GSM5123417",
+          "GSM5123418",
+          "GSM5123419",
+          "GSM5123420",
+          "GSM5123421",
+          "GSM5123422",
+          "GSM5123423",
+          "GSM5123424",
+          "GSM5123425",
+          "GSM5123426",
+          "GSM5123427"
+        ],
+        "files": [
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE168nnn/GSE168012/suppl/GSE168012_RAW.tar",
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE168nnn/GSE168012/suppl/GSE168012_RNAseq_CD29_CD81_CD151_read_counts.txt.gz",
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE168nnn/GSE168012/suppl/GSE168012_RNAseq_CLTA_H2B_RAB_read_counts.txt.gz"
+        ],
+        "relations": [
+          "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA705864",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP308810"
+        ]
+      }
+    }
+  ]
+}

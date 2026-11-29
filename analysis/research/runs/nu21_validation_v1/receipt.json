@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nu21-P01.validation_v1",
+  "owner": "Nu21-P01",
+  "contract": "Research Article/gate3_2R_N1_nunez_2021/validation_contract_v1.json",
+  "contract_sha256": "f0d5f125664fa4ef7e25ff98787be9bac1495616fbe19e78f6414bcebc72e517",
+  "git_commit": "96d3f8d8583c1ddda6f25061e8d0676f5a11ca4b",
+  "started_at": "2026-11-29T08:09:25.885041+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N1_nunez_2021/validation_v1.py",
+    "analysis/research/runs/nu21_validation_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/NU21/sources.tsv",
+      "sha256": "56a65ee31a10be9d981121a90abfdf747d1462cd21a4b7dbd41d93d5d89ff446",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NU21/STAGE_STATUS.tsv",
+      "sha256": "9f5e64bf572adf179f6f37a71d319cb02834da99ca7a3bf29afe3f892beb63f1",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/validation_v1.py",
+      "sha256": "90d2c4609fbc364050aa738c9171dbfa164f31603ad0f8ff61509cd35d7d5e6a"
+    },
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/verify_nu21.py",
+      "sha256": "224216ea9829216b33f2f2c77556a55644a0a66d9b7e2abed50e217abf3bd0f1"
+    },
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/fetch_sources.py",
+      "sha256": "50e3fbece77833315ffc4cebc60d11716f89af61ce357d54cfc4a043f7592456"
+    },
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/rna_libraries.tsv",
+      "sha256": "abcfe27ed784a4959cef6e6099db07d0de6c005d65944f6d6d06b326df9af906"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/nu21_validation_v1/sources.tsv",
+      "sha256": "56a65ee31a10be9d981121a90abfdf747d1462cd21a4b7dbd41d93d5d89ff446"
+    },
+    {
+      "path": "analysis/research/runs/nu21_validation_v1/STAGE_STATUS.tsv",
+      "sha256": "9f5e64bf572adf179f6f37a71d319cb02834da99ca7a3bf29afe3f892beb63f1"
+    },
+    {
+      "path": "analysis/research/runs/nu21_validation_v1/arithmetic.txt",
+      "sha256": "d47f84227f3b4a53277241196b9924a8ce0dfb02cc5df45c783c87a8f8e7c9fb"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-11-29T08:09:40.681047+00:00"
+}

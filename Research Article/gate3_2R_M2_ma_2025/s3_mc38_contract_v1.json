@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Ma25-P01.s3_mc38_v1",
+  "owner": "Ma25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Does the source of nuclear acetyl-CoA change which gene programs remain accessible to an antigen-experienced CD8 cell?",
+  "decision": "Describe Feature/barcode dimensions and UMI and detected-gene distributions per public MC38 accession. on qualified GEO deposits.",
+  "strongest_rival": "Different cell mixtures, mark-specific enrichment and pooling can mimic a within-cell change in chromatin signal.",
+  "discriminator": "Compare EV and ACSS2NLS only at frozen intervals within matched mark and comparable scale. Preserve every available pool and list missing loci.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_M2_ma_2025/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_M2_ma_2025/README.md",
+    "docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "The study, figure directions and public metadata were read before this source inventory was frozen.",
+  "biological_unit": "One deposited track, bulk pool column, or MC38 accession per displayed series.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Independence and linkage of published pools across modalities remain unresolved.",
+  "population_and_selection": "Prespecified source marker loci or all deposited MC38 barcodes, as applicable.",
+  "contrast": "EV and ACSS2NLS within each mark or bulk assay; MC38 accessions shown separately.",
+  "endpoint": "Feature/barcode dimensions and UMI and detected-gene distributions per public MC38 accession.",
+  "methods": "Feature/barcode dimensions and UMI and detected-gene distributions per public MC38 accession. Script performs source and shape checks and preserves every declared label.",
+  "missingness_and_exclusions": "Report incomplete arms and missing comparisons. Preserve a published-panel readback separately when biological unit values cannot be qualified.",
+  "multiplicity": "Descriptive; no hypothesis tests or multiplicity-adjusted inference.",
+  "precision_status": "unknown",
+  "precision_basis": "Available independent preparations and their crosswalk remain unqualified at construction.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Reference only. No compatible ACSS2NLS versus EV design or donor-level within-state inference.",
+  "stop_rule": "Stop on failed source hashes, invalid headers, symbols or accession mismatches.",
+  "inputs": [
+    {
+      "path": "raw_data/ma25/deposits/GSM7496651_SMTuACLYWT_barcodes_002.tsv.gz",
+      "sha256": "663e7bbbeef557ef6aea288352d3615bb846aee7276cd2dda88baf21d4182258",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7496651"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7496651_SMTuACLYWT_features_002.tsv.gz",
+      "sha256": "ec06a4c1eb753f62a82c4e7198d7e836116164c73a1903c9314ccfee677b936c",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7496651"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7496651_SMTuACLYWT_matrix_002.mtx.gz",
+      "sha256": "fc6ede5526eef88d67d53bb8769d49148248bc3717d40b632576193b5c085843",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7496651"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7496652_SMTuSCAPWT_barcodes_002.tsv.gz",
+      "sha256": "9df035aaf412e570d9a1db76111e55109a5514787edcb6d0dbf25604e307c7b3",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7496652"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7496652_SMTuSCAPWT_features_002.tsv.gz",
+      "sha256": "4f4e0fcee25acfe5a051cd83528295f7b651d51b49b0e76edf10749d8ad31ff7",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7496652"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7496652_SMTuSCAPWT_matrix_002.mtx.gz",
+      "sha256": "7431b3fab8640060283a8691e1215c9d740612ee3af71c3e1b77c749f9305883",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7496652"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7496651.soft",
+      "sha256": "67e149cfa6d8ca78f1a7afb79c5ba9ec2b4fe2591f5c3e048da8fb68d6017e1f",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7496652.soft",
+      "sha256": "1f3865265c4ea6d762a6e1398944434acaa00b1583ac0c743628f2edaa28ba01",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/mc38_reference_v1.py",
+      "sha256": "aceb4423b28590c51e05757d16a9bc1702b6c685e5daec519d45bcc5547152c2"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_M2_ma_2025/mc38_reference_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "mc38_summary.tsv",
+    "mc38_qc.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First source-qualified execution for this endpoint."
+}

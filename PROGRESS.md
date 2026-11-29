@@ -1,5 +1,19 @@
 # Current project state
 
+## 2026-11-29 — Four second-round paper packages integrated
+
+The [article index](Research%20Article/README.md#gate-3-second-round) opens the Nuñez, Divekar, Mann and Ma packages. Each README starts with the biological question, features a deposited-data result and links the complete gallery, sources and limitations. All 22 receipts, 67 recorded outputs and 19 gallery originals verified. The four README headline comparisons match the local tables. The two superseded Divekar OSBPL9 omissions are retained in v1 and corrected in v2. The original [Ma diagnostic](Research%20Article/gate3_2R_M2_ma_2025/audit/research-final.log) is preserved. The historical Choi output was restored from its published lock. The three [Ma source tables](Research%20Article/gate3_2R_M2_ma_2025/EVIDENCE.md#local-integration-check) are now registered against their original S1 and S4 execution receipts. The gate checks the Git blobs and frozen input digests. The tables, contracts, receipts and figures retain their original bytes. The four packages and the registration change are ready for review together. The Linux session-hook suite passed all 25 tests. Its Windows run had five path-escaping failures in one pre-existing test.
+
+## 2026-11-29 — Nuñez and Mann second-round pipelines
+
+All four frozen source contracts ran sequentially and verified. Each paper README links its assay-specific source table and execution receipt.
+
+The [S1 code and input specification](docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md) implement each paper’s first biological comparison. Four registered drafts preserve the measurement, units and required sources to qualify before a biological execution.
+
+The independent [cloud replay and source qualification](docs/handoffs/2026-11-29-nunez-mann/README.md#cloud-verification-and-next-available-measurements) matched all four original inventories, verified all receipts and passed the four draft preflights and five synthetic regression tests. Each paper has a documented next input or assay-specific hold.
+
+The owner completed the four readings. Each [paper pipeline](docs/handoffs/2026-11-29-nunez-mann/README.md) now specifies its primary biological comparison, source and unit requirements, alternative explanations, inline figure deliverables and literature context. Public source inventories distinguish Nuñez RNA from long-term flow, Divekar screens from the unresolved public EM-seq listing, Mann protein evidence from human RNA references, and Ma chromatin pools from bulk or single-cell RNA. Numerical replay depends on qualifying the measurements for each comparison.
+
 ## 2026-11-26 — Inline galleries for the four second-round papers
 
 The [four paper galleries](Research%20Article/README.md#gate-3-second-round) display 16 figures inline, including full-page previews of Mu’s four original PDFs. Each paper README now opens with the biological question and its implications. [Mu](Research%20Article/gate3_2R_C1_mu_2026/README.md) asks whether aging blood formation can carry inflammatory effects to distant tissues.

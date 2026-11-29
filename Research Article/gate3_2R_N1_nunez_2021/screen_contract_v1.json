@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nu21-P01.screen_v1",
+  "owner": "Nu21-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "What remains after transient CRISPRoff exposure?",
+  "decision": "Separate the genome-wide growth phenotype from direct reporter persistence and retrieve the no-CGI subset including named reporter genes.",
+  "strongest_rival": "Growth selection and gene essentiality can change guide abundance after transient knockdown.",
+  "discriminator": "Same library design compared between active and mutant; use the published CGI flag and the paper\u2019s gamma threshold as a descriptive screen.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N1_nunez_2021/ANALYSIS_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Publication and approximate directions read before freeze; retrieved data headers and annotations examined.",
+  "biological_unit": "Guide-pair/gene row from author-processed genome-wide HEK293T screen.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Author supplies two technical scores per editor and arithmetic means; gene rows are features, not independently repeated screens.",
+  "population_and_selection": "Finite annotated source rows from Table S3 Phenotype scores; discard negative controls and incomplete rows.",
+  "contrast": "Matched row active vs mutant; separately count below-threshold classes by annotated CGI flag.",
+  "endpoint": "Author gamma: log2 guide enrichment per cell doubling.",
+  "methods": "Verify author arm averages, retain source row locators, plot by released CGI flag and count at gamma <= -0.2.",
+  "missingness_and_exclusions": "Rows without valid annotated CGI status or numeric paired means cannot enter the CGI stratum.",
+  "multiplicity": "No hypothesis tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive library comparisons only; no inference from sparse or technical units.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Negative growth score is depletion, not the fraction of cells off or evidence of within-lineage persistence.",
+  "stop_rule": "Reject changed columns or disagreement between replicate average and author scores.",
+  "inputs": [
+    {
+      "path": "raw_data/NU21/NIHMS1685643-supplement-10.xlsx",
+      "sha256": "716123776bd3680c66e2178f2e581a8620581a48cb325f4e0958c009f75f4019",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/screen_v1.py",
+      "sha256": "bf308c64edc105ca720a1b505e473d13b3b2f1911f9f907d79d7a3f121f1984f"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N1_nunez_2021/screen_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "phenotypes.tsv",
+    "threshold_counts.tsv",
+    "growth_screen.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First frozen comparison for this measured endpoint."
+}

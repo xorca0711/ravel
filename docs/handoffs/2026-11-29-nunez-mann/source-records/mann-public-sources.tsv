@@ -1,0 +1,21 @@
+source	retrieved_date_Asia_Seoul	url	sha256	bytes	qualification
+Mann v1 PDF	2026-11-29	https://www.biorxiv.org/content/10.1101/2024.09.26.615103v1.full.pdf	ebe338d686baf588cba6977c8bef5cfde8af16ebaeed3ccf1933a062da2132d5	8348626	200; published-panel readback
+Mann v1 supplement listing	2026-11-29	https://www.biorxiv.org/content/10.1101/2024.09.26.615103v1.supplementary-material	ba2da3611e93f10527102c3db333a88aeef7acef6bb5ef72104cf82374da403f	138369	200; one linked PDF
+Mann v1 JATS	2026-11-29	https://www.biorxiv.org/content/early/2024/09/27/2024.09.26.615103.source.xml	0141de387a78b3ab2ccc41b47b391f60b200b98dd7ffc3c2dc941ba8bc314228	186770	200; v1 data-availability and supplement links
+615103_file08.pdf	2026-11-29	https://www.biorxiv.org/content/biorxiv/early/2024/09/27/2024.09.26.615103/DC1/embed/media-1.pdf?download=true	557ea39cfebb884a79862c4fae34a5b1f65ffac888fd25bd9f910f88d7114daa	482352	429 initially; 200 on retry; three pages of published readbacks
+GSE146771 metadata	2026-11-29	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146771/suppl/GSE146771_CRC.Leukocyte.Smart-seq2.Metadata.txt.gz	0c5b081252167c9ec41fdb6d996fcf7c5c8fface2578b2be2c1c06fbe8b3f284	813157	200; source cluster and sample labels
+GSE146771 expression	2026-11-29	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146771/suppl/GSE146771_CRC.Leukocyte.Smart-seq2.TPM.txt.gz	9b23259ccfa9d0201e5b6f3ba055d996da5e0f03da0b5168eb8342e096940d83	407066014	200; author-processed TPM
+GSE99254 inventory	2026-11-29	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE99254	fbb4d773a1ee735a82a789f8ce5042372ff8b185dfa2b5b4bb705e58a880ee6d	21365	200; deposited matrices indexed, exact Mann state crosswalk unlocated
+GSE98638 inventory	2026-11-29	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98638	ad5af42fe13569bd4ffddaa59f2158e71f6669c867e6b575086a6941c553cf9f	21364	200; deposited matrices indexed, exact Mann state crosswalk unlocated
+PRIDE DOI fragment	2026-11-29	https://www.ebi.ac.uk/pride/ws/archive/v2/search/projects?keyword=615103	5984eac0c5c6d947241e29dd5671b81a1546cedf77e08d38438ac47029969afa	3	200; empty search
+PRIDE title	2026-11-29	https://www.ebi.ac.uk/pride/ws/archive/v2/search/projects?keyword=Different%20signaling%20interpretations	5984eac0c5c6d947241e29dd5671b81a1546cedf77e08d38438ac47029969afa	3	200; empty search
+PRIDE facility/assay	2026-11-29	https://www.ebi.ac.uk/pride/ws/archive/v2/search/projects?keyword=Ghassemian%20PKC	5984eac0c5c6d947241e29dd5671b81a1546cedf77e08d38438ac47029969afa	3	200; empty search
+PRIDE lab	2026-11-29	https://www.ebi.ac.uk/pride/ws/archive/v2/search/projects?keyword=Kaech	7e0d58b65566188dcff744050e040108b8ffcdab1b91a6dd54093c49d425fbfb	189427	200; returned projects do not identify this study
+OmicsDI DOI fragment	2026-11-29	https://www.omicsdi.org/ws/dataset/search?query=615103	35c71ba8b31a9d47d2a36c45bfe3afd094d8b1437366161e6b48e4fe8fab78b2	3255	200; one unrelated match
+MassIVE query route	2026-11-29	https://massive.ucsd.edu/ProteoSAFe/QueryDatasets?query=615103			HTTP 400; access attempt only
+Mann source-data tab	2026-11-29	https://www.biorxiv.org/content/10.1101/2024.09.26.615103v1.source-data	e395ad55dd18b1bf23944d00b156714accfae4ec834df208053575542dfae602	17	HTTP 429; access attempt only
+Martinez NFAT	2026-11-29	https://pmc.ncbi.nlm.nih.gov/articles/PMC4346317/?pdf=1	3f22cd5b836ea4d0aabc0fd9707cd62e9ca580cc1f0e3d9d7a6f500e4c8b288f	246504	PMC article; Fig. 1
+McManus stem-like CD8	2026-11-29	https://doi.org/10.1038/s41586-024-08562-y	13f4ec1a7ad5e60db3535c720d3392e33d149bec69a0e0d522a5ccc79dd4610d	491268	200; transfer figures
+BioStudies DOI fragment	2026-11-29	https://www.ebi.ac.uk/biostudies/api/v1/search?query=615103	2a1a6a9e3ce53afc9a264f60342c108e178b803705b0d704d5cd85be189bcf8d	6994	200; eleven unrelated hits
+FlowRepository DOI fragment	2026-11-29	https://flowrepository.org/search?q=615103	33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909	98	503; access attempt only
+Weber CAR-T rest	2026-11-29	https://pmc.ncbi.nlm.nih.gov/articles/PMC8049103/	9f375ca0e9d475f61cc78c4fc9185439280690227522af844dda3de626007920	270797	200; Fig. 6A and Fig. 7E–F

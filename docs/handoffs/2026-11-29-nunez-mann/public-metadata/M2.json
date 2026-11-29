@@ -1,0 +1,187 @@
+{
+  "paper": "M2",
+  "records": [
+    {
+      "source": "GSE235007",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235007&targ=self&form=text&view=brief",
+      "retrieved": "2026-11-29T07:26:51.552014+00:00",
+      "response_sha256": "8db7d0f721f0ec7e1337fcefde0400f7bb4df7acbb1551269d4f0435508fdd9e",
+      "fields": {
+        "title": "Nutrient-driven histone code determines exhausted CD8+ T cell fates",
+        "samples": [
+          "GSM7493059",
+          "GSM7493060",
+          "GSM7493061",
+          "GSM7493062",
+          "GSM7493063",
+          "GSM7493064",
+          "GSM7493065",
+          "GSM7493066",
+          "GSM7493067",
+          "GSM7493068",
+          "GSM7493069",
+          "GSM7493070",
+          "GSM7493071",
+          "GSM7493072",
+          "GSM7493073",
+          "GSM7493074",
+          "GSM7493075",
+          "GSM7493076",
+          "GSM7493077",
+          "GSM7493078",
+          "GSM7493079",
+          "GSM7493080",
+          "GSM7493081",
+          "GSM7493082",
+          "GSM7493083",
+          "GSM7493084",
+          "GSM7493085",
+          "GSM7493086",
+          "GSM7493087",
+          "GSM7493088",
+          "GSM7493089",
+          "GSM7493090",
+          "GSM7493091",
+          "GSM7493092",
+          "GSM7493093",
+          "GSM7493094",
+          "GSM7493095",
+          "GSM7493096",
+          "GSM7493097",
+          "GSM7493098",
+          "GSM8341471",
+          "GSM8341472",
+          "GSM8341473",
+          "GSM8341474",
+          "GSM8341475",
+          "GSM8341476",
+          "GSM8341477",
+          "GSM8341478",
+          "GSM8341479",
+          "GSM8341480",
+          "GSM8341481",
+          "GSM8341482",
+          "GSM8341483",
+          "GSM8341484"
+        ],
+        "files": [
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE235nnn/GSE235007/suppl/GSE235007_RAW.tar"
+        ],
+        "relations": [
+          "SuperSeries of: GSE235005",
+          "SuperSeries of: GSE235006",
+          "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA984020"
+        ]
+      }
+    },
+    {
+      "source": "GSE235005",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235005&targ=self&form=text&view=brief",
+      "retrieved": "2026-11-29T07:26:52.327702+00:00",
+      "response_sha256": "42cdfeb325e2aeac1117da6ba1585cee9525ad1a9f02814219c18e6fce92004b",
+      "fields": {
+        "title": "Nutrient-driven histone code determines exhausted CD8+ T cell fates [ChIP-seq]",
+        "samples": [
+          "GSM7493059",
+          "GSM7493060",
+          "GSM7493061",
+          "GSM7493062",
+          "GSM7493063",
+          "GSM7493064",
+          "GSM7493065",
+          "GSM7493066",
+          "GSM7493067",
+          "GSM7493068",
+          "GSM7493069",
+          "GSM7493070",
+          "GSM7493071",
+          "GSM7493072",
+          "GSM7493073",
+          "GSM7493074",
+          "GSM7493075",
+          "GSM7493076",
+          "GSM7493077",
+          "GSM7493078",
+          "GSM7493079",
+          "GSM7493080",
+          "GSM7493081",
+          "GSM7493082",
+          "GSM7493083",
+          "GSM7493084",
+          "GSM7493085",
+          "GSM7493086",
+          "GSM7493087",
+          "GSM7493088",
+          "GSM7493089",
+          "GSM7493090",
+          "GSM7493091",
+          "GSM7493092",
+          "GSM7493093",
+          "GSM7493094",
+          "GSM8341471",
+          "GSM8341472",
+          "GSM8341473",
+          "GSM8341474",
+          "GSM8341475",
+          "GSM8341476",
+          "GSM8341477",
+          "GSM8341478",
+          "GSM8341479",
+          "GSM8341480",
+          "GSM8341481",
+          "GSM8341482",
+          "GSM8341483",
+          "GSM8341484"
+        ],
+        "files": [
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE235nnn/GSE235005/suppl/GSE235005_RAW.tar"
+        ],
+        "relations": [
+          "SubSeries of: GSE235007",
+          "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA984164"
+        ]
+      }
+    },
+    {
+      "source": "GSE235006",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235006&targ=self&form=text&view=brief",
+      "retrieved": "2026-11-29T07:26:53.121840+00:00",
+      "response_sha256": "931337fda09bab3294490985fa752707eaca3af5787268e380674f3020b4dccf",
+      "fields": {
+        "title": "Nutrient-driven histone code determines exhausted CD8+ T cell fates [RNA-seq]",
+        "samples": [
+          "GSM7493095",
+          "GSM7493096",
+          "GSM7493097",
+          "GSM7493098"
+        ],
+        "files": [
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE235nnn/GSE235006/suppl/GSE235006_Acss2OE_fpkm.txt.gz"
+        ],
+        "relations": [
+          "SubSeries of: GSE235007",
+          "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA984165"
+        ]
+      }
+    },
+    {
+      "source": "GSE235195",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235195&targ=self&form=text&view=brief",
+      "retrieved": "2026-11-29T07:26:53.933709+00:00",
+      "response_sha256": "e72f84818315b1111d5f65742eb6a5ed64d6adeb19c84eb2e0bb653783a585b2",
+      "fields": {
+        "title": "Nutrient-driven histone code determines exhausted CD8+ T cell fates",
+        "samples": [
+          "GSM7496651",
+          "GSM7496652"
+        ],
+        "files": [
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE235nnn/GSE235195/suppl/GSE235195_RAW.tar"
+        ],
+        "relations": [
+          "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA984745"
+        ]
+      }
+    }
+  ]
+}

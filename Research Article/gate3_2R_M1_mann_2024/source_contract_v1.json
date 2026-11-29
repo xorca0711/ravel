@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mn24-P01.source_v1",
+  "owner": "Mn24-P01",
+  "status": "frozen",
+  "analysis_type": "metadata",
+  "question": "Which records refer to the primary protein experiments and which time-independent human RNA reference cohorts?",
+  "decision": "Identify eligible source routes for the primary comparison: Fig. 2F · matched four-day total-protein response of PKCθ and PKCη.",
+  "strongest_rival": "Misidentifying human tumor gene expression or a preprint version entry as source lanes for protein degradation.",
+  "discriminator": "Check record type, explicit identifiers, version or accession relationships and assay role. The inventory cannot verify biological replicate identity or prove sample-level access.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_M1_mann_2024/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_M1_mann_2024/README.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "The study, figure directions and public metadata were read before this source inventory was frozen.",
+  "biological_unit": "Metadata record; the later biological comparison has separate unit requirements.",
+  "unit_status": "not_applicable",
+  "nesting_and_overlap": "Preserve primary cell preparations for the four-day protein comparison, donor mice or recipient mice for the transfer experiments, mass-spectrometry samples and donors for human CAR-T assays. Technical lanes, phosphosites and sampled cells cannot substitute for those units.",
+  "population_and_selection": "All sources declared for M1 in the dated, hash-bound public metadata snapshot.",
+  "contrast": "Classify bibliographic and accession evidence by what it can provide to this specific paper's comparisons.",
+  "endpoint": "One record for each listed sample, file, relationship, public run, empty ENA run listing or paper version.",
+  "methods": "Parse a frozen, reduced public metadata snapshot and enumerate records with their specific assay role and interpretation limit.",
+  "missingness_and_exclusions": "Preserve a valid empty listing as a dated access observation. Invalid or mismatched record identity blocks the inventory.",
+  "multiplicity": "No statistical testing in source qualification.",
+  "precision_status": "not_applicable",
+  "precision_basis": "This is a metadata inventory with no biological effect estimand.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "The catalogue cannot certify measurement access, experimental pairing, source-matrix comparability or a biological phenotype.",
+  "stop_rule": "Stop on wrong identifiers, unexpected fields or a changed snapshot. A missing biological input gates only that comparison.",
+  "inputs": [
+    {
+      "path": "docs/handoffs/2026-11-29-nunez-mann/public-metadata/M1.json",
+      "sha256": "14a9d00bc115b75ebbcbed68153b6e3dd069d37b45e64a5ca75c4f6f869d0ca5",
+      "study_id": "Mn24-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "docs/handoffs/2026-11-29-nunez-mann/source_inventory.py",
+      "sha256": "e09e2d30b4a642135c23464236aad45960167ce4bf5151227b342b8d296c12ba"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "docs/handoffs/2026-11-29-nunez-mann/source_inventory.py",
+  "arguments": [
+    "qualify",
+    "M1",
+    "docs/handoffs/2026-11-29-nunez-mann/public-metadata/M1.json",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "source_map.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial source inventory for the second-round paper pipeline."
+}

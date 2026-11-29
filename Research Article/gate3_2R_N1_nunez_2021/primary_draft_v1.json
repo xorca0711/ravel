@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nu21-P01.primary_draft_v1",
+  "owner": "Nu21-P01",
+  "status": "draft",
+  "analysis_type": "descriptive",
+  "question": "What makes a transient instruction heritable at one gene and reversible at another?",
+  "decision": "Re-estimate the first biological comparison if its source and units qualify: Fig. 5F–H · percentage of cells off at each recorded day.",
+  "strongest_rival": "A fall in the fraction off could reflect reactivation, differential growth or loss of a subpopulation.",
+  "discriminator": "Time-resolved culture off fractions and active-minus-mutant differences within locus. Track baseline, culture identity and sampling without pairing by order.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N1_nunez_2021/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_N1_nunez_2021/README.md",
+    "docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "The study, figure directions and public metadata were read before this source inventory was frozen.",
+  "biological_unit": "For the primary time course use independently prepared HEK293T cultures, the off fraction among gated reporter cells, the observed day, arm and locus. The Fig. 5F–H legend reports three replicates. Establish whether the same cultures were followed before connecting individual points. Treat clones followed after selection as a conditional population with their own denominator.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "For the primary time course use independently prepared HEK293T cultures, the off fraction among gated reporter cells, the observed day, arm and locus. The Fig. 5F–H legend reports three replicates. Establish whether the same cultures were followed before connecting individual points. Treat clones followed after selection as a conditional population with their own denominator.",
+  "population_and_selection": "Only the observed units, panels and arms in the S1 plan. Frozen assay data and the exact sample or pool crosswalk remain to be recovered.",
+  "contrast": "Time-resolved culture off fractions and active-minus-mutant differences within locus. Track baseline, culture identity and sampling without pairing by order.",
+  "endpoint": "Percent of gated reporter cells off; each contrast is measured in percentage points.",
+  "methods": "Use the S1 measurement format, independently review the source-to-table extraction and run the paper-specific descriptive routine. Show qualified observations, contrasts and original figures.",
+  "missingness_and_exclusions": "Report incomplete arms and missing comparisons. Preserve a published-panel readback separately when biological unit values cannot be qualified.",
+  "multiplicity": "Descriptive; no hypothesis tests or multiplicity-adjusted inference.",
+  "precision_status": "unknown",
+  "precision_basis": "Available independent preparations and their crosswalk remain unqualified at construction.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "If only plotted means and SD are public, record their provenance in a separate readback. An independent culture cannot be recovered from an error bar.",
+  "stop_rule": "No biological run under this draft. Freeze and register a new source-qualified contract containing the measured sources, extraction table, units, exposure and all expected figure paths.",
+  "inputs": [
+    {
+      "path": "docs/handoffs/2026-11-29-nunez-mann/public-metadata/N1.json",
+      "sha256": "92d32b44947cda095fb40fae012a7bb8cc483fb8c9eeacca8884d4cc1b2414d4",
+      "study_id": "Nu21-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "docs/handoffs/2026-11-29-nunez-mann/primary_comparison.py",
+      "sha256": "1e8192448fdafdab5dd875d2e3a8693ea4c76f162f96ebc628e2ed13dd73cf41"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "docs/handoffs/2026-11-29-nunez-mann/primary_comparison.py",
+  "arguments": [
+    "Research Article/gate3_2R_N1_nunez_2021/primary_draft_v1.json",
+    "raw_data/second_round/N1/qualified_measurements.tsv",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "observations.tsv",
+    "contrasts.tsv",
+    "figure_index.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Prospective biological comparison interface. Only the actual planning metadata are bound. Measured inputs and panel outputs must be added in a separately registered frozen version."
+}

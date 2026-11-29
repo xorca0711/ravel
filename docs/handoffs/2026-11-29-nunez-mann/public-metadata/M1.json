@@ -1,0 +1,118 @@
+{
+  "paper": "M1",
+  "records": [
+    {
+      "source": "10.1101/2024.09.26.615103",
+      "url": "https://api.biorxiv.org/details/biorxiv/10.1101/2024.09.26.615103",
+      "retrieved": "2026-11-29T07:26:47.854683+00:00",
+      "response_sha256": "193ab9c0e85003177ea0742c8f46c86b0d9510beea976d2c81163999a93f793d",
+      "fields": {
+        "title": "Different signaling interpretations by PKC eta and theta control T cell function and exhaustion",
+        "doi": "10.1101/2024.09.26.615103",
+        "date": "2024-09-27",
+        "version": "1"
+      }
+    },
+    {
+      "source": "GSE146771",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146771&targ=self&form=text&view=brief",
+      "retrieved": "2026-11-29T07:26:48.660002+00:00",
+      "response_sha256": "ee784b912ee99250b4229c6f83d2475a5ce80301c839c3cdd26bbaa44f3f1e13",
+      "fields": {
+        "title": "Single-Cell Analyses Inform Mechanisms of Myeloid-Targeted therapies in colon cancer",
+        "samples": [
+          "GSM4405613",
+          "GSM4405614",
+          "GSM4405615",
+          "GSM4405616",
+          "GSM4405617",
+          "GSM4405618",
+          "GSM4405619",
+          "GSM4405620",
+          "GSM4405621",
+          "GSM4405622",
+          "GSM4405623",
+          "GSM4405624",
+          "GSM4405625",
+          "GSM4405626",
+          "GSM4405627",
+          "GSM4405628",
+          "GSM4405629",
+          "GSM4405630",
+          "GSM4405631",
+          "GSM4405632"
+        ],
+        "files": [
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146771/suppl/GSE146771_CRC.Leukocyte.10x.Metadata.txt.gz",
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146771/suppl/GSE146771_CRC.Leukocyte.10x.TPM.txt.gz",
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146771/suppl/GSE146771_CRC.Leukocyte.Smart-seq2.Metadata.txt.gz",
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146771/suppl/GSE146771_CRC.Leukocyte.Smart-seq2.TPM.txt.gz"
+        ],
+        "relations": [
+          "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA611928"
+        ]
+      }
+    },
+    {
+      "source": "GSE99254",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE99254&targ=self&form=text&view=brief",
+      "retrieved": "2026-11-29T07:26:49.425761+00:00",
+      "response_sha256": "fa69b554ded74efcb0b159b56b480f873c7d6b9e55d8cbf9addd54a118144eec",
+      "fields": {
+        "title": "T cell landscape of non-small cell lung cancer revealed by deep single-cell RNA sequencing",
+        "samples": [
+          "GSM2639575",
+          "GSM2639576",
+          "GSM2639577",
+          "GSM2639578",
+          "GSM2639579",
+          "GSM2639580",
+          "GSM2639581",
+          "GSM2639582",
+          "GSM2639583",
+          "GSM2995503",
+          "GSM2995504",
+          "GSM2995505",
+          "GSM2995506",
+          "GSM2995507"
+        ],
+        "files": [
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE99nnn/GSE99254/suppl/GSE99254_NSCLC.TCell.S11769.norm.centered.txt.gz",
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE99nnn/GSE99254/suppl/GSE99254_NSCLC.TCell.S12346.TPM.txt.gz",
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE99nnn/GSE99254/suppl/GSE99254_NSCLC.TCell.S12346.count.txt.gz"
+        ],
+        "relations": [
+          "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA387726"
+        ]
+      }
+    },
+    {
+      "source": "GSE98638",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98638&targ=self&form=text&view=brief",
+      "retrieved": "2026-11-29T07:26:50.357545+00:00",
+      "response_sha256": "1062d8b8db62614109f7add0e72b7112bec215bc61a6a974ee53ef22d344ffa7",
+      "fields": {
+        "title": "Landscape of infiltrating T cells in liver cancer revealed by single-cell sequencing",
+        "samples": [
+          "GSM2602294",
+          "GSM2602295",
+          "GSM2602296",
+          "GSM2602297",
+          "GSM2602298",
+          "GSM2602299"
+        ],
+        "files": [
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE98nnn/GSE98638/suppl/GSE98638_HCC.TCell.S4070.norm.centered.txt.gz",
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE98nnn/GSE98638/suppl/GSE98638_HCC.TCell.S5063.TPM.txt.gz",
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE98nnn/GSE98638/suppl/GSE98638_HCC.TCell.S5063.count.txt.gz",
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE98nnn/GSE98638/suppl/GSE98638_HCC.bulk.S5.TPM.tab.gz",
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE98nnn/GSE98638/suppl/GSE98638_HCC.bulk.S5.count.tab.gz",
+          "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE98nnn/GSE98638/suppl/GSE98638_gene.length.txt.gz"
+        ],
+        "relations": [
+          "BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA385799"
+        ]
+      }
+    }
+  ]
+}

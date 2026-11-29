@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nu21-P01.source_v1",
+  "owner": "Nu21-P01",
+  "contract": "Research Article/gate3_2R_N1_nunez_2021/source_contract_v1.json",
+  "contract_sha256": "63c72c63924d3929273f8dbdbcf7d0f2f76a5b556d2354bbb62ba7d1513c74ea",
+  "git_commit": "9c27891b2b2636f12a4b5755d6aaa7ca8e8ca43d",
+  "started_at": "2026-11-29T07:28:45.396776+00:00",
+  "argv": [
+    "python",
+    "docs/handoffs/2026-11-29-nunez-mann/source_inventory.py",
+    "qualify",
+    "N1",
+    "docs/handoffs/2026-11-29-nunez-mann/public-metadata/N1.json",
+    "analysis/research/runs/n1_nunez_2021_source_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "docs/handoffs/2026-11-29-nunez-mann/public-metadata/N1.json",
+      "sha256": "92d32b44947cda095fb40fae012a7bb8cc483fb8c9eeacca8884d4cc1b2414d4",
+      "study_id": "Nu21-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "docs/handoffs/2026-11-29-nunez-mann/source_inventory.py",
+      "sha256": "e09e2d30b4a642135c23464236aad45960167ce4bf5151227b342b8d296c12ba"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/n1_nunez_2021_source_v1/source_map.tsv",
+      "sha256": "320fac4e6150c7719edf9db6b48c0795a802078311b3e1fb09fa06df07f2d493"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-11-29T07:28:46.280287+00:00"
+}

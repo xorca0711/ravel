@@ -505,6 +505,49 @@ def question_raster_errors(root: Path, index: dict, illustrations: set[str]) -> 
     return errors, assets
 
 
+def frozen_source_table_errors(root: Path, index: dict, contracts: dict) -> tuple[list[str], set[str]]:
+    """Qualify explicitly registered TSV inputs against their original execution."""
+    registrations = index.get('frozen_source_tables', {})
+    if not isinstance(registrations, dict):
+        return ['frozen_source_tables must map table paths to execution receipts'], set()
+    errors = []
+    verified = set()
+    for path, receipt_path in registrations.items():
+        try:
+            table = within(root, path)
+            if (PurePosixPath(path).as_posix() != path or not path.startswith(SCIENTIFIC_ROOTS)
+                    or table.suffix != '.tsv'):
+                raise ResearchError('expected a canonical scientific TSV path')
+            if receipt_path not in index['receipts']:
+                raise ResearchError('receipt is not registered')
+            record = read_json(within(root, receipt_path))
+            contract_path = record['contract']
+            if contract_path not in index['contracts'] or record['status'] != 'executed':
+                raise ResearchError('expected an executed run of a registered contract')
+            revision = record['git_commit']
+            if not isinstance(revision, str) or not re.fullmatch(r'[0-9a-f]{40}', revision):
+                raise ResearchError('invalid execution revision')
+            git(root, 'merge-base', '--is-ancestor', revision, 'HEAD')
+            original = git(root, 'cat-file', 'blob', f'{revision}:{contract_path}')
+            if hashlib.sha256(original).hexdigest() != record['contract_sha256']:
+                raise ResearchError('contract differs from the execution revision')
+            contract = json.loads(original)
+            if contract['status'] != 'frozen' or record['inputs'] != contract['inputs']:
+                raise ResearchError('receipt does not bind the frozen input manifest')
+            digest = sha256(table)
+            if not any(a['path'] == path and a['sha256'] == digest for a in contract['inputs']):
+                raise ResearchError('table is absent from the frozen inputs or its bytes changed')
+            if hashlib.sha256(git(root, 'cat-file', 'blob', f'{revision}:{path}')).hexdigest() != digest:
+                raise ResearchError('table differs from its original Git blob')
+            if any(a['sha256'] != digest for c in contracts.values() if c['status'] == 'frozen'
+                   for a in c['inputs'] if a['path'] == path):
+                raise ResearchError('conflicting frozen input digests for this path')
+            verified.add(path)
+        except (ResearchError, OSError, ValueError, KeyError, TypeError, subprocess.CalledProcessError) as exc:
+            errors.append(f'Frozen source table {path}: {exc}')
+    return errors, verified
+
+
 def check_registry(root: Path, *, base: str | None = None) -> list[str]:
     relocation_errors = migration_errors(root, base)
     errors=list(relocation_errors)
@@ -558,6 +601,8 @@ def check_registry(root: Path, *, base: str | None = None) -> list[str]:
             bound_outputs.update(o['path'] for o in receipt['outputs'])
         except (ResearchError, KeyError, ValueError):
             pass
+    table_errors, source_tables = frozen_source_table_errors(root, index, contracts)
+    errors.extend(table_errors)
     legacy=read_json(root/'analysis/research/legacy_artifacts.json')
     for item in legacy['artifacts']:
         try:
@@ -568,7 +613,7 @@ def check_registry(root: Path, *, base: str | None = None) -> list[str]:
     if base:
         paths=git(root,'diff','--name-only','--diff-filter=ACDMRTUXB',base,'--').decode().splitlines()
         paths+=git(root,'ls-files','--others','--exclude-standard').decode().splitlines()
-        approved=set(index['infrastructure_paths'])|set(index['contracts'])|set(index['receipts'])|bound_code|bound_outputs|illustrations
+        approved=set(index['infrastructure_paths'])|set(index['contracts'])|set(index['receipts'])|bound_code|bound_outputs|illustrations|source_tables
         # Only exact byte-preserving moves of already approved assets qualify.
         if not relocation_errors:
             records = migration_entries(root)
@@ -592,6 +637,10 @@ def check_registry(root: Path, *, base: str | None = None) -> list[str]:
         except subprocess.CalledProcessError:
             previous=None
         if previous is not None:
+            current_tables = index.get('frozen_source_tables', {})
+            for path, receipt in previous.get('frozen_source_tables', {}).items():
+                if not isinstance(current_tables, dict) or current_tables.get(path) != receipt:
+                    errors.append(f'Frozen source table registration changed: {path}; retain the original registration')
             # Push bases may already contain the relocation, unlike the PR base.
             # Use only that revision's retained, validated map for its Git blobs.
             base_migrations = {}
