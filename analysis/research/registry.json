@@ -1656,6 +1656,11 @@
     "Research Article/gate3_2R_M2_ma_2025/s2_fig5_contract_v1.json",
     "Research Article/gate3_2R_M2_ma_2025/s4_fig7_contract_v1.json"
   ],
+  "frozen_source_tables": {
+    "Research Article/gate3_2R_M2_ma_2025/source/fig7_pixel_readback_v1.tsv": "analysis/research/runs/m2_ma_2025_s4_fig7_v1/receipt.json",
+    "Research Article/gate3_2R_M2_ma_2025/source/intervals_v1.tsv": "analysis/research/runs/m2_ma_2025_s1_relative_track_v1/receipt.json",
+    "Research Article/gate3_2R_M2_ma_2025/source/marker_sets_v1.tsv": "analysis/research/runs/m2_ma_2025_s1_relative_track_v1/receipt.json"
+  },
   "receipts": [
     "analysis/research/runs/n1_nunez_2021_source_v1/receipt.json",
     "analysis/research/runs/n2_divekar_2026_source_v1/receipt.json",

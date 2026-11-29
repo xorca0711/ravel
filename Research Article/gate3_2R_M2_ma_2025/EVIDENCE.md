@@ -13,7 +13,7 @@ The [original cloud diagnostic](audit/research-final.log) records a missing hist
 
 ## Local integration check
 
-All seven Ma receipts and their 18 outputs verified. Restoring the historical Choi outputs from their published checksum lock cleared that diagnostic. The remaining changed-asset check reports the following three source tables. Each file matches its input hash in the frozen Ma contracts. The gate recognizes changed result and code assets separately from these source inputs. Registration remains open for review.
+All seven Ma receipts and their 18 outputs verified. Restoring the historical Choi outputs from their published checksum lock cleared that diagnostic. The [research registry](../../analysis/research/registry.json) binds the marker list and gene intervals to the [S1 track receipt](../../analysis/research/runs/m2_ma_2025_s1_relative_track_v1/receipt.json) and the Figure 7 pixel measurements to the [S4 readback receipt](../../analysis/research/runs/m2_ma_2025_s4_fig7_v1/receipt.json). Each table matches its frozen input digest and the original Git blob at the recorded execution revision.
 
 | Frozen input | Role | SHA-256 |
 |---|---|---|

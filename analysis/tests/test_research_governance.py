@@ -164,6 +164,57 @@ class GovernanceTests(unittest.TestCase):
     def test_new_scientific_code_requires_registration(self):
         self.freeze(); self.write('analysis/unregistered.py','print(1)\n')
         self.assertTrue(any('Unregistered scientific asset' in e for e in check_registry(self.root,base='HEAD')))
+
+    def register_test_table(self):
+        path = 'analysis/source/observations.tsv'
+        self.write('.gitattributes', 'analysis/source/*.tsv -text\n')
+        self.write(path, 'sample\tvalue\nA\t1\n')
+        self.c['inputs'][0].update(path=path, sha256=sha256(self.root/path))
+        subprocess.run(['git', 'init', '-q', str(self.root)], check=True)
+        subprocess.run(['git', '-C', str(self.root), '-c', 'user.name=Test',
+                        '-c', 'user.email=test@example.invalid', 'commit', '--allow-empty',
+                        '-qm', 'base'], check=True)
+        self.freeze()
+        receipt = execute(self.root, 'contract.json', 'source-v1').relative_to(self.root).as_posix()
+        self.index['receipts'].append(receipt)
+        self.index['frozen_source_tables'] = {path: receipt}
+        self.save_index()
+        return path, receipt
+
+    def test_explicit_source_table_registration_and_byte_integrity(self):
+        path, receipt = self.register_test_table()
+        # The fixture's unrelated synthetic guide/code are outside this assertion.
+        errors = check_registry(self.root, base='HEAD^')
+        self.assertFalse(any(path in error or 'Frozen source table' in error for error in errors), errors)
+        self.index['frozen_source_tables'] = {}
+        self.save_index()
+        self.assertIn(f'Unregistered scientific asset change: {path}', check_registry(self.root, base='HEAD^'))
+        self.index['frozen_source_tables'] = {path: receipt}
+        self.save_index()
+        self.write(path, 'sample\tvalue\nA\t2\n')
+        self.assertTrue(any('bytes changed' in e for e in check_registry(self.root)))
+        (self.root/path).unlink()
+        self.assertTrue(any(f'Frozen source table {path}' in e for e in check_registry(self.root)))
+
+    def test_source_registration_requires_original_execution_and_cannot_be_removed(self):
+        path, receipt = self.register_test_table()
+        self.freeze()  # Preserve the registration as the comparison base.
+        self.index['frozen_source_tables'][path] = 'absent-receipt.json'
+        self.save_index()
+        errors = check_registry(self.root, base='HEAD')
+        self.assertTrue(any('receipt is not registered' in e for e in errors))
+        self.assertTrue(any('registration changed' in e for e in errors))
+        self.index['frozen_source_tables'] = {}
+        self.save_index()
+        self.assertTrue(any('registration changed' in e for e in check_registry(self.root, base='HEAD')))
+        self.index['frozen_source_tables'] = {path: receipt}
+        self.save_index()
+        record = json.loads((self.root/receipt).read_bytes())
+        record['git_commit'] = subprocess.check_output(
+            ['git', '-C', str(self.root), 'rev-parse', 'HEAD~2'], text=True).strip()
+        self.write(receipt, json.dumps(record))
+        self.assertTrue(any(f'Frozen source table {path}' in e for e in check_registry(self.root)))
+
     def test_historical_artifact_change_detected(self):
         self.write('analysis/research/legacy_artifacts.json',json.dumps({'artifacts':[{'path':'input.txt','sha256':sha256(self.root/'input.txt')}]}))
         self.write('input.txt','modified')

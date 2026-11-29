@@ -26,4 +26,4 @@ In twelve deposited B16-GP33 tracks, *Tcf7* had higher relative signal with nucl
 
 The chromatin comparison uses relative whole-gene signal. Unknown track calibration and missing differential-region coordinates preclude reproduction of the paper’s original differential-region analysis. The two tracks per arm and mark have uncertain pool independence. The separate MC38 single-cell deposit supplies context. Following cells from a known starting state would discriminate changes within descendants from preferential expansion or survival. [Reproducibility and sources](REPRODUCIBILITY.md) · [Original plan](ANALYSIS_PLAN.md) · [Evidence index](EVIDENCE.md)
 
-The [integration check](EVIDENCE.md#local-integration-check) records the three checksum-verified input tables awaiting repository registration review.
+The [integration check](EVIDENCE.md#local-integration-check) links the three registered source tables to the executions that used them.

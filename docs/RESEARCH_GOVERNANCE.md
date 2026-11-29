@@ -117,6 +117,14 @@ methods, multiplicity, interpretation limit and stop rule. References are portab
 repository-relative paths. Raw inputs may live in ignored `raw_data/`; they must
 be available and hash-matched at execution, but need not ship in the repository.
 
+For a TSV source table distributed with a completed analysis, `frozen_source_tables`
+in the research registry maps its repository path to an existing execution receipt.
+The checker compares the table with its Git blob at the execution revision and
+with the input digest in the frozen contract. It checks other frozen contracts
+that use the same path for conflicting digests. Keep the original registration
+when adding a versioned correction. If a PR introduces the execution revision,
+use a merge commit so it remains in the integrated branch's history.
+
 The existing `strongest_rival` field records the consequential alternative or
 validity threat; `discriminator` records the comparison/check and what it cannot
 resolve. Neither field requires a second mechanistic hypothesis or extra arm.
