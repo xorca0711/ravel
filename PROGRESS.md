@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-11-29 — Nuñez 2021 public-source execution
+
+The [Nu21-P01 package](Research%20Article/gate3_2R_N1_nunez_2021/README.md) carries the revised S0–S4 plan through the supported RNA, local chromatin and growth-screen comparisons. Six target transcripts were lower at harvest. A common-coverage check preserved the day-30 CLTA and DYNC2LI1 promoter methylation differences. The Fig. 5 reporter trajectories, clone denominators, differentiation and reversal remain published readbacks pending gated culture and clone measurements. [Results](Research%20Article/gate3_2R_N1_nunez_2021/RESULTS.md) · [Inline figures](Research%20Article/gate3_2R_N1_nunez_2021/FIGURES.md) · [Stage ledger](Research%20Article/gate3_2R_N1_nunez_2021/STAGE_STATUS.tsv)
+
 ## 2026-11-29 — Nuñez and Mann second-round pipelines
 
 All four frozen source contracts ran sequentially and verified. Each paper README links its assay-specific source table and execution receipt.

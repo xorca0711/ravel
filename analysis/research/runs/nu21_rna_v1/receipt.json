@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nu21-P01.rna_v1",
+  "owner": "Nu21-P01",
+  "contract": "Research Article/gate3_2R_N1_nunez_2021/rna_contract_v1.json",
+  "contract_sha256": "725bf09c53a6d28d7382c60f78eb0968dac41d19bf58bc6672bf3b8be24dc4d0",
+  "git_commit": "74d0661a7233812a8b061266363c1f1b8f719fa6",
+  "started_at": "2026-11-29T07:56:58.159174+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N1_nunez_2021/rna_v1.py",
+    "analysis/research/runs/nu21_rna_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/NU21/GSE168012_RNAseq_CD29_CD81_CD151_read_counts.txt.gz",
+      "sha256": "15f28e1bf36d6256b34b3eb9cfc99121c1613be1660ae1c23b298e26fa168dea",
+      "study_id": "GSE168012",
+      "unit_ids": [
+        "GSM5123390",
+        "GSM5123391",
+        "GSM5123392",
+        "GSM5123393",
+        "GSM5123394",
+        "GSM5123395",
+        "GSM5123396",
+        "GSM5123397",
+        "GSM5123398",
+        "GSM5123399"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NU21/GSE168012_RNAseq_CLTA_H2B_RAB_read_counts.txt.gz",
+      "sha256": "5b3d493e20c11d62c392cd3b287f6827c969b002c75cf647291e0e7d04ee47c2",
+      "study_id": "GSE168012",
+      "unit_ids": [
+        "GSM5123400",
+        "GSM5123401",
+        "GSM5123402",
+        "GSM5123403",
+        "GSM5123404",
+        "GSM5123405",
+        "GSM5123406",
+        "GSM5123407",
+        "GSM5123408",
+        "GSM5123409",
+        "GSM5123410",
+        "GSM5123411",
+        "GSM5123412",
+        "GSM5123413",
+        "GSM5123414",
+        "GSM5123415"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/rna_libraries.tsv",
+      "sha256": "abcfe27ed784a4959cef6e6099db07d0de6c005d65944f6d6d06b326df9af906",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NU21/gencode.v24lift37.annotation.gtf.gz",
+      "sha256": "07e4f73a72b6c06cd8ef60cf00d432d80abc2c4e5539c55153dbcf81f7da2664",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/rna_v1.py",
+      "sha256": "7481f48c2a11c85de921673e4752a0152a4e011b5050653864b334b6db031dfb"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/nu21_rna_v1/libraries.tsv",
+      "sha256": "21b8e11570c57ff1e3ccb2c29af2790481999d09fe84cf8a95e58676efd5c0c9"
+    },
+    {
+      "path": "analysis/research/runs/nu21_rna_v1/target_libraries.tsv",
+      "sha256": "ad70e62b4f7fc027cae6ee79c17d458d27c6f9a159e379686df3dcbca469006d"
+    },
+    {
+      "path": "analysis/research/runs/nu21_rna_v1/targets.tsv",
+      "sha256": "d22f2ee0e20e45af89e914b8695ad002d9a003f68e4d2c759f2f068a6cb15903"
+    },
+    {
+      "path": "analysis/research/runs/nu21_rna_v1/all_genes.tsv",
+      "sha256": "fefa181458446d80a4b9acce0d259e924065a4025bdbead10265f4c5aff56cac"
+    },
+    {
+      "path": "analysis/research/runs/nu21_rna_v1/rna.png",
+      "sha256": "df1b074359101892dbec5c5194e2fed818df327d2c15370e703406315dc601f8"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-11-29T07:57:12.644828+00:00"
+}

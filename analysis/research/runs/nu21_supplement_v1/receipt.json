@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nu21-P01.supplement_v1",
+  "owner": "Nu21-P01",
+  "contract": "Research Article/gate3_2R_N1_nunez_2021/supplement_contract_v1.json",
+  "contract_sha256": "003a741b872243d6ffc6a6730cecebc9881babac8fdc38284399932b9c8838c4",
+  "git_commit": "823219021dc977770ab44493d827c816ac3b425e",
+  "started_at": "2026-11-29T08:04:54.230327+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N1_nunez_2021/supplement_v1.py",
+    "analysis/research/runs/nu21_supplement_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/NU21/NIHMS1685643-supplement-8.xlsx",
+      "sha256": "ee1f3b3df321c012d878a94ee6f2450e03d7cff726afae85b75d1524e081a28c",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NU21/NIHMS1685643-supplement-9.xlsx",
+      "sha256": "72e28bd6499a32879513ed7b5ed76666ef7800fe8543a3556603e2f52b5958ec",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nu21_chromatin_v1/wgbs_sites.tsv",
+      "sha256": "e2cf6b06836963fe8b03cd9fe80d871e5bec92f9cec3edbd4a722a5691f1e59e",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/supplement_v1.py",
+      "sha256": "f2fd8bbd9f7144cd4ae9bfa9d45ef907de1e6ca6ba8975e679377d2bbb0014e6"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/nu21_supplement_v1/author_tables.png",
+      "sha256": "3a2199f742619ea62ff10cb2e02e6c85cbcc9b5030df4d86c2516def7cf77445"
+    },
+    {
+      "path": "analysis/research/runs/nu21_supplement_v1/author_rna_fits.tsv",
+      "sha256": "876ad4bae352d6b1cb3e26f250fdebd86131e1e618c170e15e2da1dae3f9c5e2"
+    },
+    {
+      "path": "analysis/research/runs/nu21_supplement_v1/author_clta_regions.tsv",
+      "sha256": "c421af3f1262117d93989925ec0814a5546e3384788fc3bce866956ecc426860"
+    },
+    {
+      "path": "analysis/research/runs/nu21_supplement_v1/wgbs_common_calls.tsv",
+      "sha256": "2464b16cda73da1043f24ae0d824365166dab575ae12689d0422c03c538333f9"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-11-29T08:04:55.302070+00:00"
+}
