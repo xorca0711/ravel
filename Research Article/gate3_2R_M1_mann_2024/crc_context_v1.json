@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mn24-P01.crc_context_v1",
+  "owner": "Mn24-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Is the published exhausted-state PRKCH transcript association visible across samples in an annotated colorectal tumor cohort reused in Fig. 6I?",
+  "decision": "Describe direction and heterogeneity for PRKCH and PRKCQ as separate transcripts.",
+  "strongest_rival": "Pooled-cell differences may reflect unequal sample representation and cell detection.",
+  "discriminator": "Compare two source-defined clusters within each tumor sample and preserve the sample-level distribution.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_M1_mann_2024/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_M1_mann_2024/README.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published outcome and metadata counts inspected before freeze; TPM values for the two genes were not summarized before freeze.",
+  "biological_unit": "GEO metadata Sample code; cells nested within sample.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "The source cohort is reused from Fig. 6I; donor independence is not assumed.",
+  "population_and_selection": "Tumor T, Smart-seq2, hT15_CD8-GZMK or hT18_CD8-LAYN in GSE146771.",
+  "contrast": "CD8-LAYN minus CD8-GZMK within sample, separately for PRKCH and PRKCQ.",
+  "endpoint": "Mean cell log2(1+TPM) by sample and cluster. Detection fraction is supplementary.",
+  "methods": "Join by exact CellName; use GEO author TPM, retain zero observations, summarize by sample, and report median of complete paired differences.",
+  "missingness_and_exclusions": "Retain sample-cluster sizes and missing partners. Include sparse pairs and report their sizes.",
+  "multiplicity": "Descriptive, no testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Observed overlapping samples only; no population precision claim.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Shared-source cohort context using author labels; the Mann integration and exact labels are unavailable. Transcript signal cannot establish protein abundance, activity or cytokine competence.",
+  "stop_rule": "Require both gene rows, exact unique cell matches and finite nonnegative TPM; no pairing by order.",
+  "inputs": [
+    {
+      "path": "raw_data/second_round/M1/crc_meta.tsv.gz",
+      "sha256": "0c5b081252167c9ec41fdb6d996fcf7c5c8fface2578b2be2c1c06fbe8b3f284",
+      "study_id": "GSE146771",
+      "unit_ids": [
+        "P0305",
+        "P0309",
+        "P0411",
+        "P0413",
+        "P0720",
+        "P0728",
+        "P0825",
+        "P1212",
+        "P1228"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/second_round/M1/crc_tpm.tsv.gz",
+      "sha256": "9b23259ccfa9d0201e5b6f3ba055d996da5e0f03da0b5168eb8342e096940d83",
+      "study_id": "GSE146771",
+      "unit_ids": [
+        "P0305",
+        "P0309",
+        "P0411",
+        "P0413",
+        "P0720",
+        "P0728",
+        "P0825",
+        "P1212",
+        "P1228"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_M1_mann_2024/scripts/crc_context_v1.py",
+      "sha256": "3710136fb535cb4e786d1aefdda35456f6e3ac762abbc385224b3d95ee46004c"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_M1_mann_2024/scripts/crc_context_v1.py",
+  "arguments": [
+    "raw_data/second_round/M1/crc_meta.tsv.gz",
+    "raw_data/second_round/M1/crc_tpm.tsv.gz",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "cell_values.tsv",
+    "sample_summary.tsv",
+    "paired_contrasts.tsv",
+    "crc_paired_tpm.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Independent contextual endpoint from the S1 blot and S0 metadata runs."
+}
