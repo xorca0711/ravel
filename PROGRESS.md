@@ -6,6 +6,8 @@ All four frozen source contracts ran sequentially and verified. Each paper READM
 
 The [S1 code and input specification](docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md) implement each paper’s first biological comparison. Four registered drafts preserve the measurement, units and required sources to qualify before a biological execution.
 
+The independent [cloud replay and source qualification](docs/handoffs/2026-11-29-nunez-mann/README.md#cloud-verification-and-next-available-measurements) matched all four original inventories, verified all receipts and passed the four draft preflights and five synthetic regression tests. Each paper has a documented next input or assay-specific hold.
+
 The owner completed the four readings. Each [paper pipeline](docs/handoffs/2026-11-29-nunez-mann/README.md) now specifies its primary biological comparison, source and unit requirements, alternative explanations, inline figure deliverables and literature context. Public source inventories distinguish Nuñez RNA from long-term flow, Divekar screens from the unresolved public EM-seq listing, Mann protein evidence from human RNA references, and Ma chromatin pools from bulk or single-cell RNA. Numerical replay depends on qualifying the measurements for each comparison.
 
 ## 2026-11-26 — Inline galleries for the four second-round papers
