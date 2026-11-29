@@ -1,0 +1,26 @@
+{
+  "paper": "N2",
+  "records": [
+    {
+      "source": "10.64898/2026.10.21.760774",
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.21.760774",
+      "retrieved": "2026-11-29T07:26:45.269627+00:00",
+      "response_sha256": "6e3389e3ed81ea1a2fc3d3cf08c0b6828262174cdf859d8380666aaa9e1018f4",
+      "fields": {
+        "title": "RNA m6A mediates de novo DNA methylation and heritable epigenetic silencing in human cells",
+        "doi": "10.64898/2026.10.21.760774",
+        "date": "2026-10-22",
+        "version": "1"
+      }
+    },
+    {
+      "source": "PRJNA1477060",
+      "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA1477060&result=read_run&fields=study_accession%2Crun_accession&format=tsv",
+      "retrieved": "2026-11-29T07:26:46.931289+00:00",
+      "response_sha256": "6c9aa13999fbbde4602b2935fa72f67b4de62c0c1974e4bc1796d56bddf42509",
+      "fields": {
+        "runs": []
+      }
+    }
+  ]
+}

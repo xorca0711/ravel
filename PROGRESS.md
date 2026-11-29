@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-11-29 — Nuñez and Mann second-round pipelines
+
+The owner completed the four readings. Each [paper pipeline](docs/handoffs/2026-11-29-nunez-mann/README.md) now specifies its primary biological comparison, source and unit requirements, alternative explanations, inline figure deliverables and literature context. Public source inventories distinguish Nuñez RNA from long-term flow, Divekar screens from the unresolved public EM-seq listing, Mann protein evidence from human RNA references, and Ma chromatin pools from bulk or single-cell RNA. Numerical replay depends on qualifying the measurements for each comparison.
+
 ## 2026-11-26 — Inline galleries for the four second-round papers
 
 The [four paper galleries](Research%20Article/README.md#gate-3-second-round) display 16 figures inline, including full-page previews of Mu’s four original PDFs. Each paper README now opens with the biological question and its implications. [Mu](Research%20Article/gate3_2R_C1_mu_2026/README.md) asks whether aging blood formation can carry inflammatory effects to distant tissues.

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.source_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "metadata",
+  "question": "Which publicly listed records can qualify the timing of silencing or the hPSC remethylation study?",
+  "decision": "Identify eligible source routes for the primary comparison: Fig. 2F and J · failure-to-silence scores and reactivation of established CLTA.",
+  "strongest_rival": "An empty ENA listing could reflect access or indexing rather than nonexistence of the original experiment.",
+  "discriminator": "Check record type, explicit identifiers, version or accession relationships and assay role. The inventory cannot verify biological replicate identity or prove sample-level access.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/README.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "The study, figure directions and public metadata were read before this source inventory was frozen.",
+  "biological_unit": "Metadata record; the later biological comparison has separate unit requirements.",
+  "unit_status": "not_applicable",
+  "nesting_and_overlap": "Separate K562 CD55-based establishment screens, HEK CLTA maintenance experiments, proteomics preparations and naïve-to-reprimed hPSC cultures. A guide, peptide, CpG or repeat copy is nested within its assay. Record independent culture IDs and exposure windows wherever recoverable.",
+  "population_and_selection": "All sources declared for N2 in the dated, hash-bound public metadata snapshot.",
+  "contrast": "Classify bibliographic and accession evidence by what it can provide to this specific paper's comparisons.",
+  "endpoint": "One record for each listed sample, file, relationship, public run, empty ENA run listing or paper version.",
+  "methods": "Parse a frozen, reduced public metadata snapshot and enumerate records with their specific assay role and interpretation limit.",
+  "missingness_and_exclusions": "Preserve a valid empty listing as a dated access observation. Invalid or mismatched record identity blocks the inventory.",
+  "multiplicity": "No statistical testing in source qualification.",
+  "precision_status": "not_applicable",
+  "precision_basis": "This is a metadata inventory with no biological effect estimand.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "The catalogue cannot certify measurement access, experimental pairing, source-matrix comparability or a biological phenotype.",
+  "stop_rule": "Stop on wrong identifiers, unexpected fields or a changed snapshot. A missing biological input gates only that comparison.",
+  "inputs": [
+    {
+      "path": "docs/handoffs/2026-11-29-nunez-mann/public-metadata/N2.json",
+      "sha256": "0c3b83c4144c30950a942ed72730e9db5e160a643848b0670e6050c3fd947bdf",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "docs/handoffs/2026-11-29-nunez-mann/source_inventory.py",
+      "sha256": "e09e2d30b4a642135c23464236aad45960167ce4bf5151227b342b8d296c12ba"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "docs/handoffs/2026-11-29-nunez-mann/source_inventory.py",
+  "arguments": [
+    "qualify",
+    "N2",
+    "docs/handoffs/2026-11-29-nunez-mann/public-metadata/N2.json",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "source_map.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial source inventory for the second-round paper pipeline."
+}

@@ -4,7 +4,7 @@ Use this index to find a paper, its measured results and the evidence behind eac
 
 | Looking for | Entry point |
 |---|---|
-| Barton and Chen second-round studies | [Gate 3 second round](#gate-3-second-round) |
+| Barton, Chen, Nuñez and Mann second-round studies | [Gate 3 second round](#gate-3-second-round) |
 | Papers on inflammatory and epigenetic memory | [Gate 4M series](#gate-4-topic-centered-reading) |
 | Study results, limitations and figures | [Study inventory and galleries](#studies-with-ravel-analyses) · [Biological topics](#biological-topics) |
 | Earlier reading order and study-note status | [Gates 1–3 and reading records](#reading-sequence-and-study-status) · [Reading and analysis status](#reading-and-analysis-status) |
@@ -32,6 +32,17 @@ The Barton studies examine how tissue environments shape macrophage sensing and 
 | [B2 · Pestal 2025](gate3_2R_B2_pestal_2025/README.md) | Klf2 and Gata6 loss left different residual cavity phenotypes. The transfer RNA supports KLF2-dependent acquisition, with cell selection still plausible. | [Results](gate3_2R_B2_pestal_2025/RESULTS.md) · [Figures](gate3_2R_B2_pestal_2025/FIGURES.md) · [Source tables and scripts](gate3_2R_B2_pestal_2025/EVIDENCE.md) |
 | [C1 · Mu 2026](gate3_2R_C1_mu_2026/README.md) | Initial priming produced a smaller cytokine increment in T3 cultures. Ongoing SIRT3 expression and precursor composition limit the inference about memory. | [Results](gate3_2R_C1_mu_2026/RESULTS.md) · [Figures](gate3_2R_C1_mu_2026/FIGURES.md) · [Source tables and scripts](gate3_2R_C1_mu_2026/EVIDENCE.md) |
 | [C2 · Song 2024](gate3_2R_C2_song_2024/README.md) | Young Cd38-deficient HSCs showed less cycling. Week-16 donor representation shifted in opposite directions in the separate young and aged cohorts. | [Results](gate3_2R_C2_song_2024/RESULTS.md) · [Figures](gate3_2R_C2_song_2024/FIGURES.md) · [Source tables and scripts](gate3_2R_C2_song_2024/EVIDENCE.md) |
+
+### Nuñez and Mann · reading completed 29 November 2026
+
+The [four analysis pipelines](../docs/handoffs/2026-11-29-nunez-mann/README.md) start with source qualification. The Nuñez papers address transcriptional memory and establishment of DNA methylation. The Mann papers examine how persistent signaling and nutrient-dependent chromatin regulation shape CD8 T-cell function.
+
+| Paper | First comparison |
+|---|---|
+| [N1 · Nuñez 2021](gate3_2R_N1_nunez_2021/README.md) | Fig. 5F–H · percentage of cells off at each recorded day |
+| [N2 · Divekar 2026](gate3_2R_N2_divekar_2026/README.md) | Fig. 2F and J · failure-to-silence scores and reactivation of established CLTA |
+| [M1 · Mann 2024](gate3_2R_M1_mann_2024/README.md) | Fig. 2F · matched four-day total-protein response of PKCθ and PKCη |
+| [M2 · Ma 2024/2025](gate3_2R_M2_ma_2025/README.md) | Fig. 6C/D · within-mark normalized interval signal in EV and nuclear ACSS2 TIL pools |
 
 ## Gate 4 topic-centered reading
 

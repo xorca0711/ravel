@@ -592,6 +592,34 @@
   ],
   "article_candidates": [
     {
+      "id": "Nu21-P01",
+      "plan": "Research Article/gate3_2R_N1_nunez_2021/ANALYSIS_PLAN.md",
+      "evidence": [
+        "Research Article/gate3_2R_N1_nunez_2021/README.md"
+      ]
+    },
+    {
+      "id": "Di26-P01",
+      "plan": "Research Article/gate3_2R_N2_divekar_2026/ANALYSIS_PLAN.md",
+      "evidence": [
+        "Research Article/gate3_2R_N2_divekar_2026/README.md"
+      ]
+    },
+    {
+      "id": "Mn24-P01",
+      "plan": "Research Article/gate3_2R_M1_mann_2024/ANALYSIS_PLAN.md",
+      "evidence": [
+        "Research Article/gate3_2R_M1_mann_2024/README.md"
+      ]
+    },
+    {
+      "id": "Ma25-P01",
+      "plan": "Research Article/gate3_2R_M2_ma_2025/ANALYSIS_PLAN.md",
+      "evidence": [
+        "Research Article/gate3_2R_M2_ma_2025/README.md"
+      ]
+    },
+    {
       "id": "Nb4-P01",
       "plan": "Research Article/gate2_N3_travaglini_nabhan_lung_atlas_2020/reports/proposals/P01_model_transfer.md"
     },
@@ -1291,6 +1319,10 @@
     }
   ],
   "contracts": [
+    "Research Article/gate3_2R_N1_nunez_2021/source_contract_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/source_contract_v1.json",
+    "Research Article/gate3_2R_M1_mann_2024/source_contract_v1.json",
+    "Research Article/gate3_2R_M2_ma_2025/source_contract_v1.json",
     "analysis/research/contracts/A2.source_qualification_metadata_v1.json",
     "analysis/research/contracts/A5.source_qualification_metadata_v1.json",
     "analysis/research/contracts/A7.source_qualification_metadata_v1.json",
