@@ -4,6 +4,8 @@ What changes inside a CD8 T cell such that persistent stimulation yields a diffe
 
 **Status.** Reading complete. The pipeline is constructed for source qualification and staged replay. Execution and scientific acceptance are separate decisions. [Full analysis plan](ANALYSIS_PLAN.md) · [Cloud and local entry points](../../docs/handoffs/2026-11-29-nunez-mann/README.md)
 
+The source inventory ran and its receipt verified. [Assay-specific source map](../../analysis/research/runs/m1_mann_2024_source_v1/source_map.tsv) · [Metadata receipt](../../analysis/research/runs/m1_mann_2024_source_v1/receipt.json)
+
 ## First reproduction
 
 Fig. 2F · matched four-day total-protein response of PKCθ and PKCη. Preserve primary cell preparations for the four-day protein comparison, donor mice or recipient mice for the transfer experiments, mass-spectrometry samples and donors for human CAR-T assays. Technical lanes, phosphosites and sampled cells cannot substitute for those units. [Primary article](https://doi.org/10.1101/2024.09.26.615103)

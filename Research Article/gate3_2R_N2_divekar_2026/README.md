@@ -4,6 +4,8 @@ When a human cell rebuilds DNA methylation, does RNA m⁶A help establish the ne
 
 **Status.** Reading complete. The pipeline is constructed for source qualification and staged replay. Execution and scientific acceptance are separate decisions. [Full analysis plan](ANALYSIS_PLAN.md) · [Cloud and local entry points](../../docs/handoffs/2026-11-29-nunez-mann/README.md)
 
+The source inventory ran and its receipt verified. [Assay-specific source map](../../analysis/research/runs/n2_divekar_2026_source_v1/source_map.tsv) · [Metadata receipt](../../analysis/research/runs/n2_divekar_2026_source_v1/receipt.json)
+
 ## First reproduction
 
 Fig. 2F and J · failure-to-silence scores and reactivation of established CLTA. Separate K562 CD55-based establishment screens, HEK CLTA maintenance experiments, proteomics preparations and naïve-to-reprimed hPSC cultures. A guide, peptide, CpG or repeat copy is nested within its assay. Record independent culture IDs and exposure windows wherever recoverable. [Primary article](https://doi.org/10.64898/2026.10.21.760774)

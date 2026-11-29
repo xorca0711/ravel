@@ -4,6 +4,8 @@ Does the source of nuclear acetyl-CoA change which gene programs remain accessib
 
 **Status.** Reading complete. The pipeline is constructed for source qualification and staged replay. Execution and scientific acceptance are separate decisions. [Full analysis plan](ANALYSIS_PLAN.md) · [Cloud and local entry points](../../docs/handoffs/2026-11-29-nunez-mann/README.md)
 
+The source inventory ran and its receipt verified. [Assay-specific source map](../../analysis/research/runs/m2_ma_2025_source_v1/source_map.tsv) · [Metadata receipt](../../analysis/research/runs/m2_ma_2025_source_v1/receipt.json)
+
 ## First reproduction
 
 Fig. 6C/D · within-mark normalized interval signal in EV and nuclear ACSS2 TIL pools. Use labeled metabolic preparations, chromatin libraries or documented pools, RNA libraries and individual mice at the appropriate stage. Fig. 6C/D reports six mice pooled per group per histone mark, Fig. 6E uses two mice per RNA column, and Fig. 6B reports mouse-level flow. Identify independent pool preparations before estimating variance. [Primary article](https://doi.org/10.1126/science.adj3020)

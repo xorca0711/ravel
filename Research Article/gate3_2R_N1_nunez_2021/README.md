@@ -4,6 +4,8 @@ What makes a transient instruction heritable at one gene and reversible at anoth
 
 **Status.** Reading complete. The pipeline is constructed for source qualification and staged replay. Execution and scientific acceptance are separate decisions. [Full analysis plan](ANALYSIS_PLAN.md) · [Cloud and local entry points](../../docs/handoffs/2026-11-29-nunez-mann/README.md)
 
+The source inventory ran and its receipt verified. [Assay-specific source map](../../analysis/research/runs/n1_nunez_2021_source_v1/source_map.tsv) · [Metadata receipt](../../analysis/research/runs/n1_nunez_2021_source_v1/receipt.json)
+
 ## First reproduction
 
 Fig. 5F–H · percentage of cells off at each recorded day. For the primary time course use independently prepared HEK293T cultures, the off fraction among gated reporter cells, the observed day, arm and locus. The Fig. 5F–H legend reports three replicates. Establish whether the same cultures were followed before connecting individual points. Treat clones followed after selection as a conditional population with their own denominator. [Primary article](https://doi.org/10.1016/j.cell.2021.03.025)
