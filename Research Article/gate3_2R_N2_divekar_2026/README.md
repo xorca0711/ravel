@@ -5,39 +5,38 @@
 ## Published findings
 
 ```text
-When a human cell first silences a locus, can a mark on RNA help establish
-the DNA methylation that daughter cells will inherit?
+RNA m⁶A and heritable silencing in human cells
+  ├─ Establishment · CD55 reporter
+  │    WTAP or VIRMA loss → stronger silencing defect with CRISPRoff than CRISPRi
+  ├─ Maintenance · pre-silenced CLTA reporter, eight-day follow-up
+  │    ├─ DNMT1 loss → reporter reactivation
+  │    └─ Tested m⁶A-factor losses → no significant reactivation
+  └─ Endogenous repeats · naïve → primed pluripotent cells
+       ├─ METTL3 inhibition → less new DNA methylation at LTR5_Hs, more HERV-K RNA
+       └─ L1Hs → weaker methylation response | already primed cells → little change
 
-  ├─ Establishing silence. In the CD55 reporter, loss of the RNA m⁶A writer
-  │  components WTAP or VIRMA impaired silencing more strongly with CRISPRoff
-  │  than with CRISPRi. Early proximity labeling also detected m⁶A machinery
-  │  near the silencing complex as the state was being established. A separate
-  │  reporter experiment linked WTAP to greater promoter DNA methylation that
-  │  persisted through subsequent divisions.
-  ├─ Maintaining silence. At an already silent CLTA reporter, loss of DNMT1
-  │  restored expression. Loss of the tested m⁶A factors produced no significant
-  │  reactivation over eight days. This assay measured reporter fluorescence.
-  └─ An endogenous transition. As human pluripotent cells went from naïve to
-     primed, HERV-K repeats gained DNA methylation and their RNA declined.
-     Inhibiting the m⁶A writer METTL3 impaired methylation at LTR5_Hs and
-     left more HERV-K RNA. L1Hs methylation was less sensitive. In already
-     primed cells, methylation at the tested repeats changed little.
-
-RNA modification can help establish a heritable silent state during a change
-in cell identity. The requirement depends on the repeat family and on whether
-the cell is acquiring methylation or already copying it through division.
+Implication → An RNA mark can help establish lasting DNA silencing during a
+              state transition. The dependence varies by stage and repeat family.
 ```
 
-The CD55 and CLTA assays used different loci and cell lines. The pluripotent-cell comparison adds a timing test at endogenous repeats. Proximity labeling places proteins nearby but leaves the order of recruitment open. [Divekar et al., preprint Figs. 2F–J, 3A–I, 4–5 and S8F–I](https://pmc.ncbi.nlm.nih.gov/articles/PMC13738763/) · [Related HERV-H findings](LITERATURE.md)
+Proximity labeling detected m⁶A machinery early in silencing. In a reporter experiment, WTAP was associated with greater promoter methylation that persisted through subsequent divisions. The CD55 and CLTA assays used different loci and cell lines. The pluripotent-cell comparison tested timing at endogenous repeats. [Divekar et al., preprint Figs. 2F–J, 3A–I, 4–5 and S8F–I](https://pmc.ncbi.nlm.nih.gov/articles/PMC13738763/)
 
 ## Ravel analyses and results
 
-WTAP and VIRMA had higher CRISPRoff than CRISPRi enrichment scores in both CD55 guide libraries. Several other factors showed mixed differences between libraries. The released APEX2 tables supported early proximity of RNA writers and chromatin-associated proteins, with METTL3 also present in the 48-hour hit list. Proximity alone leaves direct recruitment unresolved. The corrected v2 extraction restored two omitted OSBPL9 rows in the source tables and retained the original v1 record. [Source tables and figures](FIGURES.md) · [Corrected receipt](../../analysis/research/runs/n2_divekar_2026_supplement_v2/receipt.json)
+WTAP and VIRMA had higher CRISPRoff than CRISPRi enrichment scores in both CD55 guide libraries. Several other factors showed mixed differences between libraries. The released APEX2 tables supported early proximity of RNA writers and chromatin-associated proteins, with METTL3 also present in the 48-hour hit list. The corrected v2 extraction restored two omitted OSBPL9 rows in the source tables and retained the original v1 record. [Source tables and figures](FIGURES.md) · [Corrected receipt](../../analysis/research/runs/n2_divekar_2026_supplement_v2/receipt.json)
+
+## Data and methods
+
+Ravel extracted author-reported enrichment scores and proximity-labeling hit lists from five supplementary tables and checked the score pairs against the source PDFs. Each CD55 comparison pairs the two editor scores for one target within the same guide library. The two libraries provide separate comparisons. The recorded accession checks found no sequencing runs for a repeat-level replay. [Source manifest](SOURCE_MANIFEST.md) · [Stage ledger](STAGES.md)
+
+## Interpretation and open questions
+
+Early proximity is consistent with m⁶A machinery acting during establishment. The order of protein recruitment remains open. The eight-day CLTA assay reports median fluorescence. Culture-level gated counts or source fractions would show how many cells reopened the reporter. Results for endogenous repeats remain published observations, with related HERV-H evidence pointing to a different role in an open chromatin state. [Results](RESULTS.md) · [Literature and HERV-H comparison](LITERATURE.md)
+
+## Figures and supporting documentation
+
+[Figure gallery](FIGURES.md) · [Source tables, scripts and run receipts](EVIDENCE.md) · [Analysis plan](ANALYSIS_PLAN.md)
 
 ![CD55 screening differences for focal factors in both guide libraries](../../analysis/research/runs/n2_divekar_2026_supplement_v2/screen_factors.png)
 
-**Figure.** Each plotted difference uses author-reported enrichment scores within one Humagne library. Culture-level validation and percent of cells reactivated at CLTA require different measurements. [Plot data and script](FIGURES.md)
-
-## Data, methods, and open questions
-
-Ravel extracted scores and hit lists from five public supplementary tables and checked the extracted score pairs against the PDFs. The eight-day CLTA panel reports median fluorescence. Estimating a reactivated fraction requires gated cells or source fractions. No runs were available in the recorded public sequencing-accession checks, so the repeat-family RNA and methylation results are documented as published observations. [Source manifest](SOURCE_MANIFEST.md) · [Stage ledger](STAGES.md) · [Original plan](ANALYSIS_PLAN.md) · [Evidence index](EVIDENCE.md)
+Each point is the difference between the two author-reported editor scores for one target within a Humagne library. [Source values](../../analysis/research/runs/n2_divekar_2026_supplement_v2/screen_factors.tsv) · [Generating script](supplement_replay_v2.py) · [Corrected run receipt](../../analysis/research/runs/n2_divekar_2026_supplement_v2/receipt.json)

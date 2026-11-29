@@ -2,7 +2,9 @@
 
 ## 2026-11-29 — Four second-round paper packages integrated
 
-[PR #194](https://github.com/xorca0711/ravel/pull/194) integrated the four packages, including 22 receipts, 67 recorded outputs and 19 inline figures. The four article READMEs now trace the source papers’ experiments from the biological question through the observed outcomes and their implications. Figure citations accompany each account. The [article index](Research%20Article/README.md#gate-3-second-round) links the published findings, Ravel results and galleries. The [Divekar correction](Research%20Article/gate3_2R_N2_divekar_2026/RESULTS.md) and [Ma source-table audit](Research%20Article/gate3_2R_M2_ma_2025/EVIDENCE.md#local-integration-check) document the earlier integration fixes.
+The Nuñez, Divekar, Mann and Ma READMEs now use the five sections in the [article package structure](Research%20Article/README.md#article-package-structure), matching all 31 other individual-paper READMEs. The published diagrams use concept branches and a biological implication, as in [Nagaraja](Research%20Article/gate4M_02_nagaraja_2026/README.md#published-findings) and [Cardoso–Lee](Research%20Article/gate2_05_cardoso_2026/README.md#published-findings). Each figures section displays a measured result with links to its values, script and receipt.
+
+[PR #194](https://github.com/xorca0711/ravel/pull/194) integrated the packages with 22 receipts, 67 recorded outputs and 19 inline gallery figures. The [Divekar correction](Research%20Article/gate3_2R_N2_divekar_2026/RESULTS.md) and [Ma source-table audit](Research%20Article/gate3_2R_M2_ma_2025/EVIDENCE.md#local-integration-check) document the earlier integration fixes.
 
 ## 2026-11-29 — Nuñez and Mann second-round pipelines
 
