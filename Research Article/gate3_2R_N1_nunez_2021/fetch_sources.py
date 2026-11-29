@@ -5,7 +5,7 @@ import urllib.request
 from pathlib import Path
 from shutil import copyfileobj
 
-manifest = Path(__file__).with_name("sources.tsv")
+manifest = Path("analysis/research/runs/nu21_validation_v1/sources.tsv")
 with manifest.open(newline="") as f:
     for row in csv.DictReader(f, delimiter="\t"):
         if row["contract_location"] == "-":

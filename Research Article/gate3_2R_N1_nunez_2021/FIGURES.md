@@ -4,7 +4,7 @@
 
 ![Fig. 5F–H published means read from marker centers](../../analysis/research/runs/nu21_readback_v1/trajectory_readback.png)
 
-Original rendering of a published-panel readback, using linear pixel calibration of visible marker centers from PMC8376083 Fig. 5. Points are approximate group means in percent reporter off. The source legend reports three independent cultures per condition, with SD. Hidden markers and exact culture measurements remain unavailable. [Source manifest](sources.tsv) · [Calibration](../../analysis/research/runs/nu21_readback_v1/trajectory_readback.tsv) · [Script](readback_v1.py) · [Receipt](../../analysis/research/runs/nu21_readback_v1/receipt.json)
+Original rendering of a published-panel readback, using linear pixel calibration of visible marker centers from PMC8376083 Fig. 5. Points are approximate group means in percent reporter off. The source legend reports three independent cultures per condition, with SD. Hidden markers and exact culture measurements remain unavailable. [Source manifest](../../analysis/research/runs/nu21_validation_v1/sources.tsv) · [Calibration](../../analysis/research/runs/nu21_readback_v1/trajectory_readback.tsv) · [Script](readback_v1.py) · [Receipt](../../analysis/research/runs/nu21_readback_v1/receipt.json)
 
 ## S2 · Conditional denominators and differentiation
 
