@@ -2591,3 +2591,7 @@ retains the complete earlier checkpoint text with links rebased for its archive.
 The [prior agent entrypoint](docs/history/2026-11-02-navigation-hygiene/AI_CONTEXT.md)
 is also retained. Dated pending/authorization statements there describe their
 original revisions and do not override current result reports.
+
+## 29 November 2026 · Ma25-P01 public-data closeout
+
+The pinned 14-file handout verified. S0 replay matched the archived source map. S1 compared 12 B16-GP33 tracks on a relative within-track scale and retained mixed mark/locus directions. S2 replayed 12 distinct Fig. 5A culture tracks, with isotope and physical-association readback. S3 described four bulk FPKM columns and validated the two separate MC38 count matrices. S4 recorded a Fig. 7 group-mean digital readback and the unresolved mouse and lineage data. The original calibrated DMR/GSEA analysis and specimen-level isotope, binding and functional replay remain source-limited. [Ma25-P01 package](Research%20Article/gate3_2R_M2_ma_2025/README.md)
