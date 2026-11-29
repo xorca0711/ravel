@@ -5,14 +5,30 @@
 ## Published findings
 
 ```text
-What does a cell need to establish a silent state, and what keeps it silent later?
-The CD55 screen probed establishment under two routes to repression.
-The CLTA assay tested whether an established state reopened over eight days.
-During a pluripotent-state transition, different repeat families showed
-different relationships between RNA modification and DNA methylation.
+When a human cell first silences a locus, can a mark on RNA help establish
+the DNA methylation that daughter cells will inherit?
+
+  ├─ Establishing silence. In the CD55 reporter, loss of the RNA m⁶A writer
+  │  components WTAP or VIRMA impaired silencing more strongly with CRISPRoff
+  │  than with CRISPRi. Early proximity labeling also detected m⁶A machinery
+  │  near the silencing complex as the state was being established. A separate
+  │  reporter experiment linked WTAP to greater promoter DNA methylation that
+  │  persisted through subsequent divisions.
+  ├─ Maintaining silence. At an already silent CLTA reporter, loss of DNMT1
+  │  restored expression. Loss of the tested m⁶A factors produced no significant
+  │  reactivation over eight days. This assay measured reporter fluorescence.
+  └─ An endogenous transition. As human pluripotent cells went from naïve to
+     primed, HERV-K repeats gained DNA methylation and their RNA declined.
+     Inhibiting the m⁶A writer METTL3 impaired methylation at LTR5_Hs and
+     left more HERV-K RNA. L1Hs methylation was less sensitive. In already
+     primed cells, methylation at the tested repeats changed little.
+
+RNA modification can help establish a heritable silent state during a change
+in cell identity. The requirement depends on the repeat family and on whether
+the cell is acquiring methylation or already copying it through division.
 ```
 
-The study links RNA modification to acquisition of DNA methylation in human cells. The reporter experiments separate the establishment and maintenance windows. The H9 transition asks whether the same relationship extends to endogenous repeats. An independent HERV-H study found a role for an m⁶A reader in maintaining an open state, which matters for interpreting differences among repeat families. [Study results](RESULTS.md) · [Literature and counterexample](LITERATURE.md)
+The CD55 and CLTA assays used different loci and cell lines. The pluripotent-cell comparison adds a timing test at endogenous repeats. Proximity labeling places proteins nearby but leaves the order of recruitment open. [Divekar et al., preprint Figs. 2F–J, 3A–I, 4–5 and S8F–I](https://pmc.ncbi.nlm.nih.gov/articles/PMC13738763/) · [Related HERV-H findings](LITERATURE.md)
 
 ## Ravel analyses and results
 
