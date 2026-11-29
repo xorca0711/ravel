@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-11-29 — Divekar Di26-P01 public-data closeout
+
+The [Divekar package](Research%20Article/gate3_2R_N2_divekar_2026/README.md) reproduces the released CD55 screen and APEX2 proximity values, including mixed guide-library effects and the later METTL3 hit. The eight-day CLTA panel reports MFI and retains DNMT1 as its positive control. Public PRJNA1477060 queries returned no runs. Culture-level FSS, gated CLTA reactivation, promoter CpG counts and repeat assay source values remain explicit holds. The package includes the S0–S4 ledger and literature synthesis.
+
 ## 2026-11-29 — Nuñez and Mann second-round pipelines
 
 All four frozen source contracts ran sequentially and verified. Each paper README links its assay-specific source table and execution receipt.

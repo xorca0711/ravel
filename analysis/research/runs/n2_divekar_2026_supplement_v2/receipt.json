@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.supplement_replay_v2",
+  "owner": "Di26-P01",
+  "contract": "Research Article/gate3_2R_N2_divekar_2026/supplement_contract_v2.json",
+  "contract_sha256": "692105d31754ebb3c8f65ec6f6f8d15b2d06c7bfb336caf7c6359cd34d5206c4",
+  "git_commit": "9042da1c07ff006a3b61d2aa455111af6f0d1f25",
+  "started_at": "2026-11-29T08:01:34.557667+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N2_divekar_2026/supplement_replay_v2.py",
+    "raw_data/second_round/N2/supplements",
+    "analysis/research/runs/n2_divekar_2026_supplement_v2"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/second_round/N2/supplements/media-1.pdf",
+      "sha256": "4870e6aef50a56949c8883762e4f19c64d24713ea9da7c3dcdc82b40db3e1fba",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/second_round/N2/supplements/media-2.pdf",
+      "sha256": "3f90a91473965822dc3734ee6be3b5b9e24446187dc41e08158ca7e1b00d848a",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/second_round/N2/supplements/media-3.pdf",
+      "sha256": "e0753e2260c25166c387fe6999e7afb73b972321af329ac53a0e0968aae64d5d",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/second_round/N2/supplements/media-4.pdf",
+      "sha256": "b9086978837b6cef0f2c2ab67f574fbb34ecb51efd5de320755271cf3895b743",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/second_round/N2/supplements/media-5.pdf",
+      "sha256": "e1d4b80e77c299d68a9746cc1af28df1e64f1e6fa0288f136a2acb672d1f0bc9",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/supplement_replay_v2.py",
+      "sha256": "18c84efe9760be0c05d4d58aa49eae6feaba2b19650889d5f562c6017a29a024"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/n2_divekar_2026_supplement_v2/screen.tsv",
+      "sha256": "6fd9f148fa1b6a5ee78ef51c9248a6d03827d923963863c3557afa7a314757af"
+    },
+    {
+      "path": "analysis/research/runs/n2_divekar_2026_supplement_v2/apex.tsv",
+      "sha256": "be7d2bed659bdfc0ee2aa980832ec15dc7afb466b064504bbdf12e6fa15fb058"
+    },
+    {
+      "path": "analysis/research/runs/n2_divekar_2026_supplement_v2/screen_factors.tsv",
+      "sha256": "a0e5fe81aeedb7279941c96814f3eda8cb5a21888781c741af0201872cbce0b7"
+    },
+    {
+      "path": "analysis/research/runs/n2_divekar_2026_supplement_v2/screen.png",
+      "sha256": "65de7431883de230f091526ebe7d8e78217db753c7440c5b873f3f446c2858b7"
+    },
+    {
+      "path": "analysis/research/runs/n2_divekar_2026_supplement_v2/screen_factors.png",
+      "sha256": "887277acde93519179ba11a13741f0bd1d4aec30702de7b4d93e74021f810652"
+    },
+    {
+      "path": "analysis/research/runs/n2_divekar_2026_supplement_v2/apex.png",
+      "sha256": "9de9266e2502e22c7079022f8c05d2d98fae34f7fc11022d56e73fecc9da74ee"
+    },
+    {
+      "path": "analysis/research/runs/n2_divekar_2026_supplement_v2/apex_rank.png",
+      "sha256": "f5fa850bb458ebd6af76b131825f3f41d959e7e0a7040847b1b4a27bd4ba4e21"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-11-29T08:01:41.480264+00:00"
+}
