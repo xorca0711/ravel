@@ -24,4 +24,4 @@ Each contrast is ranked by its own released log₂ fold changes. Magenta highlig
 
 ## Published-panel readback
 
-[Results](RESULTS.md) identify the CD55 validation FSS, CLTA eight-day reporter, promoter methylation and H9 repeat figures as published-panel readback. Their missing culture-level inputs are recorded in the [stage ledger](STAGES.tsv).
+[Results](RESULTS.md) identify the CD55 validation FSS, CLTA eight-day reporter, promoter methylation and H9 repeat figures as published-panel readback. Their missing culture-level inputs are recorded in the [stage ledger](STAGES.md).
