@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Ma25-P01.s2_fig5_v1",
+  "owner": "Ma25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Does the source of nuclear acetyl-CoA change which gene programs remain accessible to an antigen-experienced CD8 cell?",
+  "decision": "Relative within-track Tcf7 and Il10 signal profiles in in-vitro sgscramble and sgAcly cultures.",
+  "strongest_rival": "Relative track scale and changes in culture composition.",
+  "discriminator": "Preserve each deposited track separately.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_M2_ma_2025/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_M2_ma_2025/README.md",
+    "docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "The study, figure directions and public metadata were read before this source inventory was frozen.",
+  "biological_unit": "One deposited chromatin track (culture preparation crosswalk unknown).",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "No assumed mouse or culture independence from replicate labels.",
+  "population_and_selection": "The two genes displayed in Fig. 5A.",
+  "contrast": "sgAcly versus sgscramble within mark.",
+  "endpoint": "Relative within-track Tcf7 and Il10 signal profiles in in-vitro sgscramble and sgAcly cultures.",
+  "methods": "Exact bigWig bin sums divided by bin width and track sum. Separate every library.",
+  "missingness_and_exclusions": "Keep uncovered bins in table and use gaps in profile.",
+  "multiplicity": "Descriptive; no hypothesis tests or multiplicity-adjusted inference.",
+  "precision_status": "unknown",
+  "precision_basis": "Available independent preparations and their crosswalk remain unqualified at construction.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Descriptive pooled track profiles from whole-gene intervals. No DMR calls or original-scale effect.",
+  "stop_rule": "Stop on changed source hashes or incompatible file.",
+  "inputs": [
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/intervals_v1.tsv",
+      "sha256": "5d0be8d31ab5b75e5985ff4ca0dbeb7b6fa2bed1c2fbc97fd5b09d5bee9ff0a1",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493071.soft",
+      "sha256": "8b9c7c47db313a6011dcd61049bd9df83e9114518c4f07c8884844a78d700c41",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493072.soft",
+      "sha256": "2f8255afea9106579da41ddcf322e3b7fc4c18e6a73b4ccf4cfc2ee1c8a734b8",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493073.soft",
+      "sha256": "398d0d1a4f2ccbc3a6ebdacff248644fdd2341698c012e614cc7a26df3c35619",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493074.soft",
+      "sha256": "ac57ea4ee0e46239c6297d7f70c5dcf18c12441e0670af1d98d9c180f4f2909a",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493075.soft",
+      "sha256": "789376b964b1d835da2c8351104fa024693a6066541b9dc342571abdb2a00705",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493076.soft",
+      "sha256": "14721109d2291e6f326d9fd637dc4d8fcaf872e17abe4c375edb55bb728bc979",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493077.soft",
+      "sha256": "f2de1930bb188b12c3862d68983cf531b5418dee30da8aebb65cb936f574782d",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493078.soft",
+      "sha256": "4895b7b7324326438c82e6a968f362aaefa27bd5552d04cda49bf0f3b915cca1",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493079.soft",
+      "sha256": "daeafb1c66bd030075a38665d0c2b4ab98286f57aafe518e455f6ee6e27938d8",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493080.soft",
+      "sha256": "9f753931c0444b572133dc11a322af1da705a08334c6501bc7c3d53a97390bf9",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493081.soft",
+      "sha256": "643f2223d33c35cc0922044379d7220b47d6a26e82edb6a0947710e364497316",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7493082.soft",
+      "sha256": "1121a110995abb36bd0de97de6077386aa6e0caad10823926a5436f582d72210",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7493071_SMV_12_H3K27ac_sgguide_rep1.ucsc.bigWig",
+      "sha256": "ba7b46daf16d8e0695c167839a8f030d4fd3695c4eaba1e4322127ac5e709e24",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493071"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7493072_SMV_12_H3K27ac_sgguide_rep2.ucsc.bigWig",
+      "sha256": "a42adcfc64bbfe3cad6724bb28d8c450cd7157aa189b46ef10b18856aac2597e",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493072"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7493073_SMV_12_H3K27ac_sgACLY_rep1.ucsc.bigWig",
+      "sha256": "aae2aa5df1bc98fd021895d4de17e4af2a21d3c0ba3d4314b0550e8bd308a409",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493073"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7493074_SMV_12_H3K27ac_sgACLY_rep2.ucsc.bigWig",
+      "sha256": "74a5c5795ecf4418fa4b74f08ae6f65c19e10cf075ae55d5c4d8925275365270",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493074"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7493075_SMV_12_H3K9ac_sgguide_rep1.ucsc.bigWig",
+      "sha256": "ec2ddd8c63ba3f3b6a798c561ea0585a73da94a0dde2745442c198c3a76dd7f9",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493075"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7493076_SMV_12_H3K9ac_sgguide_rep2.ucsc.bigWig",
+      "sha256": "18b4b4248a4126fce8e4d771043c8aa498fa9755668b7404af79dac70c900eb4",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493076"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7493077_SMV_12_H3K9ac_sgACLY_rep1.ucsc.bigWig",
+      "sha256": "bae5972431fcba678ddfcff793c03aaa14e0244c52fb6310f19725b95a9fe30e",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493077"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7493078_SMV_12_H3K9ac_sgACLY_rep2.ucsc.bigWig",
+      "sha256": "c1543196f3a805a1b980491c2ac1c41dd8f3c0e76d4e9d617233896c78378909",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493078"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7493079_SMV_12_H4ac_sgguide_rep1.ucsc.bigWig",
+      "sha256": "7731fbf10c7f78f2c1994df5da0aa9e64f0a98e698f98acf8f80dae3593515a0",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493079"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7493080_SMV_12_H4ac_sgguide_rep2.ucsc.bigWig",
+      "sha256": "c45f3fea751224c7000d2d44512720968cb170d24976c266d2ebda663ce2be43",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493080"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7493081_SMV_12_H4ac_sgACLY_rep1.ucsc.bigWig",
+      "sha256": "60c325cde36813089947530c449bba4343ecb9cb2a0aed4480cf5b37a4ec5ae7",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493081"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7493082_SMV_12_H4ac_sgACLY_rep2.ucsc.bigWig",
+      "sha256": "014be217f191051bfd1fbe4eb015726376e33ed07c7a132e450b42212a87abae",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7493082"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/fig5_profiles_v1.py",
+      "sha256": "31b82564f06556ea1d8d5cfb0cb4de9f8507aba77ccb77d868f44cfd4fc22dd6"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/replay_v1.py",
+      "sha256": "e16f97373931254332ee91e08079169933352d8e6bbce0d7674e8ca74734de62"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_M2_ma_2025/fig5_profiles_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "fig5_profiles.tsv",
+    "fig5_whole_gene.tsv",
+    "fig5_profiles.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First source-qualified execution for this endpoint."
+}
