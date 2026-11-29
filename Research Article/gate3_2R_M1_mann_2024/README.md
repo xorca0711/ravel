@@ -8,6 +8,8 @@ The source inventory ran and its receipt verified. [Assay-specific source map](.
 
 ## First reproduction
 
+[Registered S1 draft](primary_draft_v1.json) · [Executable comparisons and required source columns](../../docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md)
+
 Fig. 2F · matched four-day total-protein response of PKCθ and PKCη. Preserve primary cell preparations for the four-day protein comparison, donor mice or recipient mice for the transfer experiments, mass-spectrometry samples and donors for human CAR-T assays. Technical lanes, phosphosites and sampled cells cannot substitute for those units. [Primary article](https://doi.org/10.1101/2024.09.26.615103)
 
 ## Literature context

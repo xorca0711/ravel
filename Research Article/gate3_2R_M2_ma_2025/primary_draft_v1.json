@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Ma25-P01.primary_draft_v1",
+  "owner": "Ma25-P01",
+  "status": "draft",
+  "analysis_type": "descriptive",
+  "question": "Does the source of nuclear acetyl-CoA change which gene programs remain accessible to an antigen-experienced CD8 cell?",
+  "decision": "Re-estimate the first biological comparison if its source and units qualify: Fig. 6C/D · within-mark normalized interval signal in EV and nuclear ACSS2 TIL pools.",
+  "strongest_rival": "Different cell mixtures, mark-specific enrichment and pooling can mimic a within-cell change in chromatin signal.",
+  "discriminator": "Compare EV and ACSS2NLS only at frozen intervals within matched mark and comparable scale. Preserve every available pool and list missing loci.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_M2_ma_2025/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_M2_ma_2025/README.md",
+    "docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "The study, figure directions and public metadata were read before this source inventory was frozen.",
+  "biological_unit": "Use labeled metabolic preparations, chromatin libraries or documented pools, RNA libraries and individual mice at the appropriate stage. Fig. 6C/D reports six mice pooled per group per histone mark, Fig. 6E uses two mice per RNA column, and Fig. 6B reports mouse-level flow. Identify independent pool preparations before estimating variance.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Use labeled metabolic preparations, chromatin libraries or documented pools, RNA libraries and individual mice at the appropriate stage. Fig. 6C/D reports six mice pooled per group per histone mark, Fig. 6E uses two mice per RNA column, and Fig. 6B reports mouse-level flow. Identify independent pool preparations before estimating variance.",
+  "population_and_selection": "Only the observed units, panels and arms in the S1 plan. Frozen assay data and the exact sample or pool crosswalk remain to be recovered.",
+  "contrast": "Compare EV and ACSS2NLS only at frozen intervals within matched mark and comparable scale. Preserve every available pool and list missing loci.",
+  "endpoint": "Normalized interval signal difference at fixed loci within the same mark and cohort.",
+  "methods": "Use the S1 measurement format, independently review the source-to-table extraction and run the paper-specific descriptive routine. Show qualified observations, contrasts and original figures.",
+  "missingness_and_exclusions": "Report incomplete arms and missing comparisons. Preserve a published-panel readback separately when biological unit values cannot be qualified.",
+  "multiplicity": "Descriptive; no hypothesis tests or multiplicity-adjusted inference.",
+  "precision_status": "unknown",
+  "precision_basis": "Available independent preparations and their crosswalk remain unqualified at construction.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Retain every prespecified locus, including no-coverage entries. A normalized signal difference between pooled libraries is a descriptive result.",
+  "stop_rule": "No biological run under this draft. Freeze and register a new source-qualified contract containing the measured sources, extraction table, units, exposure and all expected figure paths.",
+  "inputs": [
+    {
+      "path": "docs/handoffs/2026-11-29-nunez-mann/public-metadata/M2.json",
+      "sha256": "5721489c0705b70110c30a588769f484b951147478d940427b15300c9c632a85",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "docs/handoffs/2026-11-29-nunez-mann/primary_comparison.py",
+      "sha256": "1e8192448fdafdab5dd875d2e3a8693ea4c76f162f96ebc628e2ed13dd73cf41"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "docs/handoffs/2026-11-29-nunez-mann/primary_comparison.py",
+  "arguments": [
+    "Research Article/gate3_2R_M2_ma_2025/primary_draft_v1.json",
+    "raw_data/second_round/M2/qualified_measurements.tsv",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "observations.tsv",
+    "contrasts.tsv",
+    "figure_index.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Prospective biological comparison interface. Only the actual planning metadata are bound. Measured inputs and panel outputs must be added in a separately registered frozen version."
+}

@@ -8,6 +8,8 @@ The source inventory ran and its receipt verified. [Assay-specific source map](.
 
 ## First reproduction
 
+[Registered S1 draft](primary_draft_v1.json) · [Executable comparisons and required source columns](../../docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md)
+
 Fig. 6C/D · within-mark normalized interval signal in EV and nuclear ACSS2 TIL pools. Use labeled metabolic preparations, chromatin libraries or documented pools, RNA libraries and individual mice at the appropriate stage. Fig. 6C/D reports six mice pooled per group per histone mark, Fig. 6E uses two mice per RNA column, and Fig. 6B reports mouse-level flow. Identify independent pool preparations before estimating variance. [Primary article](https://doi.org/10.1126/science.adj3020)
 
 ## Literature context

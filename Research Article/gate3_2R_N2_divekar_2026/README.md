@@ -8,6 +8,8 @@ The source inventory ran and its receipt verified. [Assay-specific source map](.
 
 ## First reproduction
 
+[Registered S1 draft](primary_draft_v1.json) · [Executable comparisons and required source columns](../../docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md)
+
 Fig. 2F and J · failure-to-silence scores and reactivation of established CLTA. Separate K562 CD55-based establishment screens, HEK CLTA maintenance experiments, proteomics preparations and naïve-to-reprimed hPSC cultures. A guide, peptide, CpG or repeat copy is nested within its assay. Record independent culture IDs and exposure windows wherever recoverable. [Primary article](https://doi.org/10.64898/2026.10.21.760774)
 
 ## Literature context

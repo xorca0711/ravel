@@ -26,6 +26,8 @@ To refresh a single live source inventory, use `python docs/handoffs/2026-11-29-
 
 ## Cloud handoff
 
+[First biological comparison code and required measurement tables](S1_INPUTS.md). The four S1 contracts are drafts until their assay-specific measurements qualify. The numerical routines can be exercised on synthetic inputs to verify their behavior independently of the metadata replay.
+
 Use the published **ravel** environment. Inspect the checkout and verify all four plan paths and source contracts at the dispatched revision. If the mounted main predates them, obtain the dispatched branch or the pinned files through the connected repository. Check the base and identities before writes. The expected GitHub identity is `xorca0711`; commits need the verified Xorca author and committer. A cloud-host login alone supplies neither. Preserve branch history, and return a local diff or bundle when publication is unavailable. A source or publishing hold in one paper leaves the other handouts usable.
 
 Start one paper at a time. Use deposited processed data before considering larger inputs: the Nuñez RNA count files, Divekar’s reported supplementary screens, the actual Mann protein/functional measurements when recoverable, and assay-specific Ma chromatin and bulk RNA deposits. For interval assays query only the required intervals in indexed files. For sparse single-cell data use backed/sparse reads and aggregate by documented sample. Inspect disk, memory and worker count on the selected machine before a heavy stage. Keep one large input open at a time. Share only the public study records and these handouts.

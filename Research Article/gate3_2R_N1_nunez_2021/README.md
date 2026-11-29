@@ -8,6 +8,8 @@ The source inventory ran and its receipt verified. [Assay-specific source map](.
 
 ## First reproduction
 
+[Registered S1 draft](primary_draft_v1.json) · [Executable comparisons and required source columns](../../docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md)
+
 Fig. 5F–H · percentage of cells off at each recorded day. For the primary time course use independently prepared HEK293T cultures, the off fraction among gated reporter cells, the observed day, arm and locus. The Fig. 5F–H legend reports three replicates. Establish whether the same cultures were followed before connecting individual points. Treat clones followed after selection as a conditional population with their own denominator. [Primary article](https://doi.org/10.1016/j.cell.2021.03.025)
 
 ## Literature context
