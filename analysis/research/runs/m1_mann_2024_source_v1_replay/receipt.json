@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mn24-P01.source_v1",
+  "owner": "Mn24-P01",
+  "contract": "Research Article/gate3_2R_M1_mann_2024/source_contract_v1.json",
+  "contract_sha256": "bf204105de4ee87e5f9261118e6a5ebbdeaed50f4508e94030f117bc8ad2d34e",
+  "git_commit": "32ed3cfb0f36abbca64e2bd75fc9ac3a714ae36a",
+  "started_at": "2026-11-29T07:57:14.785343+00:00",
+  "argv": [
+    "python",
+    "docs/handoffs/2026-11-29-nunez-mann/source_inventory.py",
+    "qualify",
+    "M1",
+    "docs/handoffs/2026-11-29-nunez-mann/public-metadata/M1.json",
+    "analysis/research/runs/m1_mann_2024_source_v1_replay"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "inputs": [
+    {
+      "path": "docs/handoffs/2026-11-29-nunez-mann/public-metadata/M1.json",
+      "sha256": "14a9d00bc115b75ebbcbed68153b6e3dd069d37b45e64a5ca75c4f6f869d0ca5",
+      "study_id": "Mn24-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "docs/handoffs/2026-11-29-nunez-mann/source_inventory.py",
+      "sha256": "e09e2d30b4a642135c23464236aad45960167ce4bf5151227b342b8d296c12ba"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/m1_mann_2024_source_v1_replay/source_map.tsv",
+      "sha256": "ade8c57c95cd0022d1f3410e4c4b01878be853c96c43270ebe74f14bd28193d1"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-11-29T07:57:14.866774+00:00"
+}

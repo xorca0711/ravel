@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Ma25-P01.s3_mc38_v1",
+  "owner": "Ma25-P01",
+  "contract": "Research Article/gate3_2R_M2_ma_2025/s3_mc38_contract_v1.json",
+  "contract_sha256": "3c4a77704bc673f1afdf5f31b00028e0618b78d1ef2f39cc286d308afdf835d9",
+  "git_commit": "a92b274a410196926cb6e43d5bfe59c257dc9369",
+  "started_at": "2026-11-29T08:00:59.012411+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_M2_ma_2025/mc38_reference_v1.py",
+    "analysis/research/runs/m2_ma_2025_s3_mc38_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/ma25/deposits/GSM7496651_SMTuACLYWT_barcodes_002.tsv.gz",
+      "sha256": "663e7bbbeef557ef6aea288352d3615bb846aee7276cd2dda88baf21d4182258",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7496651"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7496651_SMTuACLYWT_features_002.tsv.gz",
+      "sha256": "ec06a4c1eb753f62a82c4e7198d7e836116164c73a1903c9314ccfee677b936c",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7496651"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7496651_SMTuACLYWT_matrix_002.mtx.gz",
+      "sha256": "fc6ede5526eef88d67d53bb8769d49148248bc3717d40b632576193b5c085843",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7496651"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7496652_SMTuSCAPWT_barcodes_002.tsv.gz",
+      "sha256": "9df035aaf412e570d9a1db76111e55109a5514787edcb6d0dbf25604e307c7b3",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7496652"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7496652_SMTuSCAPWT_features_002.tsv.gz",
+      "sha256": "4f4e0fcee25acfe5a051cd83528295f7b651d51b49b0e76edf10749d8ad31ff7",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7496652"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/GSM7496652_SMTuSCAPWT_matrix_002.mtx.gz",
+      "sha256": "7431b3fab8640060283a8691e1215c9d740612ee3af71c3e1b77c749f9305883",
+      "study_id": "Ma25-P01",
+      "unit_ids": [
+        "GSM7496652"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7496651.soft",
+      "sha256": "67e149cfa6d8ca78f1a7afb79c5ba9ec2b4fe2591f5c3e048da8fb68d6017e1f",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/GSM7496652.soft",
+      "sha256": "1f3865265c4ea6d762a6e1398944434acaa00b1583ac0c743628f2edaa28ba01",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/mc38_reference_v1.py",
+      "sha256": "aceb4423b28590c51e05757d16a9bc1702b6c685e5daec519d45bcc5547152c2"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/m2_ma_2025_s3_mc38_v1/mc38_summary.tsv",
+      "sha256": "c6ca91fa8a1e624f8ac576cff6c041a0691abf27c0beee478653dcb7b8460e78"
+    },
+    {
+      "path": "analysis/research/runs/m2_ma_2025_s3_mc38_v1/mc38_qc.png",
+      "sha256": "1031e16309a22d14f1489b4358949f5a16dfe5d9cca89fc2158ef62a1d7115ab"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-11-29T08:01:00.488668+00:00"
+}

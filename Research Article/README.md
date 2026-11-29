@@ -33,16 +33,16 @@ The Barton studies examine how tissue environments shape macrophage sensing and 
 | [C1 · Mu 2026](gate3_2R_C1_mu_2026/README.md) | Initial priming produced a smaller cytokine increment in T3 cultures. Ongoing SIRT3 expression and precursor composition limit the inference about memory. | [Results](gate3_2R_C1_mu_2026/RESULTS.md) · [Figures](gate3_2R_C1_mu_2026/FIGURES.md) · [Source tables and scripts](gate3_2R_C1_mu_2026/EVIDENCE.md) |
 | [C2 · Song 2024](gate3_2R_C2_song_2024/README.md) | Young Cd38-deficient HSCs showed less cycling. Week-16 donor representation shifted in opposite directions in the separate young and aged cohorts. | [Results](gate3_2R_C2_song_2024/RESULTS.md) · [Figures](gate3_2R_C2_song_2024/FIGURES.md) · [Source tables and scripts](gate3_2R_C2_song_2024/EVIDENCE.md) |
 
-### Nuñez and Mann · reading completed 29 November 2026
+### Nuñez and Mann · second-round results
 
-The [four analysis pipelines](../docs/handoffs/2026-11-29-nunez-mann/README.md) start with source qualification. The Nuñez papers address transcriptional memory and establishment of DNA methylation. The Mann papers examine how persistent signaling and nutrient-dependent chromatin regulation shape CD8 T-cell function.
+The Nuñez pair asks when an acquired silent state persists and what changes between establishment and maintenance. The Mann pair asks how chronic stimulation and nutrient availability shape CD8 cell states and function. The four original plans and their source qualifications are retained in the [handoff](../docs/handoffs/2026-11-29-nunez-mann/README.md).
 
-| Paper | First comparison |
-|---|---|
-| [N1 · Nuñez 2021](gate3_2R_N1_nunez_2021/README.md) | Fig. 5F–H · percentage of cells off at each recorded day |
-| [N2 · Divekar 2026](gate3_2R_N2_divekar_2026/README.md) | Fig. 2F and J · failure-to-silence scores and reactivation of established CLTA |
-| [M1 · Mann 2024](gate3_2R_M1_mann_2024/README.md) | Fig. 2F · matched four-day total-protein response of PKCθ and PKCη |
-| [M2 · Ma 2024/2025](gate3_2R_M2_ma_2025/README.md) | Fig. 6C/D · within-mark normalized interval signal in EV and nuclear ACSS2 TIL pools |
+| Paper | Ravel result and scope | Evidence |
+|---|---|---|
+| [N1 · Nuñez 2021](gate3_2R_N1_nunez_2021/README.md) | All six targets showed lower RNA in their deposited comparisons. Reporter persistence still rests on published flow curves. | [Results](gate3_2R_N1_nunez_2021/RESULTS.md) · [Figures](gate3_2R_N1_nunez_2021/FIGURES.md) · [Sources and scripts](gate3_2R_N1_nunez_2021/EVIDENCE.md) |
+| [N2 · Divekar 2026](gate3_2R_N2_divekar_2026/README.md) | WTAP and VIRMA favored CRISPRoff in both screen libraries. Fractional CLTA reactivation remains unestimated. | [Results](gate3_2R_N2_divekar_2026/RESULTS.md) · [Figures](gate3_2R_N2_divekar_2026/FIGURES.md) · [Sources and scripts](gate3_2R_N2_divekar_2026/EVIDENCE.md) |
+| [M1 · Mann 2024](gate3_2R_M1_mann_2024/README.md) | PRKCH RNA was higher in CD8-LAYN across seven paired tumors. PKC protein loss requires matched blot measurements. | [Results](gate3_2R_M1_mann_2024/CLOSEOUT.md) · [Figures](gate3_2R_M1_mann_2024/FIGURES.md) · [Sources and scripts](gate3_2R_M1_mann_2024/EVIDENCE.md) |
+| [M2 · Ma 2025](gate3_2R_M2_ma_2025/README.md) | Tcf7 relative signal was higher across three acetylation marks in pooled B16-GP33 TILs. Subset composition remains unresolved. | [Results](gate3_2R_M2_ma_2025/RESULTS.md) · [Figures](gate3_2R_M2_ma_2025/FIGURES.md) · [Sources and scripts](gate3_2R_M2_ma_2025/EVIDENCE.md) |
 
 ## Gate 4 topic-centered reading
 

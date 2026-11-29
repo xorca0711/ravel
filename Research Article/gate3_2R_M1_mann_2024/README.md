@@ -1,19 +1,27 @@
-# M1 · Mann 2024 · How chronic stimulation changes the next T-cell response
+# Mann et al. (2024) — Different signaling interpretations by PKC eta and theta control T cell function and exhaustion
 
-What changes inside a CD8 T cell such that persistent stimulation yields a different response to its next stimulus? The study links selective PKC protein loss to responsiveness and the relative abundance of progenitor and terminal populations. Kinase abundance, substrate phosphorylation, cytokine competence and tumor control have different biological units.
+**Gate 3 · second round · M1** · [Preprint version analyzed](https://doi.org/10.1101/2024.09.26.615103) · [Results and literature](CLOSEOUT.md) · [Figure gallery](FIGURES.md)
 
-**Status.** Reading complete. The pipeline is constructed for source qualification and staged replay. Execution and scientific acceptance are separate decisions. [Full analysis plan](ANALYSIS_PLAN.md) · [Cloud and local entry points](../../docs/handoffs/2026-11-29-nunez-mann/README.md)
+## Published findings
 
-The source inventory ran and its receipt verified. [Assay-specific source map](../../analysis/research/runs/m1_mann_2024_source_v1/source_map.tsv) · [Metadata receipt](../../analysis/research/runs/m1_mann_2024_source_v1/receipt.json)
+```text
+How does a CD8 T cell’s stimulation history change its next response?
+The paper followed PKC isoform abundance after sustained signaling, then
+measured how many cells were recovered, which subsets they occupied, and
+which cytokines they produced. A larger surviving population and improved
+function per cell can each contribute to the response.
+```
 
-## First reproduction
+The four-day protein blots, mouse transfers and human CAR-T assays address different parts of that question. The paper reports substantial changes in recovered cells in some settings alongside weaker functional changes. In human cells, the reported PRKCH knockout had little cytokine effect under the tested conditions. [Paper and assay locators](CLOSEOUT.md)
 
-[Registered S1 draft](primary_draft_v1.json) · [Executable comparisons and required source columns](../../docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md)
+## Ravel analyses and results
 
-Fig. 2F · matched four-day total-protein response of PKCθ and PKCη. Preserve primary cell preparations for the four-day protein comparison, donor mice or recipient mice for the transfer experiments, mass-spectrometry samples and donors for human CAR-T assays. Technical lanes, phosphosites and sampled cells cannot substitute for those units. [Primary article](https://doi.org/10.1101/2024.09.26.615103)
+In the deposited human colorectal tumor data, the CD8-LAYN cluster had higher mean *PRKCH* RNA than CD8-GZMK in all seven paired tumor samples. The median within-sample difference was **+0.255** in mean log₂(1 + TPM). *PRKCQ* varied in direction. Two samples contributed just one CD8-LAYN cell each. The result describes transcript abundance in sampled cell states. Protein loss, kinase activity and cytokine competence each require their corresponding assay. [Paired contrasts](../../analysis/research/runs/m1_mann_2024_crc_context_v1/paired_contrasts.tsv) · [Results and limits](CLOSEOUT.md)
 
-## Literature context
+![Paired PRKCH and PRKCQ expression in seven colorectal tumor samples](../../analysis/research/runs/m1_mann_2024_crc_context_v1/crc_paired_tpm.png)
 
-Prior NFAT work demonstrates an alternative route from persistent signaling to dysfunction. Reciprocal transfers of early CD8 precursors showed that the host environment can redirect subsequent differentiation. Together these qualify an interpretation based entirely on fixed, kinase-defined states. [NFAT perturbation and exhaustion](https://pmc.ncbi.nlm.nih.gov/articles/PMC4346317/) · [Acute/chronic precursor transfer](https://doi.org/10.1038/s41586-024-08562-y)
+**Figure.** Each line connects two CD8 cell-state means within one GEO sample. The calculation uses author-processed Smart-seq2 TPM, including zero-expression cells. [Source values, script, and receipt](FIGURES.md)
 
-**Reading and search scope, 29 November 2026.** The supplied PDF, figure legends, Notion reading notes and public source records informed the plan. Targeted primary-literature queries included *persistent antigen PKC theta eta exhaustion phosphoproteomics Mann data; TCR duration progenitor terminal NFAT 2024–2026 early precursor acute chronic transfer*. The comparisons above are contextual precedents. At S4 follow their references and citing studies for the specific surviving alternative, document figure or assay locators, source reuse, disagreements and access. The initial scan does not establish novelty.
+## Data, methods, and open questions
+
+Preparation-matched linear blot exposures and loading controls would support a numerical replay of the primary four-day PKCθ/PKCη comparison. Mouse-level recovery, sample-keyed phosphosite data and donor-keyed cytokines would distinguish more surviving cells from improved competence within a state. The closeout identifies the available evidence and missing input for each assay. [Reproduction instructions](REPRODUCE.md) · [Literature and S0–S4 closeout](CLOSEOUT.md) · [Original plan](ANALYSIS_PLAN.md) · [Evidence index](EVIDENCE.md)

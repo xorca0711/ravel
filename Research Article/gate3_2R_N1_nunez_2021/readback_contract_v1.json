@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nu21-P01.readback_v1",
+  "owner": "Nu21-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "What remains after transient CRISPRoff exposure?",
+  "decision": "Capture supporting published directions and denominators while underlying flow values remain unavailable.",
+  "strongest_rival": "A plotted mean may be mistaken for a culture measurement or demonstrate same-cell persistence.",
+  "discriminator": "Label pixel readings separately; show direction and coarse magnitude only.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N1_nunez_2021/ANALYSIS_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Publication and approximate directions read before freeze; retrieved data headers and annotations examined.",
+  "biological_unit": "Published aggregate and reported clone denominator; no reconstructed culture or clone observations.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Unknown pairing; no pairing by display position.",
+  "population_and_selection": "Article panels 1L, 5D/F\u2013I and 7C/G.",
+  "contrast": "Active vs mutant, different time points, and selected clone denominators; demethylation and differentiation comparisons are separate.",
+  "endpoint": "Approximate displayed percentage and exact stated aggregate counts.",
+  "methods": "Read visible marker centers or bar tops in fixed JPEG coordinate system, then linearly calibrate to displayed tick positions. Draw only visible mutant markers. Use exact stated clone counts.",
+  "missingness_and_exclusions": "Axis calibration and overlapping markers limit precision; SD and underlying flows not recovered. No invented zero points.",
+  "multiplicity": "No hypothesis tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive library comparisons only; no inference from sparse or technical units.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Published-panel readback; no source-data reproduction, causal estimate, or quantitative replication.",
+  "stop_rule": "No experimental estimate where no original unit or labeled denominator can be established.",
+  "inputs": [
+    {
+      "path": "raw_data/NU21/nihms-1685643-f0001.jpg",
+      "sha256": "a7668e6b23889eab674f753ce62fd902f9bddfabfe71bb554e07437b6c39055c",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NU21/nihms-1685643-f0003.jpg",
+      "sha256": "7f2ca67026bb0efc8d19f60f3fbc49500fe9ca404e6fb59ae8d4f3d5df3c5ff5",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NU21/nihms-1685643-f0005.jpg",
+      "sha256": "0bb6f05eb3fda7fa9be5bbe57a5aea4a7159414227f74ff604d93b4b3c1a4825",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NU21/nihms-1685643-f0007.jpg",
+      "sha256": "abf1b2cce7edb6d4ef889469e36f5430fed5de3c5fdebc4b0b423fd549d52338",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/readback_v1.py",
+      "sha256": "492d3a9502dc1f97d5d71e967d9c05514c557e877c9dc52be2661dcdc72584d7"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N1_nunez_2021/readback_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "trajectory_readback.tsv",
+    "trajectory_readback.png",
+    "clone_readback.tsv",
+    "clone_readback.png",
+    "endpoint_readback.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First frozen comparison for this measured endpoint."
+}

@@ -1,19 +1,27 @@
-# N2 · Divekar 2026 · Establishing versus maintaining silencing
+# Divekar et al. (2026) — RNA m⁶A mediates de novo DNA methylation and heritable epigenetic silencing in human cells
 
-When a human cell rebuilds DNA methylation, does RNA m⁶A help establish the new state, maintain it, or influence the transcripts measured as its output? An engineered reporter makes the timing test possible. A human pluripotent-state transition tests how far that result extends to endogenous transposable elements.
+**Gate 3 · second round · N2** · [Preprint](https://pmc.ncbi.nlm.nih.gov/articles/PMC13738763/) · [Results](RESULTS.md) · [Figure gallery](FIGURES.md)
 
-**Status.** Reading complete. The pipeline is constructed for source qualification and staged replay. Execution and scientific acceptance are separate decisions. [Full analysis plan](ANALYSIS_PLAN.md) · [Cloud and local entry points](../../docs/handoffs/2026-11-29-nunez-mann/README.md)
+## Published findings
 
-The source inventory ran and its receipt verified. [Assay-specific source map](../../analysis/research/runs/n2_divekar_2026_source_v1/source_map.tsv) · [Metadata receipt](../../analysis/research/runs/n2_divekar_2026_source_v1/receipt.json)
+```text
+What does a cell need to establish a silent state, and what keeps it silent later?
+The CD55 screen probed establishment under two routes to repression.
+The CLTA assay tested whether an established state reopened over eight days.
+During a pluripotent-state transition, different repeat families showed
+different relationships between RNA modification and DNA methylation.
+```
 
-## First reproduction
+The study links RNA modification to acquisition of DNA methylation in human cells. The reporter experiments separate the establishment and maintenance windows. The H9 transition asks whether the same relationship extends to endogenous repeats. An independent HERV-H study found a role for an m⁶A reader in maintaining an open state, which matters for interpreting differences among repeat families. [Study results](RESULTS.md) · [Literature and counterexample](LITERATURE.md)
 
-[Registered S1 draft](primary_draft_v1.json) · [Executable comparisons and required source columns](../../docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md)
+## Ravel analyses and results
 
-Fig. 2F and J · failure-to-silence scores and reactivation of established CLTA. Separate K562 CD55-based establishment screens, HEK CLTA maintenance experiments, proteomics preparations and naïve-to-reprimed hPSC cultures. A guide, peptide, CpG or repeat copy is nested within its assay. Record independent culture IDs and exposure windows wherever recoverable. [Primary article](https://doi.org/10.64898/2026.10.21.760774)
+WTAP and VIRMA had higher CRISPRoff than CRISPRi enrichment scores in both CD55 guide libraries. Several other factors showed mixed differences between libraries. The released APEX2 tables supported early proximity of RNA writers and chromatin-associated proteins, with METTL3 also present in the 48-hour hit list. Proximity alone leaves direct recruitment unresolved. The corrected v2 extraction restored two omitted OSBPL9 rows in the source tables and retained the original v1 record. [Source tables and figures](FIGURES.md) · [Corrected receipt](../../analysis/research/runs/n2_divekar_2026_supplement_v2/receipt.json)
 
-## Literature context
+![CD55 screening differences for focal factors in both guide libraries](../../analysis/research/runs/n2_divekar_2026_supplement_v2/screen_factors.png)
 
-An independent human ESC study observed YTHDC2 acting with TET1 at LTR7/HERV-H and supporting an active state. Mouse ESC work implicated the nuclear reader YTHDC1 in retrotransposon silencing. These results motivate a family-, reader- and developmental-state-specific comparison. They do not predict identical directions at HERV-K and HERV-H. [Human LTR7/HERV-H, occupancy and demethylation](https://doi.org/10.1038/s41588-023-01452-5) · [Mouse ESC retrotransposon silencing](https://pubmed.ncbi.nlm.nih.gov/33658714/)
+**Figure.** Each plotted difference uses author-reported enrichment scores within one Humagne library. Culture-level validation and percent of cells reactivated at CLTA require different measurements. [Plot data and script](FIGURES.md)
 
-**Reading and search scope, 29 November 2026.** The supplied PDF, figure legends, Notion reading notes and public source records informed the plan. Targeted primary-literature queries included *RNA m6A de novo DNA methylation retrotransposon human primed stem cells HERV-H opposing reader TET1; 2024–2026 RNA methylation establishment maintenance*. The comparisons above are contextual precedents. At S4 follow their references and citing studies for the specific surviving alternative, document figure or assay locators, source reuse, disagreements and access. The initial scan does not establish novelty.
+## Data, methods, and open questions
+
+Ravel extracted scores and hit lists from five public supplementary tables and checked the extracted score pairs against the PDFs. The eight-day CLTA panel reports median fluorescence. Estimating a reactivated fraction requires gated cells or source fractions. No runs were available in the recorded public sequencing-accession checks, so the repeat-family RNA and methylation results are documented as published observations. [Source manifest](SOURCE_MANIFEST.md) · [Stage ledger](STAGES.md) · [Original plan](ANALYSIS_PLAN.md) · [Evidence index](EVIDENCE.md)

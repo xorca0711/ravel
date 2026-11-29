@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Ma25-P01.s4_fig7_v1",
+  "owner": "Ma25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Does the source of nuclear acetyl-CoA change which gene programs remain accessible to an antigen-experienced CD8 cell?",
+  "decision": "Approximate group means from manually calibrated panel pixel heights, by arm and readout.",
+  "strongest_rival": "Preferential expansion, survival or reduced progression can raise progenitor representation.",
+  "discriminator": "Read matched arms in each tumor model and leave lineage unresolved.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_M2_ma_2025/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_M2_ma_2025/README.md",
+    "docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "The study, figure directions and public metadata were read before this source inventory was frozen.",
+  "biological_unit": "One plotted arm mean per endpoint (underlying observations are mice).",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "No assumed mouse or culture independence from replicate labels.",
+  "population_and_selection": "Group means for Fig. 7A progenitor, C final time, E progenitor, F density and G final time.",
+  "contrast": "Matched transfer and ICB arms in B16-GP33, systemic drug and ICB arms in MC38.",
+  "endpoint": "Approximate group means from manually calibrated panel pixel heights, by arm and readout.",
+  "methods": "Linear calibration between baseline and reference y pixels; no individual observations or inferential statistics.",
+  "missingness_and_exclusions": "Omit uncertainty bars, raw points, and longitudinal trajectory reconstruction.",
+  "multiplicity": "Descriptive; no hypothesis tests or multiplicity-adjusted inference.",
+  "precision_status": "unknown",
+  "precision_basis": "Available independent preparations and their crosswalk remain unqualified at construction.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Published-panel digital readback only. Mouse-level pairing, variation, censoring and longitudinal outcomes remain unestimated.",
+  "stop_rule": "Stop on changed source hashes or incompatible file.",
+  "inputs": [
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/source/fig7_pixel_readback_v1.tsv",
+      "sha256": "ff6eb6ef61b1770169443025f5554ef50649dab8f11878c2ca5a9864e54a424c",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ma25/deposits/fig7.jpg",
+      "sha256": "b017b125352e7175ad41a853a272cef240c63a7bcb4cca74d49abd98092af6d7",
+      "study_id": "Ma25-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/fig7_readback_v1.py",
+      "sha256": "0bd6ea94348109ae6f88c12ecbf29a0e47a13af7f7a3b2f15fc13c07e4f52bd5"
+    },
+    {
+      "path": "Research Article/gate3_2R_M2_ma_2025/replay_v1.py",
+      "sha256": "e16f97373931254332ee91e08079169933352d8e6bbce0d7674e8ca74734de62"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_M2_ma_2025/fig7_readback_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "fig7_panel_readback.tsv",
+    "fig7_readback.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First source-qualified execution for this endpoint."
+}

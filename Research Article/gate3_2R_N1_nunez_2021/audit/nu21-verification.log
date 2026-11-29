@@ -1,0 +1,59 @@
+Public main: f0d76f9645892c68428c6370c02868b88b8a7f54
+Pinned handout SHA-256: 858e2003078c56b5b1c77060d6c2026e8bed59228b5f847c481dcb6bf57e23da  ../nu21-tree.bin
+Pinned handout file count: 14
+GitHub CLI login: xorca0711
+Agent commit identity matches verified primary email: yes
+b2420c64 Xorca / Xorca Register verified Nu21-P01 delivery records
+96d3f8d8 Xorca / Xorca Bind Nu21-P01 source and verification records to metadata contract
+783e6a23 Xorca / Xorca Record Nuñez 2021 S0–S4 public-source results
+82321902 Xorca / Xorca Freeze Nu21-P01 supplementary fits and coverage sensitivity
+470821cd Xorca / Xorca Freeze Nu21-P01 growth-screen table replay
+0277d9d2 Xorca / Xorca Freeze Nu21-P01 published-panel readback
+5aeca96f Xorca / Xorca Freeze Nu21-P01 local chromatin comparison
+74d0661a Xorca / Xorca Freeze Nu21-P01 deposited RNA comparison
+S0 map byte match: yes
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK
+Receipt n1_nunez_2021_source_v1
+{
+  "ok": true,
+  "errors": []
+}
+Receipt n1_source_cloud_v2
+{
+  "ok": true,
+  "errors": []
+}
+Receipt nu21_rna_v1
+{
+  "ok": true,
+  "errors": []
+}
+Receipt nu21_chromatin_v1
+{
+  "ok": true,
+  "errors": []
+}
+Receipt nu21_readback_v1
+{
+  "ok": true,
+  "errors": []
+}
+Receipt nu21_screen_v1
+{
+  "ok": true,
+  "errors": []
+}
+Receipt nu21_supplement_v1
+{
+  "ok": true,
+  "errors": []
+}
+Receipt nu21_validation_v1
+{
+  "ok": true,
+  "errors": []
+}

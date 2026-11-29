@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nu21-P01.validation_v1",
+  "owner": "Nu21-P01",
+  "status": "frozen",
+  "analysis_type": "metadata",
+  "question": "What remains after transient CRISPRoff exposure?",
+  "decision": "Independently check calculations, source map and S0\u2013S4 evidence ledger for delivery.",
+  "strongest_rival": "Confusing processed measurements, published panels or shipment paths with independent experimental data.",
+  "discriminator": "Match all contracted original source bytes to the source ledger; verify scope and independent arithmetic.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N1_nunez_2021/ANALYSIS_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Publication and approximate directions read before freeze; retrieved data headers and annotations examined.",
+  "biological_unit": "Public source file and stage decision; arithmetic operates on previously qualified observed units.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "No new evidence units introduced.",
+  "population_and_selection": "Nu21-P01 execution materials from the pinned handout.",
+  "contrast": "Checksums, stage coverage and independent arithmetic with the exact existing inputs.",
+  "endpoint": "Verification transcripts and validated source and stage manifests.",
+  "methods": "Check published counts, coverage and bigWig interval arithmetic via a second computation; compare bytes and expected stage labels.",
+  "missingness_and_exclusions": "Non-contracted archival source URLs are recorded but their bytes are not needed for the run.",
+  "multiplicity": "No hypothesis tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive library comparisons only; no inference from sparse or technical units.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Execution verification does not independently replicate biology.",
+  "stop_rule": "Stop on unmapped stage, out-of-scope source or failed independent arithmetic.",
+  "inputs": [
+    {
+      "path": "raw_data/NU21/sources.tsv",
+      "sha256": "56a65ee31a10be9d981121a90abfdf747d1462cd21a4b7dbd41d93d5d89ff446",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NU21/STAGE_STATUS.tsv",
+      "sha256": "9f5e64bf572adf179f6f37a71d319cb02834da99ca7a3bf29afe3f892beb63f1",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/validation_v1.py",
+      "sha256": "90d2c4609fbc364050aa738c9171dbfa164f31603ad0f8ff61509cd35d7d5e6a"
+    },
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/verify_nu21.py",
+      "sha256": "224216ea9829216b33f2f2c77556a55644a0a66d9b7e2abed50e217abf3bd0f1"
+    },
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/fetch_sources.py",
+      "sha256": "50e3fbece77833315ffc4cebc60d11716f89af61ce357d54cfc4a043f7592456"
+    },
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/rna_libraries.tsv",
+      "sha256": "abcfe27ed784a4959cef6e6099db07d0de6c005d65944f6d6d06b326df9af906"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N1_nunez_2021/validation_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "sources.tsv",
+    "STAGE_STATUS.tsv",
+    "arithmetic.txt"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First frozen comparison for this measured endpoint."
+}

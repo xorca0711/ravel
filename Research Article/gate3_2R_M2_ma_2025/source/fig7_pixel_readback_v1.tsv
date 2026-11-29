@@ -1,0 +1,22 @@
+panel	model	endpoint	arm	y_pixel	baseline_y	reference_y	reference_value
+7A	B16-GP33	TEXprog percent	EV + IgG	413	442	160	100
+7A	B16-GP33	TEXprog percent	ACSS2NLS + IgG	335	442	160	100
+7A	B16-GP33	TEXprog percent	EV + anti-PD-L1	438	442	160	100
+7A	B16-GP33	TEXprog percent	ACSS2NLS + anti-PD-L1	428	442	160	100
+7C	B16-GP33	Final tumor volume (mm³)	EV + IgG	273	420	126	4000
+7C	B16-GP33	Final tumor volume (mm³)	ACSS2NLS + IgG	355	420	126	4000
+7C	B16-GP33	Final tumor volume (mm³)	EV + anti-PD-L1	344	420	126	4000
+7C	B16-GP33	Final tumor volume (mm³)	ACSS2NLS + anti-PD-L1	394	420	126	4000
+7E	MC38	TEXprog percent	IgG	986	1005	718	100
+7E	MC38	TEXprog percent	BMS303141 + IgG	973	1005	718	100
+7E	MC38	TEXprog percent	Anti-PD-L1	983	1005	718	100
+7E	MC38	TEXprog percent	BMS303141 + anti-PD-L1	983	1005	718	100
+7F	MC38	CD8 TIL density (million/g)	IgG	1012	1027	742	1.5
+7F	MC38	CD8 TIL density (million/g)	BMS303141 + IgG	971	1027	742	1.5
+7F	MC38	CD8 TIL density (million/g)	Anti-PD-L1	959	1027	742	1.5
+7F	MC38	CD8 TIL density (million/g)	BMS303141 + anti-PD-L1	881	1027	742	1.5
+7G	MC38	Final tumor volume (mm³)	IgG	886	1057	766	3000
+7G	MC38	Final tumor volume (mm³)	BMS303141 + IgG	964	1057	766	3000
+7G	MC38	Final tumor volume (mm³)	Anti-PD-L1	972	1057	766	3000
+7G	MC38	Final tumor volume (mm³)	BMS303141 + anti-PD-L1	1033	1057	766	3000
+7G	MC38	Final tumor volume (mm³)	BMS303141 + anti-PD-L1 + anti-CD8	898	1057	766	3000

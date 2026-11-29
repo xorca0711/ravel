@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.supplement_replay_v2",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "When a human cell rebuilds DNA methylation, does RNA m⁶A help establish the new state, maintain it, or influence the transcripts measured as its output?",
+  "decision": "Assess concordance of author screen signals across Humagne libraries and identify which factors appear in the reported APEX2 hit lists.",
+  "strongest_rival": "Guide/library differences, thresholding, and APEX2 tag placement or abundance can explain disagreement without a difference in silencing biology.",
+  "discriminator": "Within each library compare author CD55 log2 enrichment across editor arms; plot APEX2 contrasts by time and tag configuration with absent hits as missing.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/README.md",
+    "docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "The study, figure directions and public metadata were read before this source inventory was frozen.",
+  "biological_unit": "Author pooled K562 screens and independent APEX2 experimental preparations reported in the source; plot rows are targets or proteins, not replicate samples.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Guides and proteins are features; two libraries are separate guide sets, and APEX2 log fold changes summarize two preparations without row-level culture IDs.",
+  "population_and_selection": "All readable released rows in Tables S1–S5 of October 22 preprint, with a prespecified pathway-focused display.",
+  "contrast": "CD55-positive sorted versus unsorted, CRISPRoff minus CRISPRi within library; individual published APEX2 conditions versus dCas9-only as specified in Figure 3 and release.",
+  "endpoint": "Author log2 enrichment or APEX2 log2 fold change, separate figures. Retain the author negative log10 p values for APEX2.",
+  "methods": "Extract PDF glyphs by baseline and x-coordinate. Preserve visible ID clipping and score omission in Table S2 terminal pages. Plot every scored screen row, descriptive factor differences, and the reported APEX2 rank and factor overlap.",
+  "missingness_and_exclusions": "Retain blank S2 scores and unrecoverable clipped ID fragments as visible. Report omitted APEX2 proteins as missing. No individual culture estimates.",
+  "multiplicity": "Descriptive; no hypothesis tests or multiplicity-adjusted inference.",
+  "precision_status": "unknown",
+  "precision_basis": "Author summary tables alone provide no preparation-level uncertainty re-estimation.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Shared-source replay. Primary screen enrichment is distinct from validation FSS. APEX2 proximity cannot establish direct interaction or a protein-specific kinetic contrast from a missing hit.",
+  "stop_rule": "Stop on input hash mismatch or unexpected score parse. Never fill unprinted scores or substitute these endpoints for flow or EM-seq.",
+  "inputs": [
+    {
+      "path": "raw_data/second_round/N2/supplements/media-1.pdf",
+      "sha256": "4870e6aef50a56949c8883762e4f19c64d24713ea9da7c3dcdc82b40db3e1fba",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/second_round/N2/supplements/media-2.pdf",
+      "sha256": "3f90a91473965822dc3734ee6be3b5b9e24446187dc41e08158ca7e1b00d848a",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/second_round/N2/supplements/media-3.pdf",
+      "sha256": "e0753e2260c25166c387fe6999e7afb73b972321af329ac53a0e0968aae64d5d",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/second_round/N2/supplements/media-4.pdf",
+      "sha256": "b9086978837b6cef0f2c2ab67f574fbb34ecb51efd5de320755271cf3895b743",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/second_round/N2/supplements/media-5.pdf",
+      "sha256": "e1d4b80e77c299d68a9746cc1af28df1e64f1e6fa0288f136a2acb672d1f0bc9",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/supplement_replay_v2.py",
+      "sha256": "18c84efe9760be0c05d4d58aa49eae6feaba2b19650889d5f562c6017a29a024"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/supplement_replay_v2.py",
+  "arguments": [
+    "raw_data/second_round/N2/supplements",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "screen.tsv",
+    "apex.tsv",
+    "screen_factors.tsv",
+    "screen.png",
+    "screen_factors.png",
+    "apex.png",
+    "apex_rank.png"
+  ],
+  "amendment_of": "Research Article/gate3_2R_N2_divekar_2026/supplement_contract_v1.json",
+  "amendment_reason": "Recover the printed OSBPL9 row whose LibA identifier carries an extraneous PDF encoding prefix. Preserve the original run."
+}

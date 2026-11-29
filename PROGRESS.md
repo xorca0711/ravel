@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-11-29 — Four second-round results integrated locally
+
+The [article index](Research%20Article/README.md#gate-3-second-round) opens the Nuñez, Divekar, Mann and Ma packages. Each README starts with the biological question, features a deposited-data result and links the complete gallery, sources and limitations. All 22 receipts, 67 recorded outputs and 19 gallery originals verified. The four README headline comparisons match the local tables. The two superseded Divekar OSBPL9 omissions are retained in v1 and corrected in v2. The original [Ma diagnostic](Research%20Article/gate3_2R_M2_ma_2025/audit/research-final.log) is preserved. The historical Choi output was restored from its published lock. The three [Ma source tables](Research%20Article/gate3_2R_M2_ma_2025/EVIDENCE.md#local-integration-check) are the only outstanding base-aware research errors. The Linux session-hook suite passed all 25 tests. Its Windows run had five path-escaping failures in one pre-existing test.
+
 ## 2026-11-29 — Nuñez and Mann second-round pipelines
 
 All four frozen source contracts ran sequentially and verified. Each paper README links its assay-specific source table and execution receipt.

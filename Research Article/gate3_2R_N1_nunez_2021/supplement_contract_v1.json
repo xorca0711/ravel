@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nu21-P01.supplement_v1",
+  "owner": "Nu21-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "What remains after transient CRISPRoff exposure?",
+  "decision": "Check common CpG support and compare descriptive RNA estimates with author-released selected fits and regions.",
+  "strongest_rival": "Unequal CpG coverage and differences between fitted and descriptive RNA normalization.",
+  "discriminator": "Hold call positions and strand common within each locus; preserve author fit provenance.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N1_nunez_2021/ANALYSIS_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Publication and approximate directions read before freeze; retrieved data headers and annotations examined.",
+  "biological_unit": "Released RNA fitted gene or WGBS called region for supplements; library for common-call summaries.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "All data and author outputs belong to Nu\u00f1ez, 2021; no independent replication.",
+  "population_and_selection": "Selected genes and DMRs published in Tables S1 and S2; deposited promoter calls from chromatin_v1 receipt.",
+  "contrast": "Author targeting minus NT fits and common-call targeting/control fractions.",
+  "endpoint": "Published log2 fold change and SE, DMR methylation fraction difference and common-call mean per library.",
+  "methods": "Read spreadsheets without re-fitting. Restrict WGBS to exact position and strand called at depth \u22655 in all six local libraries, plus or minus 750 bases.",
+  "missingness_and_exclusions": "HIST2H2AB fit is missing; do not convert its NaN to zero.",
+  "multiplicity": "No hypothesis tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive library comparisons only; no inference from sparse or technical units.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Selected source tables do not represent genome-wide tests; technical units retained.",
+  "stop_rule": "No common-call estimate when no shared covered calls.",
+  "inputs": [
+    {
+      "path": "raw_data/NU21/NIHMS1685643-supplement-8.xlsx",
+      "sha256": "ee1f3b3df321c012d878a94ee6f2450e03d7cff726afae85b75d1524e081a28c",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NU21/NIHMS1685643-supplement-9.xlsx",
+      "sha256": "72e28bd6499a32879513ed7b5ed76666ef7800fe8543a3556603e2f52b5958ec",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nu21_chromatin_v1/wgbs_sites.tsv",
+      "sha256": "e2cf6b06836963fe8b03cd9fe80d871e5bec92f9cec3edbd4a722a5691f1e59e",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/supplement_v1.py",
+      "sha256": "f2fd8bbd9f7144cd4ae9bfa9d45ef907de1e6ca6ba8975e679377d2bbb0014e6"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N1_nunez_2021/supplement_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "author_tables.png",
+    "author_rna_fits.tsv",
+    "author_clta_regions.tsv",
+    "wgbs_common_calls.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First frozen comparison for this measured endpoint."
+}

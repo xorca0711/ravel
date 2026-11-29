@@ -1,19 +1,29 @@
-# M2 · Ma 2024/2025 · Nutrient routing, chromatin and the exhausted CD8 compartment
+# Ma et al. (2025) — Nutrient-driven histone code determines exhausted CD8⁺ T cell fates
 
-Does the source of nuclear acetyl-CoA change which gene programs remain accessible to an antigen-experienced CD8 cell? The relevant chain runs from substrate incorporation to histone acetylation at specific loci, then to gene expression, subset representation and antitumor function. Each link was measured in a different preparation.
+**Gate 3 · second round · M2** · [Science paper](https://doi.org/10.1126/science.adj3020) · [Results](RESULTS.md) · [Figure gallery](FIGURES.md)
 
-**Status.** Reading complete. The pipeline is constructed for source qualification and staged replay. Execution and scientific acceptance are separate decisions. [Full analysis plan](ANALYSIS_PLAN.md) · [Cloud and local entry points](../../docs/handoffs/2026-11-29-nunez-mann/README.md)
+## Published findings
 
-The source inventory ran and its receipt verified. [Assay-specific source map](../../analysis/research/runs/m2_ma_2025_source_v1/source_map.tsv) · [Metadata receipt](../../analysis/research/runs/m2_ma_2025_source_v1/receipt.json)
+```text
+Can access to different nutrient sources change which exhausted CD8 T-cell
+states persist during a chronic response? The paper connects acetyl-CoA
+metabolism to histone acetylation, gene expression and tumor control.
+A shift toward a progenitor-like population could arise as existing cells
+change state or as particular subsets preferentially expand or survive.
+```
 
-## First reproduction
+The paper tests parts of this chain in distinct cultures, tumor models and treatment cohorts. Its combined systemic treatment reduced tumor burden and increased CD8 T-cell density in the published group summaries. The progenitor fraction remained similar to anti-PD-L1 alone. [Assays and study context](RESULTS.md) · [Literature context](LITERATURE.md)
 
-[Registered S1 draft](primary_draft_v1.json) · [Executable comparisons and required source columns](../../docs/handoffs/2026-11-29-nunez-mann/S1_INPUTS.md)
+## Ravel analyses and results
 
-Fig. 6C/D · within-mark normalized interval signal in EV and nuclear ACSS2 TIL pools. Use labeled metabolic preparations, chromatin libraries or documented pools, RNA libraries and individual mice at the appropriate stage. Fig. 6C/D reports six mice pooled per group per histone mark, Fig. 6E uses two mice per RNA column, and Fig. 6B reports mouse-level flow. Identify independent pool preparations before estimating variance. [Primary article](https://doi.org/10.1126/science.adj3020)
+In twelve deposited B16-GP33 tracks, *Tcf7* had higher relative signal with nuclear ACSS2 than with vector control for H3K27ac, H3K9ac and H4 acetylation. *Bach2* and *Havcr2* varied by mark. In a separate culture experiment, *Tcf7* signal rose and *Il10* fell with sgAcly across the three marks. Four pooled bulk RNA columns also showed higher *Tcf7*, *Id3* and *Slamf6*, with lower *Ccr7*. These measurements leave within-state regulation and changes in subset abundance unresolved. [Stage results](RESULTS.md)
 
-## Literature context
+![Relative H3K27ac signal at selected gene bodies in B16-GP33 CD8 TIL pools](../../analysis/research/runs/m2_ma_2025_s1_relative_track_v1/H3K27ac.png)
 
-Kaymak, Watson and colleagues examined the same metabolic enzymes in effector CD8 responses, providing an acute-context comparison for the chronic tumor and infection experiments. Pauken et al. tested whether improved function following PD-1 blockade erased the exhausted epigenetic state. Their persistence result motivates tracking durable functional change separately from short-term gains in cell number or cytokines. [Acetyl-CoA metabolism in effector CD8 cells](https://doi.org/10.1084/jem.20231820) · [Epigenetic stability following PD-1 blockade](https://pubmed.ncbi.nlm.nih.gov/27789795/)
+**Figure.** Each point represents a deposited track from pooled cells. The gallery includes six deposited-data figures and one separately labeled readback of the published Figure 7 group means. [All seven panels, source tables, scripts, and receipts](FIGURES.md)
 
-**Reading and search scope, 29 November 2026.** The supplied PDF, figure legends, Notion reading notes and public source records informed the plan. Targeted primary-literature queries included *acetate ACLY ACSS2 effector CD8 compensation; 2024–2026 exhausted CD8 nutrient histone acetylation progenitor lineage terminal reversal*. The comparisons above are contextual precedents. At S4 follow their references and citing studies for the specific surviving alternative, document figure or assay locators, source reuse, disagreements and access. The initial scan does not establish novelty.
+## Data, methods, and open questions
+
+The chromatin comparison uses relative whole-gene signal. Unknown track calibration and missing differential-region coordinates preclude reproduction of the paper’s original differential-region analysis. The two tracks per arm and mark have uncertain pool independence. The separate MC38 single-cell deposit supplies context. Following cells from a known starting state would discriminate changes within descendants from preferential expansion or survival. [Reproducibility and sources](REPRODUCIBILITY.md) · [Original plan](ANALYSIS_PLAN.md) · [Evidence index](EVIDENCE.md)
+
+The [integration check](EVIDENCE.md#local-integration-check) records the three checksum-verified input tables awaiting repository registration review.

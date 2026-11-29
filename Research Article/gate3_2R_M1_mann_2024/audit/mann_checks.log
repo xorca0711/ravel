@@ -1,0 +1,36 @@
+02aac5033d2e6b0180169e6f9929ee592d65c2e6
+2f2109d60c9b73bf40d2952ed031b4dca3887621693d28a1093f235b7da35894  ../git-manifest.z
+{
+  "ok": true,
+  "errors": []
+}
+{
+  "ok": true,
+  "errors": []
+}
+{
+  "ok": true,
+  "errors": []
+}
+S0 replay byte-identical
+{
+  "ok": true,
+  "errors": []
+}
+{
+  "ok": true,
+  "errors": []
+}
+test_freeze_and_source_binding (test_primary_comparison.PrimaryTests.test_freeze_and_source_binding) ... ok
+test_m1_only_uses_matched_preparations (test_primary_comparison.PrimaryTests.test_m1_only_uses_matched_preparations) ... ok
+test_m2_separates_marks_and_pools (test_primary_comparison.PrimaryTests.test_m2_separates_marks_and_pools) ... ok
+test_n1_preserves_missing_timepoint_arm (test_primary_comparison.PrimaryTests.test_n1_preserves_missing_timepoint_arm) ... ok
+test_n2_different_scales (test_primary_comparison.PrimaryTests.test_n2_different_scales) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK
+PRKCH 7 0.2545910131624467 7 0 0
+PRKCQ 7 -0.003290077951983328 2 4 1
+Results patch reverse applies to the delivered non-sparse index.
