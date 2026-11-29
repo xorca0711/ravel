@@ -5,14 +5,26 @@
 ## Published findings
 
 ```text
-When the same transient silencing signal ends, why do some genes stay silent?
-DYNC2LI1 and LAMP2 remained repressed over the published follow-up.
-MYL6 was initially silenced, then most of the population expressed it again.
-Following descendants of an initially silent clone asks a different question:
-how often does silence persist among cells selected for having responded?
+Can a human cell inherit a silent gene after the signal that silenced it is gone?
+
+A brief pulse of CRISPRoff induced DNA methylation and repressive chromatin
+at targeted promoters.
+  ├─ Inheritance across divisions. Of 39 clones selected because CLTA was off,
+  │  38 still had it off 15 months later, after roughly 450 cell divisions.
+  ├─ The outcome depended on the locus. DYNC2LI1 and LAMP2 stayed off through
+  │  day 30 despite lacking annotated promoter CpG islands. MYL6 gained
+  │  methylation and fell silent early, then expression returned near baseline.
+  ├─ Memory through differentiation. Human pluripotent cells selected for
+  │  CD81 silencing retained repression as they differentiated into neurons.
+  └─ Reversibility. Targeted DNA demethylation with CRISPRon restored expression
+     at previously silenced loci.
+
+A transient signal can change what daughter cells express, even across a change
+in cell identity. MYL6 shows why the first drop in expression is insufficient
+to predict which genes will carry that memory.
 ```
 
-The study follows endogenous reporters after a pulse, tracks selected clones for longer periods, and asks whether repression survives differentiation. A change in the fraction of silent cells could arise through reactivation, differential growth, or differential survival. The published reporter curves alone cannot distinguish these histories.
+The genome-wide growth screen showed that silencing could affect fitness across many targets. The long-term reporters answered a different question. They measured how long particular loci stayed off, and the CLTA denominator included only clones that began silent. [Nuñez et al., Figs. 1L, 3, 4, 5E–I and 7A–E](https://doi.org/10.1016/j.cell.2021.03.025)
 
 ## Ravel analyses and results
 

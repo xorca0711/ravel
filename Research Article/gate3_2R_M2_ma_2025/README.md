@@ -5,14 +5,30 @@
 ## Published findings
 
 ```text
-Can access to different nutrient sources change which exhausted CD8 T-cell
-states persist during a chronic response? The paper connects acetyl-CoA
-metabolism to histone acetylation, gene expression and tumor control.
-A shift toward a progenitor-like population could arise as existing cells
-change state or as particular subsets preferentially expand or survive.
+Can the carbon source for histone acetylation help determine which CD8 T-cell
+states persist when antigen stimulation continues?
+
+  ├─ Nutrient use changed with cell state. Tracer experiments showed a greater
+  │  acetate contribution to histone acetyl groups in effector cells and a
+  │  greater glucose contribution in exhausted cells. ACSS2, which uses acetate,
+  │  declined during exhaustion. ACLY supplies acetyl-CoA from citrate.
+  ├─ Chromatin linked nutrient use to gene choice. Nuclear ACSS2 associated
+  │  with p300, and ACLY with KAT2A. After loss of ACLY, acetylation increased
+  │  at progenitor-associated genes such as Tcf7 and fell at terminal-state
+  │  genes such as Il10.
+  ├─ In B16 tumors, T cells with nuclear ACSS2 contained a larger progenitor-like
+  │  fraction, more cells made both IFNγ and TNF, and tumor growth slowed.
+  └─ In a separate MC38 model, systemic ACLY inhibition plus PD-L1 blockade
+     increased CD8 T-cell density and improved tumor control relative to blockade
+     alone. The progenitor fraction was similar in those two treatment groups.
+
+Where a T cell obtains acetyl-CoA can bias the gene programs available during
+exhaustion. Better tumor control can accompany either a larger progenitor
+fraction or greater CD8 accumulation. Whether individual terminal cells regained
+progenitor identity remains an open lineage question.
 ```
 
-The paper tests parts of this chain in distinct cultures, tumor models and treatment cohorts. Its combined systemic treatment reduced tumor burden and increased CD8 T-cell density in the published group summaries. The progenitor fraction remained similar to anti-PD-L1 alone. [Assays and study context](RESULTS.md) · [Literature context](LITERATURE.md)
+The isotope measurements, protein-association assays and chromatin maps address different links. Together they support a model of nutrient-dependent acetylation at particular genes. The maps do not identify which nutrient supplied an acetyl group at an individual locus. [Ma et al., Figs. 3F–J, 4B–E and 5–7](https://doi.org/10.1126/science.adj3020) · [Treatment cohorts and endpoints](RESULTS.md)
 
 ## Ravel analyses and results
 
