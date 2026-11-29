@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nu21-P01.rna_v1",
+  "owner": "Nu21-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "What remains after transient CRISPRoff exposure?",
+  "decision": "Check deposited late target transcript suppression and specificity in harvested HEK293T populations.",
+  "strongest_rival": "Selection of cultures or cells with stable initial repression, and compositional count effects.",
+  "discriminator": "Match each targeting condition to its line-specific NT condition and examine other detected transcripts.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N1_nunez_2021/ANALYSIS_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Publication and approximate directions read before freeze; retrieved data headers and annotations examined.",
+  "biological_unit": "GEO RNA library; publication describes two independent replicates for Fig. 2A\u2013D; pairing and full preparation histories unavailable.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "WT NT libraries shared by four contrasts; tagged-line NT libraries reused only within their line.",
+  "population_and_selection": "Day 33 WT and day 28 tagged HEK293T after transfection; authors harvested cells with maintained silencing.",
+  "contrast": "Within-block targeting vs NT and untransfected vs NT where available.",
+  "endpoint": "Assigned-count CPM and log2 ratios of mean CPM with 0.5 CPM pseudocount.",
+  "methods": "Sum assigned gene counts per library; compare arm mean CPM and plot loci detectable at >=1 mean CPM in either arm with selected labels retained.",
+  "missingness_and_exclusions": "No VIM or DYNC2LI1/LAMP2/MYL6 RNA cases deposited; RAB untreated absent.",
+  "multiplicity": "No hypothesis tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive library comparisons only; no inference from sparse or technical units.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Library-level RNA abundance at harvest. No percentage off, longitudinal trajectory or direct absolute abundance.",
+  "stop_rule": "Reject inconsistent column mapping, ambiguous annotation or invalid counts.",
+  "inputs": [
+    {
+      "path": "raw_data/NU21/GSE168012_RNAseq_CD29_CD81_CD151_read_counts.txt.gz",
+      "sha256": "15f28e1bf36d6256b34b3eb9cfc99121c1613be1660ae1c23b298e26fa168dea",
+      "study_id": "GSE168012",
+      "unit_ids": [
+        "GSM5123390",
+        "GSM5123391",
+        "GSM5123392",
+        "GSM5123393",
+        "GSM5123394",
+        "GSM5123395",
+        "GSM5123396",
+        "GSM5123397",
+        "GSM5123398",
+        "GSM5123399"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NU21/GSE168012_RNAseq_CLTA_H2B_RAB_read_counts.txt.gz",
+      "sha256": "5b3d493e20c11d62c392cd3b287f6827c969b002c75cf647291e0e7d04ee47c2",
+      "study_id": "GSE168012",
+      "unit_ids": [
+        "GSM5123400",
+        "GSM5123401",
+        "GSM5123402",
+        "GSM5123403",
+        "GSM5123404",
+        "GSM5123405",
+        "GSM5123406",
+        "GSM5123407",
+        "GSM5123408",
+        "GSM5123409",
+        "GSM5123410",
+        "GSM5123411",
+        "GSM5123412",
+        "GSM5123413",
+        "GSM5123414",
+        "GSM5123415"
+      ],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/rna_libraries.tsv",
+      "sha256": "abcfe27ed784a4959cef6e6099db07d0de6c005d65944f6d6d06b326df9af906",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NU21/gencode.v24lift37.annotation.gtf.gz",
+      "sha256": "07e4f73a72b6c06cd8ef60cf00d432d80abc2c4e5539c55153dbcf81f7da2664",
+      "study_id": "GSE168012",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N1_nunez_2021/rna_v1.py",
+      "sha256": "7481f48c2a11c85de921673e4752a0152a4e011b5050653864b334b6db031dfb"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N1_nunez_2021/rna_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "libraries.tsv",
+    "target_libraries.tsv",
+    "targets.tsv",
+    "all_genes.tsv",
+    "rna.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First frozen comparison for this measured endpoint."
+}
