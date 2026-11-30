@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Jo26-P01.qualification_v1",
+  "owner": "Jo26-P01",
+  "status": "frozen",
+  "analysis_type": "metadata",
+  "question": "Can the deposited TPM columns be uniquely assigned to the intended GEO preparations and treatment arms?",
+  "decision": "Exclude biological contrasts if the deposited description and title encode inconsistent conditions without independent reconciliation.",
+  "strongest_rival": "Depositor sample descriptions and treatment names embedded in the matrix header may identify different preparations.",
+  "discriminator": "Compare explicit SOFT title and column mapping against the actual unique header and independently inspect public sample metadata.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_R1_jo_2026/ANALYSIS_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published figure and biological direction were reviewed before freeze. Source metadata and header were inspected before freezing the formal join audit. Outcome rows were not inspected.",
+  "biological_unit": "Deposited WT splenic NK preparation accession",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Animal identities and cross-condition reuse are undocumented. Compare accession metadata only.",
+  "population_and_selection": "Nine WT 48-hour preparations from GSE336796, GSM9842584–GSM9842592.",
+  "contrast": "Agreement of SOFT title condition with the condition encoded in the explicitly assigned TPM header.",
+  "endpoint": "One metadata disposition per eligible GEO sample accession",
+  "methods": "Read SOFT accession records and matrix header only. Compare source condition labels and test uniqueness.",
+  "missingness_and_exclusions": "Missing required keys or ambiguous columns fail qualification. Treatment-label conflicts block assigned estimates.",
+  "multiplicity": "All nine specified accessions are checked without multiple testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Deterministic metadata comparison across the nine specified accessions.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Metadata audit alone estimates no treatment effect, kinase activity, recovery or human rescue.",
+  "stop_rule": "Hold biological contrasts when any treatment-title and column-label conflict lacks an independently verified crosswalk.",
+  "inputs": [
+    {
+      "path": "raw_data/jo_2026/GSE336796_ab_combo_TPM_processed.csv.gz",
+      "sha256": "1c732e6833f5817b96e063abf0fb87b2d173f4cac19bdde1f091a24a8a892883",
+      "study_id": "GSE336796",
+      "unit_ids": [
+        "GSM9842584",
+        "GSM9842585",
+        "GSM9842586",
+        "GSM9842587",
+        "GSM9842588",
+        "GSM9842589",
+        "GSM9842590",
+        "GSM9842591",
+        "GSM9842592"
+      ],
+      "role": "metadata",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/jo_2026/GSE336796_family.soft.gz",
+      "sha256": "7e30e66cb8b012cf7d8ddc95aa52100fdf291e5d745e328541a0162558befe7c",
+      "study_id": "GSE336796",
+      "unit_ids": [
+        "GSM9842584",
+        "GSM9842585",
+        "GSM9842586",
+        "GSM9842587",
+        "GSM9842588",
+        "GSM9842589",
+        "GSM9842590",
+        "GSM9842591",
+        "GSM9842592"
+      ],
+      "role": "metadata",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_R1_jo_2026/scripts/check_geo_join.py",
+      "sha256": "16b8f6cce27bc6d63a208a8db01c771b3a36eb8981aad1f073a14a7db61a8db1"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_R1_jo_2026/scripts/check_geo_join.py",
+  "arguments": [
+    "--output",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "sample_join.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial frozen metadata qualification for the prespecified deposited comparison."
+}
