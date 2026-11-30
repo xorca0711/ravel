@@ -1321,14 +1321,21 @@
       "id": "Jo26-P01",
       "plan": "Research Article/gate3_2R_R1_jo_2026/ANALYSIS_PLAN.md",
       "evidence": [
-        "Research Article/gate3_2R_R1_jo_2026/ANALYSIS_PLAN.md"
+        "Research Article/gate3_2R_R1_jo_2026/ANALYSIS_PLAN.md",
+        "Research Article/gate3_2R_R1_jo_2026/README.md",
+        "Research Article/gate3_2R_R1_jo_2026/RESULTS.md",
+        "Research Article/gate3_2R_R1_jo_2026/SOURCE_REVIEW.md",
+        "Research Article/gate3_2R_R1_jo_2026/LITERATURE_CONTEXT.md"
       ]
     },
     {
       "id": "Schmid26-P01",
       "plan": "Research Article/ungated_schmid_2026/ANALYSIS_PLAN.md",
       "evidence": [
-        "Research Article/ungated_schmid_2026/ANALYSIS_PLAN.md"
+        "Research Article/ungated_schmid_2026/ANALYSIS_PLAN.md",
+        "Research Article/ungated_schmid_2026/README.md",
+        "Research Article/ungated_schmid_2026/SOURCE_REVIEW.md",
+        "Research Article/ungated_schmid_2026/LITERATURE_CONTEXT.md"
       ]
     }
   ],
@@ -1983,7 +1990,8 @@
     "analysis/research/runs/m2_ma_2025_s3_bulk_v1/receipt.json",
     "analysis/research/runs/m2_ma_2025_s3_mc38_v1/receipt.json",
     "analysis/research/runs/m2_ma_2025_s4_fig7_v1/receipt.json",
-    "analysis/research/runs/m2_ma_2025_source_v1_replay/receipt.json"
+    "analysis/research/runs/m2_ma_2025_source_v1_replay/receipt.json",
+    "analysis/research/runs/jo26_geo_join_v1/receipt.json"
   ],
   "infrastructure_paths": [
     "analysis/lib/research_governance.py",

@@ -44,6 +44,10 @@ The Nuñez pair asks when an acquired silent state persists and what changes bet
 | [M1 · Mann 2024](gate3_2R_M1_mann_2024/README.md) | PRKCH RNA was higher in CD8-LAYN across seven paired tumors. PKC protein loss requires matched blot measurements. | [Results](gate3_2R_M1_mann_2024/CLOSEOUT.md) · [Figures](gate3_2R_M1_mann_2024/FIGURES.md) · [Sources and scripts](gate3_2R_M1_mann_2024/EVIDENCE.md) |
 | [M2 · Ma 2025](gate3_2R_M2_ma_2025/README.md) | Tcf7 relative signal was higher across three acetylation marks in pooled B16-GP33 TILs. Subset composition remains unresolved. | [Results](gate3_2R_M2_ma_2025/RESULTS.md) · [Figures](gate3_2R_M2_ma_2025/FIGURES.md) · [Sources and scripts](gate3_2R_M2_ma_2025/EVIDENCE.md) |
 
+### NK-cell exposure history
+
+[R1 · Jo and Karampatzakis (2026)](gate3_2R_R1_jo_2026/README.md) reports partial recovery of Raji lysis during GNF362 treatment. The mouse GEO qualification found six conflicting treatment assignments. [Audit and access findings](gate3_2R_R1_jo_2026/RESULTS.md)
+
 ## Gate 4 topic-centered reading
 
 The **Gate 4M · Epigenetic & Inflammatory Memory** series asks what a tissue retains after inflammation and how recovery changes its response to a later challenge. The five papers span skin, colon, lung macrophages and intestinal regeneration.
@@ -60,10 +64,11 @@ The **Gate 4M · Epigenetic & Inflammatory Memory** series asks what a tissue re
 
 ## Studies outside the reading sequence
 
-Peng and Murthy contribute data and comparisons outside the numbered reading sequence.
+Peng, Murthy and Schmid contribute comparisons outside the numbered reading sequence.
 
 | Study | Contribution and evidence |
 |---|---|
+| [Schmid et al. (2026)](ungated_schmid_2026/README.md) | Human NK effector and accessibility outcomes after TGF-β withdrawal. [Assay access findings](ungated_schmid_2026/SOURCE_REVIEW.md) |
 | [Peng et al. (2026)](ungated_peng_2026_spatial_omics/README.md) | A12 cell and Visium lattice measurements, with comparisons to neighboring papers. Some original inputs require author access. [Public results](ungated_peng_2026_spatial_omics/PUBLIC_DATA_RESULTS.md) · [Biological review](ungated_peng_2026_spatial_omics/BIOLOGICAL_REVIEW.md) |
 | [Kadur Lakshminarasimha Murthy et al. (2022)](ungated_murthy_2022/README.md) | GSE178360 supplies a human lung source for the Sikkema atlas comparison. [Dataset analysis](ungated_murthy_2022/GSE178360/README.md) |
 

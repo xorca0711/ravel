@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-11-30 — NK-cell exposure history source qualification
+
+[Jo and Karampatzakis](Research%20Article/gate3_2R_R1_jo_2026/README.md) reports partial Raji lysis rescue on drug. The registered GEO join audit verified both input hashes and reproduced six treatment-label conflicts across the deposit and series matrix. Numeric human lysis needs original keyed source values. Mouse TPM needs a reconciled treatment-to-column key. [Schmid](Research%20Article/ungated_schmid_2026/README.md) is an outside-sequence comparison. The v2 metadata was recovered, but functional, ATAC and RNA measurements remain unqualified.
+
 ## 2026-11-29 — Four second-round paper packages integrated
 
 The Nuñez, Divekar, Mann and Ma READMEs now use the five sections in the [article package structure](Research%20Article/README.md#article-package-structure), matching all 31 other individual-paper READMEs. The published diagrams use concept branches and a biological implication, as in [Nagaraja](Research%20Article/gate4M_02_nagaraja_2026/README.md#published-findings) and [Cardoso–Lee](Research%20Article/gate2_05_cardoso_2026/README.md#published-findings). Each figures section displays a measured result with links to its values, script and receipt.
