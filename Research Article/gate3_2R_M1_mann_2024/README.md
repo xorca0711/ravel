@@ -5,40 +5,38 @@
 ## Published findings
 
 ```text
-Why does an antigen that initially activates a CD8 T cell elicit a weaker
-response after prolonged exposure?
+Persistent stimulation → changing PKC balance in CD8 T cells
+  ├─ Chronic infection · progenitor cells, PKCθ high | terminal cells, PKCη high
+  │    ├─ θ loss → lower early progenitor fraction → cell loss after day 14
+  │    └─ η loss → higher day-28 progenitor fraction, ↑ IFNγ/TNF on restimulation
+  ├─ Stabilized θ
+  │    ├─ Infection → ~10× as many virus-specific cells, little functional change
+  │    └─ Tumor → more IFNγ in recovered cells, slower tumor growth
+  └─ Human CAR T cells · θ loss → lower cytokine response | η loss → little change
+       CK1 inhibition → TNF recovery in θ-deficient cells
 
-  ├─ The signaling proteins available to the cell change. In chronic mouse
-  │  infection, progenitor exhausted cells had the most PKCθ and terminal cells
-  │  the most PKCη. Sustained PKC stimulation in culture depleted θ while η
-  │  remained detectable.
-  ├─ The two isoforms had different consequences in the same infected mice.
-  │  Loss of θ reduced the early progenitor fraction, then virus-specific cells
-  │  declined after day 14. With loss of η, cells persisted, a larger fraction
-  │  remained progenitor-like at day 28, and more made cytokines on restimulation.
-  ├─ Population size and function could change separately. Stabilizing θ yielded
-  │  about ten times as many virus-specific cells with little change in several
-  │  functional readouts. In a separate tumor model, recovered cells produced
-  │  more IFNγ and tumor growth slowed.
-  └─ In human CAR T cells, loss of θ reduced cytokine responses. Loss of η had
-     little effect in that assay. Inhibiting casein kinase 1 restored much of
-     the TNF response in θ-deficient cells.
-
-A cell's stimulation history changes which signals it can transmit the next
-time it encounters antigen. Sustaining an antigen-specific population and
-restoring cytokine production in its cells are distinct biological outcomes.
+Implication → Stimulation history changes how CD8 cells respond to later antigen.
+              Population persistence and cytokine competence can change separately.
 ```
 
-Mouse phosphoproteomic and proximity measurements implicated casein kinase 1 (CK1) in the PKCη-associated response. Mouse CK1γ2 perturbation and the human CK1 inhibitor tested different levels of that model. Direct phosphorylation of CK1γ2 by PKCη remains unresolved. [Mann et al., September 2024 preprint, Figs. 1B–K, 2F, 3D–M and 4–6](https://doi.org/10.1101/2024.09.26.615103) · [Assay-by-assay evidence](CLOSEOUT.md)
+Sustained PKC stimulation in culture depleted PKCθ while PKCη remained detectable. Phosphoproteomics and proximity assays implicated casein kinase 1 (CK1) in the PKCη-associated response. Mouse CK1γ2 perturbation and human CK1 inhibition support a functional contribution. Direct phosphorylation of CK1γ2 by PKCη remains untested here. [Mann et al., September 2024 preprint, Figs. 1B–K, 2F, 3D–M and 4–6](https://doi.org/10.1101/2024.09.26.615103)
 
 ## Ravel analyses and results
 
-In the deposited human colorectal tumor data, the CD8-LAYN cluster had higher mean *PRKCH* RNA than CD8-GZMK in all seven paired tumor samples. The median within-sample difference was **+0.255** in mean log₂(1 + TPM). *PRKCQ* varied in direction. Two samples contributed just one CD8-LAYN cell each. The result describes transcript abundance in sampled cell states. Protein loss, kinase activity and cytokine competence each require their corresponding assay. [Paired contrasts](../../analysis/research/runs/m1_mann_2024_crc_context_v1/paired_contrasts.tsv) · [Results and limits](CLOSEOUT.md)
+In the deposited human colorectal tumor data, the CD8-LAYN cluster had higher mean *PRKCH* RNA than CD8-GZMK in all seven paired tumor samples. The median within-sample difference was **+0.255** in mean log₂(1 + TPM). *PRKCQ* varied in direction. [Paired contrasts](../../analysis/research/runs/m1_mann_2024_crc_context_v1/paired_contrasts.tsv) · [Results and limits](CLOSEOUT.md)
+
+## Data and methods
+
+GSE146771 provides author-processed Smart-seq2 TPM for human colorectal tumor cells. Ravel averaged log₂(1 + TPM), including zeros, within each CD8 cluster and paired the two means within each of seven tumor samples. Mouse transfers, protein blots and human CAR-T cytokines were assessed from published panels. [Reproduction instructions](REPRODUCE.md) · [Assay-by-assay closeout](CLOSEOUT.md)
+
+## Interpretation and open questions
+
+Higher *PRKCH* RNA in CD8-LAYN cells supports a state-associated transcript difference. Protein abundance and kinase activity require separate measurements. Preparation-matched blot exposures and loading controls would quantify the four-day PKCθ/PKCη comparison. Mouse-level recovery and cytokines measured within the same state would distinguish more surviving cells from greater responsiveness per cell. [Literature and source limits](CLOSEOUT.md)
+
+## Figures and supporting documentation
+
+[Figure gallery](FIGURES.md) · [Source tables, scripts and run receipts](EVIDENCE.md) · [Analysis plan](ANALYSIS_PLAN.md)
 
 ![Paired PRKCH and PRKCQ expression in seven colorectal tumor samples](../../analysis/research/runs/m1_mann_2024_crc_context_v1/crc_paired_tpm.png)
 
-**Figure.** Each line connects two CD8 cell-state means within one GEO sample. The calculation uses author-processed Smart-seq2 TPM, including zero-expression cells. [Source values, script, and receipt](FIGURES.md)
-
-## Data, methods, and open questions
-
-Preparation-matched linear blot exposures and loading controls would support a numerical replay of the primary four-day PKCθ/PKCη comparison. Mouse-level recovery, sample-keyed phosphosite data and donor-keyed cytokines would distinguish more surviving cells from improved competence within a state. The closeout identifies the available evidence and missing input for each assay. [Reproduction instructions](REPRODUCE.md) · [Literature and S0–S4 closeout](CLOSEOUT.md) · [Original plan](ANALYSIS_PLAN.md) · [Evidence index](EVIDENCE.md)
+Each line connects the two cluster means in one tumor sample. Two samples contributed a single CD8-LAYN cell each. [Sample means](../../analysis/research/runs/m1_mann_2024_crc_context_v1/sample_summary.tsv) · [Generating script](scripts/crc_context_v1.py) · [Run receipt](../../analysis/research/runs/m1_mann_2024_crc_context_v1/receipt.json)
