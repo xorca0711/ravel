@@ -17,6 +17,8 @@ The receptor-specific flow measurements and the culture-level methylation arrays
 
 Among seven documented anti-NKG2C/isotype donor pairs, the median of the complete CpG site changes was −3.745 percentage points for *PDCD1*, −0.343 for *LAG3*, and −4.545 for *TIGIT*. At each site the effect was first measured within donor and summarized by the median across donors. Five of six *PDCD1*, seven of nine *LAG3* and four of six *TIGIT* CpGs had negative site medians. All three promoters contained CpGs moving in the opposite direction. [Measured CpG and donor differences](PROMOTER_RESULTS.md) · [Relation to the other NK measurements](../gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md) · [Deposited samples](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131973)
 
+The day-7 culture and sorted adaptive-versus-canonical NK contrasts agreed at all six shared *PDCD1* sites, five of eight *LAG3* sites and two of four *TIGIT* sites. The single positive *PDCD1* site agreed as well. This makes subset composition particularly relevant to the *PDCD1* result. [Schlums comparison and interpretation](SCHLUMS_COMPARISON.md)
+
 ## Data and methods
 
 Eight donor labels have A, B and C columns. GEO describes both 1089B and 1089C as dual-receptor conditions, so donor 1089 lacks a documented anti-NKG2C-only pair. Two other donor triplets had already failed the authors’ quality control. Individual donor changes are 100 times the difference in beta between day-seven anti-NKG2C and isotype. The adapted comparison uses TSS200/TSS1500 EPIC annotations because the authors’ exact probe list and aggregation for Fig. 8B could not be recovered. Of 22 target probes, 21 had all seven pairs. One *LAG3* site had a missing pair. The published Fig. 8A used a different antibody comparison. [GEO sample 1089B](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3832995) · [GEO sample 1089C](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3833000) · [Fig. 8](https://www.jci.org/articles/view/125916#F8)
@@ -34,5 +36,9 @@ Fig. 8 is the authors’ published heatmap. Ravel’s adapted analysis preserves
 ![Distribution of donor-median changes at other complete EPIC promoter CpGs](../../analysis/research/runs/merino19_promoter_v1/background.png)
 
 [Donor-by-site values](../../analysis/research/runs/merino19_promoter_v1/paired_beta.tsv) · [Site summaries](../../analysis/research/runs/merino19_promoter_v1/sites.tsv) · [Background quantiles](../../analysis/research/runs/merino19_promoter_v1/background.json) · [Script](scripts/promoter_beta.py) · [Receipt](../../analysis/research/runs/merino19_promoter_v1/receipt.json)
+
+![Methylation differences at 18 matched CpGs in stimulated cultures and sorted NK subsets](../../analysis/research/runs/merino19_schlums_figure_v1/subset_comparison.png)
+
+[Shared-site values](../../analysis/research/runs/merino19_schlums_subset_v2/site_comparison.tsv) · [Figure script](scripts/plot_schlums_sites.py) · [Figure receipt](../../analysis/research/runs/merino19_schlums_figure_v1/receipt.json)
 
 [Probe selection and eligibility](PROMOTER_PLAN.md) · [Source and sample records](SOURCES.md) · [Independent readback](../../analysis/research/runs/merino19_readback_v1/receipt.json)

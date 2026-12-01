@@ -69,7 +69,7 @@ Peng, Murthy, Schmid and Merino contribute data and comparisons outside the numb
 | Study | Contribution and evidence |
 |---|---|
 | [Schmid et al. (2026)](ungated_schmid_2026/README.md) | Day-17 TGF-β withdrawal, NK-cell chromatin accessibility and later responsiveness. [Revised manuscript and supplement sources](ungated_schmid_2026/EVIDENCE.md) |
-| [Merino et al. (2019)](ungated_merino_2019/README.md) | Across seven matched human donors, promoter methylation shifted more at *PDCD1* and *TIGIT* than at *LAG3* after receptor stimulation. Every promoter contained CpGs with opposing directions. [Comparison with Jo and Schmid](gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md) |
+| [Merino et al. (2019)](ungated_merino_2019/README.md) | Across seven matched human donors, promoter methylation shifted more at *PDCD1* and *TIGIT* than at *LAG3* after receptor stimulation. Every promoter contained CpGs with opposing directions. [Comparison with Jo and Schmid](gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md) · [18 CpGs shared with sorted Schlums NK subsets](ungated_merino_2019/SCHLUMS_COMPARISON.md) |
 | [Peng et al. (2026)](ungated_peng_2026_spatial_omics/README.md) | A12 cell and Visium lattice measurements, with comparisons to neighboring papers. Some original inputs require author access. [Public results](ungated_peng_2026_spatial_omics/PUBLIC_DATA_RESULTS.md) · [Biological review](ungated_peng_2026_spatial_omics/BIOLOGICAL_REVIEW.md) |
 | [Kadur Lakshminarasimha Murthy et al. (2022)](ungated_murthy_2022/README.md) | GSE178360 supplies a human lung source for the Sikkema atlas comparison. [Dataset analysis](ungated_murthy_2022/GSE178360/README.md) |
 

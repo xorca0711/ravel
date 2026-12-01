@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Merino19-P01.S4.subset_figure_v1",
+  "owner": "Merino19-P01",
+  "contract": "Research Article/ungated_merino_2019/S4.subset_figure_v1.json",
+  "contract_sha256": "f7bd731ee24995b8bfac22f180f3e6cdfa345a10d902a903c8ea841e103a33ae",
+  "git_commit": "f31cc3def4b8ea63d7c3aa0eb8a10cece4603862",
+  "started_at": "2026-12-01T03:18:08.446230+00:00",
+  "argv": [
+    "python",
+    "Research Article/ungated_merino_2019/scripts/plot_schlums_sites.py",
+    "--output",
+    "analysis/research/runs/merino19_schlums_figure_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/merino19_schlums_subset_v2/site_comparison.tsv",
+      "sha256": "b81cfe674a783dcdbb15a33ae8f9d1b43569f830c51f901ccb14990213b3338b",
+      "study_id": "GSE66562_GSE131973_reused",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_schlums_subset_v2/paired_beta.tsv",
+      "sha256": "3bef7a9c0a8d283cecef959cfdb69bd5eaff10842a79919bcb5ab3d553821696",
+      "study_id": "GSE66562_GSE131973_reused",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/plot_schlums_sites.py",
+      "sha256": "7e8dc299a6e4c8292b8a32695334f7d543917c964bba5accbbe7e64e3851ac31"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/merino19_schlums_figure_v1/subset_comparison.png",
+      "sha256": "2b60c94a6b2ac6d459122ade8f705b361fd9f5c11649be9b1b4fa37379529738"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-01T03:18:10.896043+00:00"
+}
