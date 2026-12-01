@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-12-01 — NK-cell history source audit
+
+The [Jo source record](Research%20Article/gate3_2R_R1_jo_2026/EVIDENCE.md) records six treatment conflicts across nine GEO sample-to-TPM mappings. A corrected treatment key and original numeric human lysis values are the respective next inputs. The [Schmid source record](Research%20Article/ungated_schmid_2026/EVIDENCE.md) identifies day-17 functional, accessibility and RNA data needed for a donor-level withdrawal comparison. The cloud worker verified its Jo metadata receipt; no biological effect or measured figure was produced. The cloud bundle at `418bc815` has not been integrated in this checkout.
+
 ## 2026-11-29 — Four second-round paper packages integrated
 
 The Nuñez, Divekar, Mann and Ma READMEs now use the five sections in the [article package structure](Research%20Article/README.md#article-package-structure), matching all 31 other individual-paper READMEs. The published diagrams use concept branches and a biological implication, as in [Nagaraja](Research%20Article/gate4M_02_nagaraja_2026/README.md#published-findings) and [Cardoso–Lee](Research%20Article/gate2_05_cardoso_2026/README.md#published-findings). Each figures section displays a measured result with links to its values, script and receipt.

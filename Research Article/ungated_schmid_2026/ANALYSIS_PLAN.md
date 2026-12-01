@@ -1,0 +1,21 @@
+# NK-cell exposure history, residual accessibility and later responsiveness
+
+**Schmid26-P01 · exposed descriptive reanalysis · 30 November 2026**
+
+Which regulatory changes still distinguish NK cultures after a suppressive history, and what do those cultures regain or remain unable to do when challenged again? This is a model of inflammatory exposure history. Physical injury and susceptibility to subsequent disease remain a wider biological motivation. The [linked Jo study](../gate3_2R_R1_jo_2026/ANALYSIS_PLAN.md) demonstrates that killing can improve during acute relief of a signaling brake. The Schmid experiment asks what persists when the suppressive signal itself has ended.
+
+## Same recovery time, different exposure histories
+
+Use v2 day 17. Compare seven days of TGF-β followed by ten days of withdrawal against continuous IL-15 control. Compare continuous TGF-β against the same control and withdrawal directly against continuous TGF-β when the corresponding samples were collected. These estimate a residual history difference, the difference during ongoing suppression and the effect of the two exposure regimens at day 17. A day-17 contrast between cultures cannot measure a within-cell trajectory.
+
+1. **Later response.** Use Fig. 2E intracellular IFN-γ mean fluorescence intensity after a specified published challenge. Prefer IL-12/IL-18 if the panel/source table contains that condition. Freeze the exact stimulus and measurement first. If matched baseline fluorescence in the same assay is available, compare within-condition stimulated increments. Otherwise report post-stimulation fluorescence. Count donors only with a documented identifier. Baseline granzyme-positive fraction, secreted cytokine concentration and tumor-target killing measure different outcomes.
+2. **Epigenetic landscape.** Start with the authors’ genome-wide day-17 RNA and accessibility patterns (Fig. 3). Choose one author-illustrated IFNG-associated interval in Fig. 4B for a descriptive donor-level reconstruction only if source coordinates, build, peak identity, normalization and sample key are unambiguous. Record how the authors selected the region using the same data. A single representative browser track cannot estimate between-donor consistency. Report each assay independently if the other is unavailable.
+3. **Optional molecular connection.** If an unfiltered expression matrix qualifies, report prespecified *ITPKB* across eligible arms and donors. A gene absent from a DEG list is unassessed. Document null, discordant and imprecise patterns as observed. Any concordance with accessibility motivates a future activity measurement. It cannot establish regulation of chromatin by the kinase.
+
+With consistent donor keys, show paired within-assay contrasts. Report effect sizes, available donors and observed variation. Separate donor sets can be displayed side by side. Report population-level associations as such. A change in surviving or expanding subsets can explain a persistent bulk chromatin pattern. Co-persistence supports further investigation of a constraint on responsiveness. Functional recovery despite persistent accessibility would show that the selected chromatin mark outlasts that aspect of function. A nonsignificant contrast is insufficient evidence for full recovery; persistence at day 17 leaves later reversal open.
+
+## Scientific context and execution
+
+The closest comparison for a recovered killing endpoint is human NK cells expanded in a different cytokine/feeder setting. After TGF-β removal, reported killing recovered against two targets and depended on assay conditions against a third. An earlier receptor-stimulation study examined DNA methylation, a distinct epigenetic measurement. Human trauma sampling captured the first 72 hours after injury and leaves the later NK-cell response open. [Foltz et al., Fig. 3C](https://pmc.ncbi.nlm.nih.gov/articles/PMC6267005/) · [Merino et al.](https://doi.org/10.1172/JCI125916) · [Chen et al.](https://pubmed.ncbi.nlm.nih.gov/35124428/)
+
+Check public source tables, accession records and later releases before freezing new contracts; keep exact searches, checksums, availability and prior exposure. Freeze each executable contrast with the Ravel runner and keep every source hold specific to the measurement. [Source map](EVIDENCE.md)
