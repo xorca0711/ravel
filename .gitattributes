@@ -268,3 +268,5 @@ analysis/research/runs/g1_a11_capacity_qualification_v1/** -text
 "Research Article/gate3_2R_R1_jo_2026/*.json" text eol=lf
 "Research Article/ungated_merino_2019/scripts/*.py" text eol=lf
 "Research Article/ungated_merino_2019/*.json" text eol=lf
+# Missing measurements occupy the two final TSV fields for nonshared probes.
+analysis/research/runs/merino19_schlums_subset_v2/site_comparison.tsv whitespace=cr-at-eol,-blank-at-eol

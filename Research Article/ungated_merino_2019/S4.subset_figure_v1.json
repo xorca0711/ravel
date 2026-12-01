@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Merino19-P01.S4.subset_figure_v1",
+  "owner": "Merino19-P01",
+  "status": "frozen",
+  "analysis_type": "exploratory",
+  "question": "Display the already measured site medians and Schlums donor differences on a common scale.",
+  "decision": "Move the crowded legend above the panels and label the observed site-direction counts.",
+  "strongest_rival": "Within-subset remodeling, different subset composition and exposure-specific effects can coexist. Separate cohorts and assays limit transport.",
+  "discriminator": "Pair adaptive minus canonical within Schlums donors, and compare the sign of each site median to the frozen Merino contrast.",
+  "evidence_refs": [
+    "Research Article/ungated_merino_2019/PROMOTER_PLAN.md",
+    "Research Article/ungated_merino_2019/PROMOTER_RESULTS.md",
+    "Research Article/gate3_2R_R1_jo_2026/LITERATURE_CONTEXT.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "All S3v2 results and the original figure were available before this presentation-only step.",
+  "biological_unit": "Human donor within each study. Three paired sorted subset samples versus seven paired culture conditions in the separate study.",
+  "unit_status": "verified",
+  "nesting_and_overlap": "Three donor pairs contribute repeatedly to 18 correlated sites. Seven Merino pairs are reused from S1. There is no donor linkage across studies.",
+  "population_and_selection": "Schlums donors 1-3 with both CD57+ EAT-2-negative adaptive and EAT-2-positive canonical subsets. Merino uses its qualified day-7 pairs. Intersect by exact cg ID.",
+  "contrast": "100 times adaptive minus canonical beta within donor, then the median across the three donors at each site, compared to archived anti-NKG2C minus isotype site medians.",
+  "endpoint": "Within-donor methylation differences (percentage points) and same, opposite or zero median directions per exact probe.",
+  "methods": "Read the frozen 22-site inventory and 54 paired contrasts; render the 18 shared sites, their medians, and individual Schlums differences.",
+  "missingness_and_exclusions": "Donor 4 lacks the corresponding canonical sample. Exclude other sorts and T cells. Four Merino probes absent from the Schlums matrix remain visible. Require finite paired values in [0,1].",
+  "multiplicity": "Descriptive 18-site panel. No independent-probe tests or significance threshold.",
+  "precision_status": "unknown",
+  "precision_basis": "Show each of the three donor effects per CpG and leave-one-donor-out directional counts. Small and correlated panels limit precision.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "The external subset reference cannot decompose a bulk culture, identify within-cell remodeling or measure persistence, exhaustion, killing or ITPKB rescue.",
+  "stop_rule": "Use exact S3v2 table hashes and require three donor dots for each displayed shared CpG.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/merino19_schlums_subset_v2/site_comparison.tsv",
+      "sha256": "b81cfe674a783dcdbb15a33ae8f9d1b43569f830c51f901ccb14990213b3338b",
+      "study_id": "GSE66562_GSE131973_reused",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_schlums_subset_v2/paired_beta.tsv",
+      "sha256": "3bef7a9c0a8d283cecef959cfdb69bd5eaff10842a79919bcb5ab3d553821696",
+      "study_id": "GSE66562_GSE131973_reused",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/plot_schlums_sites.py",
+      "sha256": "7e8dc299a6e4c8292b8a32695334f7d543917c964bba5accbbe7e64e3851ac31"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/ungated_merino_2019/scripts/plot_schlums_sites.py",
+  "arguments": [
+    "--output",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "subset_comparison.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Presentation-only display from frozen tables. The initial S3v2 image is preserved."
+}
