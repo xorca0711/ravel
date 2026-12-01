@@ -23,6 +23,8 @@ Compare prior TGF-β exposure followed by withdrawal with a time-matched IL-15 c
 
 ## Interpretation and open questions
 
+Jo’s 22-hour RNA and Merino’s day-seven methylation measurements were both collected during stimulation. Schmid supplies the comparison ten days after cytokine withdrawal. It is the only one of these three designs that directly asks which measured differences outlast that exposure. Whether a persistent chromatin difference predicts ITPKB-sensitive recovery of killing in the same donor remains open. [Cross-paper phase plan](../gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md)
+
 Residual accessibility and an altered later response can coexist at the culture level. A persistent accessibility difference accompanying a recovered functional readout would place a different limit on the explanation. The authors also sorted CD103-positive and CD103-negative cells before withdrawal. Loss of CD103 in the initially positive population and persistent effector deficits in both fractions weaken a simple explanation based on expansion of the initially negative fraction. Selection within fractions and later recovery remain possible. [Supplementary Fig. S2A–C](https://www.biorxiv.org/content/biorxiv/early/2026/09/25/2026.02.11.705354/DC1/embed/media-1.pdf?download=true) [Interpretive comparisons](ANALYSIS_PLAN.md) · [Jo and Karampatzakis](../gate3_2R_R1_jo_2026/README.md)
 
 ## Figures and supporting documentation
