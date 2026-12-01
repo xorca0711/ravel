@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Merino19-P01.S5.ruckert_atac_v1",
+  "owner": "Merino19-P01",
+  "status": "frozen",
+  "analysis_type": "exploratory",
+  "question": "At the 18 previously studied CpG neighborhoods, what accessibility differences accompany acute NKG2C stimulation in two donors, and where do candidate NFAT or AP-1 motifs lie?",
+  "decision": "Identify regional accessibility patterns that warrant direct within-subset withdrawal measurements. Keep donor and cytokine differences visible.",
+  "strongest_rival": "Acute signaling, cell selection and global accessibility or library composition can affect relative window counts. Separate cohorts and time points prevent within-sample methylation inference.",
+  "discriminator": "Compare donor-paired cut-site rates in identical 501-bp hg38 windows under LFL versus PQS in each cytokine context. Show both control levels and contrasts. Overlay static reference motifs on measured regional insertion tracks.",
+  "evidence_refs": [
+    "Research Article/ungated_merino_2019/ATAC_PLAN.md",
+    "Research Article/ungated_merino_2019/SCHLUMS_COMPARISON.md",
+    "Research Article/gate3_2R_R1_jo_2026/README.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Merino and Schlums results, the published global AP-1 response and Jo NFAT reporter findings were known. Barcode grid, coverage of mapped coordinates, source sizes and motif identities were checked. Targeted ATAC effects and sequence-match outcomes were unexamined at freeze.",
+  "biological_unit": "Two HCMV-seronegative human donors, each contributing sorted cells under four acute conditions.",
+  "unit_status": "verified",
+  "nesting_and_overlap": "Donor-paired conditions. Barcodes are nested measurements; neighboring CpG windows overlap, and methylation data arise from other cohorts.",
+  "population_and_selection": "All 9543 final quality-filtered barcodes from the deposited viable CD7+ NKG2C+ sort with a valid donor-treatment hashtag. All 18 shared CpG neighborhoods retained.",
+  "contrast": "Activating LFL minus control PQS per donor after 12 h, separately in IL-15 alone and IL-15 plus IL-12/18.",
+  "endpoint": "Autosomal Tn5 fragment ends per million in a fixed 501-bp window. Reference-motif matches are sequence annotations alongside the ATAC tracks.",
+  "methods": "Lift one-based hg19 probes through the UCSC chain. Count both ends of each deduplicated autosomal fragment per final barcode. Use pseudo-bulks per donor and condition; report raw and normalized counts and 50-bp profiles. Enumerate both reference strands for MA0152.1 and MA0099.2 using fixed per-word null probability <=0.001, a 0.5 count pseudocount and uniform background.",
+  "missingness_and_exclusions": "Omit nonfinal barcodes, nonautosomal fragments and PCR duplicate multiplicities. Preserve zero counts. Stop on unmatched final barcode or ambiguous mapping to the matching chromosome.",
+  "multiplicity": "Report all sites and both donors. Overlapping windows and correlated sites preclude independent site votes. Motif cutoff is a sequence filter; no differential binding or enrichment test.",
+  "precision_status": "unknown",
+  "precision_basis": "Two donors; show both directions and magnitudes. No population p-values or biologically meaningful threshold established.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Acute 12-hour activation in separate donors. Does not measure methylation, exhaustion, binding, physical injury, withdrawal persistence, or ITPKB-dependent recovery of killing.",
+  "stop_rule": "Require the frozen source hashes, four arms in both donors, all final barcodes, and 18 uniquely lifted coordinates.",
+  "inputs": [
+    {
+      "path": "raw_data/ruckert_2022/aggr_fragments.tsv.gz",
+      "sha256": "d67b801ecdbc4a15c350437c731db78759af040cbe15bec70cbdca95da19fd40",
+      "study_id": "GSE197033",
+      "role": "discovery",
+      "unit_ids": [
+        "GSM5907291:N1",
+        "GSM5907291:N2"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/hashtags.csv.gz",
+      "sha256": "b1586a7c57062ffab1aaaad07952dd77baa0d23016fdf441f6cbc29b284d33e8",
+      "study_id": "GSE197033",
+      "role": "metadata",
+      "unit_ids": [
+        "GSM5907291:N1",
+        "GSM5907291:N2"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/final_barcodes.csv.gz",
+      "sha256": "d6d9222ce212a84feea27137573996e242e6945b6bd9362dc1320ba776123065",
+      "study_id": "GSE197033",
+      "role": "metadata",
+      "unit_ids": [
+        "GSM5907291:N1",
+        "GSM5907291:N2"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/GSM5907291.soft",
+      "sha256": "14590514a7d18ec68c5f3ca158d223d44b4a34db0d0211c2e98359723d968d72",
+      "study_id": "GSE197033",
+      "role": "metadata",
+      "unit_ids": [
+        "GSM5907291:N1",
+        "GSM5907291:N2"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/hg19ToHg38.over.chain.gz",
+      "sha256": "5c0598e500ceb5a78c73086929e8ef993aec309bcafb595139b53d440b125a1d",
+      "study_id": "UCSC",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/MA0152.1.json",
+      "sha256": "570735b52b3672359711f1e72040b1c4a09e1694465fd09bea32a0ed774195fa",
+      "study_id": "JASPAR",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/MA0099.2.json",
+      "sha256": "a5c63efd3d062c65dfedfe9ae0d270f20df4d8f44bccb13cb5b7ab0f6c391d62",
+      "study_id": "JASPAR",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/chr2.fa",
+      "sha256": "aa3f42bf7025ab2d3b3aa4be1732bea1ebba8e9f2c82ec5b45879bcbf3030c12",
+      "study_id": "UCSC",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/chr12.fa",
+      "sha256": "5328bbe6aab378608bf869bb3e1ed0c36af7feefab3cbd3855781b638e0d275a",
+      "study_id": "UCSC",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/chr3.fa",
+      "sha256": "368ca53c08b93847630ec807c8dd43ca22df1e73395e13c4a5d457221583931d",
+      "study_id": "UCSC",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/sites.tsv",
+      "sha256": "e5bd5f360389702201a66e20ce6650c4c6b33da6b4b947249155a43bd60aebed",
+      "study_id": "NK_prior_CpG_inventory",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_schlums_subset_v2/site_comparison.tsv",
+      "sha256": "b81cfe674a783dcdbb15a33ae8f9d1b43569f830c51f901ccb14990213b3338b",
+      "study_id": "NK_prior_CpG_inventory",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/ruckert_atac.py",
+      "sha256": "19c0c5d8bc1e7d82288919f73f0a205be3d9e8f53f41bbdf3d48122be2319cfe"
+    },
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/ruckert_regions.py",
+      "sha256": "bd6144cb8b29ec706629afcbb1f5ea8444860aa618707e847757189c4a5265f5"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/ungated_merino_2019/scripts/ruckert_atac.py",
+  "arguments": [
+    "--output",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "window_counts.tsv",
+    "paired_accessibility.tsv",
+    "motif_matches.tsv",
+    "donor_coverage.tsv",
+    "atac_windows.png",
+    "track_bins.tsv",
+    "motif_tracks.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Cross-study regional ATAC and reference sequence extension; preserves earlier methylation and RNA results."
+}

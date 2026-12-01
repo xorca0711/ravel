@@ -29,6 +29,8 @@ Across 187,543 background promoter CpGs, the median paired change was −0.006 p
 
 ## Figures and supporting documentation
 
+[Open the NK-cell figure gallery](../gate3_2R_R1_jo_2026/FIGURES.md)
+
 Fig. 8 is the authors’ published heatmap. Ravel’s adapted analysis preserves donor and CpG differences at the three selected promoters. [Published Fig. 8](https://www.jci.org/articles/view/125916#F8) · [Processed matrix](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131973/suppl/GSE131973_normalized.txt.gz)
 
 ![Promoter CpG methylation differences by donor and site, with missing values in gray](../../analysis/research/runs/merino19_promoter_v1/promoter_deltas.png)

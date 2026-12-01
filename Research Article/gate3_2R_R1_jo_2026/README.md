@@ -2,16 +2,23 @@
 
 **Gate 3 · second round · R1** · [bioRxiv v1](https://doi.org/10.64898/2026.07.12.738073) · [Current analysis phases](ANALYSIS_PHASES.md) · [Original analysis plan](ANALYSIS_PLAN.md)
 
+[Figure gallery · Jo and companion NK studies](FIGURES.md)
+
 ## Published findings
 
 ```text
-Prior ionomycin exposure → weaker responses in expanded primary human NK cells
-  ├─ Degranulation during ITPKB inhibition → approached vehicle-control responses
-  └─ Raji-cell killing during ITPKB inhibition → partial restoration
-       └─ Responsiveness after inhibitor withdrawal remains open
+Prolonged calcium elevation with ionomycin → higher Itpkb expression in mouse NK cells
+  └─ Proposed feedback: ITPKB converts IP₃ to IP₄, limiting the next activating response
+       ├─ NK-92 cells: ITPKB knockdown preserved the calcium response to NKp30
+       ├─ NK-92 cells: ITPKB inhibition restored much of the inducible NFAT reporter response
+       └─ Primary human NK cells: inhibition restored degranulation more fully than target killing
 ```
 
-Raising degranulation and restoring target killing are separable outcomes. The authors raise the possibility that some desensitized NK cells enter a less reversible state. The primary-donor killing assay establishes the response while drug is present. [Jo and Karampatzakis et al., Fig. 4A–D and Discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC13404888/#F4)
+**How prior stimulation feeds back on calcium signaling.** IP₃ opens IP₃ receptors on the endoplasmic reticulum, releasing calcium that supports NFAT activation. ITPKB phosphorylates IP₃ to IP₄. The authors propose that sustained calcium signaling induces ITPKB, which increases IP₄ production and limits IP₃ available for the next receptor-triggered response. The induction depended on stimulation context. The authors report higher mouse *Itpkb* after ionomycin and in models with deficient inhibitory input, while prolonged activating-antibody stimulation did not produce the same induction. The intracellular IP₃ and IP₄ pool changes are inferred from the enzymatic reaction and interventions. [Fig. 2A and Discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC13404888/#F2)
+
+**What the signaling interventions showed.** In desensitized human NK-92 cells, adding cell-permeable IP₄ largely reversed the degranulation gain from ITPKB knockdown. The calcium-signaling inhibitor 2-APB, used to probe IP₃-receptor dependence, abolished that gain. Knockdown preserved the NKp30-triggered calcium transient. GNF362, an ITPKB inhibitor, restored much of the stimulation-induced NFAT reporter change. The desensitized cells had elevated baseline reporter activity. Knockdown did not significantly restore ERK phosphorylation, and the authors found no significant AKT phosphorylation difference in this comparison. [Fig. 5A–D and supplementary Fig. S5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13404888/#F5)
+
+**What recovered in primary cells.** In expanded primary human NK cells, GNF362 brought degranulation near vehicle-control responses during treatment, while Raji-cell killing recovered only partly. The authors raise the possibility of a more persistent state. Measuring NFAT reporter activity during stimulation and measuring methylation or ATAC accessibility after withdrawal address different parts of that question. [Fig. 4A–D and Discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC13404888/#F4)
 
 ## Ravel analyses and results
 
