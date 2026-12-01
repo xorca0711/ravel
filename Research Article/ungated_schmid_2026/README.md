@@ -23,7 +23,7 @@ Compare prior TGF-β exposure followed by withdrawal with a time-matched IL-15 c
 
 ## Interpretation and open questions
 
-Residual accessibility and an altered later response can coexist at the culture level. A persistent accessibility difference accompanying a recovered functional readout would place a different limit on the explanation. Subset selection and delayed recovery remain plausible. [Interpretive comparisons](ANALYSIS_PLAN.md) · [Jo and Karampatzakis](../gate3_2R_R1_jo_2026/README.md)
+Residual accessibility and an altered later response can coexist at the culture level. A persistent accessibility difference accompanying a recovered functional readout would place a different limit on the explanation. The authors also sorted CD103-positive and CD103-negative cells before withdrawal. Loss of CD103 in the initially positive population and persistent effector deficits in both fractions weaken a simple explanation based on expansion of the initially negative fraction. Selection within fractions and later recovery remain possible. [Supplementary Fig. S2A–C](https://www.biorxiv.org/content/biorxiv/early/2026/09/25/2026.02.11.705354/DC1/embed/media-1.pdf?download=true) [Interpretive comparisons](ANALYSIS_PLAN.md) · [Jo and Karampatzakis](../gate3_2R_R1_jo_2026/README.md)
 
 ## Figures and supporting documentation
 

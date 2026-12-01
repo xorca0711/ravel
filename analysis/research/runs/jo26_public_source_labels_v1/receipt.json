@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Jo26-P01.archive_labels_v1",
+  "owner": "Jo26-P01",
+  "contract": "Research Article/gate3_2R_R1_jo_2026/source_labels_contract_v1.json",
+  "contract_sha256": "487b6318cb242e441d7495b71de99a62b34cfa99e5fed3615ae4476b7910fdf1",
+  "git_commit": "13e460e617973c4ef3019a04f29f8d8128ece6cd",
+  "started_at": "2026-12-01T00:20:46.943596+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_R1_jo_2026/audit_source_labels.py",
+    "raw_data/NK_history_2026/jo_family.soft.gz",
+    "Research Article/gate3_2R_R1_jo_2026/source/sra_experiment_packages_20261201.xml.gz",
+    "raw_data/NK_history_2026/GSE336796_ab_combo_TPM_processed.csv.gz",
+    "raw_data/NK_history_2026/rescan_20261201/GSE336796_vehicle_vs_iono_TPM.csv.gz",
+    "analysis/research/runs/jo26_public_source_labels_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/NK_history_2026/jo_family.soft.gz",
+      "sha256": "7e30e66cb8b012cf7d8ddc95aa52100fdf291e5d745e328541a0162558befe7c",
+      "study_id": "GSE336796",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_R1_jo_2026/source/sra_experiment_packages_20261201.xml.gz",
+      "sha256": "4e9bb8825b49571295a992c003218439e247dd48ce05b3a2d6b0f07d4322821a",
+      "study_id": "GSE336796",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NK_history_2026/GSE336796_ab_combo_TPM_processed.csv.gz",
+      "sha256": "1c732e6833f5817b96e063abf0fb87b2d173f4cac19bdde1f091a24a8a892883",
+      "study_id": "GSE336796",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NK_history_2026/rescan_20261201/GSE336796_vehicle_vs_iono_TPM.csv.gz",
+      "sha256": "94b147b6d8ee9224b084d6543ff6ff12876f5add32ca0e125d2928218331ee99",
+      "study_id": "GSE336796",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_R1_jo_2026/audit_source_labels.py",
+      "sha256": "6698b5debea7fd290f2a9e079d623e19fe9220dc7f62d2d5b39044dc1dc4a0f3"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/jo26_public_source_labels_v1/sample_keys.tsv",
+      "sha256": "1a56010ae09b0a24cd78296652d4072c2604b86aa5b727da31460e84f29d9787"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-01T00:20:47.893118+00:00"
+}

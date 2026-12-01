@@ -2,6 +2,8 @@
 
 ## 2026-12-01 — NK-cell history source audit
 
+A [15-library public-archive rescan](analysis/research/runs/jo26_public_source_labels_v1/sample_keys.tsv) linked original FASTQ names to deposited TPM columns. All nine receptor-arm files are accessible. Three agree with the GEO treatment title and six conflict, in a systematic difference of ordering. All six separate vehicle/ionomycin libraries agree across the three records. [Metadata receipt](analysis/research/runs/jo26_public_source_labels_v1/receipt.json). The [Schmid v2 supplement](Research%20Article/ungated_schmid_2026/EVIDENCE.md) adds a CD103-sorted withdrawal comparison. A public donor-keyed day-17 matrix remains unverified.
+
 The [Jo source record](Research%20Article/gate3_2R_R1_jo_2026/EVIDENCE.md) records six treatment conflicts across nine GEO sample-to-TPM mappings. A corrected treatment key and original numeric human lysis values are the respective next inputs. The [Schmid source record](Research%20Article/ungated_schmid_2026/EVIDENCE.md) identifies day-17 functional, accessibility and RNA data needed for a donor-level withdrawal comparison. The cloud worker verified its Jo metadata receipt; no biological effect or measured figure was produced. The cloud bundle at `418bc815` has not been integrated in this checkout.
 
 ## 2026-11-29 — Four second-round paper packages integrated

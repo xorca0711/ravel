@@ -15,11 +15,11 @@ Raising degranulation and restoring target killing are separable outcomes. The a
 
 ## Ravel analyses and results
 
-The cloud source audit found conflicting treatment assignments in six of nine GEO sample-to-column mappings. Independent readback of the deposited files reproduced the conflict. Mouse receptor-specific differences and primary human donor-level killing effects remain unestimated. [Source map](EVIDENCE.md)
+All nine submitted antibody-arm FASTQ filenames agree with their explicitly assigned TPM columns. The GEO title assigns a different treatment to six of them. Each title-defined treatment group contains one file labelled as each of the three conditions. This ordering pattern calls for a sample sheet linking the physical treatments to the libraries. Titles, columns and original filenames agree for all six libraries in the separate vehicle/ionomycin experiment. [Accession and filename table](../../analysis/research/runs/jo26_public_source_labels_v1/sample_keys.tsv) · [Audit receipt](../../analysis/research/runs/jo26_public_source_labels_v1/receipt.json) [Source map](EVIDENCE.md)
 
 ## Data and methods
 
-The human comparison requires numeric Raji-cell lysis measurements at a common drug concentration and target ratio. The mouse comparison requires an authoritative key linking the three treatment groups to TPM columns. [Comparisons and units](ANALYSIS_PLAN.md)
+The human comparison requires numeric Raji-cell lysis measurements at a common drug concentration and target ratio. A sequencing manifest linking treatment assignments to libraries 28–36 would distinguish the conflicting annotations in the mouse receptor comparison. [Comparisons and units](ANALYSIS_PLAN.md)
 
 ## Interpretation and open questions
 
