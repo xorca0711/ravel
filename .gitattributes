@@ -270,3 +270,7 @@ analysis/research/runs/g1_a11_capacity_qualification_v1/** -text
 "Research Article/ungated_merino_2019/*.json" text eol=lf
 # Missing measurements occupy the two final TSV fields for nonshared probes.
 analysis/research/runs/merino19_schlums_subset_v2/site_comparison.tsv whitespace=cr-at-eol,-blank-at-eol
+# These frozen tables also retain empty final fields for inapplicable or missing values.
+analysis/research/runs/jo26_ionomycin_v1/summary.tsv whitespace=cr-at-eol,-blank-at-eol
+analysis/research/runs/merino19_promoter_v1/paired_beta.tsv whitespace=cr-at-eol,-blank-at-eol
+analysis/research/runs/merino19_promoter_v1/sites.tsv whitespace=cr-at-eol,-blank-at-eol
