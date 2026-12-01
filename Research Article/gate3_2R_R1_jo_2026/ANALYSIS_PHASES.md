@@ -17,6 +17,8 @@ Jo and Karampatzakis found that ITPKB inhibition could improve degranulation whi
 
 **Phase 4 extension completed.** Thirteen of 18 sites had the same median direction under receptor stimulation and across sorted NK subsets. The resemblance was strongest at *PDCD1* (6/6) and mixed at *LAG3* (5/8) and *TIGIT* (2/4). The comparison makes pre-existing subset composition a concrete alternative when interpreting the bulk pattern. The published withdrawal and inhibitor-rescue questions still require linked measurements. [Matched-site results and figure](../ungated_merino_2019/SCHLUMS_COMPARISON.md)
 
+**Acute accessibility extension completed.** The Rückert 12-hour NKG2C comparison measured paired insertion-density changes at all 18 previously examined CpG neighborhoods. The two-donor pattern at *PDCD1* depended on the cytokine environment. The motif scan locates candidate recognition sequences. Linking the initial response to retained accessibility after withdrawal still requires the same subset to be measured later. [Eligibility and comparison](../ungated_merino_2019/ATAC_PLAN.md) · [Counts and motif results](../ungated_merino_2019/ATAC_RESULTS.md) · [Figure gallery](FIGURES.md)
+
 | Phase | Comparison and output | Biological interpretation or reopening condition |
 |---|---|---|
 | 3. Jo RNA reproduction | Compared 22-hour vehicle and ionomycin mouse NK preparations, three per arm. The published direction was visible before the analysis. | This measures relative transcript abundance during exposure. Pairing by mouse is undocumented. Kinase activity, human target killing and a later response are separate measurements. [Matrix and source key](EVIDENCE.md) |

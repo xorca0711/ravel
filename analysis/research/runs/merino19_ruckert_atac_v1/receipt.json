@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Merino19-P01.S5.ruckert_atac_v1",
+  "owner": "Merino19-P01",
+  "contract": "Research Article/ungated_merino_2019/S5.ruckert_atac_v1.json",
+  "contract_sha256": "135bd77e3d37760f39f70d6a8cff9937b0e60393d58559fc9a82d1ac6fa190e2",
+  "git_commit": "3cdab2a2c636ba439f41db4e2c0751eecfa45f1a",
+  "started_at": "2026-12-01T03:43:41.835822+00:00",
+  "argv": [
+    "python",
+    "Research Article/ungated_merino_2019/scripts/ruckert_atac.py",
+    "--output",
+    "analysis/research/runs/merino19_ruckert_atac_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/ruckert_2022/aggr_fragments.tsv.gz",
+      "sha256": "d67b801ecdbc4a15c350437c731db78759af040cbe15bec70cbdca95da19fd40",
+      "study_id": "GSE197033",
+      "role": "discovery",
+      "unit_ids": [
+        "GSM5907291:N1",
+        "GSM5907291:N2"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/hashtags.csv.gz",
+      "sha256": "b1586a7c57062ffab1aaaad07952dd77baa0d23016fdf441f6cbc29b284d33e8",
+      "study_id": "GSE197033",
+      "role": "metadata",
+      "unit_ids": [
+        "GSM5907291:N1",
+        "GSM5907291:N2"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/final_barcodes.csv.gz",
+      "sha256": "d6d9222ce212a84feea27137573996e242e6945b6bd9362dc1320ba776123065",
+      "study_id": "GSE197033",
+      "role": "metadata",
+      "unit_ids": [
+        "GSM5907291:N1",
+        "GSM5907291:N2"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/GSM5907291.soft",
+      "sha256": "14590514a7d18ec68c5f3ca158d223d44b4a34db0d0211c2e98359723d968d72",
+      "study_id": "GSE197033",
+      "role": "metadata",
+      "unit_ids": [
+        "GSM5907291:N1",
+        "GSM5907291:N2"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/hg19ToHg38.over.chain.gz",
+      "sha256": "5c0598e500ceb5a78c73086929e8ef993aec309bcafb595139b53d440b125a1d",
+      "study_id": "UCSC",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/MA0152.1.json",
+      "sha256": "570735b52b3672359711f1e72040b1c4a09e1694465fd09bea32a0ed774195fa",
+      "study_id": "JASPAR",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/MA0099.2.json",
+      "sha256": "a5c63efd3d062c65dfedfe9ae0d270f20df4d8f44bccb13cb5b7ab0f6c391d62",
+      "study_id": "JASPAR",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/chr2.fa",
+      "sha256": "aa3f42bf7025ab2d3b3aa4be1732bea1ebba8e9f2c82ec5b45879bcbf3030c12",
+      "study_id": "UCSC",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/chr12.fa",
+      "sha256": "5328bbe6aab378608bf869bb3e1ed0c36af7feefab3cbd3855781b638e0d275a",
+      "study_id": "UCSC",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/ruckert_2022/chr3.fa",
+      "sha256": "368ca53c08b93847630ec807c8dd43ca22df1e73395e13c4a5d457221583931d",
+      "study_id": "UCSC",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/sites.tsv",
+      "sha256": "e5bd5f360389702201a66e20ce6650c4c6b33da6b4b947249155a43bd60aebed",
+      "study_id": "NK_prior_CpG_inventory",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_schlums_subset_v2/site_comparison.tsv",
+      "sha256": "b81cfe674a783dcdbb15a33ae8f9d1b43569f830c51f901ccb14990213b3338b",
+      "study_id": "NK_prior_CpG_inventory",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/ruckert_atac.py",
+      "sha256": "19c0c5d8bc1e7d82288919f73f0a205be3d9e8f53f41bbdf3d48122be2319cfe"
+    },
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/ruckert_regions.py",
+      "sha256": "bd6144cb8b29ec706629afcbb1f5ea8444860aa618707e847757189c4a5265f5"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/window_counts.tsv",
+      "sha256": "01842b79396c3eb1e9522bc412d7a14b9ef389928d7db29ed1dd3d95eb7bcc24"
+    },
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/paired_accessibility.tsv",
+      "sha256": "7587ece68a84385bb40bc98ae922fdea86e1e3cfab17b0765344a0be79cc70e7"
+    },
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/motif_matches.tsv",
+      "sha256": "a11866ef2ccc640c28ddb3e107e1861176dac8a5e90898ce76351c22f00f32f1"
+    },
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/donor_coverage.tsv",
+      "sha256": "ce6a78e0352c775cce60235bdb23555ea817b94dc482d7232f70d512719df7ad"
+    },
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/atac_windows.png",
+      "sha256": "7cfd78de7551caa2a9c2ecfcec0a0cc35232b36330f316099eb61863f5f213ec"
+    },
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/track_bins.tsv",
+      "sha256": "91215368f530f7c0632ca92c4a75fbba698ccb2bfd70b3a3dee31a9fb6d7dafa"
+    },
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/motif_tracks.png",
+      "sha256": "04238d6ca36a8667c18647af95b54acdfbda6427e87b7e09f01f7aa293b13216"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-01T03:56:59.646735+00:00"
+}

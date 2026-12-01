@@ -15,4 +15,6 @@ The [Wiedemann group publication page](https://med2.mri.tum.de/en/research-and-t
 
 ## Follow-up source disposition · 1 December 2026 (Asia/Seoul)
 
+A further 1 December search for the paper DOI, title terms and Schmid/Wiedemann in NCBI GEO found no human NK day-17 withdrawal deposit. The bioRxiv record listed revisions 1 and 2. The accession GSE197033 qualifies a different comparison in human NK cells, a 12-hour activating-peptide experiment with donor-labeled ATAC fragments. The trauma accession GSE175694 contains early circulating-leukocyte peak-by-barcode matrices. Neither supplies Schmid’s missing donor-keyed withdrawal contrast. [Acute receptor experiment](../ungated_merino_2019/ATAC_PLAN.md) · [Schmid version history](https://api.biorxiv.org/details/biorxiv/10.64898/2026.02.11.705354)
+
 The coordinating audit reports sorted CD103 fractions in v2 Supplementary Fig. S2A–C. This source information narrows how bulk composition can be discussed. Fraction-specific evidence does not trace the survival or identity of individual NK cells. Keyed day-17 underlying fluorescence and normalized accessibility measurements still did not qualify in that audit. The handoff does not supply a same-donor link between the published functional and accessibility endpoints. Neither the separate Jo TPM measurements nor the Merino promoter CpGs can fill that gap.

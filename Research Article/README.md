@@ -35,6 +35,8 @@ The Barton studies examine how tissue environments shape macrophage sensing and 
 
 ### Raulet · NK-cell responsiveness after stimulation
 
+[Figure gallery · NK-cell RNA, methylation and accessibility](gate3_2R_R1_jo_2026/FIGURES.md)
+
 [Jo, Karampatzakis et al. (2026) · R1](gate3_2R_R1_jo_2026/README.md) reports partial recovery of target killing during ITPKB inhibition. In the six deposited 22-hour mouse preparations, mean *Itpkb* was 69.793 TPM higher during ionomycin exposure. The separate 48-hour receptor contrast has six treatment-label conflicts. [Analysis phases and interpretation](gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md) · [Source audit](gate3_2R_R1_jo_2026/EVIDENCE.md)
 
 ### Nuñez and Mann · second-round results

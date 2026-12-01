@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Merino19-P01.S6.atac_gallery_v1",
+  "owner": "Merino19-P01",
+  "contract": "Research Article/ungated_merino_2019/S6.atac_gallery_v1.json",
+  "contract_sha256": "0cf2ec5f5939206aec44b0170cfd5503abae27bab7ef8169935e38c54f4c3595",
+  "git_commit": "c930541b8ce91062a88bed1742ab4bc83b505045",
+  "started_at": "2026-12-01T03:57:52.889339+00:00",
+  "argv": [
+    "python",
+    "Research Article/ungated_merino_2019/scripts/plot_ruckert_tracks.py",
+    "--output",
+    "analysis/research/runs/merino19_ruckert_gallery_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/track_bins.tsv",
+      "sha256": "91215368f530f7c0632ca92c4a75fbba698ccb2bfd70b3a3dee31a9fb6d7dafa",
+      "study_id": "GSE197033_S5_reuse",
+      "role": "metadata",
+      "unit_ids": [],
+      "exposure": "exposed",
+      "independence": "unknown"
+    },
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/window_counts.tsv",
+      "sha256": "01842b79396c3eb1e9522bc412d7a14b9ef389928d7db29ed1dd3d95eb7bcc24",
+      "study_id": "GSE197033_S5_reuse",
+      "role": "metadata",
+      "unit_ids": [],
+      "exposure": "exposed",
+      "independence": "unknown"
+    },
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/motif_matches.tsv",
+      "sha256": "a11866ef2ccc640c28ddb3e107e1861176dac8a5e90898ce76351c22f00f32f1",
+      "study_id": "GSE197033_S5_reuse",
+      "role": "metadata",
+      "unit_ids": [],
+      "exposure": "exposed",
+      "independence": "unknown"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/plot_ruckert_tracks.py",
+      "sha256": "d163e1e641311b97f9fee2a9b33b7b06386882c4502db681b9fe2419677d1d79"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/merino19_ruckert_gallery_v1/motif_tracks.png",
+      "sha256": "649b60714edf9012fc8299bdf848fe8e62174c6d6786837969b84176c008985e"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-01T03:57:54.803328+00:00"
+}
