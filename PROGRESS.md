@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-12-01 — NK stimulation RNA and promoter methylation
+
+[Jo](Research%20Article/gate3_2R_R1_jo_2026/IONOMYCIN_RESULTS.md) recovered all six 22-hour mouse *Itpkb* TPM values and a +69.793 TPM difference with ionomycin. The original human lysis and conflicting 48-hour receptor treatment joins remain held. [Merino](Research%20Article/ungated_merino_2019/PROMOTER_RESULTS.md) measured adapted day-7 methylation at 22 annotated CpGs across seven qualified donor pairs. All three promoter medians were negative, with mixed sites and donor signs. The [Schmid withdrawal comparison](Research%20Article/ungated_schmid_2026/README.md) remains at published evidence scope. Its keyed day-17 function and ATAC measures remain unqualified.
+
 ## 2026-11-30 — NK-cell exposure history source qualification
 
 [Jo and Karampatzakis](Research%20Article/gate3_2R_R1_jo_2026/README.md) reports partial Raji lysis rescue on drug. The registered GEO join audit verified both input hashes and reproduced six treatment-label conflicts across the deposit and series matrix. Numeric human lysis needs original keyed source values. Mouse TPM needs a reconciled treatment-to-column key. [Schmid](Research%20Article/ungated_schmid_2026/README.md) is an outside-sequence comparison. The v2 metadata was recovered, but functional, ATAC and RNA measurements remain unqualified.

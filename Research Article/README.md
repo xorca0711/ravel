@@ -46,7 +46,7 @@ The Nuñez pair asks when an acquired silent state persists and what changes bet
 
 ### NK-cell exposure history
 
-[R1 · Jo and Karampatzakis (2026)](gate3_2R_R1_jo_2026/README.md) reports partial recovery of Raji lysis during GNF362 treatment. The mouse GEO qualification found six conflicting treatment assignments. [Audit and access findings](gate3_2R_R1_jo_2026/RESULTS.md)
+[R1 · Jo and Karampatzakis (2026)](gate3_2R_R1_jo_2026/README.md) reports partial recovery of Raji lysis during GNF362 treatment. At 22 hours mouse *Itpkb* averaged 69.793 TPM higher with ionomycin. The separate receptor arm remains held on six conflicting treatment assignments. [RNA results](gate3_2R_R1_jo_2026/IONOMYCIN_RESULTS.md) · [Receptor and lysis audit](gate3_2R_R1_jo_2026/RESULTS.md)
 
 ## Gate 4 topic-centered reading
 
@@ -64,10 +64,11 @@ The **Gate 4M · Epigenetic & Inflammatory Memory** series asks what a tissue re
 
 ## Studies outside the reading sequence
 
-Peng, Murthy and Schmid contribute comparisons outside the numbered reading sequence.
+Peng, Murthy, Merino and Schmid contribute comparisons outside the numbered reading sequence.
 
 | Study | Contribution and evidence |
 |---|---|
+| [Merino et al. (2019)](ungated_merino_2019/README.md) | Paired day-7 methylation during chronic NKG2C stimulation. [Promoter CpG results](ungated_merino_2019/PROMOTER_RESULTS.md) |
 | [Schmid et al. (2026)](ungated_schmid_2026/README.md) | Human NK effector and accessibility outcomes after TGF-β withdrawal. [Assay access findings](ungated_schmid_2026/SOURCE_REVIEW.md) |
 | [Peng et al. (2026)](ungated_peng_2026_spatial_omics/README.md) | A12 cell and Visium lattice measurements, with comparisons to neighboring papers. Some original inputs require author access. [Public results](ungated_peng_2026_spatial_omics/PUBLIC_DATA_RESULTS.md) · [Biological review](ungated_peng_2026_spatial_omics/BIOLOGICAL_REVIEW.md) |
 | [Kadur Lakshminarasimha Murthy et al. (2022)](ungated_murthy_2022/README.md) | GSE178360 supplies a human lung source for the Sikkema atlas comparison. [Dataset analysis](ungated_murthy_2022/GSE178360/README.md) |

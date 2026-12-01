@@ -1,0 +1,11 @@
+# Merino source and sample audit · 1 December 2026 (Asia/Seoul)
+
+The primary article and Figure 8 legend identify the study design and promoter-region findings. The figure is at gene-region resolution, and the inspected supplemental landing page did not expose a keyed Fig. 8B CpG list or aggregation specification. The adapted plan uses public EPIC v1 annotations frozen before processing the outcome values. [Article](https://www.jci.org/articles/view/125916) · [Figure 8](https://www.jci.org/articles/view/125916/figure/8) · [Supplemental landing page](https://www.jci.org/articles/view/125916/sd/1)
+
+| Input under `raw_data/merino_2019/` | SHA-256 | Provenance |
+|---|---|---|
+| `GSE131973_normalized.txt.gz` | `db50bf5eafd7495dc0d85fd52ee4e27fbf4b2d371a54147769b2611f0e1fa6fd` | Deposited GenomeStudio average beta matrix. [GEO file](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131973/suppl/GSE131973_normalized.txt.gz) |
+| `GSE131973_family.soft.gz` | `3466bf2ddf55c9459b48aa8648a1ccbea713ebe3ababd3ca49e45ddafed1824e` | GSM, title, condition and QC exclusion records. [GEO file](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131973/soft/GSE131973_family.soft.gz) |
+| `epic_b4.zip` | `b92c6775ec1f3781c032ff9360974be4f4bbebbd89e5125424230b2b63946c24` | EPIC v1 B4 hg19 manifest. The GEO platform table contains probe identifiers and locations but lacks the required RefGene group fields. The Illumina download supplies the positional RefGene fields. [GPL21145](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL21145) · [Illumina manifest](https://webdata.illumina.com/downloads/productfiles/methylationEPIC/infinium-methylationepic-v-1-0-b4-manifest-file-csv.zip) |
+
+The eight processed donor triplets are separately keyed to GEO. Seven verify one anti-NKG2C and one isotype aliquot. Donor 1089 is held because both 1089B (GSM3832995) and 1089C (GSM3833000) say NKG2C/A in both source name and characteristics. Suffix order gives no independent resolution. Donors 1215 and 1233 were omitted from processed data by the submitters for raw-data QC. GSM3833005 and GSM3833012 are nucleic-acid controls without beta values. [Sample-level audit](../../analysis/research/runs/merino19_promoter_v1/sample_map.tsv) · [GEO accession](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131973)

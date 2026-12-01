@@ -11,3 +11,7 @@
 | [GPL24247 series matrix](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE336nnn/GSE336796/matrix/GSE336796-GPL24247_series_matrix.txt.gz) and [GSM9842585](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9842585&targ=self&form=text&view=full) | Matrix SHA-256 `e3ffa62d938fe16db87f49de2b777d4a36a09d23d13cfb98269b8070a117a37d`. Both routes preserve the title-description conflict. |
 
 Web discovery used `"738073" Jo Karampatzakis source data GNF362 figure 4 GSE336796`. The missing human input is the Fig. 4C/D numeric Raji-specific lysis table or original instrument/export data with dose, ratio, history, donor key or explicit source symbol, and experimental-repeat handling. The missing mouse input is a reconciled nine-row treatment and column key, preferably traceable to library quantification identifiers. The already retrieved GEO files alone cannot resolve the conflict.
+
+## 22-hour source addendum · 1 December 2026 (Asia/Seoul)
+
+[Deposited TPM matrix](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE336nnn/GSE336796/suppl/GSE336796_vehicle_vs_iono_TPM.csv.gz) SHA-256 `94b147b6d8ee9224b084d6543ff6ff12876f5add32ca0e125d2928218331ee99`. Store under `raw_data/jo_2026/` alongside the previously hashed family SOFT. The submitted conditions and GSM-to-column descriptions matched the study contrast. [Results](IONOMYCIN_RESULTS.md)

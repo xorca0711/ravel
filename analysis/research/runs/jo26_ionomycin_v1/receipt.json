@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Jo26-P01.S1.ionomycin_v1",
+  "owner": "Jo26-P01",
+  "contract": "Research Article/gate3_2R_R1_jo_2026/S1.ionomycin_v1.json",
+  "contract_sha256": "bf2647b9308393ed3b318224003a832281540c11501d8e447397bf5ce5c30211",
+  "git_commit": "ecfa9da2418735856aeeb3e061225d2d1b6c28ce",
+  "started_at": "2026-12-01T00:59:50.414308+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_R1_jo_2026/scripts/ionomycin_tpm.py",
+    "--output",
+    "analysis/research/runs/jo26_ionomycin_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/jo_2026/GSE336796_vehicle_vs_iono_TPM.csv.gz",
+      "sha256": "94b147b6d8ee9224b084d6543ff6ff12876f5add32ca0e125d2928218331ee99",
+      "study_id": "GSE336796",
+      "role": "discovery",
+      "unit_ids": [
+        "GSM9842575",
+        "GSM9842576",
+        "GSM9842577",
+        "GSM9842578",
+        "GSM9842579",
+        "GSM9842580"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/jo_2026/GSE336796_family.soft.gz",
+      "sha256": "7e30e66cb8b012cf7d8ddc95aa52100fdf291e5d745e328541a0162558befe7c",
+      "study_id": "GSE336796",
+      "role": "metadata",
+      "unit_ids": [
+        "GSM9842575",
+        "GSM9842576",
+        "GSM9842577",
+        "GSM9842578",
+        "GSM9842579",
+        "GSM9842580"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_R1_jo_2026/scripts/ionomycin_tpm.py",
+      "sha256": "b47bbf77a8b7bb43ab442accd569fcbdd738db6c4ed82a15ef09f561ab10f1ef"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/jo26_ionomycin_v1/values.tsv",
+      "sha256": "44afa18d0d12653e749cf67d342a6d47c393e3ae3f35d50aaa8bf647573bec4a"
+    },
+    {
+      "path": "analysis/research/runs/jo26_ionomycin_v1/summary.tsv",
+      "sha256": "4c6690062c2ef90eabf736dc0db51b05da96b8476572d46635de45b2a26aebb5"
+    },
+    {
+      "path": "analysis/research/runs/jo26_ionomycin_v1/itpkb.png",
+      "sha256": "d4efd912a22d362079c9f98dd16466c7fc2fa70b3f913302fb76d47434fce1cd"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-01T00:59:52.125826+00:00"
+}
