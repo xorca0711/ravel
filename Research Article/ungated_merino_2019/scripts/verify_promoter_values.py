@@ -1,3 +1,5 @@
+"""Independently verify Merino target values against the submitted matrix."""
+import argparse
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -37,3 +39,10 @@ for row in promoters.itertuples():
 assert len(pairs) == 7 * len(sites)
 print(f"Independent matrix read verified {len(pairs)} donor-by-site entries and three promoter summaries.")
 print(sites.loc[sites.status.ne("complete")].to_string(index=False))
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--output", type=Path, required=True)
+output = parser.parse_args().output
+(output / "verification.txt").write_text(
+    f"Verified {len(pairs)} donor-by-site entries and all three promoter summaries.\n"
+)

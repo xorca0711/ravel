@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Merino19-P01.S2.readback_v1",
+  "owner": "Merino19-P01",
+  "status": "frozen",
+  "analysis_type": "metadata",
+  "question": "Do saved donor-by-CpG values and promoter summary arithmetic agree with the source?",
+  "decision": "Independently recalculate source cell differences and reaggregate target results.",
+  "strongest_rival": "A source column mismatch, parsing error or summary arithmetic error could change the results.",
+  "discriminator": "Use a separate pandas matrix reader and independent groupwise aggregation.",
+  "evidence_refs": [
+    "Research Article/ungated_merino_2019/PROMOTER_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "All S1 outcomes and a first independent arithmetic check were observed before this formal verification freeze.",
+  "biological_unit": "Stored measurement indexed by verified donor and CpG",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Repeated CpGs within the same donors and reused values from the original source.",
+  "population_and_selection": "All 154 recorded donor-by-CpG entries in the saved target results.",
+  "contrast": "Saved anti-NKG2C minus isotype arithmetic versus independent source-reader reconstruction.",
+  "endpoint": "Exact source-value and tolerance-checked numerical readback plus summary counts.",
+  "methods": "Chunked pandas source read and groupwise median and sign calculation.",
+  "missingness_and_exclusions": "Verify all rows including the one recorded missing beta pair.",
+  "multiplicity": "Deterministic readback across the frozen target table; no significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Verify each numeric entry to absolute tolerance 1e-10 and independently recompute counts.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Verification checks arithmetic and keys rather than biological replication.",
+  "stop_rule": "Fail verification on any mismatch or unexpected number of donor or CpG records.",
+  "inputs": [
+    {
+      "path": "raw_data/merino_2019/GSE131973_normalized.txt.gz",
+      "sha256": "db50bf5eafd7495dc0d85fd52ee4e27fbf4b2d371a54147769b2611f0e1fa6fd",
+      "study_id": "GSE131973",
+      "role": "discovery",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/paired_beta.tsv",
+      "sha256": "b9c7cf3d015afc40f4f2e49163512af91d916f018a8af05af993b4cd0496aec0",
+      "study_id": "GSE131973",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/sample_map.tsv",
+      "sha256": "34525c054880d71ed851db91d73620acdcded7e87ef57f4723f657ac95597e0a",
+      "study_id": "GSE131973",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/sites.tsv",
+      "sha256": "e5bd5f360389702201a66e20ce6650c4c6b33da6b4b947249155a43bd60aebed",
+      "study_id": "GSE131973",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/promoters.tsv",
+      "sha256": "cac48c3f990d0c1ff0963f5a97a5e5efba947d469e73a38ccebf4288233ffa3c",
+      "study_id": "GSE131973",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/verify_promoter_values.py",
+      "sha256": "985b9e66691b1cae2be53a7a4fc20d7177e061dea74ba2f3311ce3af5f967288"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/ungated_merino_2019/scripts/verify_promoter_values.py",
+  "arguments": [
+    "--output",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "verification.txt"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Register a separate formal readback without changing the executed promoter contrast."
+}
