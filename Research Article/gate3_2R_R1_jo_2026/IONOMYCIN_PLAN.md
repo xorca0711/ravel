@@ -1,0 +1,3 @@
+# Jo26-P01 · 22-hour mouse ionomycin RNA
+
+Estimate deposited mouse *Itpkb* relative RNA abundance at 22 hours during stimulation. Match GSM9842575–77 to V1–V3 and GSM9842578–80 to I1–I3 against submission titles and explicit column descriptions. The separately reviewed original FASTQ names also agreed across the six libraries. Treat one preparation as one observed unit and calculate the two arithmetic means and the ionomycin-minus-vehicle difference, without pairing or a model. Show all six values and arm ranges. Fig. 2A and its direction were already known. The 48-hour receptor arm remains held on conflicting treatment keys.

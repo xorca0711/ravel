@@ -15,7 +15,7 @@ The receptor-specific flow measurements and the culture-level methylation arrays
 
 ## Ravel analyses and results
 
-Among seven documented anti-NKG2C/isotype donor pairs, the median of the complete CpG site changes was −3.745 percentage points for *PDCD1*, −0.343 for *LAG3*, and −4.545 for *TIGIT*. At each site the effect was first measured within donor and summarized by the median across donors. Five of six *PDCD1*, seven of nine *LAG3* and four of six *TIGIT* CpGs had negative site medians. All three promoters contained CpGs moving in the opposite direction. [Relation to the other NK measurements](../gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md) · [Deposited samples](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131973)
+Among seven documented anti-NKG2C/isotype donor pairs, the median of the complete CpG site changes was −3.745 percentage points for *PDCD1*, −0.343 for *LAG3*, and −4.545 for *TIGIT*. At each site the effect was first measured within donor and summarized by the median across donors. Five of six *PDCD1*, seven of nine *LAG3* and four of six *TIGIT* CpGs had negative site medians. All three promoters contained CpGs moving in the opposite direction. [Measured CpG and donor differences](PROMOTER_RESULTS.md) · [Relation to the other NK measurements](../gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md) · [Deposited samples](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131973)
 
 ## Data and methods
 
@@ -28,3 +28,11 @@ Across 187,543 background promoter CpGs, the median paired change was −0.006 p
 ## Figures and supporting documentation
 
 Fig. 8 is the authors’ published heatmap. Ravel’s adapted analysis preserves donor and CpG differences at the three selected promoters. [Published Fig. 8](https://www.jci.org/articles/view/125916#F8) · [Processed matrix](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131973/suppl/GSE131973_normalized.txt.gz)
+
+![Promoter CpG methylation differences by donor and site, with missing values in gray](../../analysis/research/runs/merino19_promoter_v1/promoter_deltas.png)
+
+![Distribution of donor-median changes at other complete EPIC promoter CpGs](../../analysis/research/runs/merino19_promoter_v1/background.png)
+
+[Donor-by-site values](../../analysis/research/runs/merino19_promoter_v1/paired_beta.tsv) · [Site summaries](../../analysis/research/runs/merino19_promoter_v1/sites.tsv) · [Background quantiles](../../analysis/research/runs/merino19_promoter_v1/background.json) · [Script](scripts/promoter_beta.py) · [Receipt](../../analysis/research/runs/merino19_promoter_v1/receipt.json)
+
+[Probe selection and eligibility](PROMOTER_PLAN.md) · [Source and sample records](SOURCES.md) · [Independent readback](../../analysis/research/runs/merino19_readback_v1/receipt.json)

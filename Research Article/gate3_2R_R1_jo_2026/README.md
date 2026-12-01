@@ -15,7 +15,7 @@ Raising degranulation and restoring target killing are separable outcomes. The a
 
 ## Ravel analyses and results
 
-Mean *Itpkb* was 119.237 TPM in the vehicle preparations (86.16, 146.44, 125.11) and 189.030 TPM in the ionomycin preparations (156.90, 212.09, 198.10), a difference of +69.793 TPM during the 22-hour mouse experiment. This reproduces the direction in one part of the authors’ Fig. 2A. Each point represents a deposited preparation. Matching animals across the arms is undocumented. [Measured contrast and relation to withdrawal](ANALYSIS_PHASES.md) · [Original RNA matrix](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE336nnn/GSE336796/suppl/GSE336796_vehicle_vs_iono_TPM.csv.gz)
+Mean *Itpkb* was 119.237 TPM in the vehicle preparations (86.16, 146.44, 125.11) and 189.030 TPM in the ionomycin preparations (156.90, 212.09, 198.10), a difference of +69.793 TPM during the 22-hour mouse experiment. This reproduces the direction in one part of the authors’ Fig. 2A. Each point represents a deposited preparation. Matching animals across the arms is undocumented. [Preparation-level results](IONOMYCIN_RESULTS.md) · [Relation to withdrawal](ANALYSIS_PHASES.md) · [Original RNA matrix](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE336nnn/GSE336796/suppl/GSE336796_vehicle_vs_iono_TPM.csv.gz)
 
 All nine submitted antibody-arm FASTQ filenames agree with their explicitly assigned TPM columns. The GEO title assigns a different treatment to six of them. Each title-defined treatment group contains one file labelled as each of the three conditions. This ordering pattern calls for a sample sheet linking the physical treatments to the libraries. Titles, columns and original filenames agree for all six libraries in the separate vehicle/ionomycin experiment. [Accession and filename table](../../analysis/research/runs/jo26_public_source_labels_v1/sample_keys.tsv) · [Audit receipt](../../analysis/research/runs/jo26_public_source_labels_v1/receipt.json) [Source map](EVIDENCE.md)
 
@@ -30,3 +30,9 @@ The unresolved biological question is what remains of prior stimulation once the
 ## Figures and supporting documentation
 
 The Ravel reproduction covers the six concordantly labelled mouse preparations in the 22-hour ionomycin comparison for *Itpkb*. The human lysis and 48-hour mouse receptor estimates still require their respective source records. [Current analysis phases](ANALYSIS_PHASES.md) · [Published Fig. 2A](https://pmc.ncbi.nlm.nih.gov/articles/PMC13404888/#F2) · [Evidence](EVIDENCE.md)
+
+![Six mouse Itpkb TPM measurements, with a mean bar for each treatment](../../analysis/research/runs/jo26_ionomycin_v1/itpkb.png)
+
+[22-hour values](../../analysis/research/runs/jo26_ionomycin_v1/values.tsv) · [Script](scripts/ionomycin_tpm.py) · [22-hour receipt](../../analysis/research/runs/jo26_ionomycin_v1/receipt.json)
+
+[Original Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13404888/#F4) · [Join audit table](../../analysis/research/runs/jo26_geo_join_v1/sample_join.tsv) · [Script](scripts/check_geo_join.py) · [Receipt](../../analysis/research/runs/jo26_geo_join_v1/receipt.json)

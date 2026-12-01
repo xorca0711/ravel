@@ -30,3 +30,5 @@ Residual accessibility and an altered later response can coexist at the culture 
 ## Figures and supporting documentation
 
 The published genome-wide results and illustrative donor tracks have separate evidence entries. No Ravel-measured figure or numerical receipt is available at this planning revision. [Revised figures](https://www.biorxiv.org/content/10.64898/2026.02.11.705354v2.full) · [Evidence](EVIDENCE.md)
+
+[Source search in the original cloud run](SOURCE_REVIEW.md) · [Literature context](LITERATURE_CONTEXT.md)

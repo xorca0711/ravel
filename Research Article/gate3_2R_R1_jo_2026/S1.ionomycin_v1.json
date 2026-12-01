@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Jo26-P01.S1.ionomycin_v1",
+  "owner": "Jo26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "How much does deposited Itpkb TPM differ after 22 hours of ionomycin compared with vehicle?",
+  "decision": "Verify accession and treatment, then report all observed preparations and the two-arm mean difference.",
+  "strongest_rival": "TPM is relative abundance and changes can reflect composition of sorted preparations or of their transcriptomes.",
+  "discriminator": "Verify the independent sample labels and inspect all six measured points under the fixed comparison.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_R1_jo_2026/IONOMYCIN_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published Figure 2A and direction were known before freeze. Matrix outcomes were not inspected.",
+  "biological_unit": "Deposited WT splenic NK preparation",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Mouse identities and any reuse across conditions are unverified. No samples are paired.",
+  "population_and_selection": "Six submitted WT splenic NK preparations, collected at 22 hours.",
+  "contrast": "Arithmetic mean of three ionomycin preparations minus arithmetic mean of three vehicle preparations.",
+  "endpoint": "Itpkb transcripts per million from one exact Itpkb symbol row.",
+  "methods": "Verify explicit SOFT keys and title arm, validate unique row and columns, then summarize decimal-valued TPM.",
+  "missingness_and_exclusions": "Abort on ambiguous joins, duplicate target rows, missing or invalid TPM.",
+  "multiplicity": "One prespecified comparison with no hypothesis test or multiple-testing inference.",
+  "precision_status": "unknown",
+  "precision_basis": "All six measurements and within-arm ranges describe observed spread.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Relative RNA abundance during stimulation cannot establish activity, human lysis or withdrawal persistence.",
+  "stop_rule": "Stop if any GSM, treatment, matrix column, or exact target symbol fails qualification.",
+  "inputs": [
+    {
+      "path": "raw_data/jo_2026/GSE336796_vehicle_vs_iono_TPM.csv.gz",
+      "sha256": "94b147b6d8ee9224b084d6543ff6ff12876f5add32ca0e125d2928218331ee99",
+      "study_id": "GSE336796",
+      "role": "discovery",
+      "unit_ids": [
+        "GSM9842575",
+        "GSM9842576",
+        "GSM9842577",
+        "GSM9842578",
+        "GSM9842579",
+        "GSM9842580"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/jo_2026/GSE336796_family.soft.gz",
+      "sha256": "7e30e66cb8b012cf7d8ddc95aa52100fdf291e5d745e328541a0162558befe7c",
+      "study_id": "GSE336796",
+      "role": "metadata",
+      "unit_ids": [
+        "GSM9842575",
+        "GSM9842576",
+        "GSM9842577",
+        "GSM9842578",
+        "GSM9842579",
+        "GSM9842580"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_R1_jo_2026/scripts/ionomycin_tpm.py",
+      "sha256": "b47bbf77a8b7bb43ab442accd569fcbdd738db6c4ed82a15ef09f561ab10f1ef"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_R1_jo_2026/scripts/ionomycin_tpm.py",
+  "arguments": [
+    "--output",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "values.tsv",
+    "summary.tsv",
+    "itpkb.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial fixed numerical comparison in a distinct experiment with concordant treatment keys."
+}
