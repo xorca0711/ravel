@@ -21,6 +21,8 @@ The day-7 culture and sorted adaptive-versus-canonical NK contrasts agreed at al
 
 ## Data and methods
 
+Rückert’s independent acute receptor experiment supplied donor-labeled single-cell ATAC fragments at the same genomic neighborhoods. The analysis measures actual insertion counts around all 18 CpGs and annotates nearby reference motifs. Both donors had higher relative accessibility at all six *PDCD1* windows under activating peptide in IL-15 alone. [ATAC measurements and figures](ATAC_RESULTS.md) · [Approach and eligibility](ATAC_PLAN.md)
+
 Eight donor labels have A, B and C columns. GEO describes both 1089B and 1089C as dual-receptor conditions, so donor 1089 lacks a documented anti-NKG2C-only pair. Two other donor triplets had already failed the authors’ quality control. Individual donor changes are 100 times the difference in beta between day-seven anti-NKG2C and isotype. The adapted comparison uses TSS200/TSS1500 EPIC annotations because the authors’ exact probe list and aggregation for Fig. 8B could not be recovered. Of 22 target probes, 21 had all seven pairs. One *LAG3* site had a missing pair. The published Fig. 8A used a different antibody comparison. [GEO sample 1089B](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3832995) · [GEO sample 1089C](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3833000) · [Fig. 8](https://www.jci.org/articles/view/125916#F8)
 
 ## Interpretation and open questions

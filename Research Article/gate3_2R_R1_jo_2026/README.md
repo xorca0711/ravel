@@ -32,6 +32,8 @@ The human comparison requires numeric Raji-cell lysis measurements at a common d
 
 ## Interpretation and open questions
 
+The companion ATAC analysis found more insertions around all six *PDCD1* CpGs in both donors after 12 hours of NKG2C stimulation in IL-15 alone. Adding IL-12 and IL-18 changed that pattern. The local sequence scan maps candidate NFAT and AP-1 recognition sites. Whether ITPKB controls accessibility there, or whether it lasts after withdrawal, remains open. [Donor-level ATAC and motif results](../ungated_merino_2019/ATAC_RESULTS.md) · [Figure gallery](FIGURES.md)
+
 The unresolved biological question is what remains of prior stimulation once the environment changes again. Merino measured human NK-cell DNA methylation during receptor stimulation. Schmid followed TGF-β withdrawal and later challenge. Neither study measured which NK cultures recover target killing during ITPKB inhibition. The existing tumor study addresses a separate influence of the surrounding immune niche. [Merino](../ungated_merino_2019/README.md) · [Schmid](../ungated_schmid_2026/README.md) · [Zhang](../gate3_11_zhang_2026_nk/INTERPRETATION_AND_ACCESS_V1.md)
 
 Two public datasets narrow the next comparisons. Schlums shares 18 measured CpGs with Merino. The sorted-subset and day-7 culture contrasts agree at all six *PDCD1* sites and two of four *TIGIT* sites. [Measured subset comparison](../ungated_merino_2019/SCHLUMS_COMPARISON.md) Myers provides paired human RNA counts to ask whether *ITPKB* also changes under prolonged receptor stimulation. [Literature and matched public data](LITERATURE_CONTEXT.md)
