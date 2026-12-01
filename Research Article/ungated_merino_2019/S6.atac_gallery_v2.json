@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Merino19-P01.S6.atac_gallery_v2",
+  "owner": "Merino19-P01",
+  "status": "frozen",
+  "analysis_type": "exploratory",
+  "question": "How sparse are the 50-bp profiles, and how does donor-resolved display change when three adjacent measured bins are combined?",
+  "decision": "Use a six-panel donor display and quantify fine- and coarse-bin support so visual roughness can be interpreted.",
+  "strongest_rival": "Acute signaling, cell selection and global accessibility or library composition can affect relative window counts. Separate cohorts and time points prevent within-sample methylation inference.",
+  "discriminator": "Compare donor-paired cut-site rates in identical 501-bp hg38 windows under LFL versus PQS in each cytokine context. Show both control levels and contrasts. Overlay static reference motifs on measured regional insertion tracks.",
+  "evidence_refs": [
+    "Research Article/ungated_merino_2019/ATAC_PLAN.md",
+    "Research Article/ungated_merino_2019/SCHLUMS_COMPARISON.md",
+    "Research Article/gate3_2R_R1_jo_2026/README.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "The local and cloud counts, 50-bp tracks, and original figure were known. After the user compared the tracks with H3K9me3 ChIP, the full 50-bp counts were inspected (median one). The 150-bp display is explicitly post hoc.",
+  "biological_unit": "Two HCMV-seronegative human donors, each contributing sorted cells under four acute conditions.",
+  "unit_status": "verified",
+  "nesting_and_overlap": "Donor-paired conditions. Barcodes are nested measurements; neighboring CpG windows overlap, and methylation data arise from other cohorts.",
+  "population_and_selection": "All 9543 final quality-filtered barcodes from the deposited viable CD7+ NKG2C+ sort with a valid donor-treatment hashtag. All 18 shared CpG neighborhoods retained.",
+  "contrast": "Display both donor-specific PQS and LFL profiles in IL-15 only. The original 501-bp comparison remains primary.",
+  "endpoint": "Actual insertion counts, normalized density per million autosomal insertion ends per 100 bp, and within-resolution count distributions.",
+  "methods": "Group adjacent bins in threes within gene, donor, peptide. Verify conservation of each series total. Display measured CPM normalized per 100 bp using actual widths including terminal partial bins. Compare zero and median raw support in full-width 50 and 150 bp bins. Draw steps for each donor and condition, plus motif and CpG annotations.",
+  "missingness_and_exclusions": "Omit nonfinal barcodes, nonautosomal fragments and PCR duplicate multiplicities. Preserve zero counts. Stop on unmatched final barcode or ambiguous mapping to the matching chromosome.",
+  "multiplicity": "Report all sites and both donors. Overlapping windows and correlated sites preclude independent site votes. Motif cutoff is a sequence filter; no differential binding or enrichment test.",
+  "precision_status": "unknown",
+  "precision_basis": "Two donors; show both directions and magnitudes. No population p-values or biologically meaningful threshold established.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Acute 12-hour activation in separate donors. Does not measure methylation, exhaustion, binding, physical injury, withdrawal persistence, or ITPKB-dependent recovery of killing.",
+  "stop_rule": "Require 12 complete gene/donor/peptide series of consecutive bins and exact conservation of their raw totals.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/track_bins.tsv",
+      "sha256": "91215368f530f7c0632ca92c4a75fbba698ccb2bfd70b3a3dee31a9fb6d7dafa",
+      "study_id": "GSE197033_S5_reuse",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/donor_coverage.tsv",
+      "sha256": "ce6a78e0352c775cce60235bdb23555ea817b94dc482d7232f70d512719df7ad",
+      "study_id": "GSE197033_S5_reuse",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/window_counts.tsv",
+      "sha256": "01842b79396c3eb1e9522bc412d7a14b9ef389928d7db29ed1dd3d95eb7bcc24",
+      "study_id": "GSE197033_S5_reuse",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_ruckert_atac_v1/motif_matches.tsv",
+      "sha256": "a11866ef2ccc640c28ddb3e107e1861176dac8a5e90898ce76351c22f00f32f1",
+      "study_id": "GSE197033_S5_reuse",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/ruckert_bin_display.py",
+      "sha256": "05832b8e2a0dcbab824d2c075933a8f834fec21b8bd37c8950205d768beeda4a"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/ungated_merino_2019/scripts/ruckert_bin_display.py",
+  "arguments": [
+    "--output",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "bins_150bp.tsv",
+    "bin_support.tsv",
+    "donor_tracks.png"
+  ],
+  "amendment_of": "Research Article/ungated_merino_2019/S6.atac_gallery_v1.json",
+  "amendment_reason": "User highlighted visual density of the earlier locus figure. Preserve the 50-bp track and produce a labeled 150-bp unsmoothed donor display and bin-support table."
+}
