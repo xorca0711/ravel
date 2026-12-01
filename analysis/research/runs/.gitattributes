@@ -1,3 +1,9 @@
 # Matplotlib path whitespace is retained verbatim for these receipt-bound SVGs.
 dupage_candidate_followup_v1/fig05_candidate_profiles.svg whitespace=cr-at-eol,-blank-at-eol
 dupage_candidate_followup_v1/fig06_candidate_direction_context.svg whitespace=cr-at-eol,-blank-at-eol
+
+# Missing and inapplicable values retain their final TSV fields.
+merino19_schlums_subset_v2/site_comparison.tsv whitespace=cr-at-eol,-blank-at-eol
+jo26_ionomycin_v1/summary.tsv whitespace=cr-at-eol,-blank-at-eol
+merino19_promoter_v1/paired_beta.tsv whitespace=cr-at-eol,-blank-at-eol
+merino19_promoter_v1/sites.tsv whitespace=cr-at-eol,-blank-at-eol

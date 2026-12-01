@@ -1,0 +1,3 @@
+# The NK contracts and scripts have receipt-bound LF bytes.
+*.json text eol=lf
+*.py text eol=lf

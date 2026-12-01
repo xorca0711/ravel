@@ -10,7 +10,7 @@ The [15-library source audit](analysis/research/runs/jo26_public_source_labels_v
 
 The integrated cloud revision is `dcd8b608`. The three measured figures are inline in the owning paper READMEs. All five NK contracts passed input preflight and all five receipts verified in the Windows worktree after pinning LF line endings on their scripts and contracts. The cloud EPIC B4 annotation and the public GEO annotation independently gave the same complete-target-probe summaries.
 
-All six new local documentation links resolved. The repository validator reported ten historical links outside the NK packages. The research gate also reported migration and prior-contract Git lookup failures in this checkout. Across the migration registry, 40 destination files have Windows line endings and their Git blobs match the frozen hashes. Full repository validation remains open.
+The local Windows checkout reported historical archive-link and Git lookup failures. Forty migration destinations differed only in working-tree line endings. The NK file-format rules live under the paper and run directories to preserve the original root attributes referenced by historical Weft receipts. [Integration and clean-checkout CI](https://github.com/xorca0711/ravel/pull/197/checks)
 
 ## 2026-11-29 — Four second-round paper packages integrated
 
