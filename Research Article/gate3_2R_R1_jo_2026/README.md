@@ -42,8 +42,10 @@ Two public datasets narrow the next comparisons. Schlums shares 18 measured CpGs
 
 The Ravel reproduction covers the six concordantly labelled mouse preparations in the 22-hour ionomycin comparison for *Itpkb*. The human lysis and 48-hour mouse receptor estimates still require their respective source records. [Current analysis phases](ANALYSIS_PHASES.md) · [Published Fig. 2A](https://pmc.ncbi.nlm.nih.gov/articles/PMC13404888/#F2) · [Evidence](EVIDENCE.md)
 
-![Six mouse Itpkb TPM measurements, with a mean bar for each treatment](../../analysis/research/runs/jo26_ionomycin_v1/itpkb.png)
+[Mouse *Itpkb* figure](../../analysis/research/runs/jo26_ionomycin_v1/itpkb.png) · [22-hour values](../../analysis/research/runs/jo26_ionomycin_v1/values.tsv) · [Script](scripts/ionomycin_tpm.py) · [22-hour receipt](../../analysis/research/runs/jo26_ionomycin_v1/receipt.json)
 
-[22-hour values](../../analysis/research/runs/jo26_ionomycin_v1/values.tsv) · [Script](scripts/ionomycin_tpm.py) · [22-hour receipt](../../analysis/research/runs/jo26_ionomycin_v1/receipt.json)
+**Gallery preview.** In the companion Rückert dataset, each column shows one human donor’s NK-cell accessibility after 12 hours with control or activating peptide in IL-15. [Open the full figure gallery](FIGURES.md)
+
+[![Donor-resolved ATAC profiles at PDCD1, LAG3 and TIGIT in 150-bp bins](../../analysis/research/runs/merino19_ruckert_gallery_v2/donor_tracks.png)](FIGURES.md)
 
 [Original Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13404888/#F4) · [Join audit table](../../analysis/research/runs/jo26_geo_join_v1/sample_join.tsv) · [Script](scripts/check_geo_join.py) · [Receipt](../../analysis/research/runs/jo26_geo_join_v1/receipt.json)

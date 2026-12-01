@@ -2,6 +2,8 @@
 
 ## 2026-12-01 — Direct NK accessibility during acute receptor stimulation
 
+The [Jo paper README](Research%20Article/gate3_2R_R1_jo_2026/README.md#figures-and-supporting-documentation) now previews the six-panel donor-resolved ATAC figure and links the image to the full gallery.
+
 The [NK gallery](Research%20Article/gate3_2R_R1_jo_2026/FIGURES.md) now brings the earlier RNA and methylation figures together with two fragment-based ATAC panels. In the Rückert comparison, both donors had increased insertion density in all six *PDCD1* windows in IL-15 alone, and one of six with added IL-12/18. The source contains 12-hour measurements. The test does not link those windows to later recovery. The five numerical TSVs matched across local and cloud runs. The independent cloud readback agreed on all 144 counts, 72 paired differences and 26 motif matches. The donor-resolved 150-bp display preserves the 50-bp source counts and shows how many bins were empty at either resolution. A donor- and condition-keyed withdrawal series would allow the persistence comparison. [Measured results and limitations](Research%20Article/ungated_merino_2019/ATAC_RESULTS.md) · [Jo calcium feedback and interventions](Research%20Article/gate3_2R_R1_jo_2026/README.md#published-findings)
 
 ## 2026-12-01 — NK-cell response during stimulation and after withdrawal
