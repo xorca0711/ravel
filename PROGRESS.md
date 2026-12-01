@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-12-01 — NK paper packages and next biological measurements
+
+The [Jo phase plan](Research%20Article/gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md) links the completed metadata audit to the first feasible RNA reproduction, the 22-hour *Itpkb* comparison. The [Merino companion](Research%20Article/ungated_merino_2019/README.md) specifies donor-paired human NK methylation during chronic receptor stimulation. [Schmid](Research%20Article/ungated_schmid_2026/README.md) owns the withdrawal comparison. Next, freeze the six-sample Jo RNA contract and qualify the Merino probe mapping. Numeric human Jo lysis data, the 48-hour treatment manifest and the keyed Schmid day-17 data remain outstanding. This planning update adds no biological estimates.
+
 ## 2026-12-01 — NK-cell history source audit
 
 A [15-library public-archive rescan](analysis/research/runs/jo26_public_source_labels_v1/sample_keys.tsv) linked original FASTQ names to deposited TPM columns. All nine receptor-arm files are accessible. Three agree with the GEO treatment title and six conflict, in a systematic difference of ordering. All six separate vehicle/ionomycin libraries agree across the three records. [Metadata receipt](analysis/research/runs/jo26_public_source_labels_v1/receipt.json). The [Schmid v2 supplement](Research%20Article/ungated_schmid_2026/EVIDENCE.md) adds a CD103-sorted withdrawal comparison. A public donor-keyed day-17 matrix remains unverified.

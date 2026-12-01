@@ -1,6 +1,6 @@
 # Jo, Karampatzakis et al. (2026) — ITPKB and reversibility of NK-cell desensitization
 
-**Gate 3 · second round · R1** · [bioRxiv v1](https://doi.org/10.64898/2026.07.12.738073) · [Analysis plan](ANALYSIS_PLAN.md)
+**Gate 3 · second round · R1** · [bioRxiv v1](https://doi.org/10.64898/2026.07.12.738073) · [Current analysis phases](ANALYSIS_PHASES.md) · [Original analysis plan](ANALYSIS_PLAN.md)
 
 ## Published findings
 
@@ -23,8 +23,8 @@ The human comparison requires numeric Raji-cell lysis measurements at a common d
 
 ## Interpretation and open questions
 
-The unresolved biological question is what remains of prior stimulation once the environment changes again. The linked withdrawal study follows TGF-β history and later challenge. The existing tumor study provides a distinct example of how the surrounding immune niche affects NK cells. [Schmid](../ungated_schmid_2026/README.md) · [Zhang results and interpretation](../gate3_11_zhang_2026_nk/INTERPRETATION_AND_ACCESS_V1.md)
+The unresolved biological question is what remains of prior stimulation once the environment changes again. Merino measured human NK-cell DNA methylation during receptor stimulation. Schmid followed TGF-β withdrawal and later challenge. Neither study measured which NK cultures recover target killing during ITPKB inhibition. The existing tumor study addresses a separate influence of the surrounding immune niche. [Merino](../ungated_merino_2019/README.md) · [Schmid](../ungated_schmid_2026/README.md) · [Zhang](../gate3_11_zhang_2026_nk/INTERPRETATION_AND_ACCESS_V1.md)
 
 ## Figures and supporting documentation
 
-The source figure and individual assay routes are identified in the evidence record. The cloud receipt for `jo26_geo_join_v1` covers the mapping audit. Both biological comparisons remain on hold. [Published Fig. 4](https://pmc.ncbi.nlm.nih.gov/articles/PMC13404888/#F4) · [Evidence](EVIDENCE.md)
+The first planned Ravel figure uses the six concordantly labelled mouse preparations to reproduce the 22-hour ionomycin comparison for *Itpkb* in Fig. 2A. The human lysis and 48-hour mouse receptor estimates still require their respective source records. [Current analysis phases](ANALYSIS_PHASES.md) · [Published Fig. 2A](https://pmc.ncbi.nlm.nih.gov/articles/PMC13404888/#F2) · [Evidence](EVIDENCE.md)

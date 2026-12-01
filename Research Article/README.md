@@ -64,11 +64,12 @@ The **Gate 4M · Epigenetic & Inflammatory Memory** series asks what a tissue re
 
 ## Studies outside the reading sequence
 
-Peng, Murthy and Schmid contribute data and comparisons outside the numbered reading sequence.
+Peng, Murthy, Schmid and Merino contribute data and comparisons outside the numbered reading sequence.
 
 | Study | Contribution and evidence |
 |---|---|
 | [Schmid et al. (2026)](ungated_schmid_2026/README.md) | Day-17 TGF-β withdrawal, NK-cell chromatin accessibility and later responsiveness. [Revised manuscript and supplement sources](ungated_schmid_2026/EVIDENCE.md) |
+| [Merino et al. (2019)](ungated_merino_2019/README.md) | Day-seven human NK-cell DNA methylation during receptor stimulation. Public EPIC arrays support a planned donor-paired comparison. [Relation to the Jo package](gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md) |
 | [Peng et al. (2026)](ungated_peng_2026_spatial_omics/README.md) | A12 cell and Visium lattice measurements, with comparisons to neighboring papers. Some original inputs require author access. [Public results](ungated_peng_2026_spatial_omics/PUBLIC_DATA_RESULTS.md) · [Biological review](ungated_peng_2026_spatial_omics/BIOLOGICAL_REVIEW.md) |
 | [Kadur Lakshminarasimha Murthy et al. (2022)](ungated_murthy_2022/README.md) | GSE178360 supplies a human lung source for the Sikkema atlas comparison. [Dataset analysis](ungated_murthy_2022/GSE178360/README.md) |
 
