@@ -1,0 +1,20 @@
+# Sources for NK-cell recovery after cytokine withdrawal
+
+Checked 30 November 2026 against the September 25 revision. The initial version used different figure numbers and a different illustrative granzyme locus.
+
+| v2 locator | What can be read | Input needed for a new estimate |
+|---|---|---|
+| Fig. 2A–E | Three day-17 exposure histories. Panel B shows residency-associated marker frequencies, C baseline effector-positive frequencies, D selected RNA, E post-restimulation granzyme A and IFN-γ mean fluorescence. | Arm, exact stimulus, assay scale, numeric donor values and documented pairings for each proposed contrast. |
+| Fig. 3B–D | Day-17 RNA and ATAC contrasts and authors’ clusters of regulated genes/regions. | Per-sample count or appropriate normalized matrix, features, donor and treatment key. Filtered heatmaps alone cannot support an unfiltered gene query. |
+| Fig. 4B | Normalized IFNG and GZMB accessibility tracks from one representative donor. | Genome build, coordinates, peak identity and multi-donor values for a region-level comparison. |
+| Data and materials availability; supplement DC1 | The authors state sequencing data and code will be released upon revision; v2 lists a supplemental figures PDF. | Later repository deposit or independently identifiable files. The wording establishes only what this manuscript supplies. |
+
+[Schmid v2 full text](https://www.biorxiv.org/content/10.64898/2026.02.11.705354v2.full) · [Versioned XML](https://www.biorxiv.org/content/biorxiv/early/2026/09/25/2026.02.11.705354.source.xml) · [Europe PMC record](https://europepmc.org/article/PPR/PPR1223917) · [bioRxiv version history](https://api.biorxiv.org/details/biorxiv/10.64898/2026.02.11.705354)
+
+The versioned XML file had SHA-256 `4c4198bcd4f293a0675790a3faa1454011f49371123f1a151652176fbfc2b08d`. This source check qualifies the published experimental design; assay-specific releases and joins are under investigation.
+
+## Public supplement and archive search, 1 December 2026
+
+The revised supplement PDF downloaded from the live v2 supplement index (nine pages, SHA-256 60f1c6bf2162a3a02a4fd0b2f83caa1411f4950e28e87ef8a1202ae8bda7e0ec). Its Fig. S2A–C follows CD103-positive and CD103-negative cells sorted on day 7 through day 17. The authors report loss of residency-associated features even within the initially CD103-positive fraction and persistent effector deficits across fractions. This addresses selective expansion of the initially CD103-negative fraction as a complete explanation for loss of CD103. Selection within each fraction remains possible. Fig. S2F reports LAMP1-positive cells after restimulation, a degranulation readout. The supplement supplies plotted results without an attached donor-level source matrix. [Revised supplement](https://www.biorxiv.org/content/biorxiv/early/2026/09/25/2026.02.11.705354/DC1/embed/media-1.pdf?download=true) · [Revised manuscript](https://www.biorxiv.org/content/10.64898/2026.02.11.705354v2.full)
+
+The search checked the bioRxiv version history, registry relationships for the DOI (Crossref and DataCite), Europe PMC author records, BioStudies by author/NK and title, ENA study titles, and NCBI GEO, BioProject and SRA. Queries combined Schmid, Haimerl or Wiedemann with NK cells, TGF-β or chromatin, and also searched human NK/TGF study titles without author restrictions. GSE296068 is the group's mouse liver innate lymphoid-cell study. Other nearby series included GSE98769 (miRNA) and GSE263459 (engineered iPSC-derived NK cells). Their populations and designs do not match this human day-17 withdrawal comparison. No matching donor-keyed functional, ATAC or RNA release was identified in those searches. The bioRxiv API lists the February v1 and September v2 and supplied no linked journal DOI. [Related mouse study](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE296068) · [Series on miRNA](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98769) · [iPSC-derived NK study](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263459)

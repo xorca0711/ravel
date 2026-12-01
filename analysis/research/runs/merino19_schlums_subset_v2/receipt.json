@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Merino19-P01.S3.schlums_subset_v2",
+  "owner": "Merino19-P01",
+  "contract": "Research Article/ungated_merino_2019/S3.schlums_subset_v2.json",
+  "contract_sha256": "8b6fde7c88dfe2d8c8392c23abb6d99fc46cf550f1937ddc7d5eb608b48b1819",
+  "git_commit": "934e74de62c9fef407937b40ea154ab9815ffe6e",
+  "started_at": "2026-12-01T03:16:33.341795+00:00",
+  "argv": [
+    "python",
+    "Research Article/ungated_merino_2019/scripts/schlums_subset_comparison_v2.py",
+    "--output",
+    "analysis/research/runs/merino19_schlums_subset_v2"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/schlums_2015/GSE66562_series_matrix.txt.gz",
+      "sha256": "1045b12e43433fdfdb66edd3318d0a7aeea46f80daadead364d695e55546465d",
+      "study_id": "GSE66562",
+      "role": "discovery",
+      "unit_ids": [
+        "GSM1624998",
+        "GSM1624995",
+        "GSM1625003",
+        "GSM1625002",
+        "GSM1625006",
+        "GSM1625009"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/sites.tsv",
+      "sha256": "e5bd5f360389702201a66e20ce6650c4c6b33da6b4b947249155a43bd60aebed",
+      "study_id": "GSE131973",
+      "role": "discovery",
+      "unit_ids": [
+        "GSM3832990",
+        "GSM3832991",
+        "GSM3832993",
+        "GSM3832994",
+        "GSM3832998",
+        "GSM3832999",
+        "GSM3833002",
+        "GSM3833003",
+        "GSM3833009",
+        "GSM3833010",
+        "GSM3833014",
+        "GSM3833015",
+        "GSM3833016",
+        "GSM3833019"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/schlums_subset_comparison_v2.py",
+      "sha256": "6ba78dcfa93fb35e6a5127696935a1df51912f0d23c58cc78d3315ec8bad5047"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/merino19_schlums_subset_v2/site_comparison.tsv",
+      "sha256": "b81cfe674a783dcdbb15a33ae8f9d1b43569f830c51f901ccb14990213b3338b"
+    },
+    {
+      "path": "analysis/research/runs/merino19_schlums_subset_v2/paired_beta.tsv",
+      "sha256": "3bef7a9c0a8d283cecef959cfdb69bd5eaff10842a79919bcb5ab3d553821696"
+    },
+    {
+      "path": "analysis/research/runs/merino19_schlums_subset_v2/direction_counts.tsv",
+      "sha256": "043723f1ddad1bcf8724af222f4d77c64586fb951f5929c9e5927e11c7a7f9ff"
+    },
+    {
+      "path": "analysis/research/runs/merino19_schlums_subset_v2/subset_comparison.png",
+      "sha256": "91be312a5c4d9d4fc751e4d4a49bfea902b0a034bceef6212ee0b31d9f2770a8"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-01T03:16:46.173337+00:00"
+}

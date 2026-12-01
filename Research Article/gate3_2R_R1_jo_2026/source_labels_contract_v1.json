@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Jo26-P01.archive_labels_v1",
+  "owner": "Jo26-P01",
+  "status": "frozen",
+  "analysis_type": "metadata",
+  "question": "Which deposited identities connect the SRA original FASTQs, GEO titles and library descriptions, and the processed matrix columns for the receptor and ionomycin arms?",
+  "decision": "Distinguish a raw-file or column identity problem from an unresolved treatment annotation, and identify public comparisons with internally consistent labels.",
+  "strongest_rival": "A shared submitter label can propagate to multiple archives and appear to independently validate which treatment was physically applied.",
+  "discriminator": "Trace both label streams through original FASTQ filename, GSM, SRX, SRR and unique TPM header. Check treatment and replicate separately. Keep disagreement visible.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_R1_jo_2026/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_R1_jo_2026/EVIDENCE.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "The previous cloud audit reported six conflicting treatment labels. Original filenames, title order, matrix headers and the six vehicle/ionomycin mappings were inspected while qualifying sources before freeze.",
+  "biological_unit": "Metadata for a submitted RNA sequencing library. The preparation and any shared mice remain separate questions.",
+  "unit_status": "not_applicable",
+  "nesting_and_overlap": "GEO, ENA and SRA refer to the same submitted libraries. An accession, original-file name and TPM column are linked records rather than replicates.",
+  "population_and_selection": "All nine antibody-combination libraries and all six vehicle/ionomycin libraries in GSE336796. Codes V and I are matched to the condition word and suffix on the original file.",
+  "contrast": "Within each library compare condition and replicate in the public title against the original FASTQ name and verify the explicit TPM header.",
+  "endpoint": "An accession- and filename-resolved table of original MD5, matrix column and concordance flags. Expression values are never read.",
+  "methods": "Read the two TPM headers, family SOFT records and archived original-file metadata. Require unique accessions, files and columns. Inspect treatment and label ordinals in the sample titles separately.",
+  "missingness_and_exclusions": "Only the two selected deposited comparisons are audited. Missing or ambiguous identifiers fail the join.",
+  "multiplicity": "No statistical tests.",
+  "precision_status": "not_applicable",
+  "precision_basis": "This is an enumeration of named public records.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "File provenance and consistency can support a filename-labelled description. Discordant treatment metadata cannot establish biological treatment identity. Concordant labels cannot independently certify wet-lab history or pairing.",
+  "stop_rule": "Stop if hashes change, an expected GSM is absent or duplicated, or any original file fails to match a unique TPM column.",
+  "inputs": [
+    {
+      "path": "raw_data/NK_history_2026/jo_family.soft.gz",
+      "sha256": "7e30e66cb8b012cf7d8ddc95aa52100fdf291e5d745e328541a0162558befe7c",
+      "study_id": "GSE336796",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate3_2R_R1_jo_2026/source/sra_experiment_packages_20261201.xml.gz",
+      "sha256": "4e9bb8825b49571295a992c003218439e247dd48ce05b3a2d6b0f07d4322821a",
+      "study_id": "GSE336796",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NK_history_2026/GSE336796_ab_combo_TPM_processed.csv.gz",
+      "sha256": "1c732e6833f5817b96e063abf0fb87b2d173f4cac19bdde1f091a24a8a892883",
+      "study_id": "GSE336796",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/NK_history_2026/rescan_20261201/GSE336796_vehicle_vs_iono_TPM.csv.gz",
+      "sha256": "94b147b6d8ee9224b084d6543ff6ff12876f5add32ca0e125d2928218331ee99",
+      "study_id": "GSE336796",
+      "unit_ids": [],
+      "role": "metadata",
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_R1_jo_2026/audit_source_labels.py",
+      "sha256": "6698b5debea7fd290f2a9e079d623e19fe9220dc7f62d2d5b39044dc1dc4a0f3"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_R1_jo_2026/audit_source_labels.py",
+  "arguments": [
+    "raw_data/NK_history_2026/jo_family.soft.gz",
+    "Research Article/gate3_2R_R1_jo_2026/source/sra_experiment_packages_20261201.xml.gz",
+    "raw_data/NK_history_2026/GSE336796_ab_combo_TPM_processed.csv.gz",
+    "raw_data/NK_history_2026/rescan_20261201/GSE336796_vehicle_vs_iono_TPM.csv.gz",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "sample_keys.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Additional source route using SRA Original files and a separately labelled comparison. The prior cloud title-to-TPM audit remains an independent execution record of the same deposit."
+}

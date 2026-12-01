@@ -4,7 +4,7 @@ Use this index to find a paper, its measured results and the evidence behind eac
 
 | Looking for | Entry point |
 |---|---|
-| Barton, Chen, Nuñez and Mann second-round studies | [Gate 3 second round](#gate-3-second-round) |
+| Barton, Chen, Nuñez, Mann and Raulet second-round studies | [Gate 3 second round](#gate-3-second-round) |
 | Papers on inflammatory and epigenetic memory | [Gate 4M series](#gate-4-topic-centered-reading) |
 | Study results, limitations and figures | [Study inventory and galleries](#studies-with-ravel-analyses) · [Biological topics](#biological-topics) |
 | Earlier reading order and study-note status | [Gates 1–3 and reading records](#reading-sequence-and-study-status) · [Reading and analysis status](#reading-and-analysis-status) |
@@ -33,6 +33,10 @@ The Barton studies examine how tissue environments shape macrophage sensing and 
 | [C1 · Mu 2026](gate3_2R_C1_mu_2026/README.md) | Initial priming produced a smaller cytokine increment in T3 cultures. Ongoing SIRT3 expression and precursor composition limit the inference about memory. | [Results](gate3_2R_C1_mu_2026/RESULTS.md) · [Figures](gate3_2R_C1_mu_2026/FIGURES.md) · [Source tables and scripts](gate3_2R_C1_mu_2026/EVIDENCE.md) |
 | [C2 · Song 2024](gate3_2R_C2_song_2024/README.md) | Young Cd38-deficient HSCs showed less cycling. Week-16 donor representation shifted in opposite directions in the separate young and aged cohorts. | [Results](gate3_2R_C2_song_2024/RESULTS.md) · [Figures](gate3_2R_C2_song_2024/FIGURES.md) · [Source tables and scripts](gate3_2R_C2_song_2024/EVIDENCE.md) |
 
+### Raulet · NK-cell responsiveness after stimulation
+
+[Jo, Karampatzakis et al. (2026) · R1](gate3_2R_R1_jo_2026/README.md) reports partial recovery of target killing during ITPKB inhibition. In the six deposited 22-hour mouse preparations, mean *Itpkb* was 69.793 TPM higher during ionomycin exposure. The separate 48-hour receptor contrast has six treatment-label conflicts. [Analysis phases and interpretation](gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md) · [Source audit](gate3_2R_R1_jo_2026/EVIDENCE.md)
+
 ### Nuñez and Mann · second-round results
 
 The Nuñez pair asks when an acquired silent state persists and what changes between establishment and maintenance. The Mann pair asks how chronic stimulation and nutrient availability shape CD8 cell states and function. The four original plans and their source qualifications are retained in the [handoff](../docs/handoffs/2026-11-29-nunez-mann/README.md).
@@ -60,10 +64,12 @@ The **Gate 4M · Epigenetic & Inflammatory Memory** series asks what a tissue re
 
 ## Studies outside the reading sequence
 
-Peng and Murthy contribute data and comparisons outside the numbered reading sequence.
+Peng, Murthy, Schmid and Merino contribute data and comparisons outside the numbered reading sequence.
 
 | Study | Contribution and evidence |
 |---|---|
+| [Schmid et al. (2026)](ungated_schmid_2026/README.md) | Day-17 TGF-β withdrawal, NK-cell chromatin accessibility and later responsiveness. [Revised manuscript and supplement sources](ungated_schmid_2026/EVIDENCE.md) |
+| [Merino et al. (2019)](ungated_merino_2019/README.md) | Across seven matched human donors, promoter methylation shifted more at *PDCD1* and *TIGIT* than at *LAG3* after receptor stimulation. Every promoter contained CpGs with opposing directions. [Comparison with Jo and Schmid](gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md) · [18 CpGs shared with sorted Schlums NK subsets](ungated_merino_2019/SCHLUMS_COMPARISON.md) |
 | [Peng et al. (2026)](ungated_peng_2026_spatial_omics/README.md) | A12 cell and Visium lattice measurements, with comparisons to neighboring papers. Some original inputs require author access. [Public results](ungated_peng_2026_spatial_omics/PUBLIC_DATA_RESULTS.md) · [Biological review](ungated_peng_2026_spatial_omics/BIOLOGICAL_REVIEW.md) |
 | [Kadur Lakshminarasimha Murthy et al. (2022)](ungated_murthy_2022/README.md) | GSE178360 supplies a human lung source for the Sikkema atlas comparison. [Dataset analysis](ungated_murthy_2022/GSE178360/README.md) |
 

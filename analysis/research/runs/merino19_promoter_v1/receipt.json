@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Merino19-P01.S1.promoter_v1",
+  "owner": "Merino19-P01",
+  "contract": "Research Article/ungated_merino_2019/S1.promoter_v1.json",
+  "contract_sha256": "f50efd055a10df2fb266bd90da2c1c5a9aa188fda71e0ea224601f0f4d8c2d75",
+  "git_commit": "444c8ce3b8552993f1e0d7720a8580eb53077cfb",
+  "started_at": "2026-12-01T01:02:48.537134+00:00",
+  "argv": [
+    "python",
+    "Research Article/ungated_merino_2019/scripts/promoter_beta.py",
+    "--output",
+    "analysis/research/runs/merino19_promoter_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/merino_2019/GSE131973_normalized.txt.gz",
+      "sha256": "db50bf5eafd7495dc0d85fd52ee4e27fbf4b2d371a54147769b2611f0e1fa6fd",
+      "study_id": "GSE131973",
+      "role": "discovery",
+      "unit_ids": [
+        "GSM3832990",
+        "GSM3832991",
+        "GSM3832993",
+        "GSM3832994",
+        "GSM3832998",
+        "GSM3832999",
+        "GSM3833002",
+        "GSM3833003",
+        "GSM3833009",
+        "GSM3833010",
+        "GSM3833014",
+        "GSM3833015",
+        "GSM3833016",
+        "GSM3833019"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/merino_2019/GSE131973_family.soft.gz",
+      "sha256": "3466bf2ddf55c9459b48aa8648a1ccbea713ebe3ababd3ca49e45ddafed1824e",
+      "study_id": "GSE131973",
+      "role": "metadata",
+      "unit_ids": [
+        "GSM3832990",
+        "GSM3832991",
+        "GSM3832993",
+        "GSM3832994",
+        "GSM3832998",
+        "GSM3832999",
+        "GSM3833002",
+        "GSM3833003",
+        "GSM3833009",
+        "GSM3833010",
+        "GSM3833014",
+        "GSM3833015",
+        "GSM3833016",
+        "GSM3833019"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/merino_2019/epic_b4.zip",
+      "sha256": "b92c6775ec1f3781c032ff9360974be4f4bbebbd89e5125424230b2b63946c24",
+      "study_id": "GPL21145-EPIC-v1-B4",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/promoter_beta.py",
+      "sha256": "619d498bc664c40ceb84daff735d39c48986cb410c100c6a59e89156df0869a2"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/sample_map.tsv",
+      "sha256": "34525c054880d71ed851db91d73620acdcded7e87ef57f4723f657ac95597e0a"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/paired_beta.tsv",
+      "sha256": "b9c7cf3d015afc40f4f2e49163512af91d916f018a8af05af993b4cd0496aec0"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/sites.tsv",
+      "sha256": "e5bd5f360389702201a66e20ce6650c4c6b33da6b4b947249155a43bd60aebed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/promoters.tsv",
+      "sha256": "cac48c3f990d0c1ff0963f5a97a5e5efba947d469e73a38ccebf4288233ffa3c"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/background.json",
+      "sha256": "4d80e570069ec4c9ecffae8c6a9440d771577fe44b53a49e61aa509dc315355e"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/promoter_deltas.png",
+      "sha256": "2cc873f7eda27bdef088207cb107d58a234cd9c1b60a28bcda5e3dc29574ab8e"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/background.png",
+      "sha256": "eee8c4d42ff485459e9a42d0a51c835629d1f5fe8d9dd10d425efbecf7740290"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-01T01:03:05.832570+00:00"
+}

@@ -646,6 +646,27 @@
       "folder": "ungated_peng_2026_spatial_omics",
       "trial_status": "Owner designated ungated 2026-11-08. Paper review and source-method recovery complete; sample joins and annotation qualification assigned to separate technical execution; exact pathology/ROI exports remain unrecovered.",
       "trial_location": "Research Article/ungated_peng_2026_spatial_omics"
+    },
+    {
+      "key": "schmid_2026",
+      "first_author": "Schmid",
+      "year": 2026,
+      "classification": "ungated",
+      "doi": "10.64898/2026.02.11.705354",
+      "folder": "ungated_schmid_2026",
+      "trial_status": "Revised paper and supplement reviewed. Donor-keyed day-17 withdrawal estimates await source data.",
+      "trial_location": "Research Article/ungated_schmid_2026"
+    },
+    {
+      "key": "merino_2019",
+      "first_author": "Merino",
+      "year": 2019,
+      "classification": "ungated",
+      "doi": "10.1172/JCI125916",
+      "datasets": ["GSE131973"],
+      "folder": "ungated_merino_2019",
+      "trial_status": "Estimated day-seven anti-NKG2C minus isotype DNA methylation in seven documented donor pairs. Promoter and individual CpG directions are reported in the paper package.",
+      "trial_location": "Research Article/ungated_merino_2019"
     }
   ],
   "methods_references": [

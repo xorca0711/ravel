@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Merino19-P01.S3.schlums_subset_v1",
+  "owner": "Merino19-P01",
+  "status": "frozen",
+  "analysis_type": "exploratory",
+  "question": "Do exact CpG directions in day-7 NKG2C-stimulated cultures resemble adaptive versus canonical NK subset differences across the shared panel?",
+  "decision": "Assess how consistently one pre-existing mature NK subset contrast resembles the bulk culture pattern.",
+  "strongest_rival": "Within-subset remodeling, different subset composition and exposure-specific effects can coexist. Separate cohorts and assays limit transport.",
+  "discriminator": "Pair adaptive minus canonical within Schlums donors, and compare the sign of each site median to the frozen Merino contrast.",
+  "evidence_refs": [
+    "Research Article/ungated_merino_2019/PROMOTER_PLAN.md",
+    "Research Article/ungated_merino_2019/PROMOTER_RESULTS.md",
+    "Research Article/gate3_2R_R1_jo_2026/LITERATURE_CONTEXT.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Merino effects and Schlums published genome-wide subset differences were known. GEO identifiers, array overlap, and numeric completeness were checked before freeze. Targeted Schlums contrasts had not been calculated.",
+  "biological_unit": "Human donor within each study. Three paired sorted subset samples versus seven paired culture conditions in the separate study.",
+  "unit_status": "verified",
+  "nesting_and_overlap": "Three donor pairs contribute repeatedly to 18 correlated sites. Seven Merino pairs are reused from S1. There is no donor linkage across studies.",
+  "population_and_selection": "Schlums donors 1-3 with both CD57+ EAT-2-negative adaptive and EAT-2-positive canonical subsets. Merino uses its qualified day-7 pairs. Intersect by exact cg ID.",
+  "contrast": "100 times adaptive minus canonical beta within donor, then the median across the three donors at each site, compared to archived anti-NKG2C minus isotype site medians.",
+  "endpoint": "Within-donor methylation differences (percentage points) and same, opposite or zero median directions per exact probe.",
+  "methods": "Report all 22 Merino sites and all 54 eligible Schlums paired differences. Count same, opposite, zero for each gene and all shared sites. Repeat after omitting each Schlums donor using the midpoint of the two retained shifts.",
+  "missingness_and_exclusions": "Donor 4 lacks the corresponding canonical sample. Exclude other sorts and T cells. Four Merino probes absent from the Schlums matrix remain visible. Require finite paired values in [0,1].",
+  "multiplicity": "Descriptive 18-site panel. No independent-probe tests or significance threshold.",
+  "precision_status": "unknown",
+  "precision_basis": "Show each of the three donor effects per CpG and leave-one-donor-out directional counts. Small and correlated panels limit precision.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "The external subset reference cannot decompose a bulk culture, identify within-cell remodeling or measure persistence, exhaustion, killing or ITPKB rescue.",
+  "stop_rule": "Stop on a source/hash mismatch, duplicate or mismatched donor/subset/GSM, missing eligible beta or unexpected shared probe count.",
+  "inputs": [
+    {
+      "path": "raw_data/schlums_2015/GSE66562_series_matrix.txt.gz",
+      "sha256": "1045b12e43433fdfdb66edd3318d0a7aeea46f80daadead364d695e55546465d",
+      "study_id": "GSE66562",
+      "role": "discovery",
+      "unit_ids": [
+        "GSM1624998",
+        "GSM1624995",
+        "GSM1625003",
+        "GSM1625002",
+        "GSM1625006",
+        "GSM1625009"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/merino19_promoter_v1/sites.tsv",
+      "sha256": "e5bd5f360389702201a66e20ce6650c4c6b33da6b4b947249155a43bd60aebed",
+      "study_id": "GSE131973",
+      "role": "discovery",
+      "unit_ids": [
+        "GSM3832990",
+        "GSM3832991",
+        "GSM3832993",
+        "GSM3832994",
+        "GSM3832998",
+        "GSM3832999",
+        "GSM3833002",
+        "GSM3833003",
+        "GSM3833009",
+        "GSM3833010",
+        "GSM3833014",
+        "GSM3833015",
+        "GSM3833016",
+        "GSM3833019"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/schlums_subset_comparison.py",
+      "sha256": "d5826f3f9e50439e9a8390f12b3a399afd1115ac147f77dd16067f6a680971d1"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/ungated_merino_2019/scripts/schlums_subset_comparison.py",
+  "arguments": [
+    "--output",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "site_comparison.tsv",
+    "paired_beta.tsv",
+    "direction_counts.tsv",
+    "subset_comparison.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "New cross-study subset comparison. Earlier within-culture results are preserved."
+}
