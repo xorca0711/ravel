@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Merino19-P01.S1.promoter_v1",
+  "owner": "Merino19-P01",
+  "status": "frozen",
+  "analysis_type": "exploratory",
+  "question": "How heterogeneous is day-7 anti-NKG2C promoter methylation versus isotype across the three prespecified loci?",
+  "decision": "Use all qualified pairs and all position-matched EPIC promoter probes as an adapted descriptive comparison.",
+  "strongest_rival": "Bulk culture composition and differential NK subset expansion or survival can shift beta values.",
+  "discriminator": "Compare donor-paired changes at every eligible CpG and place donor-median changes in a same-rule background.",
+  "evidence_refs": [
+    "Research Article/ungated_merino_2019/PROMOTER_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published Figure 8B directions were known; source metadata and manifest were inspected before freeze, with beta outcomes unread.",
+  "biological_unit": "Donor, paired between independent culture aliquots",
+  "unit_status": "verified",
+  "nesting_and_overlap": "CpGs are repeated within donor. Paired aliquots share a donor. Background sites are probes, not additional donors.",
+  "population_and_selection": "Seven source-verified HCMV-seropositive donor pairs from deposited processed data.",
+  "contrast": "Day-7 anti-NKG2C minus isotype within donor, then median per CpG.",
+  "endpoint": "Average beta difference in percentage points at hg19 EPIC v1 B4 TSS200 or TSS1500 CpGs.",
+  "methods": "Positionally zip RefGene symbols and groups. Keep target inventory regardless of coverage, then use complete pairs for site summaries and background distribution.",
+  "missingness_and_exclusions": "Exclude 1089 on conflicting arm metadata, the GEO QC failures 1215 and 1233, reference controls, and dual-receptor aliquots from the contrast.",
+  "multiplicity": "Descriptive display of every annotated probe with no testing or favorable-site selection.",
+  "precision_status": "unknown",
+  "precision_basis": "Seven matched donor differences per complete CpG; show dispersion, sign counts and coverage.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Adapted promoter annotation, no exact figure replay or evidence about post-withdrawal persistence, causal regulation or within-cell shifts.",
+  "stop_rule": "Stop if required beta schema, donor pairing, annotation or complete sites for a target promoter cannot be resolved.",
+  "inputs": [
+    {
+      "path": "raw_data/merino_2019/GSE131973_normalized.txt.gz",
+      "sha256": "db50bf5eafd7495dc0d85fd52ee4e27fbf4b2d371a54147769b2611f0e1fa6fd",
+      "study_id": "GSE131973",
+      "role": "discovery",
+      "unit_ids": [
+        "GSM3832990",
+        "GSM3832991",
+        "GSM3832993",
+        "GSM3832994",
+        "GSM3832998",
+        "GSM3832999",
+        "GSM3833002",
+        "GSM3833003",
+        "GSM3833009",
+        "GSM3833010",
+        "GSM3833014",
+        "GSM3833015",
+        "GSM3833016",
+        "GSM3833019"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/merino_2019/GSE131973_family.soft.gz",
+      "sha256": "3466bf2ddf55c9459b48aa8648a1ccbea713ebe3ababd3ca49e45ddafed1824e",
+      "study_id": "GSE131973",
+      "role": "metadata",
+      "unit_ids": [
+        "GSM3832990",
+        "GSM3832991",
+        "GSM3832993",
+        "GSM3832994",
+        "GSM3832998",
+        "GSM3832999",
+        "GSM3833002",
+        "GSM3833003",
+        "GSM3833009",
+        "GSM3833010",
+        "GSM3833014",
+        "GSM3833015",
+        "GSM3833016",
+        "GSM3833019"
+      ],
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/merino_2019/epic_b4.zip",
+      "sha256": "b92c6775ec1f3781c032ff9360974be4f4bbebbd89e5125424230b2b63946c24",
+      "study_id": "GPL21145-EPIC-v1-B4",
+      "role": "metadata",
+      "unit_ids": [],
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/ungated_merino_2019/scripts/promoter_beta.py",
+      "sha256": "619d498bc664c40ceb84daff735d39c48986cb410c100c6a59e89156df0869a2"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/ungated_merino_2019/scripts/promoter_beta.py",
+  "arguments": [
+    "--output",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "sample_map.tsv",
+    "paired_beta.tsv",
+    "sites.tsv",
+    "promoters.tsv",
+    "background.json",
+    "promoter_deltas.png",
+    "background.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First frozen adapted promoter comparison from public normalized beta data."
+}
