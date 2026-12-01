@@ -1352,7 +1352,8 @@
         "Research Article/ungated_merino_2019/PROMOTER_RESULTS.md",
         "Research Article/ungated_merino_2019/SOURCES.md",
         "Research Article/ungated_merino_2019/SCHLUMS_COMPARISON.md",
-        "Research Article/ungated_merino_2019/ATAC_PLAN.md"
+        "Research Article/ungated_merino_2019/ATAC_PLAN.md",
+        "Research Article/ungated_merino_2019/ATAC_RESULTS.md"
       ]
     }
   ],
@@ -1701,7 +1702,8 @@
     "Research Article/ungated_merino_2019/S3.schlums_subset_v1.json",
     "Research Article/ungated_merino_2019/S3.schlums_subset_v2.json",
     "Research Article/ungated_merino_2019/S4.subset_figure_v1.json",
-    "Research Article/ungated_merino_2019/S5.ruckert_atac_v1.json"
+    "Research Article/ungated_merino_2019/S5.ruckert_atac_v1.json",
+    "Research Article/ungated_merino_2019/S6.atac_gallery_v1.json"
   ],
   "frozen_source_tables": {
     "Research Article/gate3_2R_M2_ma_2025/source/fig7_pixel_readback_v1.tsv": "analysis/research/runs/m2_ma_2025_s4_fig7_v1/receipt.json",
@@ -2022,7 +2024,8 @@
     "analysis/research/runs/merino19_promoter_v1/receipt.json",
     "analysis/research/runs/merino19_readback_v1/receipt.json",
     "analysis/research/runs/merino19_schlums_subset_v2/receipt.json",
-    "analysis/research/runs/merino19_schlums_figure_v1/receipt.json"
+    "analysis/research/runs/merino19_schlums_figure_v1/receipt.json",
+    "analysis/research/runs/merino19_ruckert_atac_v1/receipt.json"
   ],
   "infrastructure_paths": [
     "analysis/lib/research_governance.py",
