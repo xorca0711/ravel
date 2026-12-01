@@ -6,6 +6,8 @@ The [Jo phase plan](Research%20Article/gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md) a
 
 The [15-library source audit](analysis/research/runs/jo26_public_source_labels_v1/sample_keys.tsv) and the original [cloud crosswalk](analysis/research/runs/jo26_geo_join_v1/sample_join.tsv) are retained. Jo’s separate 48-hour RNA comparison requires an authoritative treatment manifest, and its human lysis comparison requires numeric arm-linked donor measurements. [Schmid](Research%20Article/ungated_schmid_2026/README.md) owns the time-matched withdrawal question. Day-17 donor-keyed measurements would reopen the corresponding functional or accessibility comparison. No linked experiment yet tests whether retained chromatin predicts recovery of killing under ITPKB inhibition.
 
+The integrated cloud revision is `dcd8b608`. The three measured figures are inline in the owning paper READMEs. All five NK contracts passed input preflight and all five receipts verified in the Windows worktree after pinning LF line endings on their scripts and contracts. The cloud EPIC B4 annotation and the public GEO annotation independently gave the same complete-target-probe summaries.
+
 ## 2026-11-29 — Four second-round paper packages integrated
 
 The Nuñez, Divekar, Mann and Ma READMEs now use the five sections in the [article package structure](Research%20Article/README.md#article-package-structure), matching all 31 other individual-paper READMEs. The published diagrams use concept branches and a biological implication, as in [Nagaraja](Research%20Article/gate4M_02_nagaraja_2026/README.md#published-findings) and [Cardoso–Lee](Research%20Article/gate2_05_cardoso_2026/README.md#published-findings). Each figures section displays a measured result with links to its values, script and receipt.

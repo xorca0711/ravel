@@ -261,3 +261,10 @@ analysis/research/runs/g1_a11_capacity_qualification_v1/** -text
 
 # Preserve exact draft Weft pilot source/config/runtime bytes across platforms.
 "Research Article/gate1_02_choi_2020/weft_pilot_v1/**" -text whitespace=cr-at-eol
+
+# These NK run receipts bind the LF bytes of the Python entrypoints and contracts.
+"Research Article/gate3_2R_R1_jo_2026/*.py" text eol=lf
+"Research Article/gate3_2R_R1_jo_2026/scripts/*.py" text eol=lf
+"Research Article/gate3_2R_R1_jo_2026/*.json" text eol=lf
+"Research Article/ungated_merino_2019/scripts/*.py" text eol=lf
+"Research Article/ungated_merino_2019/*.json" text eol=lf
