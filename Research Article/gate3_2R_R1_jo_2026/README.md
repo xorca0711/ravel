@@ -27,6 +27,8 @@ The human comparison requires numeric Raji-cell lysis measurements at a common d
 
 The unresolved biological question is what remains of prior stimulation once the environment changes again. Merino measured human NK-cell DNA methylation during receptor stimulation. Schmid followed TGF-β withdrawal and later challenge. Neither study measured which NK cultures recover target killing during ITPKB inhibition. The existing tumor study addresses a separate influence of the surrounding immune niche. [Merino](../ungated_merino_2019/README.md) · [Schmid](../ungated_schmid_2026/README.md) · [Zhang](../gate3_11_zhang_2026_nk/INTERPRETATION_AND_ACCESS_V1.md)
 
+Two public datasets narrow the next comparisons. Schlums provides 18 of Merino’s CpGs in sorted NK subsets, which can show whether pre-existing subset differences resemble the day-7 methylation pattern. Myers provides paired human RNA counts to ask whether *ITPKB* also changes under prolonged receptor stimulation. [Literature and matched public data](LITERATURE_CONTEXT.md)
+
 ## Figures and supporting documentation
 
 The Ravel reproduction covers the six concordantly labelled mouse preparations in the 22-hour ionomycin comparison for *Itpkb*. The human lysis and 48-hour mouse receptor estimates still require their respective source records. [Current analysis phases](ANALYSIS_PHASES.md) · [Published Fig. 2A](https://pmc.ncbi.nlm.nih.gov/articles/PMC13404888/#F2) · [Evidence](EVIDENCE.md)

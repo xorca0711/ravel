@@ -2,11 +2,15 @@
 
 ## 2026-12-01 — NK-cell response during stimulation and after withdrawal
 
+The [literature and public-data scan](Research%20Article/gate3_2R_R1_jo_2026/LITERATURE_CONTEXT.md) identified 18 shared methylation probes in the Schlums NK-subset matrix and a human *ITPKB* row in five paired day-10 Myers donor cultures. These are proposed comparisons. All 18 sites have usable beta values in the three matched Schlums donors. The next analysis would estimate paired adaptive versus canonical subset differences at those sites. Post-withdrawal chromatin linked to killing during ITPKB inhibition remains unmeasured in these sources.
+
 The [Jo phase plan](Research%20Article/gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md) and [Merino package](Research%20Article/ungated_merino_2019/README.md) now include the cloud measurements and figures from the existing NK session. At 22 hours, mouse *Itpkb* averaged 69.793 TPM higher with ionomycin. At day seven, human *PDCD1* and *TIGIT* promoter summaries were lower by 3.745 and 4.545 methylation percentage points in seven anti-NKG2C/isotype donor pairs. The *LAG3* shift was smaller and every promoter contained opposing CpG directions. Independent source reads reproduced the Jo arm means and all three complete-CpG Merino summaries. [Jo values and receipt](Research%20Article/gate3_2R_R1_jo_2026/IONOMYCIN_RESULTS.md) · [Merino values, background and readback](Research%20Article/ungated_merino_2019/PROMOTER_RESULTS.md)
 
 The [15-library source audit](analysis/research/runs/jo26_public_source_labels_v1/sample_keys.tsv) and the original [cloud crosswalk](analysis/research/runs/jo26_geo_join_v1/sample_join.tsv) are retained. Jo’s separate 48-hour RNA comparison requires an authoritative treatment manifest, and its human lysis comparison requires numeric arm-linked donor measurements. [Schmid](Research%20Article/ungated_schmid_2026/README.md) owns the time-matched withdrawal question. Day-17 donor-keyed measurements would reopen the corresponding functional or accessibility comparison. No linked experiment yet tests whether retained chromatin predicts recovery of killing under ITPKB inhibition.
 
 The integrated cloud revision is `dcd8b608`. The three measured figures are inline in the owning paper READMEs. All five NK contracts passed input preflight and all five receipts verified in the Windows worktree after pinning LF line endings on their scripts and contracts. The cloud EPIC B4 annotation and the public GEO annotation independently gave the same complete-target-probe summaries.
+
+All six new local documentation links resolved. The repository validator reported ten historical links outside the NK packages. The research gate also reported migration and prior-contract Git lookup failures in this checkout. Across the migration registry, 40 destination files have Windows line endings and their Git blobs match the frozen hashes. Full repository validation remains open.
 
 ## 2026-11-29 — Four second-round paper packages integrated
 
