@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.spatial_labels_v1",
+  "owner": "Nb3-D4",
+  "contract": "Research Article/gate2_N2_nabhan_2026/Nb3.spatial_labels_v1.json",
+  "contract_sha256": "d09b2dbdee3f84a523248bc0dc4b300c1acd2ce6174ceba11120913cedcbd10a",
+  "git_commit": "de67ba806c2db39ff889a27283d864c1a201049d",
+  "started_at": "2026-12-22T14:27:35.804897+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_spatial_labels_v1.py",
+    "analysis/research/runs/nb3_spatial_labels_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/GSE307128/GSE307112_family.soft.gz",
+      "sha256": "ccf9077807094691a706f9483054b82d0d8e5185bad8e3386ef8c3a133ad8868",
+      "study_id": "GSE307128",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307128/GSE307128_family.soft.gz",
+      "sha256": "995d2f7f4e3bed5533a61331a22a0d9300e4ea3f8dde4b6d81308d3fd69f4a38",
+      "study_id": "GSE307128",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307128/GSE307128_filelist.txt",
+      "sha256": "e2dece09ef19419d4d4c2a2309de1ab06b00d2988e6700f137d42619e0213a01",
+      "study_id": "GSE307128",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307128/GSE307351_family.soft.gz",
+      "sha256": "b31914ebb20aa8df32cccddf0d2fb5d1989a28defa5d54d3fb45fa02a55828dc",
+      "study_id": "GSE307128",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307128/GSE307351_filelist.txt",
+      "sha256": "172d857555a543bb181a1266df42fadf2367d69551c1e17cebf9ad8b7c05769b",
+      "study_id": "GSE307128",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R5_v1/GSE307128_metadata.json",
+      "sha256": "8d416bb64efd19985f18d3924c63d8a3bb43566a2d7bd6da1fb3e30a5a170521",
+      "study_id": "GSE307128",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_HE_annotations.tar.gz",
+      "sha256": "902bf4ce42a336b054d0616847c8155c7708bcfb6d9df30f339d6e7d45abe87b",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_RDS_README.txt",
+      "sha256": "3ecdabf1ecd4581a6472e397b21c6ac0d31fbfa9904afff8482f8b03fe07aab6",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_remove_coordinates_VUILD105MA1.csv.gz",
+      "sha256": "f91c14969cea719902359da48f2c46ae1ad4fa11e9727038fbcaf964892a7fc4",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_remove_nuclei_VUILD105MA1.csv.gz",
+      "sha256": "3e2dec3fc631b4c62e8c6fb1b26e402b37cb9f5e977f830214f043f5573e2d36",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_spatial_labels_v1.py",
+      "sha256": "39b3154fc93aba13cbaadb8be2293bd7fa84e79bd8bc3c16bbe8b2264fc0c2fb"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/nb3_spatial_labels_v1/blocks.tsv",
+      "sha256": "293cab1b6355bfc09ec416c00783245f8d842c7111c537711424f69e03507f70"
+    },
+    {
+      "path": "analysis/research/runs/nb3_spatial_labels_v1/files.tsv",
+      "sha256": "29c981ce1fb5e4999060e9801fa98f831cc06a72317480534e82c3e34ff071a9"
+    },
+    {
+      "path": "analysis/research/runs/nb3_spatial_labels_v1/cores.tsv",
+      "sha256": "ec90f55fb9dc0affd9eac27e520da2fdfeaa19bfdff830b85728fb5420afa5c0"
+    },
+    {
+      "path": "analysis/research/runs/nb3_spatial_labels_v1/labels.tsv",
+      "sha256": "27de06e80f23b2b42cbac3550a0ce32c69c54be6024c69db21ce6e119394a1fb"
+    },
+    {
+      "path": "analysis/research/runs/nb3_spatial_labels_v1/fields.tsv",
+      "sha256": "ef6eb00a8691421833faf8bb6888f17b6ef61e569e3df9fd14073c7817ac9dda"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T14:27:42.746146+00:00"
+}
