@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.neighborhood_v1",
+  "owner": "Nb3-D4",
+  "status": "frozen",
+  "analysis_type": "exploratory",
+  "question": "Within an annotated lung lesion, do AT2-labelled nuclei nearer CTHRC1-positive fibroblasts retain similar alveolar RNA? Does the local cell mixture also differ?",
+  "decision": "Distinguish an RNA gradient within AT2 labels from relative representation of alveolar states. Examine dependence on ordinary fibroblast proximity and tissue damage.",
+  "strongest_rival": "Shared regional injury, segmentation, fibroblast density, marker-dependent cell labels, nuclear capture and truncated fields could explain an apparent gradient.",
+  "discriminator": "Compare distance thirds within the same pathology instance. Shuffle positive labels among local fibroblasts and change source definitions. Estimate composition separately.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_DESIGN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published results, A10/A22, prior Nb3 outcome summaries and Phases 1–2 exposed. Exploratory only. Target selection and controls informed by past outcomes. No independent validation.",
+  "biological_unit": "Study donor. Nuclei in fields within cores, collapsed to donors before across-donor medians. Disease and control series separate.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Existing Vannan GSE250346 tissue study. No genotypes, lineage or temporal ordering. The corrected H&E crosswalk retained one complete match per eligible core. Phase 1 results and Phase 3 CTHRC1 estimates exposed. Annotation classes and available assay labels known.",
+  "population_and_selection": "Nonoverlapping fields in normal, minimally remodeled, remnant, hyperplastic AEC, fibrosis, severe fibrosis, fibroblastic focus, remodeled epithelium and advanced remodeling. Require two CTHRC1-positive and two other fibroblasts. At least nine labelled AT2 for RNA or nine alveolar nuclei for composition. One count defines detected CTHRC1. Exclude zero depth. Use largest eligible ILD AT2 field for a descriptive map.",
+  "contrast": "Near minus far third by distance to the nearest positive fibroblast within the same annotation instance. Primary ILD. Healthy samples separate. Keep middle scores. Fixed 60 micron alternative with at least three in each group, remove <10 micron neighbors, require two transcripts in source, use activated label, use any fibroblast, omit TMA5 and restrict to fibrosis annotations.",
+  "endpoint": "Within-AT2 mean of SFTPC and SFTPD log1p counts per 100 panel transcripts. Separately quantify AT2, transitional and proliferating AT2 proportions among AT1 plus all three AT2 labels. Exclude KRT5-negative KRT17-positive cells from this denominator.",
+  "methods": "Euclidean distances in author centroid coordinates. Mean tail scores within field, median by core and then donor, equal donor median and single donor omission. Shuffle source identity 99 times in the field retaining source count, seed 250346. Show raw log counts, detection, individual surfactant genes, NKX2-1, NAPSA, KRT8 and partial IFIT1/IRF7 as checks.",
+  "missingness_and_exclusions": "Report unsupported strata without extrapolation. Exclude empty or indistinguishable distance tails. No single marker substitutes for a complete signature. No outcomes used to pick example field.",
+  "multiplicity": "One prespecified exploratory within-AT2 donor summary and parallel composition description. Show all checks. No confirmatory testing or cell-level p values.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Spatial association in selected human fields only. The labels can depend on marker expression. No genetically intact recipient identification, source activity, causal direction or feedback claim.",
+  "stop_rule": "No pooled analysis across donor classes. Stop if no ILD support. No inference for excluded or mixed fields.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/nb3_xenium_extract_v1/spatial.tsv.gz",
+      "sha256": "02b5b81fc8494c9e996e23b6344fe41bc6651a82ec8cbd2a005492053b62ba67",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_neighborhood_v1.py",
+      "sha256": "d499d016ee5d4618ac8ce47cb9f2383f7678e4c3423ddeaf7974c281635745ce"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_neighborhood_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "support.tsv",
+    "fields.tsv",
+    "core.tsv",
+    "donors.tsv",
+    "summary.tsv",
+    "example.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial specification for the article-local comparison. No replacement of historical results."
+}
