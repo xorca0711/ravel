@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.habermann_v1",
+  "owner": "Nb3-D1",
+  "status": "frozen",
+  "analysis_type": "exploratory",
+  "question": "Does the within-AT2 association and its IFITM3 sensitivity transfer to the author-labelled Habermann series?",
+  "decision": "Distinguish a recurring small association from a source-specific pattern. Leave the original estimate intact.",
+  "strongest_rival": "Capture composition, sparse expression and disease mix could differ across cohorts.",
+  "discriminator": "Use the same residual correlation per named subject and shuffle within captures and depth strata, with fixed omission checks.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/FOLLOWUP_RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Reuses published findings, Nb3 marker results and prior A1, A8, A13 and A23 work. Both source cohorts and related outcomes have been seen. No independent validation or confirmation.",
+  "biological_unit": "Sample_Name representing a reported human donor or explant. Overlap between sources unverified.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Multiple orig.ident libraries per sample. No exact barcode/UMI/gene triple overlap was detected. No donor identity bridge. Reused Habermann source from Ravel. No independent validation claim.",
+  "population_and_selection": "All Habermann author-labelled AT2 cells in matched samples, no diagnosis restriction. Coverage and sample eligibility seen before scoring.",
+  "contrast": "Within subject primary IFN vs KRT8/SPRR1A/CLU, omission of IFITM3 or KRT8. Compare separately with CLDN4 and hypoxia.",
+  "endpoint": "Subject Spearman rho and primary rho minus average shuffle, reported separately from Reyfman. Never pool studies.",
+  "methods": "Integer matrix streamed in 1.5 million-entry blocks. Verify depth and detected-gene totals. Mean log1p per 10k normalized expression over unchanged genes, residualize log1p UMI, Spearman. Within-capture depth bins with 499 shuffles, seed 135893. Test sensitivity to small samples in summary.",
+  "missingness_and_exclusions": "Exclude subjects with fewer than four AT2 cells, QC mismatch or invariant panel. No expression-based substitution.",
+  "multiplicity": "Exploratory transfer check after initial small, IFITM3-sensitive association. Report all specified comparisons with no population testing.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Author AT2 label alone and sampled RNA profiles cannot establish DATP identity or trajectory.",
+  "stop_rule": "Stop on ambiguous features or unresolved barcode duplication. Do not reinterpret sparse or conflicting estimates as mechanistic evidence.",
+  "inputs": [
+    {
+      "path": "raw_data/GSE135893/GSE135893_barcodes.tsv.gz",
+      "sha256": "37a9a98a95d59bb4333c8181c14bb2b384701e6fda1c409e79f3e41c681430d4",
+      "study_id": "GSE135893",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE135893/GSE135893_genes.tsv.gz",
+      "sha256": "7e8612e72f033ef214de101bb782ab1cb60b8c887be2d3e8a0d637de067b0233",
+      "study_id": "GSE135893",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE135893/GSE135893_IPF_metadata.csv.gz",
+      "sha256": "5c67b3717375859aafc4463024847cf30d7af7bb9d5f4ad9a5364ee6d7726bf5",
+      "study_id": "GSE135893",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE135893/GSE135893_matrix.mtx.gz",
+      "sha256": "036987d06ed9625a71f5e5be0717c2598e914a6c9cad0628f61a8ebb66e695a6",
+      "study_id": "GSE135893",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_audit_v1/habermann.tsv",
+      "sha256": "0bccd2956033b3c0dcc2ae6d39a0e1560322a2c66501bec34bddf8f7444fd34e",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_habermann_v1.py",
+      "sha256": "c7ca31181f18f67d6e0a1a80fc87b049ab810f97e8da9da1cd46eb04039d72a9"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_habermann_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "linkage.tsv",
+    "excluded.tsv",
+    "detection.tsv",
+    "subjects.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial specification for the article-local comparison. No replacement of historical results."
+}
