@@ -48,7 +48,10 @@ for this scaffold. SpaceRanger processing in inspected sample metadata is
   merge all atlases as the default first step.
 - **Healthy/ILD AT2 comparison in Fig. S6:** Reyfman 2019, **GSE122960**.
   Eight donors and eight fibrotic explants can be separated from the additional
-  cryobiopsy sample. Exact source PCA and author AT2 annotations remain needed.
+  cryobiopsy sample. The [Reyfman annotation export](../../docs/roadmap_runs/2026-09-27-followthrough/inputs/GSE122960_author_meta.tsv.gz)
+  supplies a candidate AT2 label and subject key. Its count join and the exact
+  Nabhan PCA and cluster assignments remain unresolved. See the
+  [donor-level analysis proposal](DIALOGUE_ANALYSIS_PLAN.md).
 - **DepMap:** release and assay underlying Fig. 2J remain unresolved. A modern
   release would be a versioned extension, not an exact reproduction.
 

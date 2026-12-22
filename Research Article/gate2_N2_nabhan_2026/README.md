@@ -90,6 +90,8 @@ The external E5 deposit is a different study with its own design limits.
 
 The chemokine-marker direction survives local sensitivity checks. The unresolved human differential-expression table and cell mixture within wells limit attribution to specific fibroblast states.
 
+The [proposed follow-up](DIALOGUE_ANALYSIS_PLAN.md) first asks whether the interferon and transitional programs occur in the same human AT2 cells. A [separate Ravel coverage audit](../../docs/roadmap_runs/2026-09-27-followthrough/A13_PILOT_AND_COVERAGE.md) preserved cell labels for the human source in Fig. S6. Linking those labels to expression counts could distinguish cellular overlap from differences in cell composition. The [literature and source review](reports/DIALOGUE_LITERATURE.md) also identifies what would be needed to test feedback from the altered niche.
+
 <details>
 <summary>Interpretation and related questions</summary>
 

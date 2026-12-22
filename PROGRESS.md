@@ -1,5 +1,11 @@
 # Current project state
 
+## 2026-12-22 — Proposed Nabhan epithelial and niche comparisons
+
+The [Nb3 plan](Research%20Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md) maps eight questions to prior results and public data. The [source review](Research%20Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md) connects an existing Reyfman cell annotation export to the Fig. S6 source. First qualify the subject, library and barcode join under a metadata contract. Keep the failed A13 triad screen, S5 discrepancy and unresolved mouse spatial treatment map intact. No new biological analysis, claim change or RQ registration.
+
+The 62 local links in the two proposal documents resolved. Repository unit, claim and listed archive checks passed, with a short temporary path for hook tests. On this Windows checkout the full governance and repository checks reported historical byte, migration and link errors. All 40 flagged migration destinations matched the frozen hashes after CRLF normalization. The 10 broken historical links resolve through the migration map against Git blobs. Neither full local check passed. Base CI passed at `a14b4c13`. Validate the proposed changes in an LF checkout before integration. No migration or frozen artifact was edited.
+
 ## 2026-12-01 — Direct NK accessibility during acute receptor stimulation
 
 The [Jo paper README](Research%20Article/gate3_2R_R1_jo_2026/README.md#figures-and-supporting-documentation) now previews the six-panel donor-resolved ATAC figure and links the image to the full gallery.
