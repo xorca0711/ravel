@@ -1,5 +1,15 @@
 # Current project state
 
+## 2026-12-22 — Nabhan Phases 1 and 2
+
+[Results by question](Research%20Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md) · [Figures 10–12](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md#figure-10-interferon-and-transition-markers-in-human-at2-cells) · [Print PDF](analysis/research/runs/nb3_gallery_v3/Nb3_phase1_2.pdf)
+
+Nb3-D1 and D2 are exploratory. Human IFN and transition RNA covaried weakly and depended on IFITM3. Neither human AT2 series detected SPRR1A in analysed cells. Day-42 mouse conclusions depended on RNA aggregation. Gastric-marker induction with *Becn1* targeting diverged from the broader *Nkx2-1* pattern. *Slc34a2* showed a partial AT2-linked decrease. No phase 3 or 4 execution, personal outreach, claim promotion or change to earlier evidence.
+
+The stopped keys v1 attempt exposed an underscore versus hyphen in GSM3489196. The amendment and mouse supplement resolved the source keys. Removing two reporter features reconciled all annotated mouse totals. Independent numerical checks agreed. Gallery v3 uses the same numerical summaries as v1. All pages passed visual and PDF text-boundary review. Next scientific step, if pursued, is the separate Phase 3 within-plate growth-overlap audit. The human S5 discrepancy and GSE307128 treatment map remain unresolved. No remote settings changed.
+
+The clean LF results checkout passed research governance against origin/main at a14b4c13 and 22,771 repository checks. All 10 registered run receipts verified, as did the 66 output hashes. The analysis suite ran 185 tests with one skip. All 25 hook tests passed, along with the Python source, claim and archive checks. An earlier check of the live execution worktree saw new files before registration and the retained failed inventory receipt. That attempt stays in the execution worktree. The results branch includes the versioned correction and successful evidence. No original archive bytes were changed.
+
 ## 2026-12-22 — Proposed Nabhan epithelial and niche comparisons
 
 The [Nb3 plan](Research%20Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md) maps eight questions to prior results and public data. The [source review](Research%20Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md) connects an existing Reyfman cell annotation export to the Fig. S6 source. First qualify the subject, library and barcode join under a metadata contract. Keep the failed A13 triad screen, S5 discrepancy and unresolved mouse spatial treatment map intact. No new biological analysis, claim change or RQ registration.

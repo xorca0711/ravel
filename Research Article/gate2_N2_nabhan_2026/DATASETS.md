@@ -49,9 +49,12 @@ for this scaffold. SpaceRanger processing in inspected sample metadata is
 - **Healthy/ILD AT2 comparison in Fig. S6:** Reyfman 2019, **GSE122960**.
   Eight donors and eight fibrotic explants can be separated from the additional
   cryobiopsy sample. The [Reyfman annotation export](../../docs/roadmap_runs/2026-09-27-followthrough/inputs/GSE122960_author_meta.tsv.gz)
-  supplies a candidate AT2 label and subject key. Its count join and the exact
-  Nabhan PCA and cluster assignments remain unresolved. See the
-  [donor-level analysis proposal](DIALOGUE_ANALYSIS_PLAN.md).
+  matched 76,070 labelled cells exactly by subject, barcode, UMIs and genes.
+  The [analysis](reports/DIALOGUE_RESULTS.md) used 26,586 author-labelled AT2 cells.
+  The original Nabhan PCA and cluster 29 assignments remain unresolved.
+- **Additional human source** · GSE135893 contributed 9,309 AT2 cells from 28 subjects after sample eligibility checks. Donor overlap between studies remains unverified.
+- **Influenza repair** · GSE262927 has 25 annotated captures and eight without labels. Excluding SiteA and SiteB reconciled both annotation totals in all 123,189 linked cells.
+- **Adult promoter reference** · [Little et al. Supplementary Data 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC8096971.1/41467_2021_22817_MOESM4_ESM.xlsx) supplies the promoter classes used with GSE307112. The [binding contract](Nb3.binding_v1.json) identifies the cached mouse count extract, TMM factors and archived comparison files.
 - **DepMap:** release and assay underlying Fig. 2J remain unresolved. A modern
   release would be a versioned extension, not an exact reproduction.
 

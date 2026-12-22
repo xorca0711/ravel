@@ -2,6 +2,12 @@
 
 **22 December 2026 · Nb3 reading note.** [Proposed comparisons and decision rules](../DIALOGUE_ANALYSIS_PLAN.md) · [Original source eligibility](CONTEXT_ELIGIBILITY.md). This targeted review updates the options for this article. It does not modify registered hypotheses or certify novelty.
 
+## Update after analysis on 22 December 2026
+
+The [measured results](DIALOGUE_RESULTS.md) now supersede the preliminary availability notes below for Phases 1 and 2. The [Little workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC8096971.1/41467_2021_22817_MOESM4_ESM.xlsx), Sheet1, columns A–G, supplies the reported category, assigned gene and TSS distance. We used the archived GSE307112 count extract after checksum verification. All 16 filtered Reyfman libraries matched the author annotations. The mouse comparison uses 25 labelled GSE262927 samples.
+
+An additional source search used `Habermann GSE135893 overlap Reyfman explant donor samples Northwestern Vanderbilt tissue dataset fibrosis single cell 2020 GSE122960 samples`. The [Habermann publication](https://doi.org/10.1126/sciadv.aba1972) discusses Reyfman in its comparison to published studies. The deposited [Habermann file set](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135893) and [Reyfman labels](../../../docs/roadmap_runs/2026-09-27-followthrough/inputs/GSE122960_author_meta.tsv.gz) have different identifiers. The [overlap check](../../../analysis/research/runs/nb3_audit_v1/habermann.tsv) cannot certify donor independence. Treat Habermann as a second context.
+
 ## Published starting point
 
 [Nabhan et al., PNAS 2026](https://doi.org/10.1073/pnas.2606113123) report per-well profiles in Figs. 3–4, human AT2 clusters in S6, a perturbation-associated component in S7F, and mouse spatial distributions in Fig. 5 and S9. S10 reuses Toth data. The organoids pair mouse epithelium with human fibroblasts. They lack immune cells and may miss species-specific signals. The Discussion's contact-dependent interpretation and the Results' local paracrine model can both produce short-range associations. Spatial enrichment alone cannot adjudicate them.

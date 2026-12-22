@@ -90,7 +90,7 @@ The external E5 deposit is a different study with its own design limits.
 
 The chemokine-marker direction survives local sensitivity checks. The unresolved human differential-expression table and cell mixture within wells limit attribution to specific fibroblast states.
 
-The [proposed follow-up](DIALOGUE_ANALYSIS_PLAN.md) first asks whether the interferon and transitional programs occur in the same human AT2 cells. A [separate Ravel coverage audit](../../docs/roadmap_runs/2026-09-27-followthrough/A13_PILOT_AND_COVERAGE.md) preserved cell labels for the human source in Fig. S6. Linking those labels to expression counts could distinguish cellular overlap from differences in cell composition. The [literature and source review](reports/DIALOGUE_LITERATURE.md) also identifies what would be needed to test feedback from the altered niche.
+In [Phases 1 and 2](reports/DIALOGUE_RESULTS.md), the small within-AT2 association between interferon and transition markers weakened after removing IFITM3 in both human cohorts. The post-injury mouse data showed no consistent positive sample-level association between Krt5-labelled cell abundance and AT2 interferon RNA. In organoids, *Becn1* targeting increased gastric markers while the aggregate change across NKX2-1-linked genes was small. *Slc34a2* targeting gave a partial decrease in the AT2-linked group. These observations separate marker programs without measuring regenerative competence or reciprocal regulation. [Plan](DIALOGUE_ANALYSIS_PLAN.md) · [Literature and public sources](reports/DIALOGUE_LITERATURE.md)
 
 <details>
 <summary>Interpretation and related questions</summary>
@@ -161,6 +161,10 @@ incomplete. The E5 pilot is a separate external analysis.
 <a id="figure-gallery"></a>
 
 ### Study figures
+
+[**Figures 10–12**](FIGURES.md#figure-10-interferon-and-transition-markers-in-human-at2-cells) cover human AT2 coexpression, post-injury mouse samples and day-14 perturbations. [Three-page PDF](../../analysis/research/runs/nb3_gallery_v3/Nb3_phase1_2.pdf) · [Measured results](reports/DIALOGUE_RESULTS.md)
+
+[![AT2-linked gene contrasts and separate marker profiles](../../analysis/research/runs/nb3_gallery_v3/Nb3_F12_binding.png)](FIGURES.md#figure-12-nkx2-1-linked-expression-and-epithelial-markers)
 
 The [complete gallery](FIGURES.md) gives every panel's unit, source table and
 interpretation. PNG exports are 300 dpi, with PDF and SVG companions. The

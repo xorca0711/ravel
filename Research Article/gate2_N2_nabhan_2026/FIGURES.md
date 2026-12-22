@@ -16,6 +16,8 @@ remain separate. Wells share preparations; wells and targets are not
 independent biological replicate counts. Marker panels measure RNA, not
 pathway activation, cell fractions, immune recruitment or fate.
 
+**Phases 1 and 2** · [Figures 10–12](#figure-10-interferon-and-transition-markers-in-human-at2-cells) · [Black-and-white PDF](../../analysis/research/runs/nb3_gallery_v3/Nb3_phase1_2.pdf) · [Results by question](reports/DIALOGUE_RESULTS.md)
+
 **Original package:** [11-page figure atlas](figures/Nb3_complete_figure_atlas_v2.pdf).
 The separate [external E5 pilot](#figure-9-external-e5-epithelial-response-pilot)
 adds Figure 9; the original atlas and numerical outputs are unchanged.
@@ -163,6 +165,32 @@ No biological confidence intervals or pathway/fate conclusions are implied.
 The first export clipped left labels; v2 widens the margin and preserves v1.
 [Renderer](scripts/20_e5_external_figure.py), [layout revision](scripts/21_e5_layout_revision.py),
 [render hashes](figures/E5_external_v2/render_record.json).
+
+## Figure 10. Interferon and transition markers in human AT2 cells
+
+![Within-subject AT2 associations, marker sensitivities and the second cohort](../../analysis/research/runs/nb3_gallery_v3/Nb3_F10_human.png)
+
+[PDF](../../analysis/research/runs/nb3_gallery_v3/Nb3_F10_human.pdf) · [SVG](../../analysis/research/runs/nb3_gallery_v3/Nb3_F10_human.svg) · [Reyfman estimates](../../analysis/research/runs/nb3_human_v1/subjects.tsv) · [Habermann estimates](../../analysis/research/runs/nb3_habermann_v1/subjects.tsv) · [Sensitivity table](../../analysis/research/runs/nb3_gallery_v3/cohorts.tsv)
+
+**A** shows 16 subjects from GSE122960. Filled circles denote donor lungs and open squares denote fibrotic explants. Each horizontal line spans the central 95% of 499 within-subject depth-matched shuffles. **B** gives equally weighted medians and subject bootstrap intervals. **C** repeats the comparison in GSE135893. Open circles mark subjects with fewer than 50 AT2 cells and diamonds indicate medians. The full-panel medians were 0.037 and 0.080. Both fell when IFITM3 was omitted. Neither cohort detected SPRR1A in the analysed cells. These measurements leave the identity and fate of transitional cells unresolved.
+
+## Figure 11. Basal-like repair and AT2 interferon RNA
+
+![Mouse sampling days, basal-like proportions and the day 42 and day 90 comparisons](../../analysis/research/runs/nb3_gallery_v3/Nb3_F11_mouse.png)
+
+[PDF](../../analysis/research/runs/nb3_gallery_v3/Nb3_F11_mouse.pdf) · [SVG](../../analysis/research/runs/nb3_gallery_v3/Nb3_F11_mouse.svg) · [Samples](../../analysis/research/runs/nb3_mouse_v1/samples.tsv) · [Gene detection](../../analysis/research/runs/nb3_mouse_v1/genes.tsv) · [Within-day comparisons](../../analysis/research/runs/nb3_mouse_v1/day.tsv)
+
+**A–B** display the mean IFN score in AT2 cells and the percentage of epithelial cells labelled Krt5 in each of 25 mouse captures. Short horizontal bars indicate medians. Days are spaced categorically and Base denotes homeostasis. **C** labels the eight day-42 samples by scRNA identifier. **D** compares the mean cell score with RNA pooled across AT2 cells before normalization. Day 42 gave ρ = −0.333 and +0.024, respectively. Day 90 had only four samples. No positive association was consistent across summaries. Dissociation removes the spatial information needed to test a local pod effect.
+
+## Figure 12. NKX2-1-linked expression and epithelial markers
+
+![Organoid matched-gene contrasts, promoter classes and marker profiles](../../analysis/research/runs/nb3_gallery_v3/Nb3_F12_binding.png)
+
+[PDF](../../analysis/research/runs/nb3_gallery_v3/Nb3_F12_binding.pdf) · [SVG](../../analysis/research/runs/nb3_gallery_v3/Nb3_F12_binding.svg) · [Target profiles](../../analysis/research/runs/nb3_gallery_v3/targets.tsv) · [Matched genes](../../analysis/research/runs/nb3_binding_v1/matches.tsv) · [Well omissions](../../analysis/research/runs/nb3_binding_v1/omit.tsv)
+
+**A** summarizes 349 gene pairs per perturbation. Each point is the median change in AT2 promoter-linked genes relative to expression-matched genes without a listed NKX2-1 site. The comparison uses TIGIT, tdTomato or both references from the same plate. Lines give the range after removing each well in turn from the TIGIT comparison. **B** separates four classes from Little et al. **C** reports median marker log₂ fold changes against TIGIT. *Becn1* targeting increased gastric markers with a small matched difference. *Slc34a2* targeting showed a partial decrease across AT2-linked genes. Independent preparations are unknown. Binding activity and feedback remain unmeasured.
+
+[Methods, biological interpretation and checks](reports/DIALOGUE_RESULTS.md) · [Download Figures 10–12 together](../../analysis/research/runs/nb3_gallery_v3/Nb3_phase1_2.pdf) · [Render record](../../analysis/research/runs/nb3_gallery_v3/receipt.json)
 
 ## Figure S1. QC and scaling sensitivity
 
