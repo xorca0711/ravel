@@ -1364,6 +1364,15 @@
         "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
         "Research Article/gate2_N2_nabhan_2026/reports/FOLLOWUP_RESULTS.md"
       ]
+    },
+    {
+      "id": "Nb3-D2",
+      "plan": "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+      "evidence": [
+        "Research Article/gate2_N2_nabhan_2026/README.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/FOLLOWUP_RESULTS.md"
+      ]
     }
   ],
   "contracts": [
@@ -1715,7 +1724,8 @@
     "Research Article/ungated_merino_2019/S6.atac_gallery_v1.json",
     "Research Article/ungated_merino_2019/S6.atac_gallery_v2.json",
     "Research Article/gate2_N2_nabhan_2026/Nb3.keys_v1.json",
-    "Research Article/gate2_N2_nabhan_2026/Nb3.keys_v2.json"
+    "Research Article/gate2_N2_nabhan_2026/Nb3.keys_v2.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.binding_v1.json"
   ],
   "frozen_source_tables": {
     "Research Article/gate3_2R_M2_ma_2025/source/fig7_pixel_readback_v1.tsv": "analysis/research/runs/m2_ma_2025_s4_fig7_v1/receipt.json",
