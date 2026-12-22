@@ -1,5 +1,13 @@
 # Current project state
 
+## 2026-12-22 — Nabhan Phases 3 and 4
+
+[Results and decision limits](Research%20Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md) · [Figures 13–15](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md#figure-13-epithelial-transition-scores-and-fibroblast-rna) · [PDF](analysis/research/runs/nb3_gallery34_v1/Nb3_phase3_4.pdf)
+
+Q4 used 259 technical pairs. The CTHRC1 difference fell from +0.176 to +0.043 log₂ units under joint morphology matching. *Becn1* and *Nkx2-1* lacked matched support. In Q7, 16 of 20 ILD donors showed lower AT2 surfactant RNA near CTHRC1-positive fibroblasts. The median was −0.080 for within-field thirds and −0.004 with a fixed 60 µm split. These observations leave the direction of any niche interaction open. The mouse comparison needs reconciled treatment, timing, animal and region keys for GSE307128. Q8 needs linked bud and lumen masks and regional staining.
+
+The initial spatial key writer failed before its first table. The failed receipt remains in the execution worktree. The versioned correction and successful runs are registered. All 36 numerical readbacks passed, and the three PDF pages passed text color, overlap and visual checks. The local suites ran 185 analysis tests with one skip and 25 hook tests. Source, claim and archive checks passed. The clean scientific snapshot c7f3f165 passed the research gate against origin/main at a14b4c13. Repository validation passed. No claim grade changed.
+
 ## 2026-12-22 — Nabhan Phases 1 and 2
 
 [Results by question](Research%20Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md) · [Figures 10–12](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md#figure-10-interferon-and-transition-markers-in-human-at2-cells) · [Three-page PDF](analysis/research/runs/nb3_gallery_v4/Nb3_phase1_2.pdf)

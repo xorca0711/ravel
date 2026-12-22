@@ -34,6 +34,12 @@ selected processed objects after feasibility; no FASTQ rebuilding is needed
 for this scaffold. SpaceRanger processing in inspected sample metadata is
 3.0.1, whereas the supplement says 3.0. Preserve the version distinction.
 
+## Phases 3 and 4 · 22 December 2026
+
+* [GSE307112](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307112) supplies paired well-level RNA and day-14 images summarized as coverage, count and mean size. [Matching](Nb3.matching_v1.json) and [marker reconstruction](Nb3.stroma_v1.json) reuse earlier screen data. The public imaging summary lacks linked intraluminal stains and bud masks.
+* [GSE307128](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307128) remains a [metadata comparison](../../analysis/research/runs/nb3_spatial_labels_v1/blocks.tsv). AAV versus bleomycin, mouse keys, timing and section-to-region mapping remain unresolved.
+* [GSE250346](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE250346) supplies the [corrected Seurat assay and H&E annotations](Nb3.xenium_extract_v1.json). We used one uniquely matched complete barcode set per core within donor and tissue array. The [crosswalk](../../analysis/research/runs/nb3_xenium_extract_v1/crosswalk.tsv) preserves partial candidates. We excluded three donors with merged captures and discarded overlapping annotations. The assay has 343 genes and lacks TAGLN. [Neighborhood results](reports/PHASE34_RESULTS.md) use donors as the biological unit and keep controls separate. They address spatial association only.
+
 ## Existing comparators, not newly independent validation
 
 - **Toth 2023**, [DOI](https://doi.org/10.1038/s41467-023-44184-0),

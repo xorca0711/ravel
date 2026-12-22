@@ -18,6 +18,8 @@ pathway activation, cell fractions, immune recruitment or fate.
 
 **Phases 1 and 2** · [Figures 10–12](#figure-10-interferon-and-transition-markers-in-human-at2-cells) · [Three-page PDF](../../analysis/research/runs/nb3_gallery_v4/Nb3_phase1_2.pdf) · [Results by question](reports/DIALOGUE_RESULTS.md)
 
+**Phases 3 and 4** · [Figures 13–15](#figure-13-epithelial-transition-scores-and-fibroblast-rna) · [Three-page PDF](../../analysis/research/runs/nb3_gallery34_v1/Nb3_phase3_4.pdf) · [Results by question](reports/PHASE34_RESULTS.md)
+
 **Original package:** [11-page figure atlas](figures/Nb3_complete_figure_atlas_v2.pdf).
 The separate [external E5 pilot](#figure-9-external-e5-epithelial-response-pilot)
 adds Figure 9; the original atlas and numerical outputs are unchanged.
@@ -191,6 +193,38 @@ The first export clipped left labels; v2 widens the margin and preserves v1.
 **A** summarizes 349 gene pairs per perturbation. Each point is the median change in AT2 promoter-linked genes relative to expression-matched genes without a listed NKX2-1 site. The comparison uses TIGIT, tdTomato or both references from the same plate. Lines give the range after removing each well in turn from the TIGIT comparison. **B** separates four classes from Little et al. **C** reports median marker log₂ fold changes against TIGIT. Blue and orange show decreases and increases, respectively. Shading saturates at ±0.30 in B and ±3 in C. *Becn1* targeting increased gastric markers with a small matched difference. *Slc34a2* targeting showed a partial decrease across AT2-linked genes. Independent preparations are unknown. Binding activity and feedback remain unmeasured.
 
 [Methods, biological interpretation and checks](reports/DIALOGUE_RESULTS.md) · [Download Figures 10–12 together](../../analysis/research/runs/nb3_gallery_v4/Nb3_phase1_2.pdf) · [Render record](../../analysis/research/runs/nb3_gallery_v4/receipt.json)
+
+## Figure 13. Epithelial transition scores and fibroblast RNA
+
+![Target support, expression differences by plate and sensitivity to matching rules](../../analysis/research/runs/nb3_gallery34_v1/Nb3_F13_matching.png)
+
+[PDF](../../analysis/research/runs/nb3_gallery34_v1/Nb3_F13_matching.pdf) · [SVG](../../analysis/research/runs/nb3_gallery34_v1/Nb3_F13_matching.svg) · [Matched pairs](../../analysis/research/runs/nb3_stroma_v1/differences.tsv) · [All targets by plate](../../analysis/research/runs/nb3_stroma_v1/target_gaps.tsv) · [Plate estimates](../../analysis/research/runs/nb3_stroma_v1/plates.tsv)
+
+**A** plots target medians within plates. Orange diamonds identify the five targets examined in Figure 12. **B** shows how many eligible wells had a partner with comparable coverage but a different transition score. All seven *Slc34a2* wells matched. None of the *Becn1* or *Nkx2-1* wells did.
+
+**C** shows differences in human fibroblast log₂(TMM CPM + 0.5) after taking medians within the higher-scoring target and then across targets in each plate. **D** compares matching rules. Adding count and mean size reduced the median CTHRC1 difference from +0.176 to +0.043. The sets of technical wells differ, so the change cannot quantify a contribution from proliferation.
+
+## Figure 14. AT2 cells near CTHRC1-positive fibroblasts
+
+![Human spatial map, surfactant RNA by distance, donor contrasts and alveolar composition](../../analysis/research/runs/nb3_gallery34_v1/Nb3_F14_spatial.png)
+
+[PDF](../../analysis/research/runs/nb3_gallery34_v1/Nb3_F14_spatial.pdf) · [SVG](../../analysis/research/runs/nb3_gallery34_v1/Nb3_F14_spatial.svg) · [Core identifiers](../../analysis/research/runs/nb3_xenium_extract_v1/crosswalk.tsv) · [Field comparisons](../../analysis/research/runs/nb3_neighborhood_v1/fields.tsv) · [Donor estimates](../../analysis/research/runs/nb3_neighborhood_v1/donors.tsv)
+
+**A** shows the eligible interstitial lung disease (ILD) field with the most AT2 nuclei. The original annotation VUILD102MF maps to VUILD102MA in the corrected assay. Orange marks fibroblasts with detectable CTHRC1. AT2 colors show distance thirds within this field. **B** shows equal-weight donor summaries of SFTPC and SFTPD RNA across thirds. Each blue line represents one donor. The orange line joins the medians at each distance.
+
+**C** first subtracts the far mean from the near mean within a field, then summarizes fields by core and cores by donor. The result can differ from subtracting the two medians in B. Sixteen of 20 ILD donors and four of eight controls had lower scores nearby. **D** measures percentages among AT1, AT2, transitional AT2 and proliferating AT2 labels, with its own eligibility criteria. Tied values can coincide. The median transitional AT2 difference was zero.
+
+## Figure 15. Sensitivity of the spatial association
+
+![Gene measurements, alternative fibroblast definitions, distance rules and shuffling checks](../../analysis/research/runs/nb3_gallery34_v1/Nb3_F15_sensitivity.png)
+
+[PDF](../../analysis/research/runs/nb3_gallery34_v1/Nb3_F15_sensitivity.pdf) · [SVG](../../analysis/research/runs/nb3_gallery34_v1/Nb3_F15_sensitivity.svg) · [All sensitivity estimates](../../analysis/research/runs/nb3_neighborhood_v1/summary.tsv)
+
+**A** separates gene measurements from depth. Each gene uses log(1 + counts per 100 panel transcripts). Depth uses log(1 + total panel counts). SFTPC contributed more clearly than SFTPD. The KRT8 measurement alone cannot define a transitional cell. **B** compares CTHRC1 detection, activated fibroblast labels and proximity to any fibroblast in the included classes.
+
+**C** shows the influence of distance definition and pathology. The median difference was −0.080 for relative thirds, −0.004 for a fixed 60 µm split and −0.313 in the nine donors with eligible fibrosis fields. **D** shuffles positive labels 99 times within each field while preserving fibroblast positions and the number of positive labels. Local injury can still explain the association. These human samples cannot establish an effect of *Nkx2-1* loss in neighboring cells.
+
+[Methods, interpretation and open questions](reports/PHASE34_RESULTS.md) · [Download Figures 13–15 together](../../analysis/research/runs/nb3_gallery34_v1/Nb3_phase3_4.pdf) · [Numerical checks](../../analysis/research/runs/nb3_gallery34_v1/verification.tsv) · [Render record](../../analysis/research/runs/nb3_gallery34_v1/receipt.json)
 
 ## Figure S1. QC and scaling sensitivity
 

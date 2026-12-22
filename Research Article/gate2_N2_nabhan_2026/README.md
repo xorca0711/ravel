@@ -92,6 +92,8 @@ The chemokine-marker direction survives local sensitivity checks. The unresolved
 
 In [Phases 1 and 2](reports/DIALOGUE_RESULTS.md), the small within-AT2 association between interferon and transition markers weakened after removing IFITM3 in both human cohorts. The post-injury mouse data showed no consistent positive sample-level association between Krt5-labelled cell abundance and AT2 interferon RNA. In organoids, *Becn1* targeting increased gastric markers while the aggregate change across NKX2-1-linked genes was small. *Slc34a2* targeting gave a partial decrease in the AT2-linked group. These observations separate marker programs without measuring regenerative competence or reciprocal regulation. [Plan](DIALOGUE_ANALYSIS_PLAN.md) · [Literature and public sources](reports/DIALOGUE_LITERATURE.md)
 
+[Phases 3 and 4](reports/PHASE34_RESULTS.md) examined the fibroblast response and a possible influence on nearby AT2 cells. The median CTHRC1 difference between higher and lower epithelial transition groups fell from +0.176 to +0.043 log₂ units after matching organoid count and size as well as coverage. In human lung tissue, 16 of 20 ILD donors had lower AT2 surfactant RNA in the nearest third of cells relative to CTHRC1-positive fibroblasts. A fixed 60 µm split gave little difference. Local injury and tissue structure could account for the association. The [mouse and budding questions](reports/PHASE34_RESULTS.md) still need reconciled block metadata and linked regional stains, respectively.
+
 <details>
 <summary>Interpretation and related questions</summary>
 
@@ -163,6 +165,8 @@ incomplete. The E5 pilot is a separate external analysis.
 ### Study figures
 
 [**Figures 10–12**](FIGURES.md#figure-10-interferon-and-transition-markers-in-human-at2-cells) cover human AT2 coexpression, post-injury mouse samples and day-14 perturbations. [Three-page PDF](../../analysis/research/runs/nb3_gallery_v4/Nb3_phase1_2.pdf) · [Measured results](reports/DIALOGUE_RESULTS.md)
+
+[**Figures 13–15**](FIGURES.md#figure-13-epithelial-transition-scores-and-fibroblast-rna) cover growth matching, AT2 RNA and composition within human lesions, and alternative distance definitions. [Three-page PDF](../../analysis/research/runs/nb3_gallery34_v1/Nb3_phase3_4.pdf) · [Results and limitations](reports/PHASE34_RESULTS.md)
 
 [![AT2-linked gene contrasts and separate marker profiles](../../analysis/research/runs/nb3_gallery_v4/Nb3_F12_binding.png)](FIGURES.md#figure-12-nkx2-1-linked-expression-and-epithelial-markers)
 
