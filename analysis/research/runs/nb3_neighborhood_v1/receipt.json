@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.neighborhood_v1",
+  "owner": "Nb3-D4",
+  "contract": "Research Article/gate2_N2_nabhan_2026/Nb3.neighborhood_v1.json",
+  "contract_sha256": "12c3b4bb63730d822648317d11c55acc65e411fb00b3bf9dea813d4fd5b31c21",
+  "git_commit": "c60dbbd7f0e30cc0fe60b5f5f8501991e5471ea2",
+  "started_at": "2026-12-22T14:42:59.567265+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_neighborhood_v1.py",
+    "analysis/research/runs/nb3_neighborhood_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/nb3_xenium_extract_v1/spatial.tsv.gz",
+      "sha256": "02b5b81fc8494c9e996e23b6344fe41bc6651a82ec8cbd2a005492053b62ba67",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_neighborhood_v1.py",
+      "sha256": "d499d016ee5d4618ac8ce47cb9f2383f7678e4c3423ddeaf7974c281635745ce"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/nb3_neighborhood_v1/support.tsv",
+      "sha256": "7f204fdbdef35153778a4ee9004c55a5d06811e6e961cf15c2c591e3170595c0"
+    },
+    {
+      "path": "analysis/research/runs/nb3_neighborhood_v1/fields.tsv",
+      "sha256": "c34ee9ac611d9b73c0347c4cfe35c6abd3e21fcd75b074b63d4d3d2ed2be8a4e"
+    },
+    {
+      "path": "analysis/research/runs/nb3_neighborhood_v1/core.tsv",
+      "sha256": "d12a90d22575a57caddb25e2974f002276d42ef3dc8cbe0c2ea379a06a5c0571"
+    },
+    {
+      "path": "analysis/research/runs/nb3_neighborhood_v1/donors.tsv",
+      "sha256": "f5550fd72c8a2028c31d9a4f98e106808320d186787d8bbe4c5d587bdf8bc653"
+    },
+    {
+      "path": "analysis/research/runs/nb3_neighborhood_v1/summary.tsv",
+      "sha256": "8952a47f70664fb82012e0521caa81c6330e1932461c1c5888d8a0c2f2415d48"
+    },
+    {
+      "path": "analysis/research/runs/nb3_neighborhood_v1/example.tsv",
+      "sha256": "f6d58409bb7b44366b393c4b1b5f5fc3d79c88f26e73bba95f9b7eeae8588efe"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T14:43:10.215198+00:00"
+}
