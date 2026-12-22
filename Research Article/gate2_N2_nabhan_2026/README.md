@@ -162,9 +162,9 @@ incomplete. The E5 pilot is a separate external analysis.
 
 ### Study figures
 
-[**Figures 10–12**](FIGURES.md#figure-10-interferon-and-transition-markers-in-human-at2-cells) cover human AT2 coexpression, post-injury mouse samples and day-14 perturbations. [Three-page PDF](../../analysis/research/runs/nb3_gallery_v3/Nb3_phase1_2.pdf) · [Measured results](reports/DIALOGUE_RESULTS.md)
+[**Figures 10–12**](FIGURES.md#figure-10-interferon-and-transition-markers-in-human-at2-cells) cover human AT2 coexpression, post-injury mouse samples and day-14 perturbations. [Three-page PDF](../../analysis/research/runs/nb3_gallery_v4/Nb3_phase1_2.pdf) · [Measured results](reports/DIALOGUE_RESULTS.md)
 
-[![AT2-linked gene contrasts and separate marker profiles](../../analysis/research/runs/nb3_gallery_v3/Nb3_F12_binding.png)](FIGURES.md#figure-12-nkx2-1-linked-expression-and-epithelial-markers)
+[![AT2-linked gene contrasts and separate marker profiles](../../analysis/research/runs/nb3_gallery_v4/Nb3_F12_binding.png)](FIGURES.md#figure-12-nkx2-1-linked-expression-and-epithelial-markers)
 
 The [complete gallery](FIGURES.md) gives every panel's unit, source table and
 interpretation. PNG exports are 300 dpi, with PDF and SVG companions. The
