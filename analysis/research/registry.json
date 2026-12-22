@@ -1730,7 +1730,8 @@
     "Research Article/gate2_N2_nabhan_2026/Nb3.human_v1.json",
     "Research Article/gate2_N2_nabhan_2026/Nb3.mouse_v1.json",
     "Research Article/gate2_N2_nabhan_2026/Nb3.audit_v1.json",
-    "Research Article/gate2_N2_nabhan_2026/Nb3.habermann_v1.json"
+    "Research Article/gate2_N2_nabhan_2026/Nb3.habermann_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.gallery_v1.json"
   ],
   "frozen_source_tables": {
     "Research Article/gate3_2R_M2_ma_2025/source/fig7_pixel_readback_v1.tsv": "analysis/research/runs/m2_ma_2025_s4_fig7_v1/receipt.json",
@@ -2060,7 +2061,8 @@
     "analysis/research/runs/nb3_binding_v1/receipt.json",
     "analysis/research/runs/nb3_human_v1/receipt.json",
     "analysis/research/runs/nb3_audit_v1/receipt.json",
-    "analysis/research/runs/nb3_mouse_v1/receipt.json"
+    "analysis/research/runs/nb3_mouse_v1/receipt.json",
+    "analysis/research/runs/nb3_habermann_v1/receipt.json"
   ],
   "infrastructure_paths": [
     "analysis/lib/research_governance.py",
