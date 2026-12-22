@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.human_v1",
+  "owner": "Nb3-D1",
+  "contract": "Research Article/gate2_N2_nabhan_2026/Nb3.human_v1.json",
+  "contract_sha256": "bbfeefdbadbb70a81daf6d96345a6306d75e793cf9360f71e6f84b6a1af72eec",
+  "git_commit": "0e34bb5825e2c15e84d3dd3f89a580b7b7c8e405",
+  "started_at": "2026-12-22T13:53:12.107476+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_human_v1.py",
+    "analysis/research/runs/nb3_human_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.13 (main, May 10 2026, 19:35:37) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/GSE122960/GSM3489182_Donor_01_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "30ccc2739a686e54d19c34084b42e75795fe1944f7fb20db1fe2572d679e9ff4",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489183_IPF_01_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "a42e3a88df7cb7f958c550086622b826c4b5d9770007dc3fc8d8a24d91d30f53",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489184_IPF_02_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "f2e5ebb922bc2375447ded7cb0c8f91810efa33208da758e2100c6f649378a7f",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489185_Donor_02_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "54812e60a97585dd85bc59974e23afe630b664ab1d4eb360a9b276a20347070a",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489187_Donor_03_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "7faff1f8f318558e26b1796ce6d08f44bba695bba2c4d2d6e6922c969b9202e1",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489188_IPF_03_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "1d8990474cf970dc36b41cf2f216f6ade00128bc8495cfc7b5913f77015521a3",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489189_Donor_04_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "ef0c7ff3127fab6a7d88fc324da5c791ffbf614b259b19cb0b56e4915a4679a1",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489190_IPF_04_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "675d1bc5b4a52f07a96ae7fc20859c06ecde3972d8b5868f6ddf13f9068b4c57",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489191_Donor_05_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "aef83f4c9dedc55f61e3b0b1a42bf8e04ea374cc49704e0436905dbe8201dd36",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489192_HP_01_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "23989a2ab5c4089fc8650cf673a7da8aa4888941a7b89646dff9f13388fdaa99",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489193_Donor_06_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "3ec54c31b5ab3782f7f060492b5e50444ab8df694dff6548cf38fe4816941267",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489194_SSc-ILD_01_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "fdf219b23f1dba4d66be9e53f1f4a10aff987668b39c45e6568036033d70b0a8",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489195_Donor_07_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "e00396fe72982f7eab66ac46142783585ddd2d834c461b3089ee7248f1b5c775",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489196_Myositis-ILD_01_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "5deb1afa4667dfb4b4f4779c818aff34edd2986d354ba00bd786f5d2b4883779",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489197_Donor_08_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "cc6ac02609d7f65d61f5ba38b33e25f30a6ccb1d5a55cfff8e8510c318e8b942",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489198_SSc-ILD_02_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "f942dd8371236edc8959051b985f957751386769209e4e0b017dba5ce95950cf",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_keys_v2/libraries.tsv",
+      "sha256": "46b5cc9e087f5bee7f5c4be5302fa685827a0b42c29cc72ffc184d5dd9e9dce5",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_keys_v2/keys.tsv.gz",
+      "sha256": "cfde8948dea05470e53cd526a8b40440df2185d06d96fbc11962e1103ea854e5",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_human_v1.py",
+      "sha256": "45e1a1b98105429c872e61330462cc1610880d9cd213506c3eee81aea80f59b8"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_keys_v2.py",
+      "sha256": "3c47c711c558174a0f09ea4422540649457d9e96d181d6eb6299f8cdbd59acbb"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/nb3_human_v1/subjects.tsv",
+      "sha256": "43563ae0577fce261cc32a8f10b2448f4b56c4bda9f6515f6d130102a0145cd0"
+    },
+    {
+      "path": "analysis/research/runs/nb3_human_v1/quality.tsv",
+      "sha256": "99e87ab0f3dda74a68971ee73dd1de190394a4f765c2cac26778feb92b0677cf"
+    },
+    {
+      "path": "analysis/research/runs/nb3_human_v1/detection.tsv",
+      "sha256": "bcff1beb96da2fee62868f1125608f2af3113e14fd916423bb82647e316376ec"
+    },
+    {
+      "path": "analysis/research/runs/nb3_human_v1/permutation.tsv",
+      "sha256": "276d1c036c19b761d9dd5c4fbb814adab31c755f09d75088f87394073a9ba0f8"
+    },
+    {
+      "path": "analysis/research/runs/nb3_human_v1/summary.tsv",
+      "sha256": "d5cb05677cc8f2a85547fa32a6daebf7573185a65178ecf1f6f74de007d8cf86"
+    },
+    {
+      "path": "analysis/research/runs/nb3_human_v1/drop_subject.tsv",
+      "sha256": "d86316b335f79f656c1ecf65c9c55eb86fcf3cf7a232ab1c6d4d8de8c03a4ace"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T13:53:54.340312+00:00"
+}
