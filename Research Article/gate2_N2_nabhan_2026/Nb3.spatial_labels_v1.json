@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.spatial_labels_v1",
+  "owner": "Nb3-D4",
+  "status": "frozen",
+  "analysis_type": "metadata",
+  "question": "Which compartments, treatments and pathology annotations can support the neighborhood and budding questions?",
+  "decision": "Determine eligibility for direct mouse reproduction, human within-field comparisons and bud-resolved staining before outcome analysis.",
+  "strongest_rival": "An unmatched treatment, merged samples or repeated pathology labels could assign the wrong local exposure.",
+  "discriminator": "Reconcile current GEO SOFT, supplementary inventories and archived mouse metadata. Inventory pathology annotations, spatial coordinates and duplicate cell labels.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_DESIGN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published results, A10/A22, prior Nb3 outcome summaries and Phases 1–2 exposed. Exploratory only. Target selection and controls informed by past outcomes. No independent validation.",
+  "biological_unit": "Mouse identity unresolved. Human sample and pathology region in this audit. Donor mapping required before inference.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Fields nested in cores. Repeated cell labels must not create replication. Source records known.",
+  "population_and_selection": "Full public GSE307128, GSE307112 and umbrella metadata plus corrected GSE250346 H&E labels. No outcome selection.",
+  "contrast": "Compare deposited block treatment and linkage with published AAV comparison. Check field support and public image inventory.",
+  "endpoint": "File and label support per core, class and region. No expression comparisons.",
+  "methods": "Require exact SOFT hash against original JSON. Record treatment, genotype and animal key availability. Tabulate unique IDs per field and label.",
+  "missingness_and_exclusions": "Record unavailable links and never infer subject IDs from block number alone.",
+  "multiplicity": "Coverage only. No hypothesis tests.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Availability in the checked source versions. No local phenotype or signal inference.",
+  "stop_rule": "Do not infer a mouse treatment contrast without a block key. No signed marker analysis without verified names.",
+  "inputs": [
+    {
+      "path": "raw_data/GSE307128/GSE307112_family.soft.gz",
+      "sha256": "ccf9077807094691a706f9483054b82d0d8e5185bad8e3386ef8c3a133ad8868",
+      "study_id": "GSE307128",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307128/GSE307128_family.soft.gz",
+      "sha256": "995d2f7f4e3bed5533a61331a22a0d9300e4ea3f8dde4b6d81308d3fd69f4a38",
+      "study_id": "GSE307128",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307128/GSE307128_filelist.txt",
+      "sha256": "e2dece09ef19419d4d4c2a2309de1ab06b00d2988e6700f137d42619e0213a01",
+      "study_id": "GSE307128",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307128/GSE307351_family.soft.gz",
+      "sha256": "b31914ebb20aa8df32cccddf0d2fb5d1989a28defa5d54d3fb45fa02a55828dc",
+      "study_id": "GSE307128",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307128/GSE307351_filelist.txt",
+      "sha256": "172d857555a543bb181a1266df42fadf2367d69551c1e17cebf9ad8b7c05769b",
+      "study_id": "GSE307128",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R5_v1/GSE307128_metadata.json",
+      "sha256": "8d416bb64efd19985f18d3924c63d8a3bb43566a2d7bd6da1fb3e30a5a170521",
+      "study_id": "GSE307128",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_HE_annotations.tar.gz",
+      "sha256": "902bf4ce42a336b054d0616847c8155c7708bcfb6d9df30f339d6e7d45abe87b",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_RDS_README.txt",
+      "sha256": "3ecdabf1ecd4581a6472e397b21c6ac0d31fbfa9904afff8482f8b03fe07aab6",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_remove_coordinates_VUILD105MA1.csv.gz",
+      "sha256": "f91c14969cea719902359da48f2c46ae1ad4fa11e9727038fbcaf964892a7fc4",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_remove_nuclei_VUILD105MA1.csv.gz",
+      "sha256": "3e2dec3fc631b4c62e8c6fb1b26e402b37cb9f5e977f830214f043f5573e2d36",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_spatial_labels_v1.py",
+      "sha256": "39b3154fc93aba13cbaadb8be2293bd7fa84e79bd8bc3c16bbe8b2264fc0c2fb"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_spatial_labels_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "blocks.tsv",
+    "files.tsv",
+    "cores.tsv",
+    "labels.tsv",
+    "fields.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial specification for the article-local comparison. No replacement of historical results."
+}
