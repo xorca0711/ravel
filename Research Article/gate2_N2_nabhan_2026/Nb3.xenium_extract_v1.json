@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.xenium_extract_v1",
+  "owner": "Nb3-D4",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Which corrected panel measurements can be linked to a single unambiguous pathology instance and donor?",
+  "decision": "Make the field comparison conditional on unique identities and integer count support.",
+  "strongest_rival": "Duplicated cells, mixed captures or a transposed assay might yield spurious local patterns.",
+  "discriminator": "Most ILD core prefixes changed between annotations and Seurat. Require exact suffixes for every annotated nucleus in a core, a unique full match within the same SOFT donor and TMA and a bijection among retained cores. Verify VUHD090 by literal SOFT title. Preserve old H&E field names as keys. Exclude the entire three-donor merged-capture set even where cell names appear distinct.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_DESIGN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published results, A10/A22, prior Nb3 outcome summaries and Phases 1–2 exposed. Exploratory only. Target selection and controls informed by past outcomes. No independent validation.",
+  "biological_unit": "Nuclei in one pathology instance per core grouped by study donor. No cross-study pooling.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Subset of GSE250346. Same-source reproduction only. Initial eligibility and pathology support exposed.",
+  "population_and_selection": "All exact H&E labels with unique fields, donors and coordinates. Remove all VUILD104, VUILD48 and VUILD105 captures because prior names and FOV boundaries can be ambiguous.",
+  "contrast": "Compare pathology key support with the corrected count slot and remove multiply annotated rows.",
+  "endpoint": "Archive fixed panel raw counts and depth per eligible nucleus and label support per core.",
+  "methods": "Stream first Seurat counts matrix by column, verify dimensions, names, integer nonnegative entries, full-cell identifiers and source donor keys. Preserve only the prespecified marker subset and 343-probe total.",
+  "missingness_and_exclusions": "The 343 probes do not include TAGLN. Omit this secondary marker without substitution. Reject incomplete and ambiguous matches. Retain a row-level count by exclusion reason. Other pathology instances remain unobserved.",
+  "multiplicity": "No spatial comparison tested at this step.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Nuclear expression within annotated tissue only. No distance or disease inference.",
+  "stop_rule": "Stop on missing probes, reused identities, unexpected matrix layout or no eligible measurement.",
+  "inputs": [
+    {
+      "path": "raw_data/GSE250346/GSE250346_Seurat_GSE250346_CORRECTED_SEE_RDS_README_082024.rds",
+      "sha256": "f97b6e20365715fed5e96e831304f86e32e5dbefaeada6d58668a805fd4ebbdd",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_HE_annotations.tar.gz",
+      "sha256": "902bf4ce42a336b054d0616847c8155c7708bcfb6d9df30f339d6e7d45abe87b",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_family.soft.gz",
+      "sha256": "b5c4da4694a7681d5b3f7949a8e933864629f4d3bd9faa4ff4571556e0421da4",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_xenium_keys_v2/probes.tsv",
+      "sha256": "ff56afd4c5aa9d31f479f11ebd2f42892beca53e0b95836fa0f87190b485612f",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_xenium_keys_v2/source.tsv",
+      "sha256": "5a147028bf027770d6b78fa78cfcd51102666326141cbd1cb3b7d4e81c8a2278",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_xenium_keys_v2/rds_keys.tsv",
+      "sha256": "47627c62c4a308a4b5476bd9b5db2bd36b79f2ec0c0060a13789c70df211a31e",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_remove_nuclei_VUILD105MA1.csv.gz",
+      "sha256": "3e2dec3fc631b4c62e8c6fb1b26e402b37cb9f5e977f830214f043f5573e2d36",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_xenium_extract_v1.py",
+      "sha256": "34f36349def18c4b3901c0d1da2bd322a9ef67880ef84863a4654e0770859788"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_spatial_labels_v1.py",
+      "sha256": "39b3154fc93aba13cbaadb8be2293bd7fa84e79bd8bc3c16bbe8b2264fc0c2fb"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_xenium_keys_v2.py",
+      "sha256": "ace4b6a6e3da7be4472ca4658e5e8bddbc443fa18ccdb2aa6490f7d363ad2158"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_xenium_extract_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "crosswalk.tsv",
+    "inclusion.tsv",
+    "spatial.tsv.gz",
+    "field_support.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial specification for the article-local comparison. No replacement of historical results."
+}
