@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.extension_check_v1",
+  "owner": "Nb3-D5",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "How do the same loss-associated promoters behave across the full Q1 comparator set, and do the observed RNA profiles change between day 14 and late recovery?",
+  "decision": "Report Q1 through Q7 readback and all comparator results with directional sensitivity.",
+  "strongest_rival": "A selective median may reflect one gene or target. Missing tags, mixed spots and changing cell selection can change a recovery contrast.",
+  "discriminator": "Hold the original promoter classification, recompute summaries and drop one gene or sample. Preserve the original Q7 exclusions and report sensitivity.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/Q6_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published results, A10/A22, prior Nb3 outcome summaries and Phases 1–4 exposed. Exploratory only. Target selection and controls informed by past outcomes. No independent validation.",
+  "biological_unit": "Screen wells by target, sample tags by day, spatial sections by age and day. No pooled replication.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Published results and Nb3 phase 1-4 summaries known. Reused conditions, different assays and shared source wells confer no independent replication.",
+  "population_and_selection": "All eleven existing target effects, previous 349 links, frozen chromatin classification, second time-course definition and all eligible spatial slides. Q1, initial Q7 and chromatin results observed.",
+  "contrast": "Within target compare RNA for promoters with lower accessibility after Nkx2-1 deletion versus remaining genes. Compare terminal collections at days 42 or 63 with day 14 for each arm.",
+  "endpoint": "Difference of medians, leave-one-gene and leave-one-tag ranges, computational deviations.",
+  "methods": "Use Python statistics medians, independent integer lattice edges, unadjusted rank correlations and manual ATAC arithmetic. Reference switches retained. Check absolute arithmetic gaps below 1e-7 or 1e-6 for ATAC.",
+  "missingness_and_exclusions": "No imputation, exclusions as in original runs. No omission estimate below two samples on either side.",
+  "multiplicity": "Exploratory estimates, full prespecified panels and sensitivity analyses. No inferential testing or family of confirmatory claims.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "After-exposure descriptive comparison. Neither a time effect in the same animal nor cross-compartment intervention.",
+  "stop_rule": "Stop if panel identities or paired numerical calculations disagree.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/linked.tsv",
+      "sha256": "347bd38a29f177eecb0e19afa2ebc02740e13b17718a3a99b499e24c476d6218",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/summary.tsv",
+      "sha256": "cbec5c830916cbc96645dd00adc843a630dc3f21627e48ac443b844ffce91687",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/markers.tsv",
+      "sha256": "417df7978fedcd2af49a906a42069779c14fa4bb1f9da6be191103e7ea03b7ba",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_chromatin_v1/sites.tsv",
+      "sha256": "d00401c0ae41d91cb7dc73e37a08193a16cc23d8ee513b87295ff8f3943fc801",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_chromatin_v1/specificity.tsv",
+      "sha256": "8b071dee0327efd5973a38f0ad5757096ede4648a5ed44053bec6304a70df8a5",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_timecourse_v2/samples.tsv",
+      "sha256": "a33fabdd93215e9925ef72e4aebe420c774e0f7693bc83f6d5833660a788fe5b",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_timecourse_v2/summary.tsv",
+      "sha256": "99ebe00b7a2dbd0936e9f111eab166f814950353faeef83d463722800fdb7d57",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_recovery_v1/estimates.tsv",
+      "sha256": "05e5c1939dcfb6b359aeadaf24d3c9a05c373f877ff8ad73572e43216a7295e3",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_recovery_v1/spots.tsv",
+      "sha256": "3042f03f50c3ef583be67736f96e9c646a939f58173af84aee3f81c2e78bd730",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_extension_check_v1.py",
+      "sha256": "8faadb3c148756b9228d431a51ce722411b43d273c04ddcac8125b1cca0dc7c6"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_extension_check_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "all_targets.tsv",
+    "recovery.tsv",
+    "readback.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial specification for the article-local comparison. No replacement of historical results."
+}
