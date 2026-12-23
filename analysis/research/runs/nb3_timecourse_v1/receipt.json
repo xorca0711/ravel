@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.timecourse_v1",
+  "owner": "Nb3-D6",
+  "contract": "Research Article/gate2_N2_nabhan_2026/Nb3.timecourse_v1.json",
+  "contract_sha256": "5a6ad92682ac5aa8afb01a22f95fbd7e136d20265e6e6b39a9054ae17aee5f66",
+  "git_commit": "243719b0f1a6849b56927e8fe370b2fe8b4a7523",
+  "started_at": "2026-12-23T00:48:06.434067+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_timecourse_v1.py",
+    "analysis/research/runs/nb3_timecourse_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/Nb3_57/264278.soft.gz",
+      "sha256": "b0bdb67556a0ea4a3c0f932c2391555b76253215f6201c36faec2d1d669436c0",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/264278files.txt",
+      "sha256": "6a4b7dbb35c52f47c17624d131c3caf9fc553b24c62116ff476860d65fd0e4b8",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215373_matrix_inflection_demulti_day00UT.txt.gz",
+      "sha256": "ecaefb193498569eba3e94e21c09125855406db8d8b42912e81fa365305ea008",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215375_matrix_inflection_demulti_day03BLM.txt.gz",
+      "sha256": "8f2315eb86e84b8c789909b24a264808bedbec3fd5201a72cffbcfe1e64456c1",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215377_matrix_inflection_demulti_day07BLM.txt.gz",
+      "sha256": "02b375b9e4a22ff578d2da629cabdebf01f85cb91731fff2ad14302725bf90b1",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215379_matrix_inflection_demulti_day14BLM.txt.gz",
+      "sha256": "281c73a18ddd52d338594d781d841184e3c2fbf3c1e4cea3aa7e93cef2d097f3",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215381_matrix_inflection_demulti_day28BLM.txt.gz",
+      "sha256": "8d45a56b1a252e20c6bd54426be97a633902119bcda6e4ebe9ea212441e25c6e",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215383_matrix_inflection_demulti_day42BLM.txt.gz",
+      "sha256": "cf0a884308c5d0feffa6f60247e03f44873c7385993d4256edc96a6644e6c429",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215385_matrix_inflection_demulti_day63BLM.txt.gz",
+      "sha256": "a11388222f578244428f08f1012641154f12125b2df8e97ed3f0c194f457b487",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215387_matrix_inflection_demulti_day7day14LPS.txt.gz",
+      "sha256": "eba395f261b1f3753b9ec516104507920e0bac3c3a25610a422074e8c215dbcd",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215389_matrix_inflection_demulti_day42LPS.txt.gz",
+      "sha256": "f865970fa129e3fe5cddf6383ed17d78f9cf03d01b1a9352d56d7071a8d1a091",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_timecourse_v1.py",
+      "sha256": "0655f1c389413653dd5fc418f8ea643ff8a5d3925e8571ffa0ff5ad2e6799f75"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/nb3_timecourse_v1/samples.tsv",
+      "sha256": "a730bd84b6b410135de1adb83cdb72c92ed9fa44a97d997639be927dc7e8cce1"
+    },
+    {
+      "path": "analysis/research/runs/nb3_timecourse_v1/tags.tsv",
+      "sha256": "b1b66278dff4ec1c2f9a246149f78391d1c90aa71a19e58d2ed18b05e718f06e"
+    },
+    {
+      "path": "analysis/research/runs/nb3_timecourse_v1/genes.tsv",
+      "sha256": "c2591f93e5bda3e9f7375e8786cab099fff4b4d93a652e46e3d4024719238d00"
+    },
+    {
+      "path": "analysis/research/runs/nb3_timecourse_v1/features.tsv",
+      "sha256": "e15f37aed8d58a713f0bfbd0efdcda8209507fbd6785bc759b8979af2fc8258d"
+    },
+    {
+      "path": "analysis/research/runs/nb3_timecourse_v1/summary.tsv",
+      "sha256": "7b3b3b55b19f69d0369f49cb8664134afa19523a9df5a967e07e296642a39874"
+    },
+    {
+      "path": "analysis/research/runs/nb3_timecourse_v1/within_day.tsv",
+      "sha256": "adc678badd24c2c0182c65af5fd4bc41ada4734a5e5c97bf64c80dc7b687c0eb"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-23T00:51:38.371203+00:00"
+}
