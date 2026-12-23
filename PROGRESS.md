@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-12-23 — Nabhan article guide
+
+The [Nabhan 2026 README](Research%20Article/gate2_N2_nabhan_2026/README.md) now connects the eight reading questions to the seven exploratory phases, summarizes the biological comparisons and links Figures 1–19 and S1–S3. Figures 12, 16, 17 and 19 appear inline. This documentation update preserves the existing analyses, claim grades and source limitations. The next evidence needed for the budding question is AT1 and AT2 staining linked to bud and lumen boundaries within the same organoid.
+
 ## 2026-12-23 — Nabhan Phases 5–7
 
 - Completed [Q6 chromatin, Q7 recovery and Q1 comparator analyses](Research%20Article/gate2_N2_nabhan_2026/reports/PHASE57_RESULTS.md) locally and added [Figures 16–19](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md#figure-16-chromatin-near-slc34a2-and-matched-gene-expression). The selective *Slc34a2* shift was small. Epithelial and stromal recovery diverged. *Becn1* had a larger gastric response than the other selected autophagy targets.
