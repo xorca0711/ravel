@@ -40,6 +40,19 @@ for this scaffold. SpaceRanger processing in inspected sample metadata is
 * [GSE307128](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307128) remains a [metadata comparison](../../analysis/research/runs/nb3_spatial_labels_v1/blocks.tsv). AAV versus bleomycin, mouse keys, timing and section-to-region mapping remain unresolved.
 * [GSE250346](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE250346) supplies the [corrected Seurat assay and H&E annotations](Nb3.xenium_extract_v1.json). We used one uniquely matched complete barcode set per core within donor and tissue array. The [crosswalk](../../analysis/research/runs/nb3_xenium_extract_v1/crosswalk.tsv) preserves partial candidates. We excluded three donors with merged captures and discarded overlapping annotations. The assay has 343 genes and lacks TAGLN. [Neighborhood results](reports/PHASE34_RESULTS.md) use donors as the biological unit and keep controls separate. They address spatial association only.
 
+## Phases 5–7
+
+[Results, sample counts and limits](reports/PHASE57_RESULTS.md) · [Figure gallery](FIGURES.md#figure-16-chromatin-near-slc34a2-and-matched-gene-expression)
+
+| Question | Public material | Role and unit |
+|---|---|---|
+| [Q6](reports/Q6_PLAN.md) | GSE158024, GSE247271, UCSC mm10 RefGene | AT2 ATAC after *Nkx2-1* deletion and ChIP peak overlap across 12 linked regions, two promoter windows and the matched gene set. |
+| Q6 | GSE247130 | Pooled *Cebpa* comparison, one pool per genotype. |
+| [Q7](reports/Q7_PLAN.md) | GSE264278 | Injury time course, 62 assigned sample tags. Version 1 retained for low coverage. Version 2 uses relative lineage enrichment. |
+| Q7 | GSE234198 | Six of eight Visium sections eligible. Restrict inference to within-section associations. |
+| Q7 | GSE276934 and Zenodo 10930946 | Human metadata eligibility only. Shared TMA or insufficient channel support. |
+| [Q1](reports/Q1_PLAN.md) and Q6 | GSE307112 | Same day-14 well data as prior phases. Eleven target contrasts and three control choices. |
+
 ## Existing comparators, not newly independent validation
 
 - **Toth 2023**, [DOI](https://doi.org/10.1038/s41467-023-44184-0),

@@ -12,6 +12,12 @@ An additional source search used `Habermann GSE135893 overlap Reyfman explant do
 
 [Phases 3 and 4](PHASE34_RESULTS.md) connect Q4 and Q7 through CTHRC1. In the screen, a smaller association remained after matching organoid number and size. In the [Vannan study](https://www.nature.com/articles/s41588-025-02080-x), the within-field RNA comparison depended on relative distance and tissue selection. The data leave open whether a shared feature of damaged tissue produces the pattern. Distinguishing that explanation from a return effect on intact AT2 cells requires a verified recipient identity and temporal order. The [source refresh and design](PHASE34_DESIGN.md) record the literature and data decisions. Q8 still needs regional staining in the same organoids.
 
+## Extension literature and observations · 23 December 2026
+
+The three plans record the primary studies, search terms and accession roles. [Q6](Q6_PLAN.md) compares the binding and accessibility evidence with the phosphate and lung adenocarcinoma precedents. [Q7](Q7_PLAN.md) asks whether recovery and spatial patterns fit persistent coupling of epithelial and fibroblast responses. [Q1](Q1_PLAN.md) compares developmental Beclin evidence with autophagy, endosomal and stress alternatives.
+
+The [observations](PHASE57_RESULTS.md) narrow each interpretation. The *Slc34a2* RNA contrast is modest, spatial associations vary between sections and similar chromatin-linked changes do not predict a shared gastric response. The screen is reused across Q6 and Q1. The two human metadata checks add no independent validation.
+
 ## Published starting point
 
 [Nabhan et al., PNAS 2026](https://doi.org/10.1073/pnas.2606113123) report per-well profiles in Figs. 3–4, human AT2 clusters in S6, a perturbation-associated component in S7F, and mouse spatial distributions in Fig. 5 and S9. S10 reuses Toth data. The organoids pair mouse epithelium with human fibroblasts. They lack immune cells and may miss species-specific signals. The Discussion's contact-dependent interpretation and the Results' local paracrine model can both produce short-range associations. Spatial enrichment alone cannot adjudicate them.

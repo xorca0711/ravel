@@ -1,5 +1,11 @@
 # Current project state
 
+## 2026-12-23 — Nabhan Phases 5–7
+
+- Completed [Q6 chromatin, Q7 recovery and Q1 comparator analyses](Research%20Article/gate2_N2_nabhan_2026/reports/PHASE57_RESULTS.md) locally and added [Figures 16–19](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md#figure-16-chromatin-near-slc34a2-and-matched-gene-expression). The selective *Slc34a2* shift was small. Epithelial and stromal recovery diverged. *Becn1* had a larger gastric response than the other selected autophagy targets.
+- The first time-course exclusion rule left too few epithelial cells. Preserved v1 and recorded v2 with competing lineage scores after exposure. Six checks covered 583 values. Research gate and targeted tests passed. No cloud settings changed.
+- Next evidence needed before mechanistic interpretation includes a validated AT2 phosphate readout, genotype-resolved spatial neighbors and comparable editing evidence for the autophagy targets. Secondary human sources were screened only. No independent human replication or claim decision.
+
 ## 2026-12-22 — Nabhan Phases 3 and 4
 
 [Results and decision limits](Research%20Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md) · [Figures 13–15](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md#figure-13-epithelial-transition-scores-and-fibroblast-rna) · [PDF](analysis/research/runs/nb3_gallery34_v1/Nb3_phase3_4.pdf)
