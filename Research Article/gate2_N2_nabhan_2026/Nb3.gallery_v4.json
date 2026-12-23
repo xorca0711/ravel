@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.gallery_v4",
+  "owner": "Nb3-D1",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "How robust are the human coexpression, time-specific mouse and occupancy comparisons from Nb3 D1 and D2?",
+  "decision": "Show complete estimates, sensitivity to gene choice, sample support and control dependence in the existing Nb3 gallery.",
+  "strongest_rival": "Display averaging can conceal source-specific and sparse-sample differences, assay limitations and normalisation dependence.",
+  "discriminator": "Plot subjects and mice individually and compare technical omission ranges and matched backgrounds. Recheck sample summaries independently.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/FOLLOWUP_RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Reuses published findings, Nb3 marker results and prior A1, A8, A13 and A23 work. Both source cohorts and related outcomes have been seen. No independent validation or confirmation.",
+  "biological_unit": "Human subject, labelled mouse capture, or technical epithelial well according to panel. No pooling across models.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Renders only completed analyses on the same inputs. No new subjects or independent validation.",
+  "population_and_selection": "All eligible profiles from the two phases, including unstable comparisons. All results exposed during design. Fifty-cell subset is descriptive sensitivity only.",
+  "contrast": "Display observed estimates against shuffle or alternate definitions. Include per-source subject medians and cell counts, sensitivity to a descriptive 50-cell display floor and single-library subsets. Compare three organoid references.",
+  "endpoint": "Gallery figures 10 to 12 and summary data for phase 1 and 2 responses.",
+  "methods": "Aggregate by reported subjects without cell weighting. Check independent human arithmetic, recompute mouse ranks and scores, verify control effects and archive bounds. Display occupancy contrasts and separate marker medians. Render PNG, editable SVG, PDF and joint PDF.",
+  "missingness_and_exclusions": "Show eligibility and omit unavailable estimates without substitution. No extra fitting or reclassification.",
+  "multiplicity": "Descriptive selected displays supported by all sensitivity tables. No testing or new disease effects.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Transcript associations only. No causal switching, spatial pods, binding activity or reversibility.",
+  "stop_rule": "Stop on mismatched source arithmetic, units or pairing before generating the final set.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/nb3_human_v1/subjects.tsv",
+      "sha256": "43563ae0577fce261cc32a8f10b2448f4b56c4bda9f6515f6d130102a0145cd0",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_human_v1/summary.tsv",
+      "sha256": "d5cb05677cc8f2a85547fa32a6daebf7573185a65178ecf1f6f74de007d8cf86",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_human_v1/detection.tsv",
+      "sha256": "bcff1beb96da2fee62868f1125608f2af3113e14fd916423bb82647e316376ec",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_audit_v1/human_check.tsv",
+      "sha256": "acf355fe4aafd089e7e51897d385a2c56a3491b56ad4d49dfe4a26b1e9840bf6",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_audit_v1/binding_check.tsv",
+      "sha256": "7184bfc4663126e4b54e6c409d1ab52da79d12840cd63e55511ed25d0564c25a",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_mouse_v1/samples.tsv",
+      "sha256": "504fd4ff0bf405cf2f0c149866d5b5056abbfae411bdf9e8fd7509641c58b1b2",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_mouse_v1/genes.tsv",
+      "sha256": "ddf56ffbef520c8b6f81aac71cb894454d4f2f942b226d92eaa10cb3c3712ff6",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_mouse_v1/day.tsv",
+      "sha256": "8ac0307de34c25ae5f04229e8e8cf313ccf937c6fb21f4a3bed6d781d4103e89",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_mousekeys_v1/checks.tsv",
+      "sha256": "830499ec778c6970502b2c808767781145e66b92a33a3730cfebbb420f32ea2d",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_binding_v1/effects.tsv",
+      "sha256": "77d5ca89a9ff8f4556da235e02af37ba4fb3003afaec7188d144f157b2eda13d",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_binding_v1/markers.tsv",
+      "sha256": "871dda6dccf8f72dd387e71a736f35ce625f46a5d5955424f0d6ef953d8123bc",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_binding_v1/omit.tsv",
+      "sha256": "2a0c2d36d3d1d4008436edce163a2b42ddd5ebeec23ce4b76bc91728f074d214",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_binding_v1/archive.tsv",
+      "sha256": "10e91d61cd83c8e55fa2e9a6a4b3c1d904d446f01c466d4bd7b92f103b41d6ff",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_habermann_v1/subjects.tsv",
+      "sha256": "8031d925b656635350aeb6f2de8e0c8e20855a659531a3f0190afd199a60971d",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_habermann_v1/linkage.tsv",
+      "sha256": "09afa22c569116496608a7af4928e549a3ee9749e786ec4eb038603ecf23c39a",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_habermann_v1/detection.tsv",
+      "sha256": "589f5d6a0171177cad1a6ef9192e646af5e946918d2da7c6a19d0da3844d0361",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c",
+      "study_id": "Ravel figure palette",
+      "role": "context",
+      "unit_ids": [],
+      "independence": "not_applicable",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_gallery_v4.py",
+      "sha256": "801cc94c54a97b2563febca587ed658cd6789bfe10e31b68c6f5db7edf1ac301"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_gallery_v4.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "cohorts.tsv",
+    "targets.tsv",
+    "Nb3_phase1_2.pdf",
+    "Nb3_F10_human.png",
+    "Nb3_F10_human.pdf",
+    "Nb3_F10_human.svg",
+    "Nb3_F11_mouse.png",
+    "Nb3_F11_mouse.pdf",
+    "Nb3_F11_mouse.svg",
+    "Nb3_F12_binding.png",
+    "Nb3_F12_binding.pdf",
+    "Nb3_F12_binding.svg"
+  ],
+  "amendment_of": "Research Article/gate2_N2_nabhan_2026/Nb3.gallery_v3.json",
+  "amendment_reason": "Restore the Nb3 palette in quantitative marks and diverging heatmaps. Keep the black Times New Roman text, axes, labels and v3 spacing. No data or estimator changes."
+}

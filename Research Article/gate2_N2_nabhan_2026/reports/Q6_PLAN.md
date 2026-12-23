@@ -1,0 +1,19 @@
+# Q6 · Does SLC34A2 loss preferentially affect NKX2-1-dependent genes?
+
+Phase 5 · Nb3-D5 · 23 December 2026 · Exploratory, before new endpoint calculations
+
+[Phase 2](DIALOGUE_RESULTS.md) found a −0.114 median log₂ change relative to matched genes for *Slc34a2* across 349 AT2 promoter links. The [A23 dossier](../../../docs/research_dossiers/A23.md) already reports a single human PAM case and a negative coordinated transition panel. No additional human replication is implied. This extends the earlier comparison by using loss of accessibility to discriminate among occupied promoters.
+
+## Premises and alternatives
+
+* [Little et al., Fig. 2c–d](https://www.nature.com/articles/s41467-021-22817-6) measured adult AT2 chromatin after *Nkx2-1* deletion. [Hassan and Chen, adult AT2 ChIP comparisons](https://www.nature.com/articles/s41467-024-48632-3) implicate CEBPA recruitment of NKX2-1. A locus with binding and accessibility loss is a candidate for regulation. An associated peak can regulate another gene.
+* [Zhu et al., Figs. 4–5](https://www.nature.com/articles/s41417-025-00928-2) connect SLC34A2 gain to LRRK2 and TTF-1 activity in cancer cells. [Lv et al., Figs. 3–4](https://pubmed.ncbi.nlm.nih.gov/37139431/) support a phosphate and JNK/p38 repair mechanism. [Uehara et al.](https://www.nature.com/articles/s41467-023-36810-8) document mineral and inflammatory consequences. Selection, injury or altered cell fractions could mimic reciprocal regulation.
+
+## Comparisons
+
+1. Inspect UCSC mm10 RefSeq *Slc34a2* TSSs, local NKX2-1 and CEBPA ChIP peaks [GSE247271](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247271), and prior adult AT2 binding sites linked by Little. Quantify overlap separately for controls and *Cebpa* mutants. Use 7-week NKX2-1 and 6-week CEBPA profiles. Examine the [pooled multiome](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247130) as a descriptive cross-check only if condition keys are supportable. [Previous mapping limit](../../../docs/research_dossiers/qualification_2026-10-03/RESULTS.md).
+2. Use the two control and two mutant AT2 tracks from [GSE158024](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158024). Integrate deposited pileup over each site after equalizing total autosomal area. Report individual tracks, peak calls and relative changes. Restrict primary links to the prior 1 kb class b pairs. Use the closest site with deterministic ties. Flag sites where both mutant values lie below both controls and both controls have a called accessible peak. This ranking rule is descriptive. Check a continuous association and an independent ChIP overlap filter.
+3. Compare existing day-14 [GSE307112](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307112) matched RNA differences at these sites versus the remainder. Use TIGIT, tdTomato and joint controls, first checking *Nkx2-1* itself. A negative selective difference after *Slc34a2* targeting with calibration in the same direction favors a selective component. A similar decline across groups favors broader disruption. The sites and wells are technical observations, not independent animals.
+4. Use the [Q1 screen](Q1_PLAN.md) to compare alveolar, ER, oxidative, alternative phosphate transport, stress kinase transcript and gastric changes. No intracellular phosphate, kinase phosphorylation or validated phosphate deprivation signature is available. Do not infer phosphate levels, mutual regulation or transport rescue from those RNA measurements.
+
+The search on 23 December 2026 used GEO sample descriptions, article text and PubMed abstracts. Terms included “SLC34A2 AT2 phosphate 2026 LRRK2 NKX2-1”, “NKX2-1 Sftpc AT2 mutant ATAC” and “CEBPA restricts alveolar GSE247271”. Peak, signal and expression measurements are reused within studies. Exclude missing features without imputation. No confirmatory testing or human claim decision.

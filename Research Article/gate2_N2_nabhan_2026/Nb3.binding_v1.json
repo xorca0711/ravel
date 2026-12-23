@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.binding_v1",
+  "owner": "Nb3-D2",
+  "status": "frozen",
+  "analysis_type": "exploratory",
+  "question": "Do Becn1 and Slc34a2 perturbations recapitulate the Nkx2-1 perturbation pattern at genes with independently documented AT2 promoter-proximal occupancy?",
+  "decision": "Assess calibration first. Convergence warrants a direct functional comparison. Divergence weakens the shared broad transcriptional model.",
+  "strongest_rival": "Generic stress, growth, plate and shifted epithelial mixture, or shared expression level explain a marker resemblance.",
+  "discriminator": "Compare target-minus-control changes for independently linked genes versus similarly expressed genes without a listed peak, alongside gastric, AT2, AT1, stress, transition and comparison-site classes.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/FOLLOWUP_RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Reuses published findings, Nb3 marker results and prior A1, A8, A13 and A23 work. Both source cohorts and related outcomes have been seen. No independent validation or confirmation.",
+  "biological_unit": "Epithelial preparation unknown. Technical day-14 chimeric wells only. No between-animal uncertainty.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Wells grouped within plate and repeat labels. All contrasts reuse GSE307112, controls and gene backgrounds. Little is an independent annotation, not replication.",
+  "population_and_selection": "Use archived mouse QC and TMM effective sizes. Little 2021 Supplementary Data 1 adult AT2-only category b within 1 kb of assigned TSS, unique symbol, protein-coding, mean log2(CPM + .5) above 1.5 outside contrasts. Remove targets, panels and stress genes. No outcome-selected markers enter set construction.",
+  "contrast": "NKX21 calibration, BECN1, KEAP1, TRP53, SLC34A2 versus same-plate TIGIT, then TDTOMATO and joint references. Classes a, c and d and 2 kb window as sensitivities.",
+  "endpoint": "Median within-pair difference in voom log2 contrast across eligible promoter-associated genes. Matched gene has no Little link and baseline distance at most 0.1 log2. Report unmatched counts and control reuse.",
+  "methods": "Check archived count hash, library totals, QC, repeat/positions and TMM. Fit voom weighted linear contrasts per plate. Match nearest baseline with replacement. Compare archived joint effects and direct weighted means. Fixed-weight single-well deletion. Report individual panel genes separately.",
+  "missingness_and_exclusions": "No substitution of missing genes. Omit multiply assigned near categories, ambiguous symbols, out-of-range matches and low expression from occupancy estimate. Keep all panels descriptive.",
+  "multiplicity": "One primary occupancy summary per contrast. Show all comparisons and sensitivities without null testing, gene-level significance or selecting favorable endpoints.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Unsigned occupancy-stratified RNA change. No functional activity, differentiation, direct regulation, phosphate transport or feedback inference.",
+  "stop_rule": "Stop on inconsistent matrix, QC, target map, unsupported plate contrast or archive mismatch. If calibration is absent or unstable, withhold NKX2-1 interpretations and report the profile.",
+  "inputs": [
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/mouse_counts.bin",
+      "sha256": "cc4fed4dc3071cbab69e09f72ede6c1a71988736490ff9d5d03ffea5af8a6e57",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/mouse_libraries.tsv",
+      "sha256": "9ba870a102f46552385e452dc2dcfa24ab7660820ea1d61ea2a91536309b04a2",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/mouse_genes.tsv",
+      "sha256": "ef7b15ad196631577794ff2a369aeba9ec5831f1df467a24f13c1e240e9d069a",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/crosswalk.tsv",
+      "sha256": "2af7821348059e14a10e86f84989209b8e086602d198b522ff858e4268d3f85c",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/panels.tsv",
+      "sha256": "cd2b35b2bb72f9af6c95003b97bc83aed26d9905339a7a94f8326ddd690088fc",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/DE/mouse/BECN1.tsv.gz",
+      "sha256": "32a2e87fc23289653fa6a794028b72da9a34fce9049c8d02a6e435b438785972",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/DE/mouse/KEAP1.tsv.gz",
+      "sha256": "55eb5acfd90be3a7f41d44731e2478313d21a9fd294a057970e24436f83c9a48",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/DE/mouse/NKX21.tsv.gz",
+      "sha256": "c529257f594c7f85c76ac07195ab16fd99f0367fe49780918bfeb333e7e4e900",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/DE/mouse/SLC34A2.tsv.gz",
+      "sha256": "37e6b5c2d6914048c5548ca4aebeeda45e188929bd65621359a53bb65e8a37f0",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/DE/mouse/TRP53.tsv.gz",
+      "sha256": "c90c4ae65c2f15ef81702ee64c0652266b06c85bc013eab84d574c3d13657972",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R2_v1/extraction_record.json",
+      "sha256": "5df3f8973cc7bc4ebd8d9d8349a50a7b7bf4907717a83fac26e6e5ff63915756",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R2_v1/DE_manifest.json",
+      "sha256": "0269fbc6c768e03a9aee42a3694da1b776f1515ad6c03172b847e93bd0703ea5",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R2_v1/library_qc.tsv",
+      "sha256": "a119e9b6a40f2e5d321990313e57c8412f48da7b50c2feaac16c8c4be398a0ad",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R2_v1/mouse_normalization.tsv",
+      "sha256": "31c547f1175ef89c717019666297885a994ba9a757a5f915ae3e728f254a98e1",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Little2021/41467_2021_22817_MOESM4_ESM.xlsx",
+      "sha256": "44013305d8dd6117bf59c19f65641cbdf8384cd2a0c50b9ad028632bf6a8bd3f",
+      "study_id": "Little2021",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_binding_v1.py",
+      "sha256": "61b15e7681c5bae9c3c615868ae6b646ada3bce53e8cfb4ba9ac717a3b09b5cc"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_fit_v1.R",
+      "sha256": "5e59eb9895da57abc00fdd53134adbf9924647587ec975a14f0cdae93afa1c52"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_binding_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "peak_links.tsv",
+    "matches.tsv",
+    "effects.tsv",
+    "markers.tsv",
+    "wells.tsv",
+    "omit.tsv",
+    "archive.tsv",
+    "session.txt"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial specification for the article-local comparison. No replacement of historical results."
+}

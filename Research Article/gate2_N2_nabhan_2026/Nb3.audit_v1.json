@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.audit_v1",
+  "owner": "Nb3-D1",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Can raw label joins and independent arithmetic reproduce the primary profiles, and is a second human source eligible for the same panel?",
+  "decision": "Hold interpretation on any material inconsistency. Check Habermann donor linkage, labels and missing features before outcome access.",
+  "strongest_rival": "Misaligned barcodes, genes, technical wells or reused subjects.",
+  "discriminator": "Recalculate from the transpose using raw barcodes and separate regression. Compare matched joint-reference medians to archival gene-level results. Check independent cell fingerprint collisions across datasets.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/FOLLOWUP_RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Reuses published findings, Nb3 marker results and prior A1, A8, A13 and A23 work. Both source cohorts and related outcomes have been seen. No independent validation or confirmation.",
+  "biological_unit": "Human subject and technical organoid well. Previously analysed sources. Habermann metadata only.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "No independent biological validation claimed. Absence of barcode, gene-count and UMI collisions cannot establish distinct donors.",
+  "population_and_selection": "All linked Reyfman AT2 cells, five planned contrasts, all annotated Habermann samples.",
+  "contrast": "New versus archived matched pairs, independent human coefficients versus initial implementation. Confirm matrix alignment and feature coverage in the second source.",
+  "endpoint": "Absolute numerical differences, matched units and feature support for same-panel scoring.",
+  "methods": "scipy linregress, rank correlation and explicit matching by symbol. Inspect overlaps of composite barcode, UMI and feature triples, sample ambiguity and count linkage.",
+  "missingness_and_exclusions": "Record unavailable features and unmatched labels. Resolve only confirmed aliases.",
+  "multiplicity": "Numerical checks only, no statistical testing.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Computational agreement and source eligibility only. Primary small human association, marker dependence and organoid profiles already seen. No mechanistic conclusions.",
+  "stop_rule": "Review any material disagreement before synthesis. No Habermann expression estimation in this step.",
+  "inputs": [
+    {
+      "path": "raw_data/GSE135893/GSE135893_barcodes.tsv.gz",
+      "sha256": "37a9a98a95d59bb4333c8181c14bb2b384701e6fda1c409e79f3e41c681430d4",
+      "study_id": "GSE135893",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE135893/GSE135893_genes.tsv.gz",
+      "sha256": "7e8612e72f033ef214de101bb782ab1cb60b8c887be2d3e8a0d637de067b0233",
+      "study_id": "GSE135893",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE135893/GSE135893_IPF_metadata.csv.gz",
+      "sha256": "5c67b3717375859aafc4463024847cf30d7af7bb9d5f4ad9a5364ee6d7726bf5",
+      "study_id": "GSE135893",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE135893/GSE135893_matrix.mtx.gz",
+      "sha256": "036987d06ed9625a71f5e5be0717c2598e914a6c9cad0628f61a8ebb66e695a6",
+      "study_id": "GSE135893",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_keys_v2/keys.tsv.gz",
+      "sha256": "cfde8948dea05470e53cd526a8b40440df2185d06d96fbc11962e1103ea854e5",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_keys_v2/libraries.tsv",
+      "sha256": "46b5cc9e087f5bee7f5c4be5302fa685827a0b42c29cc72ffc184d5dd9e9dce5",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_binding_v1/matches.tsv",
+      "sha256": "347cb1ae16cf382aa59485dafb32e63b6644bee4f9e91ab2214db3964e72ab25",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_binding_v1/effects.tsv",
+      "sha256": "77d5ca89a9ff8f4556da235e02af37ba4fb3003afaec7188d144f157b2eda13d",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_human_v1/subjects.tsv",
+      "sha256": "43563ae0577fce261cc32a8f10b2448f4b56c4bda9f6515f6d130102a0145cd0",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/DE/mouse/BECN1.tsv.gz",
+      "sha256": "32a2e87fc23289653fa6a794028b72da9a34fce9049c8d02a6e435b438785972",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/DE/mouse/KEAP1.tsv.gz",
+      "sha256": "55eb5acfd90be3a7f41d44731e2478313d21a9fd294a057970e24436f83c9a48",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/DE/mouse/NKX21.tsv.gz",
+      "sha256": "c529257f594c7f85c76ac07195ab16fd99f0367fe49780918bfeb333e7e4e900",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/DE/mouse/SLC34A2.tsv.gz",
+      "sha256": "37e6b5c2d6914048c5548ca4aebeeda45e188929bd65621359a53bb65e8a37f0",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/DE/mouse/TRP53.tsv.gz",
+      "sha256": "c90c4ae65c2f15ef81702ee64c0652266b06c85bc013eab84d574c3d13657972",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489182_Donor_01_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "30ccc2739a686e54d19c34084b42e75795fe1944f7fb20db1fe2572d679e9ff4",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489183_IPF_01_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "a42e3a88df7cb7f958c550086622b826c4b5d9770007dc3fc8d8a24d91d30f53",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489184_IPF_02_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "f2e5ebb922bc2375447ded7cb0c8f91810efa33208da758e2100c6f649378a7f",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489185_Donor_02_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "54812e60a97585dd85bc59974e23afe630b664ab1d4eb360a9b276a20347070a",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489187_Donor_03_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "7faff1f8f318558e26b1796ce6d08f44bba695bba2c4d2d6e6922c969b9202e1",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489188_IPF_03_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "1d8990474cf970dc36b41cf2f216f6ade00128bc8495cfc7b5913f77015521a3",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489189_Donor_04_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "ef0c7ff3127fab6a7d88fc324da5c791ffbf614b259b19cb0b56e4915a4679a1",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489190_IPF_04_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "675d1bc5b4a52f07a96ae7fc20859c06ecde3972d8b5868f6ddf13f9068b4c57",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489191_Donor_05_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "aef83f4c9dedc55f61e3b0b1a42bf8e04ea374cc49704e0436905dbe8201dd36",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489192_HP_01_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "23989a2ab5c4089fc8650cf673a7da8aa4888941a7b89646dff9f13388fdaa99",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489193_Donor_06_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "3ec54c31b5ab3782f7f060492b5e50444ab8df694dff6548cf38fe4816941267",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489194_SSc-ILD_01_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "fdf219b23f1dba4d66be9e53f1f4a10aff987668b39c45e6568036033d70b0a8",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489195_Donor_07_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "e00396fe72982f7eab66ac46142783585ddd2d834c461b3089ee7248f1b5c775",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489196_Myositis-ILD_01_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "5deb1afa4667dfb4b4f4779c818aff34edd2986d354ba00bd786f5d2b4883779",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489197_Donor_08_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "cc6ac02609d7f65d61f5ba38b33e25f30a6ccb1d5a55cfff8e8510c318e8b942",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE122960/GSM3489198_SSc-ILD_02_filtered_gene_bc_matrices_h5.h5",
+      "sha256": "f942dd8371236edc8959051b985f957751386769209e4e0b017dba5ce95950cf",
+      "study_id": "GSE122960",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_check_v1.py",
+      "sha256": "3d7cc60142176a67793d9c555dd710a28cca2887d45fc7c1e8c694b5b8dd36d6"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_check_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "habermann.tsv",
+    "features.tsv",
+    "human_check.tsv",
+    "binding_check.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial specification for the article-local comparison. No replacement of historical results."
+}

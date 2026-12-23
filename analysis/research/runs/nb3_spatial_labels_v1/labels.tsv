@@ -1,0 +1,939 @@
+annotation_type	final_lineage	final_CT	cells
+TLS	Endothelial	Arteriole	6
+TLS	Endothelial	Capillary	156
+TLS	Endothelial	Lymphatic	36
+TLS	Endothelial	Venous	197
+TLS	Epithelial	AT1	2
+TLS	Epithelial	AT2	118
+TLS	Epithelial	Basal	8
+TLS	Epithelial	KRT5-/KRT17+	2
+TLS	Epithelial	Multiciliated	4
+TLS	Epithelial	Proliferating AT2	8
+TLS	Epithelial	RASC	2
+TLS	Epithelial	Secretory	5
+TLS	Epithelial	Transitional AT2	20
+TLS	Immune	Alveolar Macrophages	1
+TLS	Immune	B cells	4063
+TLS	Immune	CD4+ T-cells	2844
+TLS	Immune	CD8+ T-cells	324
+TLS	Immune	Interstitial Macrophages	278
+TLS	Immune	Macrophages - IFN-activated	162
+TLS	Immune	Mast	29
+TLS	Immune	Migratory DCs	88
+TLS	Immune	Monocytes/MDMs	40
+TLS	Immune	NK/NKT	199
+TLS	Immune	Neutrophils	14
+TLS	Immune	Plasma	321
+TLS	Immune	Proliferating B cells	54
+TLS	Immune	Proliferating Myeloid	18
+TLS	Immune	Proliferating NK/NKT	1
+TLS	Immune	Proliferating T-cells	68
+TLS	Immune	SPP1+ Macrophages	15
+TLS	Immune	Tregs	187
+TLS	Immune	cDCs	24
+TLS	Immune	pDCs	41
+TLS	Mesenchymal	Activated Fibrotic FBs	14
+TLS	Mesenchymal	Adventitial FBs	2
+TLS	Mesenchymal	Alveolar FBs	218
+TLS	Mesenchymal	Inflammatory FBs	5
+TLS	Mesenchymal	Proliferating FBs	7
+TLS	Mesenchymal	SMCs/Pericytes	109
+advanced_remodeling	Endothelial	Arteriole	338
+advanced_remodeling	Endothelial	Capillary	5059
+advanced_remodeling	Endothelial	Lymphatic	365
+advanced_remodeling	Endothelial	Venous	3059
+advanced_remodeling	Epithelial	AT1	648
+advanced_remodeling	Epithelial	AT2	7058
+advanced_remodeling	Epithelial	Basal	755
+advanced_remodeling	Epithelial	Goblet	91
+advanced_remodeling	Epithelial	KRT5-/KRT17+	275
+advanced_remodeling	Epithelial	Multiciliated	281
+advanced_remodeling	Epithelial	PNEC	3
+advanced_remodeling	Epithelial	Proliferating AT2	203
+advanced_remodeling	Epithelial	Proliferating Airway	1
+advanced_remodeling	Epithelial	RASC	340
+advanced_remodeling	Epithelial	Secretory	10
+advanced_remodeling	Epithelial	Transitional AT2	555
+advanced_remodeling	Immune	Alveolar Macrophages	1423
+advanced_remodeling	Immune	B cells	719
+advanced_remodeling	Immune	Basophils	79
+advanced_remodeling	Immune	CD4+ T-cells	3289
+advanced_remodeling	Immune	CD8+ T-cells	2248
+advanced_remodeling	Immune	Interstitial Macrophages	7064
+advanced_remodeling	Immune	Langerhans cells	3
+advanced_remodeling	Immune	Macrophages - IFN-activated	86
+advanced_remodeling	Immune	Mast	1524
+advanced_remodeling	Immune	Migratory DCs	376
+advanced_remodeling	Immune	Monocytes/MDMs	1311
+advanced_remodeling	Immune	NK/NKT	838
+advanced_remodeling	Immune	Neutrophils	901
+advanced_remodeling	Immune	Plasma	1144
+advanced_remodeling	Immune	Proliferating B cells	4
+advanced_remodeling	Immune	Proliferating Myeloid	679
+advanced_remodeling	Immune	Proliferating NK/NKT	1
+advanced_remodeling	Immune	Proliferating T-cells	82
+advanced_remodeling	Immune	SPP1+ Macrophages	4416
+advanced_remodeling	Immune	Tregs	336
+advanced_remodeling	Immune	cDCs	271
+advanced_remodeling	Immune	pDCs	81
+advanced_remodeling	Mesenchymal	Activated Fibrotic FBs	3945
+advanced_remodeling	Mesenchymal	Adventitial FBs	125
+advanced_remodeling	Mesenchymal	Alveolar FBs	9968
+advanced_remodeling	Mesenchymal	Inflammatory FBs	389
+advanced_remodeling	Mesenchymal	Myofibroblasts	132
+advanced_remodeling	Mesenchymal	Proliferating FBs	872
+advanced_remodeling	Mesenchymal	SMCs/Pericytes	3483
+advanced_remodeling	Mesenchymal	Subpleural FBs	23
+airway_smooth_muscle	Endothelial	Arteriole	3
+airway_smooth_muscle	Endothelial	Capillary	18
+airway_smooth_muscle	Endothelial	Lymphatic	5
+airway_smooth_muscle	Endothelial	Venous	68
+airway_smooth_muscle	Epithelial	AT1	2
+airway_smooth_muscle	Epithelial	AT2	17
+airway_smooth_muscle	Epithelial	Basal	2
+airway_smooth_muscle	Epithelial	Multiciliated	2
+airway_smooth_muscle	Epithelial	RASC	5
+airway_smooth_muscle	Epithelial	Transitional AT2	2
+airway_smooth_muscle	Immune	CD4+ T-cells	11
+airway_smooth_muscle	Immune	CD8+ T-cells	7
+airway_smooth_muscle	Immune	Interstitial Macrophages	54
+airway_smooth_muscle	Immune	Macrophages - IFN-activated	13
+airway_smooth_muscle	Immune	Mast	21
+airway_smooth_muscle	Immune	Migratory DCs	4
+airway_smooth_muscle	Immune	Monocytes/MDMs	10
+airway_smooth_muscle	Immune	NK/NKT	4
+airway_smooth_muscle	Immune	Neutrophils	2
+airway_smooth_muscle	Immune	Plasma	16
+airway_smooth_muscle	Immune	Proliferating T-cells	1
+airway_smooth_muscle	Immune	Tregs	2
+airway_smooth_muscle	Immune	cDCs	2
+airway_smooth_muscle	Mesenchymal	Activated Fibrotic FBs	10
+airway_smooth_muscle	Mesenchymal	Adventitial FBs	79
+airway_smooth_muscle	Mesenchymal	Alveolar FBs	251
+airway_smooth_muscle	Mesenchymal	Inflammatory FBs	7
+airway_smooth_muscle	Mesenchymal	Myofibroblasts	27
+airway_smooth_muscle	Mesenchymal	Proliferating FBs	17
+airway_smooth_muscle	Mesenchymal	SMCs/Pericytes	713
+artery	Endothelial	Arteriole	551
+artery	Endothelial	Capillary	435
+artery	Endothelial	Lymphatic	46
+artery	Endothelial	Venous	546
+artery	Epithelial	AT1	19
+artery	Epithelial	AT2	83
+artery	Epithelial	Basal	16
+artery	Epithelial	Goblet	2
+artery	Epithelial	Multiciliated	5
+artery	Epithelial	Transitional AT2	28
+artery	Immune	Alveolar Macrophages	4
+artery	Immune	B cells	7
+artery	Immune	CD4+ T-cells	75
+artery	Immune	CD8+ T-cells	48
+artery	Immune	Interstitial Macrophages	349
+artery	Immune	Macrophages - IFN-activated	43
+artery	Immune	Mast	59
+artery	Immune	Migratory DCs	9
+artery	Immune	Monocytes/MDMs	121
+artery	Immune	NK/NKT	35
+artery	Immune	Neutrophils	151
+artery	Immune	Plasma	52
+artery	Immune	Proliferating Myeloid	41
+artery	Immune	Proliferating T-cells	1
+artery	Immune	SPP1+ Macrophages	9
+artery	Immune	Tregs	15
+artery	Immune	cDCs	8
+artery	Immune	pDCs	3
+artery	Mesenchymal	Activated Fibrotic FBs	38
+artery	Mesenchymal	Adventitial FBs	92
+artery	Mesenchymal	Alveolar FBs	1193
+artery	Mesenchymal	Inflammatory FBs	21
+artery	Mesenchymal	Myofibroblasts	7
+artery	Mesenchymal	Proliferating FBs	189
+artery	Mesenchymal	SMCs/Pericytes	4684
+artery	Mesenchymal	Subpleural FBs	14
+emphysema	Endothelial	Arteriole	203
+emphysema	Endothelial	Capillary	6069
+emphysema	Endothelial	Lymphatic	136
+emphysema	Endothelial	Venous	775
+emphysema	Epithelial	AT1	1292
+emphysema	Epithelial	AT2	3452
+emphysema	Epithelial	Basal	48
+emphysema	Epithelial	Goblet	6
+emphysema	Epithelial	KRT5-/KRT17+	116
+emphysema	Epithelial	Multiciliated	23
+emphysema	Epithelial	Proliferating AT2	138
+emphysema	Epithelial	Proliferating Airway	1
+emphysema	Epithelial	RASC	13
+emphysema	Epithelial	Secretory	2
+emphysema	Epithelial	Transitional AT2	497
+emphysema	Immune	Alveolar Macrophages	762
+emphysema	Immune	B cells	78
+emphysema	Immune	Basophils	6
+emphysema	Immune	CD4+ T-cells	572
+emphysema	Immune	CD8+ T-cells	338
+emphysema	Immune	Interstitial Macrophages	2712
+emphysema	Immune	Langerhans cells	1
+emphysema	Immune	Macrophages - IFN-activated	32
+emphysema	Immune	Mast	344
+emphysema	Immune	Migratory DCs	31
+emphysema	Immune	Monocytes/MDMs	1011
+emphysema	Immune	NK/NKT	540
+emphysema	Immune	Neutrophils	881
+emphysema	Immune	Plasma	105
+emphysema	Immune	Proliferating Myeloid	269
+emphysema	Immune	Proliferating NK/NKT	3
+emphysema	Immune	Proliferating T-cells	8
+emphysema	Immune	SPP1+ Macrophages	1183
+emphysema	Immune	Tregs	48
+emphysema	Immune	cDCs	38
+emphysema	Immune	pDCs	14
+emphysema	Mesenchymal	Activated Fibrotic FBs	586
+emphysema	Mesenchymal	Adventitial FBs	132
+emphysema	Mesenchymal	Alveolar FBs	3684
+emphysema	Mesenchymal	Inflammatory FBs	242
+emphysema	Mesenchymal	Myofibroblasts	72
+emphysema	Mesenchymal	Proliferating FBs	210
+emphysema	Mesenchymal	SMCs/Pericytes	1734
+emphysema	Mesenchymal	Subpleural FBs	29
+epithelial_detachment	Endothelial	Capillary	6
+epithelial_detachment	Endothelial	Venous	4
+epithelial_detachment	Epithelial	AT1	7
+epithelial_detachment	Epithelial	AT2	33
+epithelial_detachment	Epithelial	Basal	9
+epithelial_detachment	Epithelial	KRT5-/KRT17+	48
+epithelial_detachment	Epithelial	Multiciliated	1
+epithelial_detachment	Epithelial	Proliferating AT2	1
+epithelial_detachment	Epithelial	RASC	1
+epithelial_detachment	Epithelial	Secretory	1
+epithelial_detachment	Epithelial	Transitional AT2	28
+epithelial_detachment	Immune	CD8+ T-cells	1
+epithelial_detachment	Immune	Interstitial Macrophages	11
+epithelial_detachment	Immune	Mast	3
+epithelial_detachment	Immune	Monocytes/MDMs	2
+epithelial_detachment	Immune	NK/NKT	2
+epithelial_detachment	Immune	Neutrophils	1
+epithelial_detachment	Immune	SPP1+ Macrophages	3
+epithelial_detachment	Immune	cDCs	1
+epithelial_detachment	Mesenchymal	Activated Fibrotic FBs	5
+epithelial_detachment	Mesenchymal	Alveolar FBs	14
+epithelial_detachment	Mesenchymal	Inflammatory FBs	1
+epithelial_detachment	Mesenchymal	Myofibroblasts	4
+epithelial_detachment	Mesenchymal	Proliferating FBs	1
+epithelial_detachment	Mesenchymal	SMCs/Pericytes	4
+fibroblastic_focus	Endothelial	Arteriole	10
+fibroblastic_focus	Endothelial	Capillary	47
+fibroblastic_focus	Endothelial	Lymphatic	2
+fibroblastic_focus	Endothelial	Venous	70
+fibroblastic_focus	Epithelial	AT1	4
+fibroblastic_focus	Epithelial	AT2	20
+fibroblastic_focus	Epithelial	Basal	8
+fibroblastic_focus	Epithelial	KRT5-/KRT17+	29
+fibroblastic_focus	Epithelial	Multiciliated	1
+fibroblastic_focus	Epithelial	RASC	4
+fibroblastic_focus	Epithelial	Transitional AT2	10
+fibroblastic_focus	Immune	Alveolar Macrophages	3
+fibroblastic_focus	Immune	B cells	20
+fibroblastic_focus	Immune	CD4+ T-cells	22
+fibroblastic_focus	Immune	CD8+ T-cells	52
+fibroblastic_focus	Immune	Interstitial Macrophages	105
+fibroblastic_focus	Immune	Macrophages - IFN-activated	6
+fibroblastic_focus	Immune	Mast	41
+fibroblastic_focus	Immune	Migratory DCs	7
+fibroblastic_focus	Immune	Monocytes/MDMs	34
+fibroblastic_focus	Immune	NK/NKT	5
+fibroblastic_focus	Immune	Neutrophils	23
+fibroblastic_focus	Immune	Plasma	15
+fibroblastic_focus	Immune	Proliferating Myeloid	3
+fibroblastic_focus	Immune	Proliferating T-cells	2
+fibroblastic_focus	Immune	SPP1+ Macrophages	3
+fibroblastic_focus	Immune	Tregs	10
+fibroblastic_focus	Immune	cDCs	9
+fibroblastic_focus	Mesenchymal	Activated Fibrotic FBs	803
+fibroblastic_focus	Mesenchymal	Adventitial FBs	13
+fibroblastic_focus	Mesenchymal	Alveolar FBs	444
+fibroblastic_focus	Mesenchymal	Inflammatory FBs	9
+fibroblastic_focus	Mesenchymal	Myofibroblasts	3
+fibroblastic_focus	Mesenchymal	Proliferating FBs	53
+fibroblastic_focus	Mesenchymal	SMCs/Pericytes	208
+fibroblastic_focus	Mesenchymal	Subpleural FBs	1
+fibrosis	Endothelial	Arteriole	837
+fibrosis	Endothelial	Capillary	6142
+fibrosis	Endothelial	Lymphatic	2847
+fibrosis	Endothelial	Venous	20070
+fibrosis	Epithelial	AT1	483
+fibrosis	Epithelial	AT2	3729
+fibrosis	Epithelial	Basal	1562
+fibrosis	Epithelial	Goblet	219
+fibrosis	Epithelial	KRT5-/KRT17+	275
+fibrosis	Epithelial	Multiciliated	119
+fibrosis	Epithelial	PNEC	2
+fibrosis	Epithelial	Proliferating AT2	46
+fibrosis	Epithelial	Proliferating Airway	22
+fibrosis	Epithelial	RASC	471
+fibrosis	Epithelial	Secretory	47
+fibrosis	Epithelial	Transitional AT2	1077
+fibrosis	Immune	Alveolar Macrophages	875
+fibrosis	Immune	B cells	5121
+fibrosis	Immune	Basophils	39
+fibrosis	Immune	CD4+ T-cells	14711
+fibrosis	Immune	CD8+ T-cells	11075
+fibrosis	Immune	Interstitial Macrophages	14068
+fibrosis	Immune	Langerhans cells	12
+fibrosis	Immune	Macrophages - IFN-activated	1111
+fibrosis	Immune	Mast	7494
+fibrosis	Immune	Migratory DCs	1556
+fibrosis	Immune	Monocytes/MDMs	3622
+fibrosis	Immune	NK/NKT	2006
+fibrosis	Immune	Neutrophils	2942
+fibrosis	Immune	Plasma	16338
+fibrosis	Immune	Proliferating B cells	4
+fibrosis	Immune	Proliferating Myeloid	583
+fibrosis	Immune	Proliferating NK/NKT	7
+fibrosis	Immune	Proliferating T-cells	239
+fibrosis	Immune	SPP1+ Macrophages	890
+fibrosis	Immune	Tregs	3615
+fibrosis	Immune	cDCs	1132
+fibrosis	Immune	pDCs	414
+fibrosis	Mesenchymal	Activated Fibrotic FBs	7858
+fibrosis	Mesenchymal	Adventitial FBs	1519
+fibrosis	Mesenchymal	Alveolar FBs	36427
+fibrosis	Mesenchymal	Inflammatory FBs	4142
+fibrosis	Mesenchymal	Mesothelial	134
+fibrosis	Mesenchymal	Myofibroblasts	374
+fibrosis	Mesenchymal	Proliferating FBs	1250
+fibrosis	Mesenchymal	SMCs/Pericytes	17857
+fibrosis	Mesenchymal	Subpleural FBs	952
+giant_cell	Endothelial	Arteriole	5
+giant_cell	Endothelial	Capillary	8
+giant_cell	Endothelial	Venous	2
+giant_cell	Epithelial	Basal	4
+giant_cell	Epithelial	Goblet	10
+giant_cell	Epithelial	Multiciliated	27
+giant_cell	Epithelial	RASC	3
+giant_cell	Immune	CD4+ T-cells	1
+giant_cell	Immune	CD8+ T-cells	1
+giant_cell	Immune	Interstitial Macrophages	3
+giant_cell	Immune	Macrophages - IFN-activated	1
+giant_cell	Immune	Mast	1
+giant_cell	Immune	NK/NKT	1
+giant_cell	Immune	pDCs	1
+giant_cell	Mesenchymal	Activated Fibrotic FBs	3
+giant_cell	Mesenchymal	Alveolar FBs	6
+giant_cell	Mesenchymal	SMCs/Pericytes	8
+goblet_cell_metaplasia	Endothelial	Capillary	4
+goblet_cell_metaplasia	Endothelial	Venous	19
+goblet_cell_metaplasia	Epithelial	AT2	4
+goblet_cell_metaplasia	Epithelial	Basal	281
+goblet_cell_metaplasia	Epithelial	Goblet	431
+goblet_cell_metaplasia	Epithelial	Multiciliated	622
+goblet_cell_metaplasia	Epithelial	PNEC	9
+goblet_cell_metaplasia	Epithelial	Proliferating AT2	2
+goblet_cell_metaplasia	Epithelial	Proliferating Airway	1
+goblet_cell_metaplasia	Epithelial	RASC	51
+goblet_cell_metaplasia	Epithelial	Secretory	13
+goblet_cell_metaplasia	Epithelial	Transitional AT2	3
+goblet_cell_metaplasia	Immune	B cells	6
+goblet_cell_metaplasia	Immune	Basophils	16
+goblet_cell_metaplasia	Immune	CD4+ T-cells	13
+goblet_cell_metaplasia	Immune	CD8+ T-cells	22
+goblet_cell_metaplasia	Immune	Interstitial Macrophages	27
+goblet_cell_metaplasia	Immune	Macrophages - IFN-activated	2
+goblet_cell_metaplasia	Immune	Mast	11
+goblet_cell_metaplasia	Immune	Migratory DCs	1
+goblet_cell_metaplasia	Immune	Monocytes/MDMs	2
+goblet_cell_metaplasia	Immune	Neutrophils	10
+goblet_cell_metaplasia	Immune	Plasma	19
+goblet_cell_metaplasia	Immune	Proliferating Myeloid	2
+goblet_cell_metaplasia	Immune	SPP1+ Macrophages	1
+goblet_cell_metaplasia	Immune	Tregs	3
+goblet_cell_metaplasia	Immune	cDCs	2
+goblet_cell_metaplasia	Immune	pDCs	2
+goblet_cell_metaplasia	Mesenchymal	Activated Fibrotic FBs	11
+goblet_cell_metaplasia	Mesenchymal	Alveolar FBs	40
+goblet_cell_metaplasia	Mesenchymal	Myofibroblasts	16
+goblet_cell_metaplasia	Mesenchymal	Proliferating FBs	2
+goblet_cell_metaplasia	Mesenchymal	SMCs/Pericytes	2
+granuloma	Endothelial	Arteriole	8
+granuloma	Endothelial	Capillary	14
+granuloma	Endothelial	Lymphatic	20
+granuloma	Endothelial	Venous	65
+granuloma	Epithelial	AT2	7
+granuloma	Epithelial	Basal	32
+granuloma	Epithelial	Goblet	20
+granuloma	Epithelial	KRT5-/KRT17+	2
+granuloma	Epithelial	Multiciliated	6
+granuloma	Epithelial	RASC	4
+granuloma	Epithelial	Secretory	3
+granuloma	Immune	Alveolar Macrophages	1
+granuloma	Immune	B cells	324
+granuloma	Immune	CD4+ T-cells	1362
+granuloma	Immune	CD8+ T-cells	931
+granuloma	Immune	Interstitial Macrophages	1053
+granuloma	Immune	Macrophages - IFN-activated	3
+granuloma	Immune	Mast	23
+granuloma	Immune	Migratory DCs	44
+granuloma	Immune	Monocytes/MDMs	84
+granuloma	Immune	NK/NKT	38
+granuloma	Immune	Neutrophils	13
+granuloma	Immune	Plasma	102
+granuloma	Immune	Proliferating Myeloid	55
+granuloma	Immune	Proliferating T-cells	24
+granuloma	Immune	SPP1+ Macrophages	513
+granuloma	Immune	Tregs	314
+granuloma	Immune	cDCs	20
+granuloma	Immune	pDCs	3
+granuloma	Mesenchymal	Activated Fibrotic FBs	139
+granuloma	Mesenchymal	Alveolar FBs	329
+granuloma	Mesenchymal	Inflammatory FBs	14
+granuloma	Mesenchymal	Myofibroblasts	10
+granuloma	Mesenchymal	Proliferating FBs	12
+granuloma	Mesenchymal	SMCs/Pericytes	117
+hyperplastic_aec	Endothelial	Arteriole	75
+hyperplastic_aec	Endothelial	Capillary	791
+hyperplastic_aec	Endothelial	Lymphatic	26
+hyperplastic_aec	Endothelial	Venous	195
+hyperplastic_aec	Epithelial	AT1	219
+hyperplastic_aec	Epithelial	AT2	885
+hyperplastic_aec	Epithelial	Basal	41
+hyperplastic_aec	Epithelial	KRT5-/KRT17+	82
+hyperplastic_aec	Epithelial	Multiciliated	3
+hyperplastic_aec	Epithelial	PNEC	5
+hyperplastic_aec	Epithelial	Proliferating AT2	40
+hyperplastic_aec	Epithelial	RASC	32
+hyperplastic_aec	Epithelial	Transitional AT2	512
+hyperplastic_aec	Immune	Alveolar Macrophages	274
+hyperplastic_aec	Immune	B cells	31
+hyperplastic_aec	Immune	Basophils	1
+hyperplastic_aec	Immune	CD4+ T-cells	289
+hyperplastic_aec	Immune	CD8+ T-cells	255
+hyperplastic_aec	Immune	Interstitial Macrophages	755
+hyperplastic_aec	Immune	Langerhans cells	3
+hyperplastic_aec	Immune	Macrophages - IFN-activated	148
+hyperplastic_aec	Immune	Mast	122
+hyperplastic_aec	Immune	Migratory DCs	35
+hyperplastic_aec	Immune	Monocytes/MDMs	256
+hyperplastic_aec	Immune	NK/NKT	253
+hyperplastic_aec	Immune	Neutrophils	167
+hyperplastic_aec	Immune	Plasma	193
+hyperplastic_aec	Immune	Proliferating Myeloid	67
+hyperplastic_aec	Immune	Proliferating T-cells	13
+hyperplastic_aec	Immune	SPP1+ Macrophages	251
+hyperplastic_aec	Immune	Tregs	65
+hyperplastic_aec	Immune	cDCs	70
+hyperplastic_aec	Immune	pDCs	16
+hyperplastic_aec	Mesenchymal	Activated Fibrotic FBs	370
+hyperplastic_aec	Mesenchymal	Adventitial FBs	26
+hyperplastic_aec	Mesenchymal	Alveolar FBs	829
+hyperplastic_aec	Mesenchymal	Inflammatory FBs	100
+hyperplastic_aec	Mesenchymal	Myofibroblasts	34
+hyperplastic_aec	Mesenchymal	Proliferating FBs	52
+hyperplastic_aec	Mesenchymal	SMCs/Pericytes	409
+hyperplastic_aec	Mesenchymal	Subpleural FBs	2
+interlobular_septum	Endothelial	Arteriole	8
+interlobular_septum	Endothelial	Capillary	117
+interlobular_septum	Endothelial	Lymphatic	176
+interlobular_septum	Endothelial	Venous	1002
+interlobular_septum	Epithelial	AT1	8
+interlobular_septum	Epithelial	AT2	176
+interlobular_septum	Epithelial	Basal	7
+interlobular_septum	Epithelial	KRT5-/KRT17+	3
+interlobular_septum	Epithelial	Multiciliated	12
+interlobular_septum	Epithelial	Proliferating AT2	2
+interlobular_septum	Epithelial	RASC	3
+interlobular_septum	Epithelial	Transitional AT2	12
+interlobular_septum	Immune	Alveolar Macrophages	11
+interlobular_septum	Immune	B cells	16
+interlobular_septum	Immune	CD4+ T-cells	279
+interlobular_septum	Immune	CD8+ T-cells	102
+interlobular_septum	Immune	Interstitial Macrophages	766
+interlobular_septum	Immune	Macrophages - IFN-activated	1
+interlobular_septum	Immune	Mast	432
+interlobular_septum	Immune	Migratory DCs	40
+interlobular_septum	Immune	Monocytes/MDMs	101
+interlobular_septum	Immune	NK/NKT	40
+interlobular_septum	Immune	Neutrophils	117
+interlobular_septum	Immune	Plasma	325
+interlobular_septum	Immune	Proliferating Myeloid	24
+interlobular_septum	Immune	Proliferating T-cells	5
+interlobular_septum	Immune	SPP1+ Macrophages	11
+interlobular_septum	Immune	Tregs	40
+interlobular_septum	Immune	cDCs	43
+interlobular_septum	Immune	pDCs	6
+interlobular_septum	Mesenchymal	Activated Fibrotic FBs	69
+interlobular_septum	Mesenchymal	Adventitial FBs	875
+interlobular_septum	Mesenchymal	Alveolar FBs	1680
+interlobular_septum	Mesenchymal	Inflammatory FBs	56
+interlobular_septum	Mesenchymal	Myofibroblasts	8
+interlobular_septum	Mesenchymal	Proliferating FBs	83
+interlobular_septum	Mesenchymal	SMCs/Pericytes	427
+interlobular_septum	Mesenchymal	Subpleural FBs	65
+large_airway	Endothelial	Arteriole	4
+large_airway	Endothelial	Capillary	105
+large_airway	Endothelial	Lymphatic	16
+large_airway	Endothelial	Venous	248
+large_airway	Epithelial	AT1	26
+large_airway	Epithelial	AT2	22
+large_airway	Epithelial	Basal	2265
+large_airway	Epithelial	Goblet	2705
+large_airway	Epithelial	KRT5-/KRT17+	4
+large_airway	Epithelial	Multiciliated	9185
+large_airway	Epithelial	PNEC	32
+large_airway	Epithelial	Proliferating AT2	2
+large_airway	Epithelial	Proliferating Airway	23
+large_airway	Epithelial	RASC	288
+large_airway	Epithelial	Secretory	1126
+large_airway	Epithelial	Transitional AT2	31
+large_airway	Immune	Alveolar Macrophages	52
+large_airway	Immune	B cells	26
+large_airway	Immune	Basophils	29
+large_airway	Immune	CD4+ T-cells	383
+large_airway	Immune	CD8+ T-cells	770
+large_airway	Immune	Interstitial Macrophages	1003
+large_airway	Immune	Macrophages - IFN-activated	4
+large_airway	Immune	Mast	95
+large_airway	Immune	Migratory DCs	8
+large_airway	Immune	Monocytes/MDMs	111
+large_airway	Immune	NK/NKT	35
+large_airway	Immune	Neutrophils	258
+large_airway	Immune	Plasma	46
+large_airway	Immune	Proliferating Myeloid	91
+large_airway	Immune	Proliferating T-cells	11
+large_airway	Immune	SPP1+ Macrophages	563
+large_airway	Immune	Tregs	51
+large_airway	Immune	cDCs	183
+large_airway	Immune	pDCs	8
+large_airway	Mesenchymal	Activated Fibrotic FBs	190
+large_airway	Mesenchymal	Adventitial FBs	37
+large_airway	Mesenchymal	Alveolar FBs	537
+large_airway	Mesenchymal	Inflammatory FBs	50
+large_airway	Mesenchymal	Myofibroblasts	731
+large_airway	Mesenchymal	Proliferating FBs	25
+large_airway	Mesenchymal	SMCs/Pericytes	368
+large_airway	Mesenchymal	Subpleural FBs	1
+microscopic_honeycombing	Endothelial	Arteriole	57
+microscopic_honeycombing	Endothelial	Capillary	1756
+microscopic_honeycombing	Endothelial	Lymphatic	132
+microscopic_honeycombing	Endothelial	Venous	1513
+microscopic_honeycombing	Epithelial	AT1	360
+microscopic_honeycombing	Epithelial	AT2	2614
+microscopic_honeycombing	Epithelial	Basal	5386
+microscopic_honeycombing	Epithelial	Goblet	1464
+microscopic_honeycombing	Epithelial	KRT5-/KRT17+	71
+microscopic_honeycombing	Epithelial	Multiciliated	4260
+microscopic_honeycombing	Epithelial	PNEC	33
+microscopic_honeycombing	Epithelial	Proliferating AT2	37
+microscopic_honeycombing	Epithelial	Proliferating Airway	27
+microscopic_honeycombing	Epithelial	RASC	3936
+microscopic_honeycombing	Epithelial	Secretory	502
+microscopic_honeycombing	Epithelial	Transitional AT2	1070
+microscopic_honeycombing	Immune	Alveolar Macrophages	678
+microscopic_honeycombing	Immune	B cells	252
+microscopic_honeycombing	Immune	Basophils	160
+microscopic_honeycombing	Immune	CD4+ T-cells	1859
+microscopic_honeycombing	Immune	CD8+ T-cells	844
+microscopic_honeycombing	Immune	Interstitial Macrophages	3471
+microscopic_honeycombing	Immune	Macrophages - IFN-activated	1031
+microscopic_honeycombing	Immune	Mast	1080
+microscopic_honeycombing	Immune	Migratory DCs	138
+microscopic_honeycombing	Immune	Monocytes/MDMs	285
+microscopic_honeycombing	Immune	NK/NKT	417
+microscopic_honeycombing	Immune	Neutrophils	300
+microscopic_honeycombing	Immune	Plasma	1040
+microscopic_honeycombing	Immune	Proliferating Myeloid	301
+microscopic_honeycombing	Immune	Proliferating NK/NKT	7
+microscopic_honeycombing	Immune	Proliferating T-cells	44
+microscopic_honeycombing	Immune	SPP1+ Macrophages	1583
+microscopic_honeycombing	Immune	Tregs	159
+microscopic_honeycombing	Immune	cDCs	178
+microscopic_honeycombing	Immune	pDCs	63
+microscopic_honeycombing	Mesenchymal	Activated Fibrotic FBs	660
+microscopic_honeycombing	Mesenchymal	Adventitial FBs	40
+microscopic_honeycombing	Mesenchymal	Alveolar FBs	5431
+microscopic_honeycombing	Mesenchymal	Inflammatory FBs	100
+microscopic_honeycombing	Mesenchymal	Myofibroblasts	305
+microscopic_honeycombing	Mesenchymal	Proliferating FBs	248
+microscopic_honeycombing	Mesenchymal	SMCs/Pericytes	1280
+microscopic_honeycombing	Mesenchymal	Subpleural FBs	1
+minimally_remodeled_alveoli	Endothelial	Arteriole	1259
+minimally_remodeled_alveoli	Endothelial	Capillary	26440
+minimally_remodeled_alveoli	Endothelial	Lymphatic	661
+minimally_remodeled_alveoli	Endothelial	Venous	3678
+minimally_remodeled_alveoli	Epithelial	AT1	4378
+minimally_remodeled_alveoli	Epithelial	AT2	13118
+minimally_remodeled_alveoli	Epithelial	Basal	522
+minimally_remodeled_alveoli	Epithelial	Goblet	62
+minimally_remodeled_alveoli	Epithelial	KRT5-/KRT17+	263
+minimally_remodeled_alveoli	Epithelial	Multiciliated	157
+minimally_remodeled_alveoli	Epithelial	PNEC	5
+minimally_remodeled_alveoli	Epithelial	Proliferating AT2	81
+minimally_remodeled_alveoli	Epithelial	Proliferating Airway	2
+minimally_remodeled_alveoli	Epithelial	RASC	155
+minimally_remodeled_alveoli	Epithelial	Secretory	89
+minimally_remodeled_alveoli	Epithelial	Transitional AT2	2110
+minimally_remodeled_alveoli	Immune	Alveolar Macrophages	3905
+minimally_remodeled_alveoli	Immune	B cells	204
+minimally_remodeled_alveoli	Immune	Basophils	16
+minimally_remodeled_alveoli	Immune	CD4+ T-cells	3779
+minimally_remodeled_alveoli	Immune	CD8+ T-cells	2562
+minimally_remodeled_alveoli	Immune	Interstitial Macrophages	8326
+minimally_remodeled_alveoli	Immune	Langerhans cells	1
+minimally_remodeled_alveoli	Immune	Macrophages - IFN-activated	1939
+minimally_remodeled_alveoli	Immune	Mast	1552
+minimally_remodeled_alveoli	Immune	Migratory DCs	249
+minimally_remodeled_alveoli	Immune	Monocytes/MDMs	3690
+minimally_remodeled_alveoli	Immune	NK/NKT	4073
+minimally_remodeled_alveoli	Immune	Neutrophils	4385
+minimally_remodeled_alveoli	Immune	Plasma	1683
+minimally_remodeled_alveoli	Immune	Proliferating Myeloid	609
+minimally_remodeled_alveoli	Immune	Proliferating NK/NKT	20
+minimally_remodeled_alveoli	Immune	Proliferating T-cells	99
+minimally_remodeled_alveoli	Immune	SPP1+ Macrophages	983
+minimally_remodeled_alveoli	Immune	Tregs	583
+minimally_remodeled_alveoli	Immune	cDCs	319
+minimally_remodeled_alveoli	Immune	pDCs	128
+minimally_remodeled_alveoli	Mesenchymal	Activated Fibrotic FBs	2747
+minimally_remodeled_alveoli	Mesenchymal	Adventitial FBs	154
+minimally_remodeled_alveoli	Mesenchymal	Alveolar FBs	14360
+minimally_remodeled_alveoli	Mesenchymal	Inflammatory FBs	2476
+minimally_remodeled_alveoli	Mesenchymal	Mesothelial	2
+minimally_remodeled_alveoli	Mesenchymal	Myofibroblasts	181
+minimally_remodeled_alveoli	Mesenchymal	Proliferating FBs	737
+minimally_remodeled_alveoli	Mesenchymal	SMCs/Pericytes	8191
+minimally_remodeled_alveoli	Mesenchymal	Subpleural FBs	19
+mixed_inflammation	Endothelial	Arteriole	34
+mixed_inflammation	Endothelial	Capillary	451
+mixed_inflammation	Endothelial	Lymphatic	91
+mixed_inflammation	Endothelial	Venous	1078
+mixed_inflammation	Epithelial	AT2	152
+mixed_inflammation	Epithelial	Basal	110
+mixed_inflammation	Epithelial	Goblet	15
+mixed_inflammation	Epithelial	KRT5-/KRT17+	9
+mixed_inflammation	Epithelial	Multiciliated	11
+mixed_inflammation	Epithelial	PNEC	1
+mixed_inflammation	Epithelial	RASC	11
+mixed_inflammation	Epithelial	Secretory	5
+mixed_inflammation	Epithelial	Transitional AT2	15
+mixed_inflammation	Immune	Alveolar Macrophages	9
+mixed_inflammation	Immune	B cells	13619
+mixed_inflammation	Immune	CD4+ T-cells	7860
+mixed_inflammation	Immune	CD8+ T-cells	2698
+mixed_inflammation	Immune	Interstitial Macrophages	1536
+mixed_inflammation	Immune	Macrophages - IFN-activated	305
+mixed_inflammation	Immune	Mast	390
+mixed_inflammation	Immune	Migratory DCs	446
+mixed_inflammation	Immune	Monocytes/MDMs	193
+mixed_inflammation	Immune	NK/NKT	457
+mixed_inflammation	Immune	Neutrophils	159
+mixed_inflammation	Immune	Plasma	2161
+mixed_inflammation	Immune	Proliferating B cells	188
+mixed_inflammation	Immune	Proliferating Myeloid	57
+mixed_inflammation	Immune	Proliferating NK/NKT	1
+mixed_inflammation	Immune	Proliferating T-cells	177
+mixed_inflammation	Immune	SPP1+ Macrophages	28
+mixed_inflammation	Immune	Tregs	751
+mixed_inflammation	Immune	cDCs	110
+mixed_inflammation	Immune	pDCs	158
+mixed_inflammation	Mesenchymal	Activated Fibrotic FBs	198
+mixed_inflammation	Mesenchymal	Adventitial FBs	4
+mixed_inflammation	Mesenchymal	Alveolar FBs	2052
+mixed_inflammation	Mesenchymal	Inflammatory FBs	75
+mixed_inflammation	Mesenchymal	Myofibroblasts	15
+mixed_inflammation	Mesenchymal	Proliferating FBs	58
+mixed_inflammation	Mesenchymal	SMCs/Pericytes	512
+mixed_inflammation	Mesenchymal	Subpleural FBs	7
+multinucleated_cell	Epithelial	AT2	7
+multinucleated_cell	Epithelial	KRT5-/KRT17+	1
+multinucleated_cell	Epithelial	Transitional AT2	2
+multinucleated_cell	Immune	Alveolar Macrophages	5
+multinucleated_cell	Immune	Interstitial Macrophages	5
+multinucleated_cell	Immune	Monocytes/MDMs	1
+multinucleated_cell	Immune	Neutrophils	1
+multinucleated_cell	Immune	SPP1+ Macrophages	2
+multinucleated_cell	Mesenchymal	Activated Fibrotic FBs	1
+multinucleated_cell	Mesenchymal	SMCs/Pericytes	1
+muscularized_artery	Endothelial	Arteriole	252
+muscularized_artery	Endothelial	Capillary	167
+muscularized_artery	Endothelial	Lymphatic	71
+muscularized_artery	Endothelial	Venous	280
+muscularized_artery	Epithelial	AT1	1
+muscularized_artery	Epithelial	AT2	3
+muscularized_artery	Epithelial	Basal	4
+muscularized_artery	Epithelial	Multiciliated	4
+muscularized_artery	Immune	B cells	10
+muscularized_artery	Immune	CD4+ T-cells	43
+muscularized_artery	Immune	CD8+ T-cells	29
+muscularized_artery	Immune	Interstitial Macrophages	418
+muscularized_artery	Immune	Macrophages - IFN-activated	34
+muscularized_artery	Immune	Mast	60
+muscularized_artery	Immune	Migratory DCs	2
+muscularized_artery	Immune	Monocytes/MDMs	69
+muscularized_artery	Immune	NK/NKT	14
+muscularized_artery	Immune	Neutrophils	69
+muscularized_artery	Immune	Plasma	32
+muscularized_artery	Immune	Proliferating Myeloid	16
+muscularized_artery	Immune	Proliferating T-cells	4
+muscularized_artery	Immune	Tregs	2
+muscularized_artery	Immune	cDCs	12
+muscularized_artery	Immune	pDCs	1
+muscularized_artery	Mesenchymal	Activated Fibrotic FBs	24
+muscularized_artery	Mesenchymal	Adventitial FBs	73
+muscularized_artery	Mesenchymal	Alveolar FBs	919
+muscularized_artery	Mesenchymal	Inflammatory FBs	15
+muscularized_artery	Mesenchymal	Myofibroblasts	1
+muscularized_artery	Mesenchymal	Proliferating FBs	121
+muscularized_artery	Mesenchymal	SMCs/Pericytes	7861
+muscularized_artery	Mesenchymal	Subpleural FBs	21
+normal_alveoli	Endothelial	Arteriole	715
+normal_alveoli	Endothelial	Capillary	18188
+normal_alveoli	Endothelial	Lymphatic	352
+normal_alveoli	Endothelial	Venous	1685
+normal_alveoli	Epithelial	AT1	4764
+normal_alveoli	Epithelial	AT2	10443
+normal_alveoli	Epithelial	Basal	54
+normal_alveoli	Epithelial	Goblet	17
+normal_alveoli	Epithelial	KRT5-/KRT17+	50
+normal_alveoli	Epithelial	Multiciliated	43
+normal_alveoli	Epithelial	Proliferating AT2	329
+normal_alveoli	Epithelial	Proliferating Airway	1
+normal_alveoli	Epithelial	RASC	91
+normal_alveoli	Epithelial	Secretory	16
+normal_alveoli	Epithelial	Transitional AT2	438
+normal_alveoli	Immune	Alveolar Macrophages	2061
+normal_alveoli	Immune	B cells	105
+normal_alveoli	Immune	Basophils	17
+normal_alveoli	Immune	CD4+ T-cells	1305
+normal_alveoli	Immune	CD8+ T-cells	792
+normal_alveoli	Immune	Interstitial Macrophages	6318
+normal_alveoli	Immune	Langerhans cells	3
+normal_alveoli	Immune	Macrophages - IFN-activated	135
+normal_alveoli	Immune	Mast	674
+normal_alveoli	Immune	Migratory DCs	76
+normal_alveoli	Immune	Monocytes/MDMs	5160
+normal_alveoli	Immune	NK/NKT	2682
+normal_alveoli	Immune	Neutrophils	6185
+normal_alveoli	Immune	Plasma	180
+normal_alveoli	Immune	Proliferating Myeloid	886
+normal_alveoli	Immune	Proliferating NK/NKT	22
+normal_alveoli	Immune	Proliferating T-cells	45
+normal_alveoli	Immune	SPP1+ Macrophages	784
+normal_alveoli	Immune	Tregs	49
+normal_alveoli	Immune	cDCs	82
+normal_alveoli	Immune	pDCs	26
+normal_alveoli	Mesenchymal	Activated Fibrotic FBs	817
+normal_alveoli	Mesenchymal	Adventitial FBs	69
+normal_alveoli	Mesenchymal	Alveolar FBs	8977
+normal_alveoli	Mesenchymal	Inflammatory FBs	1648
+normal_alveoli	Mesenchymal	Mesothelial	7
+normal_alveoli	Mesenchymal	Myofibroblasts	91
+normal_alveoli	Mesenchymal	Proliferating FBs	654
+normal_alveoli	Mesenchymal	SMCs/Pericytes	3873
+normal_alveoli	Mesenchymal	Subpleural FBs	15
+remnant_alveoli	Endothelial	Arteriole	70
+remnant_alveoli	Endothelial	Capillary	2443
+remnant_alveoli	Endothelial	Lymphatic	202
+remnant_alveoli	Endothelial	Venous	309
+remnant_alveoli	Epithelial	AT1	57
+remnant_alveoli	Epithelial	AT2	1580
+remnant_alveoli	Epithelial	Basal	31
+remnant_alveoli	Epithelial	Goblet	6
+remnant_alveoli	Epithelial	KRT5-/KRT17+	115
+remnant_alveoli	Epithelial	Multiciliated	9
+remnant_alveoli	Epithelial	PNEC	3
+remnant_alveoli	Epithelial	Proliferating AT2	8
+remnant_alveoli	Epithelial	RASC	3
+remnant_alveoli	Epithelial	Secretory	1
+remnant_alveoli	Epithelial	Transitional AT2	294
+remnant_alveoli	Immune	Alveolar Macrophages	58
+remnant_alveoli	Immune	B cells	616
+remnant_alveoli	Immune	Basophils	4
+remnant_alveoli	Immune	CD4+ T-cells	2255
+remnant_alveoli	Immune	CD8+ T-cells	611
+remnant_alveoli	Immune	Interstitial Macrophages	2460
+remnant_alveoli	Immune	Langerhans cells	1
+remnant_alveoli	Immune	Macrophages - IFN-activated	3614
+remnant_alveoli	Immune	Mast	215
+remnant_alveoli	Immune	Migratory DCs	124
+remnant_alveoli	Immune	Monocytes/MDMs	289
+remnant_alveoli	Immune	NK/NKT	718
+remnant_alveoli	Immune	Neutrophils	233
+remnant_alveoli	Immune	Plasma	3002
+remnant_alveoli	Immune	Proliferating B cells	6
+remnant_alveoli	Immune	Proliferating Myeloid	80
+remnant_alveoli	Immune	Proliferating NK/NKT	5
+remnant_alveoli	Immune	Proliferating T-cells	78
+remnant_alveoli	Immune	SPP1+ Macrophages	293
+remnant_alveoli	Immune	Tregs	163
+remnant_alveoli	Immune	cDCs	38
+remnant_alveoli	Immune	pDCs	130
+remnant_alveoli	Mesenchymal	Activated Fibrotic FBs	320
+remnant_alveoli	Mesenchymal	Adventitial FBs	5
+remnant_alveoli	Mesenchymal	Alveolar FBs	1855
+remnant_alveoli	Mesenchymal	Inflammatory FBs	98
+remnant_alveoli	Mesenchymal	Myofibroblasts	6
+remnant_alveoli	Mesenchymal	Proliferating FBs	108
+remnant_alveoli	Mesenchymal	SMCs/Pericytes	1237
+remodeled_epithelium	Endothelial	Arteriole	160
+remodeled_epithelium	Endothelial	Capillary	3705
+remodeled_epithelium	Endothelial	Lymphatic	155
+remodeled_epithelium	Endothelial	Venous	1222
+remodeled_epithelium	Epithelial	AT1	785
+remodeled_epithelium	Epithelial	AT2	6157
+remodeled_epithelium	Epithelial	Basal	3254
+remodeled_epithelium	Epithelial	Goblet	1605
+remodeled_epithelium	Epithelial	KRT5-/KRT17+	236
+remodeled_epithelium	Epithelial	Multiciliated	4138
+remodeled_epithelium	Epithelial	PNEC	63
+remodeled_epithelium	Epithelial	Proliferating AT2	51
+remodeled_epithelium	Epithelial	Proliferating Airway	54
+remodeled_epithelium	Epithelial	RASC	1291
+remodeled_epithelium	Epithelial	Secretory	625
+remodeled_epithelium	Epithelial	Transitional AT2	1285
+remodeled_epithelium	Immune	Alveolar Macrophages	1036
+remodeled_epithelium	Immune	B cells	229
+remodeled_epithelium	Immune	Basophils	77
+remodeled_epithelium	Immune	CD4+ T-cells	2026
+remodeled_epithelium	Immune	CD8+ T-cells	1378
+remodeled_epithelium	Immune	Interstitial Macrophages	4767
+remodeled_epithelium	Immune	Langerhans cells	15
+remodeled_epithelium	Immune	Macrophages - IFN-activated	218
+remodeled_epithelium	Immune	Mast	732
+remodeled_epithelium	Immune	Migratory DCs	288
+remodeled_epithelium	Immune	Monocytes/MDMs	755
+remodeled_epithelium	Immune	NK/NKT	607
+remodeled_epithelium	Immune	Neutrophils	1289
+remodeled_epithelium	Immune	Plasma	739
+remodeled_epithelium	Immune	Proliferating B cells	2
+remodeled_epithelium	Immune	Proliferating Myeloid	273
+remodeled_epithelium	Immune	Proliferating T-cells	54
+remodeled_epithelium	Immune	SPP1+ Macrophages	1219
+remodeled_epithelium	Immune	Tregs	203
+remodeled_epithelium	Immune	cDCs	393
+remodeled_epithelium	Immune	pDCs	35
+remodeled_epithelium	Mesenchymal	Activated Fibrotic FBs	1674
+remodeled_epithelium	Mesenchymal	Adventitial FBs	74
+remodeled_epithelium	Mesenchymal	Alveolar FBs	6315
+remodeled_epithelium	Mesenchymal	Inflammatory FBs	262
+remodeled_epithelium	Mesenchymal	Myofibroblasts	446
+remodeled_epithelium	Mesenchymal	Proliferating FBs	293
+remodeled_epithelium	Mesenchymal	SMCs/Pericytes	1709
+remodeled_epithelium	Mesenchymal	Subpleural FBs	3
+severe_fibrosis	Endothelial	Arteriole	52
+severe_fibrosis	Endothelial	Capillary	346
+severe_fibrosis	Endothelial	Lymphatic	185
+severe_fibrosis	Endothelial	Venous	1427
+severe_fibrosis	Epithelial	AT1	31
+severe_fibrosis	Epithelial	AT2	226
+severe_fibrosis	Epithelial	Basal	70
+severe_fibrosis	Epithelial	KRT5-/KRT17+	37
+severe_fibrosis	Epithelial	Multiciliated	6
+severe_fibrosis	Epithelial	Proliferating AT2	3
+severe_fibrosis	Epithelial	RASC	46
+severe_fibrosis	Epithelial	Secretory	5
+severe_fibrosis	Epithelial	Transitional AT2	144
+severe_fibrosis	Immune	Alveolar Macrophages	56
+severe_fibrosis	Immune	B cells	147
+severe_fibrosis	Immune	Basophils	7
+severe_fibrosis	Immune	CD4+ T-cells	780
+severe_fibrosis	Immune	CD8+ T-cells	659
+severe_fibrosis	Immune	Interstitial Macrophages	1264
+severe_fibrosis	Immune	Macrophages - IFN-activated	35
+severe_fibrosis	Immune	Mast	519
+severe_fibrosis	Immune	Migratory DCs	86
+severe_fibrosis	Immune	Monocytes/MDMs	315
+severe_fibrosis	Immune	NK/NKT	129
+severe_fibrosis	Immune	Neutrophils	161
+severe_fibrosis	Immune	Plasma	616
+severe_fibrosis	Immune	Proliferating Myeloid	42
+severe_fibrosis	Immune	Proliferating T-cells	15
+severe_fibrosis	Immune	SPP1+ Macrophages	67
+severe_fibrosis	Immune	Tregs	152
+severe_fibrosis	Immune	cDCs	101
+severe_fibrosis	Immune	pDCs	24
+severe_fibrosis	Mesenchymal	Activated Fibrotic FBs	1411
+severe_fibrosis	Mesenchymal	Adventitial FBs	53
+severe_fibrosis	Mesenchymal	Alveolar FBs	3301
+severe_fibrosis	Mesenchymal	Inflammatory FBs	274
+severe_fibrosis	Mesenchymal	Myofibroblasts	44
+severe_fibrosis	Mesenchymal	Proliferating FBs	188
+severe_fibrosis	Mesenchymal	SMCs/Pericytes	1401
+severe_fibrosis	Mesenchymal	Subpleural FBs	53
+small_airway	Endothelial	Arteriole	11
+small_airway	Endothelial	Capillary	306
+small_airway	Endothelial	Lymphatic	47
+small_airway	Endothelial	Venous	1012
+small_airway	Epithelial	AT1	80
+small_airway	Epithelial	AT2	370
+small_airway	Epithelial	Basal	4555
+small_airway	Epithelial	Goblet	3162
+small_airway	Epithelial	KRT5-/KRT17+	18
+small_airway	Epithelial	Multiciliated	12390
+small_airway	Epithelial	PNEC	90
+small_airway	Epithelial	Proliferating AT2	15
+small_airway	Epithelial	Proliferating Airway	93
+small_airway	Epithelial	RASC	1047
+small_airway	Epithelial	Secretory	1659
+small_airway	Epithelial	Transitional AT2	344
+small_airway	Immune	Alveolar Macrophages	18
+small_airway	Immune	B cells	20
+small_airway	Immune	Basophils	42
+small_airway	Immune	CD4+ T-cells	194
+small_airway	Immune	CD8+ T-cells	373
+small_airway	Immune	Interstitial Macrophages	1065
+small_airway	Immune	Langerhans cells	5
+small_airway	Immune	Macrophages - IFN-activated	55
+small_airway	Immune	Mast	246
+small_airway	Immune	Migratory DCs	28
+small_airway	Immune	Monocytes/MDMs	190
+small_airway	Immune	NK/NKT	70
+small_airway	Immune	Neutrophils	395
+small_airway	Immune	Plasma	114
+small_airway	Immune	Proliferating Myeloid	69
+small_airway	Immune	Proliferating T-cells	6
+small_airway	Immune	SPP1+ Macrophages	105
+small_airway	Immune	Tregs	58
+small_airway	Immune	cDCs	189
+small_airway	Immune	pDCs	6
+small_airway	Mesenchymal	Activated Fibrotic FBs	174
+small_airway	Mesenchymal	Adventitial FBs	139
+small_airway	Mesenchymal	Alveolar FBs	1312
+small_airway	Mesenchymal	Inflammatory FBs	108
+small_airway	Mesenchymal	Myofibroblasts	757
+small_airway	Mesenchymal	Proliferating FBs	38
+small_airway	Mesenchymal	SMCs/Pericytes	680
+small_airway	Mesenchymal	Subpleural FBs	24
+venule	Endothelial	Arteriole	219
+venule	Endothelial	Capillary	208
+venule	Endothelial	Lymphatic	102
+venule	Endothelial	Venous	488
+venule	Epithelial	AT1	23
+venule	Epithelial	AT2	55
+venule	Epithelial	Basal	8
+venule	Epithelial	KRT5-/KRT17+	14
+venule	Epithelial	Multiciliated	25
+venule	Epithelial	Proliferating AT2	1
+venule	Epithelial	RASC	2
+venule	Epithelial	Secretory	12
+venule	Epithelial	Transitional AT2	12
+venule	Immune	Alveolar Macrophages	12
+venule	Immune	B cells	5
+venule	Immune	CD4+ T-cells	67
+venule	Immune	CD8+ T-cells	38
+venule	Immune	Interstitial Macrophages	199
+venule	Immune	Macrophages - IFN-activated	31
+venule	Immune	Mast	23
+venule	Immune	Migratory DCs	7
+venule	Immune	Monocytes/MDMs	110
+venule	Immune	NK/NKT	36
+venule	Immune	Neutrophils	104
+venule	Immune	Plasma	37
+venule	Immune	Proliferating Myeloid	10
+venule	Immune	SPP1+ Macrophages	5
+venule	Immune	Tregs	11
+venule	Immune	cDCs	5
+venule	Mesenchymal	Activated Fibrotic FBs	78
+venule	Mesenchymal	Adventitial FBs	84
+venule	Mesenchymal	Alveolar FBs	621
+venule	Mesenchymal	Inflammatory FBs	20
+venule	Mesenchymal	Myofibroblasts	12
+venule	Mesenchymal	Proliferating FBs	68
+venule	Mesenchymal	SMCs/Pericytes	1293
+venule	Mesenchymal	Subpleural FBs	7

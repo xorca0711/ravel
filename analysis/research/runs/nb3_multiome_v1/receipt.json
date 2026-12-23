@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.multiome_v1",
+  "owner": "Nb3-D5",
+  "contract": "Research Article/gate2_N2_nabhan_2026/Nb3.multiome_v1.json",
+  "contract_sha256": "3063044b17bddcc061d98e516e58650539fd224a8db2054339cf2b5b39c14946",
+  "git_commit": "6221af9e6a65db921a36d3f485d7d97fbe1aac96",
+  "started_at": "2026-12-23T00:57:59.216642+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_multiome_v1.py",
+    "analysis/research/runs/nb3_multiome_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/Nb3_57/247130.soft.gz",
+      "sha256": "ab5436f2caf4a44ff0f95c75d370322589c4408c15bfb7e20fb405d6a77c8b4a",
+      "study_id": "GSE247130",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSE247130_Aggregate7-wk.rds.gz",
+      "sha256": "a1de81e6a02933f6ca6c3a9389328b8977fc7de5d68a539379d431ba72fb0123",
+      "study_id": "GSE247130",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSE247130_Aggregate7-wk_filtered_feature_bc_matrix.h5",
+      "sha256": "ceed18eb1ec80a1d3feee78c459d52b0d240ab50793ffa46a4e0ce08e47e63c1",
+      "study_id": "GSE247130",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_chromatin_v1/locus.tsv",
+      "sha256": "65981b11280456abb02d5151a1341180bc93cd48103fbba8a257b405515a33e2",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_multiome_v1.py",
+      "sha256": "dd82d70bc035060a501be93f9d207da00fa96ce4f2dec496f6ce0af5dc442975"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_multiome_reader_v1.py",
+      "sha256": "0ee27dc9d2b15cbf6dc2693fb901f8233edb1aaa571887812ccf689c6df8f577"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/nb3_multiome_v1/keys.tsv",
+      "sha256": "71a7754ff5886be938bf068830f382d677181a9feae779026efa4ba910a685ce"
+    },
+    {
+      "path": "analysis/research/runs/nb3_multiome_v1/joint.tsv",
+      "sha256": "2f7d0e06b0005d73474e88d99804c6ce24725c1450345e75e2da9b0171da72da"
+    },
+    {
+      "path": "analysis/research/runs/nb3_multiome_v1/peak_map.tsv",
+      "sha256": "e4d375a24aa9735ab8576e33ad70551b8d1e734f9185f9e23571f3f7a3dadab2"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-23T00:59:09.313485+00:00"
+}

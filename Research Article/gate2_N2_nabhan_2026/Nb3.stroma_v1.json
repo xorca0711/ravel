@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.stroma_v1",
+  "owner": "Nb3-D3",
+  "status": "frozen",
+  "analysis_type": "exploratory",
+  "question": "At comparable organoid coverage, does a higher transition marker context coincide with higher fibroblast CTHRC1 RNA? Does PLIN2 behave differently?",
+  "decision": "Evaluate residual marker separation relative to morphology, conditional on frozen support and matched post-treatment wells.",
+  "strongest_rival": "Residual size and count differences, unknown cell composition, total species reads, repeated perturbations and conditioning on achieved growth can create differences.",
+  "discriminator": "Compare the frozen pairs, show all plates, stricter area, joint size and count support, and no-NKX21 design. Check reference anchors, normalization, depth adjustment and deletion of each matched target.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_DESIGN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published results, A10/A22, prior Nb3 outcome summaries and Phases 1–2 exposed. Exploratory only. Target selection and controls informed by past outcomes. No independent validation.",
+  "biological_unit": "Technical organoid well. No verified preparation, fibroblast donor or independent intervention count.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Same screen and shared controls. Reuse A10 image join and R2 normalization. Archived human S5 discrepancy unresolved. Support observed including unmatched NKX21 and BECN1 and seven SLC34A2 wells.",
+  "population_and_selection": "Only the fixed assignments from Nb3.matching_v1. All control wells with an image for anchors and depth diagnostics. No rematching.",
+  "contrast": "Higher minus lower transition context in the same repeat. Center using median same-repeat TIGIT, tdTomato or both for arm values. Within-pair reference subtraction cancels. Equal-weight medians by upper target within plate then by plate. Repeat with lower-target weighting.",
+  "endpoint": "Primary paired log2(TMM CPM + 0.5) CTHRC1 gap and PLIN2 comparator. Secondary ACTA2 and TAGLN. Show IFN, AT2, gastric and hypoxia differences separately.",
+  "methods": "Reconstruct symbol CPM from extraction and archived effective sizes, verify archived symbol and panel values. Compare total-count CPM and residualization using within-repeat mouse and human log read depth slopes learned on controls. Remove one target from both sides without rematching.",
+  "missingness_and_exclusions": "Show unsupported targets and missing control anchors. No substitutions. No interpolation for focal targets with zero support.",
+  "multiplicity": "Report all marker and design comparisons, no p values, predictive or causal claims.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Technical well RNA difference only. No proliferation-specific effect, stromal cell frequency, secretion, contact or lineage inference.",
+  "stop_rule": "Stop on unmatched keys, depth totals, failed marker reconstruction or provenance changes. Retain weak and discordant results.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/nb3_matching_v1/design.tsv",
+      "sha256": "c42ed647c63ac980faf9a4c3995770f86cb592a1c7e72d3f06ba5510e0398957",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_matching_v1/pairs.tsv",
+      "sha256": "a8489c240a099c0369030a0bed5cf16e9cc131c17154ce7b3631ddcf4d21921f",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_matching_v1/targets.tsv",
+      "sha256": "0c3922651b990df8940da431b73b64c4006300459c718deef9631dbd32e35ead",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/human_counts.bin",
+      "sha256": "83853e136cf64fc3a2b8a99642170ff8e1bce06688f9faad332a7123445046a2",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/human_genes.tsv",
+      "sha256": "3b1299794c80af2e2e9c4e10bee9b49020f86214166c1f2b5eb1f4a8714c9af4",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/human_libraries.tsv",
+      "sha256": "9ba870a102f46552385e452dc2dcfa24ab7660820ea1d61ea2a91536309b04a2",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/human_selected_symbol_cpm.tsv",
+      "sha256": "c25243b14b77131ad5fe7d10ce2fbfc804785dd5750320a0da4715fe9c887876",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R2_v1/human_normalization.tsv",
+      "sha256": "5618418154b2ed371467050edee1b917d8e8e211df704eff0e10ac0a8439886e",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R2_v1/human_panel_scores.tsv",
+      "sha256": "8fd4be1226a7b792aa2a07eb2b12af9ab15e2fcb44cb0368676afe2708d38c31",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R2_v1/extraction_record.json",
+      "sha256": "5df3f8973cc7bc4ebd8d9d8349a50a7b7bf4907717a83fac26e6e5ff63915756",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_stroma_v1.py",
+      "sha256": "c9ec80975407c0243c75a4a50dbc2322deb482a6d26a4176b389488609bd2777"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_stroma_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "wells.tsv",
+    "differences.tsv",
+    "target_gaps.tsv",
+    "plates.tsv",
+    "summaries.tsv",
+    "drop_target.tsv",
+    "references.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial specification for the article-local comparison. No replacement of historical results."
+}

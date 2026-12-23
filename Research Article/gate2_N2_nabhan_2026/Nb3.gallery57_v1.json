@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.gallery57_v1",
+  "owner": "Nb3-D6",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "How do chromatin, recovery and autophagy comparisons change the proposed Q6 Q7 and Q1 explanations?",
+  "decision": "Render four gallery figures for measured contrasts and sensitivity checks in the completed extension.",
+  "strongest_rival": "Aggregation, arbitrary map selection and hidden heterogeneity could create an apparent general mechanism.",
+  "discriminator": "Use the most eligible spatial recipients as the example and show every retained slide. Preserve separate transcript programs and control switches.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/Q7_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published results, A10/A22, prior Nb3 outcome summaries and Phases 1–4 exposed. Exploratory only. Target selection and controls informed by past outcomes. No independent validation.",
+  "biological_unit": "Displayed measurements retain original units, technical wells, pooled chromatin and RNA, terminal sample tags and independent section summaries.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Published results and Nb3 phase 1-4 summaries known. Reused conditions, different assays and shared source wells confer no independent replication.",
+  "population_and_selection": "All registered results for the prespecified focal perturbations and sample groups. All outcomes inspected before rendering.",
+  "contrast": "Lower accessibility group versus remaining matched links, recovery day and stimulus, adjusted spatial gradients, then gastric and stress panels.",
+  "endpoint": "Static 300 dpi and vector exports of already computed summaries.",
+  "methods": "Show 12 locus windows and RefSeq TSS, pooled Cebpa counts, directional RNA differences, tag points and medians, two spatial maps with separate scales, and directions after adjustment or control changes.",
+  "missingness_and_exclusions": "No inferred values for missing time points and no pooling of excluded slides. The second time-course selection is explicitly labelled in the gallery.",
+  "multiplicity": "Exploratory estimates, full prespecified panels and sensitivity analyses. No inferential testing or family of confirmatory claims.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Presentation of exploratory work only. Spatial relationship and marker behavior alone do not identify signaling or function.",
+  "stop_rule": "Stop on inconsistent plotting keys or absent inputs.",
+  "inputs": [
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/summary.tsv",
+      "sha256": "cbec5c830916cbc96645dd00adc843a630dc3f21627e48ac443b844ffce91687",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/markers.tsv",
+      "sha256": "417df7978fedcd2af49a906a42069779c14fa4bb1f9da6be191103e7ea03b7ba",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/omissions.tsv",
+      "sha256": "d5fba37a5565ea487a69c0ea5011cd4b3bd4abd70a0c242e9ebcb93c0c524242",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_chromatin_v1/locus.tsv",
+      "sha256": "65981b11280456abb02d5151a1341180bc93cd48103fbba8a257b405515a33e2",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_multiome_v1/joint.tsv",
+      "sha256": "2f7d0e06b0005d73474e88d99804c6ce24725c1450345e75e2da9b0171da72da",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_timecourse_v2/samples.tsv",
+      "sha256": "a33fabdd93215e9925ef72e4aebe420c774e0f7693bc83f6d5833660a788fe5b",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_recovery_v1/estimates.tsv",
+      "sha256": "05e5c1939dcfb6b359aeadaf24d3c9a05c373f877ff8ad73572e43216a7295e3",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_recovery_v1/spots.tsv",
+      "sha256": "3042f03f50c3ef583be67736f96e9c646a939f58173af84aee3f81c2e78bd730",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_extension_check_v1/all_targets.tsv",
+      "sha256": "4d61140f7351ea41462571fb0e6e55ae0f155072028223597e1167b0bb53abd5",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_gallery57_v1.py",
+      "sha256": "d2f3f82c660eae39a6830329a7e626b3deb20ff4c61edb7bb3f51fdd4dd63b7e"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_gallery57_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "Nb3_phase5_7.pdf",
+    "Nb3_F16_chromatin.pdf",
+    "Nb3_F16_chromatin.png",
+    "Nb3_F16_chromatin.svg",
+    "Nb3_F17_time.pdf",
+    "Nb3_F17_time.png",
+    "Nb3_F17_time.svg",
+    "Nb3_F18_sections.pdf",
+    "Nb3_F18_sections.png",
+    "Nb3_F18_sections.svg",
+    "Nb3_F19_autophagy.pdf",
+    "Nb3_F19_autophagy.png",
+    "Nb3_F19_autophagy.svg"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial specification for the article-local comparison. No replacement of historical results."
+}

@@ -90,6 +90,12 @@ The external E5 deposit is a different study with its own design limits.
 
 The chemokine-marker direction survives local sensitivity checks. The unresolved human differential-expression table and cell mixture within wells limit attribution to specific fibroblast states.
 
+In [Phases 1 and 2](reports/DIALOGUE_RESULTS.md), the small within-AT2 association between interferon and transition markers weakened after removing IFITM3 in both human cohorts. The post-injury mouse data showed no consistent positive sample-level association between Krt5-labelled cell abundance and AT2 interferon RNA. In organoids, *Becn1* targeting increased gastric markers while the aggregate change across NKX2-1-linked genes was small. *Slc34a2* targeting gave a partial decrease in the AT2-linked group. These observations separate marker programs without measuring regenerative competence or reciprocal regulation. [Plan](DIALOGUE_ANALYSIS_PLAN.md) · [Literature and public sources](reports/DIALOGUE_LITERATURE.md)
+
+[Phases 3 and 4](reports/PHASE34_RESULTS.md) examined the fibroblast response and a possible influence on nearby AT2 cells. The median CTHRC1 difference between higher and lower epithelial transition groups fell from +0.176 to +0.043 log₂ units after matching organoid count and size as well as coverage. In human lung tissue, 16 of 20 ILD donors had lower AT2 surfactant RNA in the nearest third of cells relative to CTHRC1-positive fibroblasts. A fixed 60 µm split gave little difference. Local injury and tissue structure could account for the association. The [mouse and budding questions](reports/PHASE34_RESULTS.md) still need reconciled block metadata and linked regional stains, respectively.
+
+[Phases 5–7](reports/PHASE57_RESULTS.md) examined which features of alveolar identity change together. *Slc34a2* targeting gave a small additional RNA decrease in genes linked to loss of accessibility after *Nkx2-1* deletion. In mouse injury data, AT2 and transitional RNA recovered on different schedules and spatial associations varied by section. *Becn1* and *Atg16l1* had similar chromatin-linked contrasts despite very different gastric responses. Phosphate status, same-cell coexpression and spread to intact neighbors remain open.
+
 <details>
 <summary>Interpretation and related questions</summary>
 
@@ -159,6 +165,14 @@ incomplete. The E5 pilot is a separate external analysis.
 <a id="figure-gallery"></a>
 
 ### Study figures
+
+[**Figures 10–12**](FIGURES.md#figure-10-interferon-and-transition-markers-in-human-at2-cells) cover human AT2 coexpression, post-injury mouse samples and day-14 perturbations. [Three-page PDF](../../analysis/research/runs/nb3_gallery_v4/Nb3_phase1_2.pdf) · [Measured results](reports/DIALOGUE_RESULTS.md)
+
+[**Figures 13–15**](FIGURES.md#figure-13-epithelial-transition-scores-and-fibroblast-rna) cover growth matching, AT2 RNA and composition within human lesions, and alternative distance definitions. [Three-page PDF](../../analysis/research/runs/nb3_gallery34_v1/Nb3_phase3_4.pdf) · [Results and limitations](reports/PHASE34_RESULTS.md)
+
+[**Figures 16–19**](FIGURES.md#figure-16-chromatin-near-slc34a2-and-matched-gene-expression) cover the [Q6 chromatin comparison](reports/Q6_PLAN.md), [Q7 tissue recovery](reports/Q7_PLAN.md) and [Q1 autophagy comparison](reports/Q1_PLAN.md). [Four-page PDF](../../analysis/research/runs/nb3_gallery57_v1/Nb3_phase5_7.pdf) · [Results and coverage](reports/PHASE57_RESULTS.md)
+
+[![AT2-linked gene contrasts and separate marker profiles](../../analysis/research/runs/nb3_gallery_v4/Nb3_F12_binding.png)](FIGURES.md#figure-12-nkx2-1-linked-expression-and-epithelial-markers)
 
 The [complete gallery](FIGURES.md) gives every panel's unit, source table and
 interpretation. PNG exports are 300 dpi, with PDF and SVG companions. The

@@ -1,5 +1,35 @@
 # Current project state
 
+## 2026-12-23 — Nabhan Phases 5–7
+
+- Completed [Q6 chromatin, Q7 recovery and Q1 comparator analyses](Research%20Article/gate2_N2_nabhan_2026/reports/PHASE57_RESULTS.md) locally and added [Figures 16–19](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md#figure-16-chromatin-near-slc34a2-and-matched-gene-expression). The selective *Slc34a2* shift was small. Epithelial and stromal recovery diverged. *Becn1* had a larger gastric response than the other selected autophagy targets.
+- The first time-course exclusion rule left too few epithelial cells. Preserved v1 and recorded v2 with competing lineage scores after exposure. Six checks covered 583 values. Research gate and targeted tests passed. No cloud settings changed.
+- Next evidence needed before mechanistic interpretation includes a validated AT2 phosphate readout, genotype-resolved spatial neighbors and comparable editing evidence for the autophagy targets. Secondary human sources were screened only. No independent human replication or claim decision.
+
+## 2026-12-22 — Nabhan Phases 3 and 4
+
+[Results and decision limits](Research%20Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md) · [Figures 13–15](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md#figure-13-epithelial-transition-scores-and-fibroblast-rna) · [PDF](analysis/research/runs/nb3_gallery34_v1/Nb3_phase3_4.pdf)
+
+Q4 used 259 technical pairs. The CTHRC1 difference fell from +0.176 to +0.043 log₂ units under joint morphology matching. *Becn1* and *Nkx2-1* lacked matched support. In Q7, 16 of 20 ILD donors showed lower AT2 surfactant RNA near CTHRC1-positive fibroblasts. The median was −0.080 for within-field thirds and −0.004 with a fixed 60 µm split. These observations leave the direction of any niche interaction open. The mouse comparison needs reconciled treatment, timing, animal and region keys for GSE307128. Q8 needs linked bud and lumen masks and regional staining.
+
+The initial spatial key writer failed before its first table. The failed receipt remains in the execution worktree. The versioned correction and successful runs are registered. All 36 numerical readbacks passed, and the three PDF pages passed text color, overlap and visual checks. The local suites ran 185 analysis tests with one skip and 25 hook tests. Source, claim and archive checks passed. The clean scientific snapshot c7f3f165 passed the research gate against origin/main at a14b4c13. Repository validation passed. No claim grade changed.
+
+## 2026-12-22 — Nabhan Phases 1 and 2
+
+[Results by question](Research%20Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md) · [Figures 10–12](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md#figure-10-interferon-and-transition-markers-in-human-at2-cells) · [Three-page PDF](analysis/research/runs/nb3_gallery_v4/Nb3_phase1_2.pdf)
+
+Nb3-D1 and D2 are exploratory. Human IFN and transition RNA covaried weakly and depended on IFITM3. Neither human AT2 series detected SPRR1A in analysed cells. Day-42 mouse conclusions depended on RNA aggregation. Gastric-marker induction with *Becn1* targeting diverged from the broader *Nkx2-1* pattern. *Slc34a2* showed a partial AT2-linked decrease. No phase 3 or 4 execution, personal outreach, claim promotion or change to earlier evidence.
+
+The stopped keys v1 attempt exposed an underscore versus hyphen in GSM3489196. The amendment and mouse supplement resolved the source keys. Removing two reporter features reconciled all annotated mouse totals. Independent numerical checks agreed. Gallery v4 restores the shared data palette, keeps the black serif typography and preserves the numerical summaries of v1 through v3. All pages passed visual and PDF text-boundary review. Next scientific step, if pursued, is the separate Phase 3 within-plate growth-overlap audit. The human S5 discrepancy and GSE307128 treatment map remain unresolved. No remote settings changed.
+
+The clean LF results checkout passed research governance against origin/main at a14b4c13 and 22,771 repository checks. The initial 10 registered run receipts verified, as did the 66 output hashes. The v4 render receipt and its 12 outputs also verified. The palette update passed 22,775 repository checks, PDF text and overlap inspection, editable SVG checks and byte comparison of both numerical tables. The analysis suite ran 185 tests with one skip. All 25 hook tests passed, along with the Python source, claim and archive checks. An earlier check of the live execution worktree saw new files before registration and the retained failed inventory receipt. That attempt stays in the execution worktree. The results branch includes the versioned correction and successful evidence. No original archive bytes were changed.
+
+## 2026-12-22 — Proposed Nabhan epithelial and niche comparisons
+
+The [Nb3 plan](Research%20Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md) maps eight questions to prior results and public data. The [source review](Research%20Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md) connects an existing Reyfman cell annotation export to the Fig. S6 source. First qualify the subject, library and barcode join under a metadata contract. Keep the failed A13 triad screen, S5 discrepancy and unresolved mouse spatial treatment map intact. No new biological analysis, claim change or RQ registration.
+
+The 62 local links in the two proposal documents resolved. Repository unit, claim and listed archive checks passed, with a short temporary path for hook tests. On this Windows checkout the full governance and repository checks reported historical byte, migration and link errors. All 40 flagged migration destinations matched the frozen hashes after CRLF normalization. The 10 broken historical links resolve through the migration map against Git blobs. Neither full local check passed. Base CI passed at `a14b4c13`. Validate the proposed changes in an LF checkout before integration. No migration or frozen artifact was edited.
+
 ## 2026-12-01 — Direct NK accessibility during acute receptor stimulation
 
 The [Jo paper README](Research%20Article/gate3_2R_R1_jo_2026/README.md#figures-and-supporting-documentation) now previews the six-panel donor-resolved ATAC figure and links the image to the full gallery.

@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.xenium_extract_v1",
+  "owner": "Nb3-D4",
+  "contract": "Research Article/gate2_N2_nabhan_2026/Nb3.xenium_extract_v1.json",
+  "contract_sha256": "698717cc03e9c246eb6deec290de0785b89d0ec4dc8f800a5143051f9473cfb9",
+  "git_commit": "31a175cc7c0e4b92d2392f1d19c64e9f2c05d9e2",
+  "started_at": "2026-12-22T14:41:40.839939+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_xenium_extract_v1.py",
+    "analysis/research/runs/nb3_xenium_extract_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/GSE250346/GSE250346_Seurat_GSE250346_CORRECTED_SEE_RDS_README_082024.rds",
+      "sha256": "f97b6e20365715fed5e96e831304f86e32e5dbefaeada6d58668a805fd4ebbdd",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_HE_annotations.tar.gz",
+      "sha256": "902bf4ce42a336b054d0616847c8155c7708bcfb6d9df30f339d6e7d45abe87b",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_family.soft.gz",
+      "sha256": "b5c4da4694a7681d5b3f7949a8e933864629f4d3bd9faa4ff4571556e0421da4",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_xenium_keys_v2/probes.tsv",
+      "sha256": "ff56afd4c5aa9d31f479f11ebd2f42892beca53e0b95836fa0f87190b485612f",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_xenium_keys_v2/source.tsv",
+      "sha256": "5a147028bf027770d6b78fa78cfcd51102666326141cbd1cb3b7d4e81c8a2278",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_xenium_keys_v2/rds_keys.tsv",
+      "sha256": "47627c62c4a308a4b5476bd9b5db2bd36b79f2ec0c0060a13789c70df211a31e",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_remove_nuclei_VUILD105MA1.csv.gz",
+      "sha256": "3e2dec3fc631b4c62e8c6fb1b26e402b37cb9f5e977f830214f043f5573e2d36",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_xenium_extract_v1.py",
+      "sha256": "34f36349def18c4b3901c0d1da2bd322a9ef67880ef84863a4654e0770859788"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_spatial_labels_v1.py",
+      "sha256": "39b3154fc93aba13cbaadb8be2293bd7fa84e79bd8bc3c16bbe8b2264fc0c2fb"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_xenium_keys_v2.py",
+      "sha256": "ace4b6a6e3da7be4472ca4658e5e8bddbc443fa18ccdb2aa6490f7d363ad2158"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/nb3_xenium_extract_v1/crosswalk.tsv",
+      "sha256": "78929a66674dc7e7499c83b7c91f575b9f59573156743545922934cbfa61581d"
+    },
+    {
+      "path": "analysis/research/runs/nb3_xenium_extract_v1/inclusion.tsv",
+      "sha256": "fc1dcf27f8bd548141a2e68da5c6f1ded370d83312e716db53200a995a2e9619"
+    },
+    {
+      "path": "analysis/research/runs/nb3_xenium_extract_v1/spatial.tsv.gz",
+      "sha256": "02b5b81fc8494c9e996e23b6344fe41bc6651a82ec8cbd2a005492053b62ba67"
+    },
+    {
+      "path": "analysis/research/runs/nb3_xenium_extract_v1/field_support.tsv",
+      "sha256": "b144d884ab9744705baeec38067c50f58bc229ff7aff203f9c59427a1bb9dc52"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-22T14:42:44.041898+00:00"
+}

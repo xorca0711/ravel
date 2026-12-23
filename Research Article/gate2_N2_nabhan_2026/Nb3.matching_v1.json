@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.matching_v1",
+  "owner": "Nb3-D3",
+  "status": "frozen",
+  "analysis_type": "exploratory",
+  "question": "Can epithelial transition scores be contrasted at similar day-14 area coverage in the same plate and repeat?",
+  "decision": "Freeze eligible pair identities before opening individual fibroblast counts. Hold unsupported contrasts.",
+  "strongest_rival": "Plate, position and different organoid size or count can masquerade as similar growth.",
+  "discriminator": "Reconcile image endpoints and match on observed coverage within repeat, with stricter coverage and joint size/count alternatives.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_DESIGN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published results, A10/A22, prior Nb3 outcome summaries and Phases 1–2 exposed. Exploratory only. Target selection and controls informed by past outcomes. No independent validation.",
+  "biological_unit": "Technical mixed well. Unknown mouse isolation and fibroblast donor. Target and plate summaries descriptive only.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Same GSE307112 wells as A10 and A22. Deposited repeats do not establish biological replication.",
+  "population_and_selection": "All QC-paired wells with day-14 images. Two or more repeat labels per noncontrol target and plate. Split medians at within-plate median. Exact ties excluded.",
+  "contrast": "Higher versus lower target group, requiring a positive same-well-direction transition gap within repeat. Distinct-target coverage ranges must intersect. Controls reserved.",
+  "endpoint": "One-to-one matched pairs and residual gaps in coverage, reported size and counts, including unsupported targets.",
+  "methods": "Verify unique plate, repeat and position and crosswalk totals. Use maximum-cardinality assignment minimizing absolute coverage gap within the plate median nonzero within-repeat TIGIT gap. Repeat at half gap, with size/count calipers and without NKX21, retaining original group assignments.",
+  "missingness_and_exclusions": "Track every exclusion by key. Do not use target-level substituted image values or tune to fibroblast outcomes.",
+  "multiplicity": "One primary match and three specified sensitivity matches. Descriptive only.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Coverage is a post-treatment morphology proxy, not a cell count or causal proliferation estimate.",
+  "stop_rule": "Stop on conflicting joins or no overlap. Report support per comparison before marker estimation.",
+  "inputs": [
+    {
+      "path": "docs/roadmap_runs/2026-09-27/inputs/GSE307112_imaging_outputs.csv.gz",
+      "sha256": "50ab337c916e0bd195c0fc387067fe0ee138683537e738c23f90ad97ef99d215",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "RQ_Specified/A10_organoid_growth_outcome/tables/well_join.tsv",
+      "sha256": "5bbb3debca16b63b21bf14bc91e86856f1b8bfaf6d9f37bfe7b4d8f63ef39774",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/crosswalk.tsv",
+      "sha256": "2af7821348059e14a10e86f84989209b8e086602d198b522ff858e4268d3f85c",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/config/Nb3_execution_v1.json",
+      "sha256": "f6aed37cbe4ebc2d5e45fe60d53ea0e52cdaca8388eef840423b0a0455ed91d2",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R4_v1/paired_library_QC.tsv",
+      "sha256": "e49690e9498c6c0fe23bcecf46451549c8cad00362b94d28a1b2f19ae9bb9afc",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R2_v1/mouse_panel_scores.tsv",
+      "sha256": "81ce02adcb9ca80ce61df586ccc3b8fcc4bb1d9f2d95c1ccf504a659d381896c",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_matching_v1.py",
+      "sha256": "8e7d7a963cf3b8edbec1a51182cc5a574aefbcdf50b84427763dc6661d4d249f"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_matching_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "design.tsv",
+    "calipers.tsv",
+    "pairs.tsv",
+    "targets.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial specification for the article-local comparison. No replacement of historical results."
+}

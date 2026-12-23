@@ -1355,6 +1355,77 @@
         "Research Article/ungated_merino_2019/ATAC_PLAN.md",
         "Research Article/ungated_merino_2019/ATAC_RESULTS.md"
       ]
+    },
+    {
+      "id": "Nb3-D1",
+      "plan": "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+      "evidence": [
+        "Research Article/gate2_N2_nabhan_2026/README.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/FOLLOWUP_RESULTS.md"
+      ]
+    },
+    {
+      "id": "Nb3-D2",
+      "plan": "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+      "evidence": [
+        "Research Article/gate2_N2_nabhan_2026/README.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/FOLLOWUP_RESULTS.md"
+      ]
+    },
+    {
+      "id": "Nb3-D4",
+      "plan": "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+      "evidence": [
+        "Research Article/gate2_N2_nabhan_2026/README.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_DESIGN.md"
+      ]
+    },
+    {
+      "id": "Nb3-D3",
+      "plan": "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+      "evidence": [
+        "Research Article/gate2_N2_nabhan_2026/README.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_DESIGN.md"
+      ]
+    },
+    {
+      "id": "Nb3-D6",
+      "plan": "Research Article/gate2_N2_nabhan_2026/reports/Q7_PLAN.md",
+      "evidence": [
+        "Research Article/gate2_N2_nabhan_2026/README.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/Q7_PLAN.md"
+      ]
+    },
+    {
+      "id": "Nb3-D7",
+      "plan": "Research Article/gate2_N2_nabhan_2026/reports/Q1_PLAN.md",
+      "evidence": [
+        "Research Article/gate2_N2_nabhan_2026/README.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/Q1_PLAN.md"
+      ]
+    },
+    {
+      "id": "Nb3-D5",
+      "plan": "Research Article/gate2_N2_nabhan_2026/reports/Q6_PLAN.md",
+      "evidence": [
+        "Research Article/gate2_N2_nabhan_2026/README.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/Q6_PLAN.md"
+      ]
     }
   ],
   "contracts": [
@@ -1704,7 +1775,35 @@
     "Research Article/ungated_merino_2019/S4.subset_figure_v1.json",
     "Research Article/ungated_merino_2019/S5.ruckert_atac_v1.json",
     "Research Article/ungated_merino_2019/S6.atac_gallery_v1.json",
-    "Research Article/ungated_merino_2019/S6.atac_gallery_v2.json"
+    "Research Article/ungated_merino_2019/S6.atac_gallery_v2.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.keys_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.keys_v2.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.binding_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.mousekeys_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.human_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.mouse_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.audit_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.habermann_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.gallery_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.gallery_v2.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.gallery_v3.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.gallery_v4.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.spatial_labels_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.matching_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.stroma_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.xenium_keys_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.xenium_keys_v2.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.xenium_extract_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.neighborhood_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.gallery34_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.timecourse_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.autophagy_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.recovery_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.chromatin_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.timecourse_v2.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.multiome_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.extension_check_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/Nb3.gallery57_v1.json"
   ],
   "frozen_source_tables": {
     "Research Article/gate3_2R_M2_ma_2025/source/fig7_pixel_readback_v1.tsv": "analysis/research/runs/m2_ma_2025_s4_fig7_v1/receipt.json",
@@ -2028,7 +2127,33 @@
     "analysis/research/runs/merino19_schlums_figure_v1/receipt.json",
     "analysis/research/runs/merino19_ruckert_atac_v1/receipt.json",
     "analysis/research/runs/merino19_ruckert_gallery_v1/receipt.json",
-    "analysis/research/runs/merino19_ruckert_gallery_v2/receipt.json"
+    "analysis/research/runs/merino19_ruckert_gallery_v2/receipt.json",
+    "analysis/research/runs/nb3_keys_v2/receipt.json",
+    "analysis/research/runs/nb3_mousekeys_v1/receipt.json",
+    "analysis/research/runs/nb3_binding_v1/receipt.json",
+    "analysis/research/runs/nb3_human_v1/receipt.json",
+    "analysis/research/runs/nb3_audit_v1/receipt.json",
+    "analysis/research/runs/nb3_mouse_v1/receipt.json",
+    "analysis/research/runs/nb3_habermann_v1/receipt.json",
+    "analysis/research/runs/nb3_gallery_v1/receipt.json",
+    "analysis/research/runs/nb3_gallery_v2/receipt.json",
+    "analysis/research/runs/nb3_gallery_v3/receipt.json",
+    "analysis/research/runs/nb3_gallery_v4/receipt.json",
+    "analysis/research/runs/nb3_spatial_labels_v1/receipt.json",
+    "analysis/research/runs/nb3_matching_v1/receipt.json",
+    "analysis/research/runs/nb3_stroma_v1/receipt.json",
+    "analysis/research/runs/nb3_xenium_keys_v2/receipt.json",
+    "analysis/research/runs/nb3_xenium_extract_v1/receipt.json",
+    "analysis/research/runs/nb3_neighborhood_v1/receipt.json",
+    "analysis/research/runs/nb3_gallery34_v1/receipt.json",
+    "analysis/research/runs/nb3_timecourse_v1/receipt.json",
+    "analysis/research/runs/nb3_recovery_v1/receipt.json",
+    "analysis/research/runs/nb3_chromatin_v1/receipt.json",
+    "analysis/research/runs/nb3_autophagy_v1/receipt.json",
+    "analysis/research/runs/nb3_timecourse_v2/receipt.json",
+    "analysis/research/runs/nb3_extension_check_v1/receipt.json",
+    "analysis/research/runs/nb3_multiome_v1/receipt.json",
+    "analysis/research/runs/nb3_gallery57_v1/receipt.json"
   ],
   "infrastructure_paths": [
     "analysis/lib/research_governance.py",

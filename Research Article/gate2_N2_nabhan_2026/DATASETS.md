@@ -34,6 +34,25 @@ selected processed objects after feasibility; no FASTQ rebuilding is needed
 for this scaffold. SpaceRanger processing in inspected sample metadata is
 3.0.1, whereas the supplement says 3.0. Preserve the version distinction.
 
+## Phases 3 and 4 · 22 December 2026
+
+* [GSE307112](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307112) supplies paired well-level RNA and day-14 images summarized as coverage, count and mean size. [Matching](Nb3.matching_v1.json) and [marker reconstruction](Nb3.stroma_v1.json) reuse earlier screen data. The public imaging summary lacks linked intraluminal stains and bud masks.
+* [GSE307128](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307128) remains a [metadata comparison](../../analysis/research/runs/nb3_spatial_labels_v1/blocks.tsv). AAV versus bleomycin, mouse keys, timing and section-to-region mapping remain unresolved.
+* [GSE250346](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE250346) supplies the [corrected Seurat assay and H&E annotations](Nb3.xenium_extract_v1.json). We used one uniquely matched complete barcode set per core within donor and tissue array. The [crosswalk](../../analysis/research/runs/nb3_xenium_extract_v1/crosswalk.tsv) preserves partial candidates. We excluded three donors with merged captures and discarded overlapping annotations. The assay has 343 genes and lacks TAGLN. [Neighborhood results](reports/PHASE34_RESULTS.md) use donors as the biological unit and keep controls separate. They address spatial association only.
+
+## Phases 5–7
+
+[Results, sample counts and limits](reports/PHASE57_RESULTS.md) · [Figure gallery](FIGURES.md#figure-16-chromatin-near-slc34a2-and-matched-gene-expression)
+
+| Question | Public material | Role and unit |
+|---|---|---|
+| [Q6](reports/Q6_PLAN.md) | GSE158024, GSE247271, UCSC mm10 RefGene | AT2 ATAC after *Nkx2-1* deletion and ChIP peak overlap across 12 linked regions, two promoter windows and the matched gene set. |
+| Q6 | GSE247130 | Pooled *Cebpa* comparison, one pool per genotype. |
+| [Q7](reports/Q7_PLAN.md) | GSE264278 | Injury time course, 62 assigned sample tags. Version 1 retained for low coverage. Version 2 uses relative lineage enrichment. |
+| Q7 | GSE234198 | Six of eight Visium sections eligible. Restrict inference to within-section associations. |
+| Q7 | GSE276934 and Zenodo 10930946 | Human metadata eligibility only. Shared TMA or insufficient channel support. |
+| [Q1](reports/Q1_PLAN.md) and Q6 | GSE307112 | Same day-14 well data as prior phases. Eleven target contrasts and three control choices. |
+
 ## Existing comparators, not newly independent validation
 
 - **Toth 2023**, [DOI](https://doi.org/10.1038/s41467-023-44184-0),
@@ -48,7 +67,13 @@ for this scaffold. SpaceRanger processing in inspected sample metadata is
   merge all atlases as the default first step.
 - **Healthy/ILD AT2 comparison in Fig. S6:** Reyfman 2019, **GSE122960**.
   Eight donors and eight fibrotic explants can be separated from the additional
-  cryobiopsy sample. Exact source PCA and author AT2 annotations remain needed.
+  cryobiopsy sample. The [Reyfman annotation export](../../docs/roadmap_runs/2026-09-27-followthrough/inputs/GSE122960_author_meta.tsv.gz)
+  matched 76,070 labelled cells exactly by subject, barcode, UMIs and genes.
+  The [analysis](reports/DIALOGUE_RESULTS.md) used 26,586 author-labelled AT2 cells.
+  The original Nabhan PCA and cluster 29 assignments remain unresolved.
+- **Additional human source** · GSE135893 contributed 9,309 AT2 cells from 28 subjects after sample eligibility checks. Donor overlap between studies remains unverified.
+- **Influenza repair** · GSE262927 has 25 annotated captures and eight without labels. Excluding SiteA and SiteB reconciled both annotation totals in all 123,189 linked cells.
+- **Adult promoter reference** · [Little et al. Supplementary Data 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC8096971.1/41467_2021_22817_MOESM4_ESM.xlsx) supplies the promoter classes used with GSE307112. The [binding contract](Nb3.binding_v1.json) identifies the cached mouse count extract, TMM factors and archived comparison files.
 - **DepMap:** release and assay underlying Fig. 2J remain unresolved. A modern
   release would be a versioned extension, not an exact reproduction.
 

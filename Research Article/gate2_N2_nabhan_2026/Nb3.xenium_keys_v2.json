@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.xenium_keys_v2",
+  "owner": "Nb3-D4",
+  "status": "frozen",
+  "analysis_type": "metadata",
+  "question": "Can the corrected nucleus matrix be assigned to individual pathology fields and reported donors?",
+  "decision": "Require exact cell and donor support before proximity comparisons. Audit assay coverage and possible exclusions.",
+  "strongest_rival": "Updated field names, merged captures and misassigned gene labels could create a spatial signal.",
+  "discriminator": "Check the corrected assay names and order, unique sample-prefixed identifiers, source donor stems, excluded nuclei and overlapping annotation rows.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_DESIGN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published results, A10/A22, prior Nb3 outcome summaries and Phases 1–2 exposed. Exploratory only. Target selection and controls informed by past outcomes. No independent validation.",
+  "biological_unit": "Pathology field within core within donor. Cell keys are technical identifiers.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Shared GSE250346. Sample aliases are not independent individuals. Pathology rows may repeat a cell.",
+  "population_and_selection": "All corrected count-matrix names and H&E partition records. The file header, assay dimensions and panel feature availability were inspected to select a streaming reader. No outcome values scored.",
+  "contrast": "Compare full-cell IDs and donor name conventions across the pathology and GEO files.",
+  "endpoint": "Coverage, feature list, named donors, matched and repeated rows and exclusion flags per core.",
+  "methods": "Stream the verified gzip XDR count slot and inspect the feature and column metadata only. Require a unique first assay index and check donor keys against GEO.",
+  "missingness_and_exclusions": "Report possible merges separately. Do not infer disease stage from a legacy filename.",
+  "multiplicity": "Metadata only. No expression or distance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Presence of a feature and cell ID checks eligibility only.",
+  "stop_rule": "Stop on unexpected object layout. Require unambiguous links before scoring cells.",
+  "inputs": [
+    {
+      "path": "raw_data/GSE250346/GSE250346_Seurat_GSE250346_CORRECTED_SEE_RDS_README_082024.rds",
+      "sha256": "f97b6e20365715fed5e96e831304f86e32e5dbefaeada6d58668a805fd4ebbdd",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_HE_annotations.tar.gz",
+      "sha256": "902bf4ce42a336b054d0616847c8155c7708bcfb6d9df30f339d6e7d45abe87b",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_family.soft.gz",
+      "sha256": "b5c4da4694a7681d5b3f7949a8e933864629f4d3bd9faa4ff4571556e0421da4",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_RDS_README.txt",
+      "sha256": "3ecdabf1ecd4581a6472e397b21c6ac0d31fbfa9904afff8482f8b03fe07aab6",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_remove_coordinates_VUILD105MA1.csv.gz",
+      "sha256": "f91c14969cea719902359da48f2c46ae1ad4fa11e9727038fbcaf964892a7fc4",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE250346/GSE250346_remove_nuclei_VUILD105MA1.csv.gz",
+      "sha256": "3e2dec3fc631b4c62e8c6fb1b26e402b37cb9f5e977f830214f043f5573e2d36",
+      "study_id": "GSE250346",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_xenium_keys_v2.py",
+      "sha256": "ace4b6a6e3da7be4472ca4658e5e8bddbc443fa18ccdb2aa6490f7d363ad2158"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_spatial_labels_v1.py",
+      "sha256": "39b3154fc93aba13cbaadb8be2293bd7fa84e79bd8bc3c16bbe8b2264fc0c2fb"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_xenium_keys_v2.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "probes.tsv",
+    "rds_keys.tsv",
+    "source.tsv",
+    "linkage.tsv"
+  ],
+  "amendment_of": "Research Article/gate2_N2_nabhan_2026/Nb3.xenium_keys_v1.json",
+  "amendment_reason": "The v1 metadata runner stopped at first write because an imported helper required its own entrypoint. Use explicit output paths. Same input, keys and inclusion rules. No phenotype measurements inspected."
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.timecourse_v2",
+  "owner": "Nb3-D6",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Do remodeling fibroblast and epithelial marker profiles persist together in resolving lung injury?",
+  "decision": "Determine whether joint or dissociated recovery is supported across low-dose bleomycin and LPS time points.",
+  "strongest_rival": "Cell mixtures, airway inclusion, myeloid transcripts, capture or a day-specific library could explain the contrast.",
+  "discriminator": "Require concordance with stricter relative lineage separation and removal of a surfactant anchor. Compare tag support, depth and individual genes. Keep the v1 noncoverage and resulting selection dependence explicit.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/Q7_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published results, A10/A22, prior Nb3 outcome summaries and Phases 1–4 exposed. Exploratory only. Target selection and controls informed by past outcomes. No independent validation.",
+  "biological_unit": "Condition-specific biological sample tags, not longitudinal animals. Each time library has its own depth and capture.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Published results and Nb3 phase 1-4 summaries known. Reused conditions, different assays and shared source wells confer no independent replication.",
+  "population_and_selection": "Same demultiplexed matrices and tags. Compare alveolar, stromal, immune, endothelial, mural and airway marker abundance within each cell before examining outcome programs.",
+  "contrast": "Low-dose day 14 to 42 and 63 versus untreated, compare LPS day 14 to 42. Show all time points and high dose separately.",
+  "endpoint": "Mean log1p per 10000 counts per marker over selected cells per tag and fraction detecting at least two markers. Median over tags.",
+  "methods": "Use mean log counts per 10000 over disjoint lineage panels. Select cells whose alveolar or fibroblast score exceeds each competitor. Require two supporting markers plus an epithelial hit for the alveolar selection. Primary margin >0. Strict >0.25 and three markers, and omit Sftpb separately. Lyz2 is not lineage-specific. These are sensitivity definitions without a biological threshold. Retain every sample with ten selected cells, depth floor 500 and same summaries as v1.",
+  "missingness_and_exclusions": "Remove doublets and unassigned tags. Report libraries with absent probes and selections under ten cells as unavailable.",
+  "multiplicity": "Exploratory estimates, full prespecified panels and sensitivity analyses. No inferential testing or family of confirmatory claims.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Enriched transcript populations only. No true abundance, cell-level interaction, pairing, genotype, causal or fate evidence.",
+  "stop_rule": "Stop on unexpected tag count, malformed matrix or wrong source file size. Retain sparse strata as missing.",
+  "inputs": [
+    {
+      "path": "raw_data/Nb3_57/264278.soft.gz",
+      "sha256": "b0bdb67556a0ea4a3c0f932c2391555b76253215f6201c36faec2d1d669436c0",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/264278files.txt",
+      "sha256": "6a4b7dbb35c52f47c17624d131c3caf9fc553b24c62116ff476860d65fd0e4b8",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215373_matrix_inflection_demulti_day00UT.txt.gz",
+      "sha256": "ecaefb193498569eba3e94e21c09125855406db8d8b42912e81fa365305ea008",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215375_matrix_inflection_demulti_day03BLM.txt.gz",
+      "sha256": "8f2315eb86e84b8c789909b24a264808bedbec3fd5201a72cffbcfe1e64456c1",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215377_matrix_inflection_demulti_day07BLM.txt.gz",
+      "sha256": "02b375b9e4a22ff578d2da629cabdebf01f85cb91731fff2ad14302725bf90b1",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215379_matrix_inflection_demulti_day14BLM.txt.gz",
+      "sha256": "281c73a18ddd52d338594d781d841184e3c2fbf3c1e4cea3aa7e93cef2d097f3",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215381_matrix_inflection_demulti_day28BLM.txt.gz",
+      "sha256": "8d45a56b1a252e20c6bd54426be97a633902119bcda6e4ebe9ea212441e25c6e",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215383_matrix_inflection_demulti_day42BLM.txt.gz",
+      "sha256": "cf0a884308c5d0feffa6f60247e03f44873c7385993d4256edc96a6644e6c429",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215385_matrix_inflection_demulti_day63BLM.txt.gz",
+      "sha256": "a11388222f578244428f08f1012641154f12125b2df8e97ed3f0c194f457b487",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215387_matrix_inflection_demulti_day7day14LPS.txt.gz",
+      "sha256": "eba395f261b1f3753b9ec516104507920e0bac3c3a25610a422074e8c215dbcd",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSM8215389_matrix_inflection_demulti_day42LPS.txt.gz",
+      "sha256": "f865970fa129e3fe5cddf6383ed17d78f9cf03d01b1a9352d56d7071a8d1a091",
+      "study_id": "GSE264278",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_timecourse_v2.py",
+      "sha256": "ccf6ac0d11415d536aa8c6e1237b6bc292ab057e04171eee715dd0327b1cf496"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_timecourse_v2.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "samples.tsv",
+    "tags.tsv",
+    "genes.tsv",
+    "features.tsv",
+    "summary.tsv",
+    "within_day.tsv"
+  ],
+  "amendment_of": "Research Article/gate2_N2_nabhan_2026/Nb3.timecourse_v1.json",
+  "amendment_reason": "Version 1 zero-tolerance lineage exclusions left median counts of 0 to 8 epithelial cells per tag in every stratum, with very high library depth. Keep the failed coverage result. A new sensitivity analysis uses coherent relative marker expression for all lineages. Tag counts, initial fibroblast outcomes, epithelial noncoverage and spatial summaries are exposed. No choice by effect direction."
+}
