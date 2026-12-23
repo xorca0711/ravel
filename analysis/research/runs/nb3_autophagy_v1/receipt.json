@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.autophagy_v1",
+  "owner": "Nb3-D7",
+  "contract": "Research Article/gate2_N2_nabhan_2026/Nb3.autophagy_v1.json",
+  "contract_sha256": "ae24e0ab413a6dc21a7f84600d811672fcb32b5e4a4172119af96aee78a2e257",
+  "git_commit": "9108501d3f258033de73b1c55e9b9b2aca50a70a",
+  "started_at": "2026-12-23T00:48:54.901898+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_autophagy_v1.py",
+    "analysis/research/runs/nb3_autophagy_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/mouse_counts.bin",
+      "sha256": "cc4fed4dc3071cbab69e09f72ede6c1a71988736490ff9d5d03ffea5af8a6e57",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/mouse_libraries.tsv",
+      "sha256": "9ba870a102f46552385e452dc2dcfa24ab7660820ea1d61ea2a91536309b04a2",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/mouse_genes.tsv",
+      "sha256": "ef7b15ad196631577794ff2a369aeba9ec5831f1df467a24f13c1e240e9d069a",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/crosswalk.tsv",
+      "sha256": "2af7821348059e14a10e86f84989209b8e086602d198b522ff858e4268d3f85c",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/GSE307112/Nb3_v1/panels.tsv",
+      "sha256": "cd2b35b2bb72f9af6c95003b97bc83aed26d9905339a7a94f8326ddd690088fc",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R2_v1/library_qc.tsv",
+      "sha256": "a119e9b6a40f2e5d321990313e57c8412f48da7b50c2feaac16c8c4be398a0ad",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/runs/R2_v1/mouse_normalization.tsv",
+      "sha256": "31c547f1175ef89c717019666297885a994ba9a757a5f915ae3e728f254a98e1",
+      "study_id": "GSE307112",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_binding_v1/matches.tsv",
+      "sha256": "347cb1ae16cf382aa59485dafb32e63b6644bee4f9e91ab2214db3964e72ab25",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_binding_v1/effects.tsv",
+      "sha256": "77d5ca89a9ff8f4556da235e02af37ba4fb3003afaec7188d144f157b2eda13d",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_autophagy_v1.py",
+      "sha256": "f41f1fc153f78f966c6b51da06be35050bd068515fd9db65c38fa2b5de0e2695"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_q1_fit_v1.R",
+      "sha256": "78071d24bf292629562ddbe9237c295de1ba24cd82b0a5921368b49e46109c21"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/coverage.tsv",
+      "sha256": "9ebac602fd52e3b171ccc6a3f9d19a776fbf171af01970f98511a618fd1f893d"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/summary.tsv",
+      "sha256": "cbec5c830916cbc96645dd00adc843a630dc3f21627e48ac443b844ffce91687"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/linked.tsv",
+      "sha256": "347bd38a29f177eecb0e19afa2ebc02740e13b17718a3a99b499e24c476d6218"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/markers.tsv",
+      "sha256": "417df7978fedcd2af49a906a42069779c14fa4bb1f9da6be191103e7ea03b7ba"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/omissions.tsv",
+      "sha256": "d5fba37a5565ea487a69c0ea5011cd4b3bd4abd70a0c242e9ebcb93c0c524242"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/wells.tsv",
+      "sha256": "378f3a859e8fd5d8177c370b52f4a60c8e4d486827162d4a10baf2334959265f"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/paired_repeats.tsv",
+      "sha256": "ef68bb63a5c6a305335beba06760cfc4ecf99ba65b78dc4668998d9edde9b6a6"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/correlations.tsv",
+      "sha256": "05e00a1f23d3261e1a77f2ced4426f40aaf2b754e93178e6f9e4818f6da525b2"
+    },
+    {
+      "path": "analysis/research/runs/nb3_autophagy_v1/session.txt",
+      "sha256": "6c9497efa94a791c2d4bc832ac5dc793d89aa390d5631f1423e2de97fc90941e"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-23T00:53:37.171586+00:00"
+}

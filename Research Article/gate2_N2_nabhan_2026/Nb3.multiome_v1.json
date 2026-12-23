@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3.multiome_v1",
+  "owner": "Nb3-D5",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Do pooled adult Cebpa-mutant RNA and accessibility at Slc34a2 change together?",
+  "decision": "Descriptive check of the alternate maintenance model after observing the Little locus tracks.",
+  "strongest_rival": "Pooled mixed populations, barcode reassignment and sparse called peaks could mimic regulatory changes.",
+  "discriminator": "Read supplied genotype and composite labels, require agreement and exact barcode match, compare all retained cells and an epithelium-enriched group without SLC34A2 selection.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/DIALOGUE_ANALYSIS_PLAN.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_LITERATURE.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/Q6_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published results, A10/A22, prior Nb3 outcome summaries and Phases 1–4 exposed. Exploratory only. Target selection and controls informed by past outcomes. No independent validation.",
+  "biological_unit": "One pooled multiome library per seven-week genotype. No individual-level replication.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Published results and Nb3 phase 1-4 summaries known. Reused conditions, different assays and shared source wells confer no independent replication.",
+  "population_and_selection": "GSE247130 filtered RNA plus ATAC, using both the original RDS and the feature-barcode matrix. Author QC barcodes with epithelial detection sensitivity.",
+  "contrast": "Cebpa mutant versus own study control. Different perturbation and age from the Nkx2-1 measurements. No inference from pooled-cell counts.",
+  "endpoint": "Aggregate counts per 10000, mean log1p normalized signal and detection of Slc34a2, marker and locus features.",
+  "methods": "Stream XDR metadata, read the contiguous genotype and composite vectors and row names. Read sparse HDF count blocks. Restrict second analysis to two of Epcam, Cdh1, Cldn18 and Lamp3. Sum called ATAC features overlapping each frozen interval independently.",
+  "missingness_and_exclusions": "Missing peaks are unmeasured. No bridging of absent barcode keys or exclusion by outcome markers.",
+  "multiplicity": "Exploratory estimates, full prespecified panels and sensitivity analyses. No inferential testing or family of confirmatory claims.",
+  "precision_status": "unknown",
+  "precision_basis": "No external margin or independent variance estimate. Describe observed units and sensitivity only.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Within-pool description only, no formal mediation, repeated measurement or functional link.",
+  "stop_rule": "Stop on label conflict, missing source key, unverified assembly or wrong matrix features.",
+  "inputs": [
+    {
+      "path": "raw_data/Nb3_57/247130.soft.gz",
+      "sha256": "ab5436f2caf4a44ff0f95c75d370322589c4408c15bfb7e20fb405d6a77c8b4a",
+      "study_id": "GSE247130",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSE247130_Aggregate7-wk.rds.gz",
+      "sha256": "a1de81e6a02933f6ca6c3a9389328b8977fc7de5d68a539379d431ba72fb0123",
+      "study_id": "GSE247130",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/Nb3_57/GSE247130_Aggregate7-wk_filtered_feature_bc_matrix.h5",
+      "sha256": "ceed18eb1ec80a1d3feee78c459d52b0d240ab50793ffa46a4e0ce08e47e63c1",
+      "study_id": "GSE247130",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_chromatin_v1/locus.tsv",
+      "sha256": "65981b11280456abb02d5151a1341180bc93cd48103fbba8a257b405515a33e2",
+      "study_id": "Nb3-derived",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_multiome_v1.py",
+      "sha256": "dd82d70bc035060a501be93f9d207da00fa96ce4f2dec496f6ce0af5dc442975"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_multiome_reader_v1.py",
+      "sha256": "0ee27dc9d2b15cbf6dc2693fb901f8233edb1aaa571887812ccf689c6df8f577"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate2_N2_nabhan_2026/scripts/dialogue_multiome_v1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "keys.tsv",
+    "joint.tsv",
+    "peak_map.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial specification for the article-local comparison. No replacement of historical results."
+}
