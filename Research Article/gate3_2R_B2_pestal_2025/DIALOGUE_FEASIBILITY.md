@@ -1,5 +1,7 @@
 # What can the eight Pestal questions resolve with published data?
 
+> Historical proposal. The [executed comparisons](DIALOGUE_RESULTS.md) and [corrected sources](DIALOGUE_SOURCES.md) supersede the availability estimates below.
+
 **Feasibility review · 24 December 2026 · Pe25-P01**
 
 The numbering follows the eight discussion questions. The [existing results](RESULTS.md) and [lung readback](S3_LUNG.md) were visible before these proposals. The numbers below are archived estimates. No new analysis was run. This review leaves the current evidence grades unchanged.

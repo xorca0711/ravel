@@ -1,5 +1,7 @@
 # Pestal et al. · Cavity acquisition, native occupancy and alveolar identity
 
+[Current four-phase extension](DIALOGUE_RESULTS.md) · [Methods and corrected denominators](DIALOGUE_SOURCES.md) · [Figures](FIGURES.md)
+
 [Follow-up feasibility](DIALOGUE_FEASIBILITY.md) distinguishes the archived estimates below from proposed comparisons across studies.
 
 ## Cavity marker expression after transfer

@@ -1294,7 +1294,9 @@
         "Research Article/gate3_2R_B2_pestal_2025/RESULTS.md",
         "Research Article/gate3_2R_B2_pestal_2025/S3_LUNG.md",
         "Research Article/gate3_2R_B2_pestal_2025/S4_DESIGN.md",
-        "Research Article/gate3_2R_B2_pestal_2025/FIGURES.md"
+        "Research Article/gate3_2R_B2_pestal_2025/FIGURES.md",
+        "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md",
+        "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_SOURCES.md"
       ]
     },
     {
@@ -2167,7 +2169,8 @@
     "analysis/research/runs/pestal_dialogue_phase2_v2/receipt.json",
     "analysis/research/runs/pestal_dialogue_phase3_v1/receipt.json",
     "analysis/research/runs/pestal_dialogue_phase4_v1/receipt.json",
-    "analysis/research/runs/pestal_dialogue_detail_v1/receipt.json"
+    "analysis/research/runs/pestal_dialogue_detail_v1/receipt.json",
+    "analysis/research/runs/pestal_dialogue_verify_v2/receipt.json"
   ],
   "infrastructure_paths": [
     "analysis/lib/research_governance.py",

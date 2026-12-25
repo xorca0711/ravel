@@ -1,5 +1,47 @@
 # Pestal · tissue macrophage identity
 
+## Six follow-up figures · 25 December 2026
+
+[Interpretation and limitations](DIALOGUE_RESULTS.md) · [Inputs, verification and corrections](DIALOGUE_SOURCES.md)
+
+### Figure 1 · Clearance genes across culture, transfer and induction
+
+![Clearance genes across culture, transfer and induction](../../analysis/research/runs/pestal_dialogue_phase1_v1/clearance.png)
+
+Read each column separately. Culture minus fresh reverses the tissue-exposure direction. *Timd4*, *Marco* and *Socs3* track all three contexts, while *Dusp1* diverges. [contrasts](../../analysis/research/runs/pestal_dialogue_phase1_v1/contrasts.tsv)
+
+### Figure 2 · Klf2 in individual lung libraries and the origin comparison
+
+![Klf2 in individual lung libraries and the origin comparison](../../analysis/research/runs/pestal_dialogue_phase2_v2/lung.png)
+
+Both Klf4 KO libraries exceed both WT libraries for *Klf2*. Points on the right are genes, with the late post-injury comparison on the horizontal axis. Origin is unobserved in the Pestal samples. [recovered](../../analysis/research/runs/pestal_dialogue_phase2_v2/recovered.tsv) · [origin summary](../../analysis/research/runs/pestal_dialogue_phase2_v2/origin_summary.tsv)
+
+### Figure 3 · PU.1 overlap in matched chromatin
+
+![PU.1 overlap in matched chromatin](../../analysis/research/runs/pestal_dialogue_phase3_v1/occupancy.png)
+
+The difference is largest in the more distant TSS stratum of the two distance groups. The acetylation strata reuse these same pairs. Vertical ticks show the matched control-pool mean. [overlap](../../analysis/research/runs/pestal_dialogue_phase3_v1/overlap.tsv) · [pairs](../../analysis/research/runs/pestal_dialogue_phase3_v1/pairs.tsv)
+
+### Figure 4 · Called PU.1 overlaps at selected loci
+
+![Called PU.1 overlaps at selected loci](../../analysis/research/runs/pestal_dialogue_verify_v2/loci.png)
+
+The two *Gata6* intervals mapped but lacked called PU.1 overlap. The *Rarb* placement failed. Window sizes matter at *Rxra*. [Locus counts](../../analysis/research/runs/pestal_dialogue_detail_v1/locus_summary.tsv)
+
+### Figure 5 · Klf4 and Cebpb knockout responses
+
+![Klf4 and Cebpb knockout responses](../../analysis/research/runs/pestal_dialogue_verify_v2/convergence.png)
+
+Each panel uses the same Klf4 comparison. CD11b strata share the WT comparator. Correlations use 11,121 complete effect pairs after the missing-value correction. [concordance](../../analysis/research/runs/pestal_dialogue_verify_v2/concordance.tsv) · [joined](../../analysis/research/runs/pestal_dialogue_verify_v2/joined.tsv)
+
+### Figure 6 · Shared and divergent lung marker changes
+
+![Shared and divergent lung marker changes](../../analysis/research/runs/pestal_dialogue_detail_v1/markers.png)
+
+All 27 eligible panel genes are shown. *Car4* and *Cpne5* move together, whereas *Klf2* and *Fcgr2b* reverse direction across perturbations. Compare signs across studies. [markers](../../analysis/research/runs/pestal_dialogue_detail_v1/markers.tsv)
+
+## Earlier figures
+
 ## Cavity marker acquisition after transfer
 
 ![Estimated fragment counts normalized by library size for nine markers in input and day-7 WT and Klf2-deficient macrophages](../../analysis/research/runs/pestal_gallery_counts_v1/cavity_markers.png)

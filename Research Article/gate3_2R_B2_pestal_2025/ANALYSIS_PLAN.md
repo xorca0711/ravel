@@ -45,6 +45,8 @@ Write a cavity conclusion covering development, retinoid competence and binding,
 
 **New-session prompt.** Start `gate3_2R_B2` from the Fig. 1–2 resident and competitive phenotypes. Reconcile the Fig. 3 deposit, reproduce the transfer and regulatory ordering, and give the KLF4 lung branch its own result. Use the external two-lineage model only if it distinguishes alternatives left by the primary data. Return the population, locus and lung figures plus the two tissue-specific conclusions. [Shared execution instructions](../README.md#gate-3-second-round)
 
+[Execution update](DIALOGUE_SOURCES.md) · The 24 December proposal was implemented on 25 December. Phase 2 required an Ensembl gene identifier correction. The final phase 4 counts require complete Klf4 effects. Additional detection, chromatin-domain and locus checks followed the first results.
+
 ## Four exploratory comparisons · 24 December 2026
 
 These extensions of Pe25-P01 follow the [question review](DIALOGUE_FEASIBILITY.md). The previous withdrawal, transfer, binding and lung effects had been read, including the direction of the lung Klf2 contrast. Public sample labels and file structures were inspected for eligibility. All four analyses remain exploratory. A threshold here selects features for description and carries no claim about statistical or biological significance.

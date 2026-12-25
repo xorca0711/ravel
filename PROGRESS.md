@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-12-25 — Pestal and Roberts follow-up
+
+[Four exploratory comparisons and six figures](Research%20Article/gate3_2R_B2_pestal_2025/README.md) connect the eight questions to clearance genes, individual lung libraries, PU.1 occupancy and C/EBPβ loss. [Results and checks](Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_SOURCES.md) retain the initial empty origin join, the failed rank check and the correction to 11,121 complete effect pairs. All final numerical checks passed. No grade or portfolio decision changed. The next biological evidence needed for Q6 is origin and deletion status within residual AMs and the functional consequence of altering KLF2 in that setting. No external compute configuration changed.
+
 ## 2026-12-24 — Pestal discussion questions
 
 The [eight-question feasibility review](Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_FEASIBILITY.md) maps existing transfer, binding and lung results to possible extensions. No analyses or grades changed. The next local step is a descriptive contract comparing seven clearance and inflammatory-response genes across the corrected Roberts withdrawal tables and Pestal acquisition and overexpression contrasts. The lung follow-up requires restoring four H5 files and the matching transcript map. External comparison cohorts still need sample qualification.
