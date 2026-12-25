@@ -1,5 +1,7 @@
 # Pestal et al. · Cavity acquisition, native occupancy and alveolar identity
 
+[Follow-up feasibility](DIALOGUE_FEASIBILITY.md) distinguishes the archived estimates below from proposed comparisons across studies.
+
 ## Cavity marker expression after transfer
 
 The source for the cavity RNA plot is the Kallisto estimated fragment counts in nine deposited libraries. All four input libraries had zero estimated fragments for *Timd4*. At day 7, *Timd4* reached 4.92–6.10 log₂(CPM + 1) in the three WT libraries and 2.28–3.40 in the two Klf2-deficient libraries. *Lyve1* rose in both groups and their day-7 ranges overlapped. This pattern supports partial acquisition of cavity traits by recovered deficient cells. Bulk RNA leaves open whether particular cells changed expression or particular subpopulations preferentially survived transfer. [Count matrix](../../analysis/research/runs/pestal_gallery_counts_v1/cavity_estimated_counts.tsv) · [Plotted values](../../analysis/research/runs/pestal_gallery_counts_v1/plot_values.tsv) · [Gallery](FIGURES.md)

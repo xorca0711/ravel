@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-12-24 — Pestal discussion questions
+
+The [eight-question feasibility review](Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_FEASIBILITY.md) maps existing transfer, binding and lung results to possible extensions. No analyses or grades changed. The next local step is a descriptive contract comparing seven clearance and inflammatory-response genes across the corrected Roberts withdrawal tables and Pestal acquisition and overexpression contrasts. The lung follow-up requires restoring four H5 files and the matching transcript map. External comparison cohorts still need sample qualification.
+
 ## 2026-12-23 — Nabhan article guide
 
 The [Nabhan 2026 README](Research%20Article/gate2_N2_nabhan_2026/README.md) now connects the eight reading questions to the seven exploratory phases, summarizes the biological comparisons and links Figures 1–19 and S1–S3. Figures 12, 16, 17 and 19 appear inline. This documentation update preserves the existing analyses, claim grades and source limitations. The next evidence needed for the budding question is AT1 and AT2 staining linked to bud and lumen boundaries within the same organoid.

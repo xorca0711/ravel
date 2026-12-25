@@ -1,5 +1,7 @@
 # Tissue competence, subset selection and the KLF2/KLF4 comparison
 
+[December literature and data review](DIALOGUE_FEASIBILITY.md) covers candidate PU.1, C/EBPβ and macrophage-origin references, with the interpretation limits for each comparison.
+
 **Question for interpreting B2.** A precursor can fail to sense a tissue cue, fail to enter or survive in a niche, or mature along a different route. Each would change the cells recovered from a cavity. The within-host competition, transfer, native binding and overexpression experiments address different parts of this problem.
 
 | Primary study and locator | Finding or alternative | Consequence for the planned analysis |

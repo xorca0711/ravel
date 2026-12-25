@@ -31,6 +31,8 @@ GSE288281 includes RNA from donor bone-marrow-derived macrophages before and aft
 
 Failure to recover a canonical cavity macrophage could reflect impaired niche sensing, poor survival or entry into a different maturation route. Day-zero precursors and the contrasting KLF2 and GATA6 perturbations constrain different explanations. In lung, both abundance and the phenotype of surviving cells can change.
 
+[Eight discussion questions and feasible follow-up analyses](DIALOGUE_FEASIBILITY.md) connects the clearance genes to the Roberts study and asks why *Klf2* RNA rises among recovered Klf4-deficient alveolar macrophages.
+
 ## Figures and supporting documentation
 
 [Figure gallery](FIGURES.md) · [Original source tables, scripts and run receipts](EVIDENCE.md)
