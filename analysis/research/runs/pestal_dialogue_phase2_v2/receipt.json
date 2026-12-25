@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase2_v2",
+  "owner": "Pe25-P01",
+  "contract": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase2_v2.json",
+  "contract_sha256": "e0f13b57ba6a1e1acaea38d40f3034739063e5b80fb7a5fcd705fdd9a0faac59",
+  "git_commit": "ad8ec84f433a5e1a7f2052304637642f1eaf25b6",
+  "started_at": "2026-12-25T08:52:55.119809+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase2_v2.py",
+    "analysis/research/runs/pestal_dialogue_phase2_v2"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/barton/GRCm38.gtf.gz",
+      "sha256": "6d572c7a7f94d03e884853e1b8330d453a88d7c7c448549b61e967d2466c5665",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM8763481_KLF4WTAM1.h5",
+      "sha256": "d997430f32083cc468b2c185f7ef805e47eb22a3844352c4f1eb1fb46a055d08",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM8763482_KLF4KOAM1.h5",
+      "sha256": "411cbafebb98c9c8690547646905a2ca619a2c90616d8ea1a8d8cc55e57f8b91",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM8763483_KLF4WTAM2.h5",
+      "sha256": "7478fa2a1ee37bfa2976d6d700e0b31bdcc5d40bd64fcbf9bdda32de64207f65",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM8763484_KLF4KOAM2.h5",
+      "sha256": "307d089de50932cbb65ca01fea2e134aeca38be179a9f88ebf299cb7cab22434",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/markers.tsv",
+      "sha256": "2ba73dbe49da9ad88a36a586ca506fa365a2b85467c796d18e93640236c8b836",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/effects.tsv",
+      "sha256": "7fe9c72689471f13aec7797ba6a3714878353ec78f2bd47a49f8cdf8ba1f7ea6",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSE82158_shielded_chimera_norm_counts.txt.gz",
+      "sha256": "524aa63af479759d6bc5835c7f127046a922adc991955d6b75e66fa4b40a75e4",
+      "study_id": "Misharin2017",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase2_v2.py",
+      "sha256": "a7e0c5c48e172298b35bff53b61e6dad26752e1e7dbd9e6c98d360226c6d39b1"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/recovered.tsv",
+      "sha256": "67f6546888a7d5aceb4d96379e2d1d10ef9f64237b2ffc292448c5c357a584da"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/origin_reference.tsv",
+      "sha256": "28df2435713c14c28b198124f47864da4d13814e4d72af29afd5f24dd793d988"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/origin_summary.tsv",
+      "sha256": "d9ad04fa0d5d834f6fc1801a4b6d8622b2416b0884a49044556e2f6def6c4334"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/lung.png",
+      "sha256": "b4b8e37869df7787938720fb30a0519ab9a6ff27d36928733e7a4ff6e4511763"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/id_map.tsv",
+      "sha256": "01bcd8fafb3a8079a7cc966ad32fca3d6f6beb53d6957d26c41c8356497deaa4"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-25T08:53:21.301523+00:00"
+}

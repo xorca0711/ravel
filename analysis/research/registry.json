@@ -1808,7 +1808,8 @@
     "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase2_v1.json",
     "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase4_v1.json",
     "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase2_v2.json",
-    "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase3_v1.json"
+    "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase3_v1.json",
+    "Research Article/gate3_2R_B2_pestal_2025/dialogue_detail_v1.json"
   ],
   "frozen_source_tables": {
     "Research Article/gate3_2R_M2_ma_2025/source/fig7_pixel_readback_v1.tsv": "analysis/research/runs/m2_ma_2025_s4_fig7_v1/receipt.json",
@@ -2158,7 +2159,12 @@
     "analysis/research/runs/nb3_timecourse_v2/receipt.json",
     "analysis/research/runs/nb3_extension_check_v1/receipt.json",
     "analysis/research/runs/nb3_multiome_v1/receipt.json",
-    "analysis/research/runs/nb3_gallery57_v1/receipt.json"
+    "analysis/research/runs/nb3_gallery57_v1/receipt.json",
+    "analysis/research/runs/pestal_dialogue_phase1_v1/receipt.json",
+    "analysis/research/runs/pestal_dialogue_phase2_v1/receipt.json",
+    "analysis/research/runs/pestal_dialogue_phase2_v2/receipt.json",
+    "analysis/research/runs/pestal_dialogue_phase3_v1/receipt.json",
+    "analysis/research/runs/pestal_dialogue_phase4_v1/receipt.json"
   ],
   "infrastructure_paths": [
     "analysis/lib/research_governance.py",
