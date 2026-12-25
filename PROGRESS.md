@@ -1,8 +1,10 @@
 # Current project state
 
-## 2026-12-25 — Divekar extension proposal
+## 2026-12-25 — Divekar dialogue extension
 
-The [phase plan](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_PLAN.md) maps seven questions to existing evidence, comparison units and limits. The [source review](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_SOURCES.md) found no public runs for PRJNA1477060 through NCBI or ENA. The direct H9 replay needs a release and sample key. Next, qualify the corrected CD55 and APEX2 join, verify the two-donor GSE243634 matrix and assess repeat-copy mapping in GSE274217 before numerical contracts. No biological analyses ran. Claim grades and external settings are unchanged.
+The [seven questions and results](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md) now have a [print report](analysis/research/runs/dv26_gallery_v2/Divekar_extension_report.pdf) and [execution ledger](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_EVIDENCE.md). The LTR5_Hs response recurred across expanded-potential groups. Tighter host matching attenuated the association. Normal capacitation showed heterogeneous methylation and accessibility changes. Skin studies separated acute, treatment and cell-source evidence. Nine receipts verified, including both print editions. Governance, arithmetic and unit checks passed with one skipped test. No claim grades or external settings changed.
+
+Direct H9 reanalysis still needs a public release and key for PRJNA1477060. Phase 4 ended at source qualification because Fig. 1 lacks matched donor profiles. Reopen the direct memory comparisons only with a documented challenge and matched pre-stimulus measurements. No current evidence establishes WTAP-mediated inflammatory memory.
 
 ## 2026-12-23 — Nabhan article guide
 

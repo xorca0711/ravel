@@ -1,5 +1,7 @@
 # Evidence and source availability for the seven Divekar questions
 
+This initial review preceded numerical analysis. See the [execution ledger](DIALOGUE_EVIDENCE.md) for subsequent file qualification and the [results](DIALOGUE_RESULTS.md) for the current interpretation.
+
 [Phase proposal](DIALOGUE_PLAN.md) · [Existing reproduction](RESULTS.md) · [Earlier literature review](LITERATURE.md)
 
 **Reviewed 25 December 2026, Asia/Seoul.** This is a targeted source assessment. It separates the published evidence, figures already examined by Ravel, and sample records that could support new comparisons. GEO sample counts below are records, not counts of independent biological replicates. No new biological effects were estimated. File listings do not verify matrix contents, normalization or mapping quality.

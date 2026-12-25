@@ -1,6 +1,6 @@
 # Literature synthesis · Di26-P01
 
-The [25 December 2026 source review](DIALOGUE_SOURCES.md) adds reader and writer mechanisms, stem-cell datasets and inflammatory recovery comparisons for the [proposed extensions](DIALOGUE_PLAN.md). The original review follows.
+The [25 December 2026 source review](DIALOGUE_SOURCES.md) adds reader and writer mechanisms, stem-cell datasets and inflammatory recovery comparisons. The [execution review](DIALOGUE_EVIDENCE.md) records further source checks and the [results](DIALOGUE_RESULTS.md) distinguish what the new measurements add. The original review follows.
 
 Search and review date 29 November 2026, Asia/Seoul. Queries combined the Divekar DOI and PRJNA1477060 with CD55/CLTA, YTHDC2–TET1 and LTR7, YTHDC1 and retrotransposon H3K9me3, recent primary comparisons of LTR5_Hs and HERV-H in pluripotent cells, and m⁶A-dependent RNA decay. The reading was bounded to published experiments addressing timing, transcription versus decay, and the state alternative. Recent results include genetic loss in hPSCs and LINE-mediated trans effects. Older studies cover engineered maintenance and mouse ESC chromatin and decay. Source reuse is identified where explicit.
 

@@ -1,5 +1,7 @@
 # When does RNA methylation leave a lasting change in gene regulation?
 
+**Planning record.** See [completed analyses and unresolved comparisons](DIALOGUE_RESULTS.md) and the [source decisions](DIALOGUE_EVIDENCE.md) for the subsequent execution. The proposed steps below preserve the original rationale.
+
 [Article guide](README.md) · [Existing results](RESULTS.md) · [Source checks and literature](DIALOGUE_SOURCES.md) · [Figure gallery](FIGURES.md)
 
 **25 December 2026 · Di26-P01 · Proposed exploratory extensions.** The numbered questions below are reading questions for this article. They carry no new registry identity. The figures and directions in Divekar, the earlier Ravel runs and the comparison literature were visible before planning. Only the repository review and public metadata checks have been performed for this proposal.

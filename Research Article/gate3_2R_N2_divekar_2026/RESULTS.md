@@ -4,7 +4,7 @@ The public screen and proximity tables support a qualified shared-source reprodu
 
 ## S0 · Source qualification
 
-For a later check of PRJNA1477060 and assessment of independent datasets, see the [25 December source review](DIALOGUE_SOURCES.md). The [proposed analyses](DIALOGUE_PLAN.md) have no new numerical results.
+The [25 December source review](DIALOGUE_SOURCES.md) revisited PRJNA1477060. The [extension results](DIALOGUE_RESULTS.md) report the additional screen, repeat, chromatin and skin comparisons separately from the original reproduction.
 
 The exact pinned handout was checked by Git tree digest and by all 14 blob identities. The archived S0 receipt verified, and a separate replay produced a byte-identical source map. The October 22 preprint (v1, PMC13738763) and supplementary bundle supplied five author-processed score tables, ancillary methods tables and the supplementary figures. The NCBI BioProject and SRA exact-accession searches returned zero public hits for PRJNA1477060. The ENA public run report returned a header and no rows. This is a dated observation of public indexing. The preprint's data-availability statement advertises future public release.
 
