@@ -85,3 +85,90 @@ for a in rows(p/'concentration.tsv'):
  assert abs(sum(t.values())-t[j]-float(a['omitted']))<.01
  assert int(a['up'])==sum(v>0 for v in t.values())
 print('verified repeat direction counts, top-set transfer and largest-locus omissions')
+
+# Arithmetic checks on the host-gene analysis, independently using the table of individual pairs.
+p=r/'dv26_host_v1'
+links=list(rows(p/'pairs.tsv'))
+assert len({x['gene'] for x in links})==len(links)
+for a in rows(p/'host.tsv'):
+ k=a['group']
+ v=[x for x in links if a['set']=='all' or (a['set']=='close' and float(x['distance'])<=1) or (a['set']=='both_up' and x['both_up']=='True') or (a['set']=='outside_panel' and x['label']=='False')]
+ assert abs(S.mean(float(x['host_'+k+'_d2'])-float(x['ctrl_host_'+k+'_d2']) for x in v)-float(a['difference']))<1e-7
+print('verified eight contrasts across',len(links),'unique focal genes')
+for x in rows(p/'element.tsv'):
+ for target,numerator,denominator in [('drug_effect','drug','control'),('ko_effect','ko_drug','drug')]:
+  sums=[float(x[k+'1'])+float(x[k+'2']) for k in (numerator,denominator)]
+  assert abs(math.log2((sums[0]+2)/(sums[1]+2))-float(x[target]))<1e-6
+print('verified both ATAC contrasts across all focal copies')
+p=r/'dv26_cells_v1'
+quality={x['sample']:int(x['retained']) for x in rows(p/'qc.tsv')}
+cell=list(rows(p/'source.tsv'))
+for sample,n in quality.items():
+ for target in ('WTAP','FLG','KRT1','S100A9','SERPINB3'):
+  sums=[]
+  for cutoff in ('2','3'):
+   a=[x for x in cell if x['gene']==target and x['sample']==sample and x['cutoff']==cutoff]
+   assert sum(int(x['n']) for x in a)==n
+   sums.append(sum(int(x['count']) for x in a))
+  assert sums[0]==sums[1]
+for x in rows(p/'summary.tsv'):
+ a=[k for k in cell if int(k['n'])>=20 and all(x[f]==k[f] for f in ('cutoff','compartment','gene'))]
+ assert len(a)==int(x['samples'])
+ z=S.median(1e6*int(k['count'])/int(k['library']) for k in a)
+ assert math.isclose(z,float(x['median_cpm']),rel_tol=1e-7)
+print('verified patient totals and stratum medians for two marker rules')
+
+# Independently extract a retained interval from one complete line at both stages.
+p=r/'dv26_pbat_v1'
+interval=next(t for t in rows(p/'methylation.tsv') if t['clean']=='True' and t['family']=='LTR5_Hs' and int(t['HNES1_n1'])>=3)
+c=interval['chrom'][3:]
+lo=int(interval['lo']);hi=int(interval['hi'])
+import re,struct
+# Only CpGs supplied by the actual PBAT table are considered. Canonicalize either DNA strand.
+with (d/'hg38.2bit').open('rb') as fp:
+ index={}
+ n=struct.unpack('<4I',fp.read(16))[2]
+ for _ in range(n):
+  chrom=fp.read(fp.read(1)[0]).decode();index[chrom]=int.from_bytes(fp.read(4),'little')
+ fp.seek(index['chr'+c]+4)
+ for _ in range(2):
+  fp.seek(int.from_bytes(fp.read(4),'little')*8,1)
+ fp.seek(4+lo//4,1)
+ bits=fp.read(2+(hi-lo)//4)
+ sequence=''.join('TCAG'[(v>>i)&3] for v in bits for i in (6,4,2,0))[lo%4:lo%4+hi-lo]
+sites={lo+u.start()+1 for u in re.finditer('CG',sequence)}
+a={0:C.defaultdict(list),10:C.defaultdict(list)}
+for sm in rows(p/'samples.tsv'):
+ if sm['line']!='HNES1': continue
+ count=C.defaultdict(lambda:[0,0])
+ file,=d.glob(sm['sample']+'*.cov.gz')
+ with gzip.open(file,'rb') as h:
+  key=c.encode()+b'\t'
+  for line in h:
+   if not line.startswith(key):continue
+   _,site,_,_,meth,unmeth=line.split()
+   pos=int(site)
+   if pos not in sites:pos-=1
+   if pos in sites:
+    count[pos][0]+=int(meth)
+    count[pos][1]+=int(meth)+int(unmeth)
+ for k,(m,t0) in count.items():a[int(sm['day'])][k].append(m/t0)
+valid=[k for k in sites if min(len(z[k]) for z in a.values())>=2]
+assert len(valid)==int(interval['HNES1_n1'])
+for stage in (0,10):
+ expected=S.mean(S.mean(a[stage][k]) for k in valid)
+ assert abs(expected-float(interval[f'HNES1_{stage}_m1']))<1e-7
+print('verified raw HNES1 both stages',interval['chrom'],lo,len(valid))
+p=r/'dv26_joint_v1'
+q=list(rows(p/'joint.tsv'))
+for a in rows(p/'stages.tsv'):
+ line=a['line'];dep=a['depth']
+ items=[k for k in q if k['family']==a['family'] and int(k[line+'_n'+dep])>=int(a['minsites'])]
+ assert len(items)==int(a['n'])
+ g=[100*(float(u[line+'_10_m'+dep])-float(u[line+'_0_m'+dep])) for u in items]
+ def access(u,z):
+  return math.log2(1+S.mean(float(u[line+'_'+z+'_R'+str(i)]) for i in (1,2)))
+ diff=[access(x,'10')-access(x,'0') for x in items]
+ assert abs(S.mean(diff)-float(a['access']))<1e-6 and abs(S.mean(g)-float(a['change']))<1e-6
+ assert sum(int(a[h]) for h in ('gain_lower','gain_other','other_lower','other_other'))==len(items)
+print('verified common-site stage means and quadrant totals')

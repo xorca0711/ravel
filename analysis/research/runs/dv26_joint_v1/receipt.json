@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.joint_v1",
+  "owner": "Di26-P01",
+  "contract": "Research Article/gate3_2R_N2_divekar_2026/Di26.joint_v1.json",
+  "contract_sha256": "65e9f58021a4d6212ceb351ace6c5e29c7231187ff139ea7c5fa12e88f5e1701",
+  "git_commit": "c444f766654e9ecc3bdb37931c44b9c70e58fdf6",
+  "started_at": "2026-12-25T14:50:42.386870+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N2_divekar_2026/dialogue_capacitation.py",
+    "analysis/research/runs/dv26_joint_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.13 (main, May 10 2026, 19:35:37) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_pbat_v1/methylation.tsv",
+      "sha256": "fae56541c2f73f6576958eea1f9bcde3f189c48833a4b76d5ac2e450690ec0e9",
+      "study_id": "GSE218511",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/218509.soft",
+      "sha256": "2a4858a27f9c6b1b5f2823617534bd2bc8d6c636a9253bfbcedd2f6ec6b3243b",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_HNES1_d0_R1.mLb.clN.bigWig",
+      "sha256": "cd461fadae05f5cf355b2492b9e14d45d8716d1fb1cc257616f202bbf551a144",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_HNES1_d0_R2.mLb.clN.bigWig",
+      "sha256": "835eb755be4517ac474c7037c8fd2876ca868e649b0ec86ed343215f76ebfd68",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_HNES1_d10_R1.mLb.clN.bigWig",
+      "sha256": "aaef88c326661adc7be1071bb403ea7270431088961d8f57f5a5eddec6048e9f",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_HNES1_d10_R2.mLb.clN.bigWig",
+      "sha256": "7534dc09740d494a49d2344ec21e5c05cd768c7f87284ac89c97742a9c38b258",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_cR_H9_EOS_d0_R1.mLb.clN.bigWig",
+      "sha256": "1082f5503e5fba50f87be70d629ff3023774302f7fde71ef96fc0e11a4a8be71",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_cR_H9_EOS_d0_R2.mLb.clN.bigWig",
+      "sha256": "77f9f517e0754cdd040b9db89ec2870fe1e641ed1f26e0caa9f069dff45e977b",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_cR_H9_EOS_d10_R1.mLb.clN.bigWig",
+      "sha256": "30865a8203b451e2982c7a7d27e989e6337f1ddcd8afac68ce4948f36f7a46ea",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_cR_H9_EOS_d10_R2.mLb.clN.bigWig",
+      "sha256": "c1714cb318592605f0978fc5dc4d657a3245d2e671dab6cba666e74e4ae94643",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_capacitation.py",
+      "sha256": "ed24a2fbb665e452ff01bda9c0f1364f6fa67b8a872dfe32c23d6d1299138342"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_tracks.py",
+      "sha256": "752b35c1887b9ba272eea49f1e4c01f078ea26232961a1ec8394d5e1aeb54528"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/joint.tsv",
+      "sha256": "17213badc4324fcf670f5e1c337c3fcc0f18f749597b1ca3b81057c48cc10859"
+    },
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/stages.tsv",
+      "sha256": "e0cc2bb5cb5f296ddc11d1644e213d876d4a9a2a64e085ccc9b63fdb7b8afc71"
+    },
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/track_audit.tsv",
+      "sha256": "ac1665b3cf4420b82d19321a2d9360fc1940076b6e7ac6ad2144f650439574b1"
+    },
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/atac_preparations.tsv",
+      "sha256": "2439abb6250d8fee704e310196bd2e9536e4172f22cfa7a722f868de8659c9e0"
+    },
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/comparators.tsv",
+      "sha256": "592aaa216402e8ae7dca870e055e4b093e6921f1dbc776fc49262bcb1a0a58f9"
+    },
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/matched.tsv",
+      "sha256": "7c88f43291dbec33e4aaa00a6d1de3a478c7d40e8949cb242fe2d63db6b9dbc9"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-25T14:51:01.638811+00:00"
+}
