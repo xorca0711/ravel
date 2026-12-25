@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.joint_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Within each repeat family, how often does remethylation coincide with reduced chromatin accessibility?",
+  "decision": "Decide whether discordant copies warrant a test of transcriptional timing rather than assuming stepwise repression.",
+  "strongest_rival": "Coverage, repetitive sequence, initial access and starting methylation can confound any relation.",
+  "discriminator": "Display each cell line separately, retain flat values, vary depth and site count and compare similar intervals with higher or lower gains.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SOURCES.md",
+    "Research Article/gate3_2R_N2_divekar_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published figures, prior Ravel summaries and source structure were visible. File qualification included headers, sample labels and example values. Earlier steps are exposed. No independent validation or confirmatory inference.",
+  "biological_unit": "Preparations for ATAC and PBAT summarized separately within each line and stage.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Two signal tracks per line and day combine split ATAC labels. No matching of individual ATAC and methylation samples. Genomic windows are features.",
+  "population_and_selection": "Eligible intervals from frozen PBAT readback in both day groups, signal in two ATAC replicates at each stage.",
+  "contrast": "Day 10 minus day 0 in HNES1 and reset H9 independently.",
+  "endpoint": "Methylation change in percentage points and log2 change in mean normalized accessibility plus one, per interval.",
+  "methods": "Per-base bigWig signal on hg38 normalized to a total integral of one billion. Average tracks by stage before transformation. Report sign quadrants and rank correlations. Within-family high versus lower half of methylation gains matched with replacement on standardized starting methylation, log accessibility, CpG density and mappability, radius one.",
+  "missingness_and_exclusions": "Uncovered track bases contribute zero. Missing chromosomes excluded. Compare shared one versus three CpG windows and read depth one versus two. No inference from absent windows.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Only normal-stage co-occurrence. Two stages do not identify direction, inhibition, transcription, recruitment or RNA decay.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_pbat_v1/methylation.tsv",
+      "sha256": "fae56541c2f73f6576958eea1f9bcde3f189c48833a4b76d5ac2e450690ec0e9",
+      "study_id": "GSE218511",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/218509.soft",
+      "sha256": "2a4858a27f9c6b1b5f2823617534bd2bc8d6c636a9253bfbcedd2f6ec6b3243b",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_HNES1_d0_R1.mLb.clN.bigWig",
+      "sha256": "cd461fadae05f5cf355b2492b9e14d45d8716d1fb1cc257616f202bbf551a144",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_HNES1_d0_R2.mLb.clN.bigWig",
+      "sha256": "835eb755be4517ac474c7037c8fd2876ca868e649b0ec86ed343215f76ebfd68",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_HNES1_d10_R1.mLb.clN.bigWig",
+      "sha256": "aaef88c326661adc7be1071bb403ea7270431088961d8f57f5a5eddec6048e9f",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_HNES1_d10_R2.mLb.clN.bigWig",
+      "sha256": "7534dc09740d494a49d2344ec21e5c05cd768c7f87284ac89c97742a9c38b258",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_cR_H9_EOS_d0_R1.mLb.clN.bigWig",
+      "sha256": "1082f5503e5fba50f87be70d629ff3023774302f7fde71ef96fc0e11a4a8be71",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_cR_H9_EOS_d0_R2.mLb.clN.bigWig",
+      "sha256": "77f9f517e0754cdd040b9db89ec2870fe1e641ed1f26e0caa9f069dff45e977b",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_cR_H9_EOS_d10_R1.mLb.clN.bigWig",
+      "sha256": "30865a8203b451e2982c7a7d27e989e6337f1ddcd8afac68ce4948f36f7a46ea",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218509_cR_H9_EOS_d10_R2.mLb.clN.bigWig",
+      "sha256": "c1714cb318592605f0978fc5dc4d657a3245d2e671dab6cba666e74e4ae94643",
+      "study_id": "GSE218509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_capacitation.py",
+      "sha256": "ed24a2fbb665e452ff01bda9c0f1364f6fa67b8a872dfe32c23d6d1299138342"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_tracks.py",
+      "sha256": "752b35c1887b9ba272eea49f1e4c01f078ea26232961a1ec8394d5e1aeb54528"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_capacitation.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "joint.tsv",
+    "stages.tsv",
+    "track_audit.tsv",
+    "atac_preparations.tsv",
+    "comparators.tsv",
+    "matched.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
