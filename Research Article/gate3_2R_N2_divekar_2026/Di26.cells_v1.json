@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.cells_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Which broad marker-defined compartments carry the five transcripts in public skin single-cell profiles?",
+  "decision": "Assess whether bulk tissue WTAP could reflect several compartments.",
+  "strongest_rival": "Differential yield, ambient RNA, doublets and marker dropouts can distort apparent cellular sources.",
+  "discriminator": "Report unassigned cells and compare two versus three lineage markers, keeping the five target genes outside assignment.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SOURCES.md",
+    "Research Article/gate3_2R_N2_divekar_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published figures, prior Ravel summaries and source structure were visible. File qualification included headers, sample labels and example values. Earlier steps are exposed. No independent validation or confirmatory inference.",
+  "biological_unit": "Distinct patient-labelled samples from the GSE158432 study.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "One untreated, five at 16 weeks and four at one year. No patient-matched treatment trajectory. Pool counts within sample and stratum, never treating cells as patient replicates.",
+  "population_and_selection": "Released processed barcodes with 200 or more features and at most 20 percent mitochondrial UMIs.",
+  "contrast": "Within each sample display epidermal, immune, stromal and unresolved groups at two marker thresholds.",
+  "endpoint": "Target UMIs per million total within stratum and share of recovered target UMIs for each sample.",
+  "methods": "Count positive features in each predefined eight-marker panel. Require exactly one qualifying panel. Use median and ranges across samples with at least 20 captured cells per stratum for display.",
+  "missingness_and_exclusions": "Preserve unassigned captures and non-detection. No patient treatment contrast or control substitution.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Broad cell-source description in an independent cohort. Neither precise annotation nor tissue abundance, treatment response, history or lesional residual attribution is established.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "raw_data/dv26/158432.soft",
+      "sha256": "006e2178f0b64d2e5ed7d3eb7772b14c3f187bd36a4f8cd6e6278bf9f9b9e11f",
+      "study_id": "GSE158432",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE158432_RAW.tar",
+      "sha256": "0346d315035496ede7b58b2fb924ba78275b66611b8b32d52d6beb154829f519",
+      "study_id": "GSE158432",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_cells.py",
+      "sha256": "783dd3caea4d8bfc441f6378e97b5577fdbccf4ebd4d077eaea726631f2f2a88"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_cells.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "qc.tsv",
+    "source.tsv",
+    "summary.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
