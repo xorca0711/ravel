@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.repeat_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Are HERV-K locus-level responses broad and directionally reproducible across two expanded-potential cell groups?",
+  "decision": "Determine whether quantitative localization merits studying nearby gene response or only a family description.",
+  "strongest_rival": "Ambiguous read assignment, global scaling, one influential copy, or one group may dominate the aggregate.",
+  "discriminator": "Retain raw published family summaries separately from locus totals. Show largest-locus omission, directional transfer of top decile and correlation of linear-change ranks.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SOURCES.md",
+    "Research Article/gate3_2R_N2_divekar_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published figures, prior Ravel summaries and source structure were visible. File qualification included headers, sample labels and example values. Earlier steps are exposed. No independent validation or confirmatory inference.",
+  "biological_unit": "Two matrix-defined EPSC groups num1 and num15 in the same line.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Two replicate columns per group and passage, treated as nested summaries. GEO uses clone 1 and 2 without an explicit num15 crosswalk.",
+  "population_and_selection": "Twelve hEPSC columns with P0 P2 P3 and no allRNA suffix. Five repeat annotations and eligible background LTRs.",
+  "contrast": "P2 minus P0 primary, P3 minus P0 under continued withdrawal secondary.",
+  "endpoint": "Normalized counts and log2 ratios with one pseudocount. Linear changes per row for concentration and sign.",
+  "methods": "Verify keys and common matrix labels. Gene-derived median-ratio factors across positive unique features. Report contribution of largest absolute change divided by total absolute change, net without it, proportion increasing and Spearman by ranks including zero ties. Select positive top tenth in each group, read in the other.",
+  "missingness_and_exclusions": "Exclude ambiguous duplicate coordinates in rank comparisons. Retain all family counts for reconciliation. Exclude unmatched allRNA and other cell states.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "The matrix groups are descriptive. SQuIRE assigns ambiguous RNA. One locus name need not correspond to a unique source or intact element. Doxycycline and passage remain coupled.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "raw_data/dv26/274217.soft",
+      "sha256": "ac2ce491659ad74acf65f0d668f95bbf26fbf2abaac856d3d347f0381ba9d669",
+      "study_id": "GSE274217",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE274217_gene_name.csv.gz",
+      "sha256": "579f2c3ccc4c8c982ac008d5fcf1e5099bb17a9d20f12f871d7853231fe69982",
+      "study_id": "GSE274217",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE274217_repName.csv.gz",
+      "sha256": "fe966f6a9ecd1bd1fef6670183a460576eac527f1624d3ad03464bc9bad6a406",
+      "study_id": "GSE274217",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE274217_repLocus.csv.gz",
+      "sha256": "57973f6d7ddaea299991f8ba05a1b66f053ba7343eff4562a3e767a2ca372bdf",
+      "study_id": "GSE274217",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_repeat.py",
+      "sha256": "56c6049e29d7d38cf8036b09a053686244011e750270240075bf62a9a330d158"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_repeat.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "samples.tsv",
+    "family.tsv",
+    "gene.tsv",
+    "concentration.tsv",
+    "reconcile.tsv",
+    "loci.tsv",
+    "background.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
