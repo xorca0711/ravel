@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact.",
+  "analysis_id": "Di26-P01.screen_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Do factors proximal in both early APEX configurations favor CRISPRoff in both guide libraries more often than those on one list?",
+  "decision": "Decide whether the highlighted writers reflect a broader enrichment pattern.",
+  "strongest_rival": "Detection thresholds, mean screen enrichment and ambiguity in PDF target labels can select the apparent agreement.",
+  "discriminator": "Compare all eligible genes across libraries, inspect both single-library signs, and standardize by overall score level on shared support.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SOURCES.md",
+    "Research Article/gate3_2R_N2_divekar_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published figures, prior Ravel summaries and source structure were visible. File qualification included headers, sample labels and example values. Earlier steps are exposed. No independent validation or confirmatory inference.",
+  "biological_unit": "Gene as feature in author pooled screens and APEX lists. No culture-level inference.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Two guide sets target overlapping genes. CD55 K562 and CLTA HEK293T assays are separate systems.",
+  "population_and_selection": "Unique scored labels shorter than the S2 clipping boundary of 11 characters, common to S1 and S2.",
+  "contrast": "Two early lists versus one and neither as descriptive background.",
+  "endpoint": "Fraction with positive CRISPRoff minus CRISPRi score in both sets.",
+  "methods": "Raw fraction primary. Check each library separately, leave-one-out range and once-listed rate standardized to twice-listed distribution across deciles of the four-score mean on shared support.",
+  "missingness_and_exclusions": "Remove Lib-prefixed controls, invalid symbols, duplicates, missing pairs and long labels. Missing list membership is unknown detection.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Neither physical interaction, writer catalysis nor cell-level reactivation is identified.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/n2_divekar_2026_supplement_v2/screen.tsv",
+      "sha256": "6fd9f148fa1b6a5ee78ef51c9248a6d03827d923963863c3557afa7a314757af",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/n2_divekar_2026_supplement_v2/apex.tsv",
+      "sha256": "be7d2bed659bdfc0ee2aa980832ec15dc7afb466b064504bbdf12e6fa15fb058",
+      "study_id": "Di26-P01",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_screen.py",
+      "sha256": "f3bda884c2733aeea10174a5e7a6c08b6a8efaea46ffac22b82774ee5f9bd84d"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_screen.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "scores.tsv",
+    "eligibility.tsv",
+    "groups.tsv",
+    "adjustment.tsv"
+  ]
+}

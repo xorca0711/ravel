@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-12-25 — Divekar extension proposal
+
+The [phase plan](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_PLAN.md) maps seven questions to existing evidence, comparison units and limits. The [source review](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_SOURCES.md) found no public runs for PRJNA1477060 through NCBI or ENA. The direct H9 replay needs a release and sample key. Next, qualify the corrected CD55 and APEX2 join, verify the two-donor GSE243634 matrix and assess repeat-copy mapping in GSE274217 before numerical contracts. No biological analyses ran. Claim grades and external settings are unchanged.
+
 ## 2026-12-23 — Nabhan article guide
 
 The [Nabhan 2026 README](Research%20Article/gate2_N2_nabhan_2026/README.md) now connects the eight reading questions to the seven exploratory phases, summarizes the biological comparisons and links Figures 1–19 and S1–S3. Figures 12, 16, 17 and 19 appear inline. This documentation update preserves the existing analyses, claim grades and source limitations. The next evidence needed for the budding question is AT1 and AT2 staining linked to bud and lumen boundaries within the same organoid.

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact.",
+  "analysis_id": "Di26-P01.acute_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "How do acute type 2 cytokines affect barrier and inflammatory transcripts alongside WTAP in atopic skin models?",
+  "decision": "Select a measurable comparator for interpreting barrier recovery and determine whether WTAP RNA tracks the acute changes.",
+  "strongest_rival": "Scaling differences and repeated preparations from the same donor could mimic agreement.",
+  "discriminator": "Sample titles matched to SOFT fields. Report within-repeat log changes by donor and library-depth sensitivity.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SOURCES.md",
+    "Research Article/gate3_2R_N2_divekar_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published figures, prior Ravel summaries and source structure were visible. File qualification included headers, sample labels and example values. Earlier steps are exposed. No independent validation or confirmatory inference.",
+  "biological_unit": "Two atopic dermatitis donors in 3D models.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Repeated models within donor. Repeat label blocks the four conditions. Equal weight per repeat within donor.",
+  "population_and_selection": "All 16 samples. Unique stable gene IDs checked against GENCODE names for WTAP FLG KRT1 S100A9 SERPINB3.",
+  "contrast": "Combined IL4 and IL13 versus control primary. Both single arms displayed.",
+  "endpoint": "Mean within-donor difference of log2 normalized counts plus one.",
+  "methods": "Median ratios to gene geometric means among universally positive genes, centered to unit geometric mean. Repeat with log2 CPM plus one. Show both repeat extrema.",
+  "missingness_and_exclusions": "Require complete donor by repeat by condition sets. No imputation.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Transcriptional response during exposure does not establish biochemical activity, tissue barrier recovery, memory or a causal role for WTAP.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "raw_data/dv26/243634.soft",
+      "sha256": "beb7756bbb53773915470bb8dc53441df51f068b11feace1fb98147b0f443b42",
+      "study_id": "GSE243634",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE243634_counts.csv.gz",
+      "sha256": "2cc40a9b3bc99c5ec101a818ff2615f0c35501c9fd6435d9fda0101fad6bdf5f",
+      "study_id": "GSE243634",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/attr47.gz",
+      "sha256": "bffad95dd13621c07e17ad16ffc5e6a784a478936a35821b10cf78f60833600e",
+      "study_id": "GENCODE47",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_acute.py",
+      "sha256": "20511d16c78086837fbd95b13a9f26d18879fbe3e64d88a5d194548a0f5cc439"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_acute.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "samples.tsv",
+    "counts.tsv",
+    "acute.tsv"
+  ]
+}

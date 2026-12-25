@@ -33,6 +33,10 @@ Ravel extracted author-reported enrichment scores and proximity-labeling hit lis
 
 Early proximity is consistent with m⁶A machinery acting during establishment. The order of protein recruitment remains open. The eight-day CLTA assay reports median fluorescence. Culture-level gated counts or source fractions would show how many cells reopened the reporter. Results for endogenous repeats remain published observations, with related HERV-H evidence pointing to a different role in an open chromatin state. [Results](RESULTS.md) · [Literature and HERV-H comparison](LITERATURE.md)
 
+## Proposed extensions
+
+The [phase plan](DIALOGUE_PLAN.md) maps seven reading questions to comparisons and evidence limits. The first local analysis would check whether proteins listed in both early proximity assays show a consistent CRISPRoff preference across CD55 libraries. A separate skin comparison would examine barrier-associated transcripts during acute cytokine exposure and treatment. Testing inflammatory memory itself requires a later challenge. [Source checks and sample records](DIALOGUE_SOURCES.md)
+
 ## Figures and supporting documentation
 
 [Figure gallery](FIGURES.md) · [Source tables, scripts and run receipts](EVIDENCE.md) · [Analysis plan](ANALYSIS_PLAN.md)
