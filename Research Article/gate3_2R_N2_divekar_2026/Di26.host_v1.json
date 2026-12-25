@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.host_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Are genes nearest expressed LTR5_Hs copies more responsive than those assigned to comparable expressed LTRs?",
+  "decision": "Decide whether local host RNA remains distinctive under genomic controls. Assess whether accessibility also changes in separate TFAP2C perturbations.",
+  "strongest_rival": "Baseline expression, gene distance, accessibility, read ambiguity and a global cell state shift can explain the signal.",
+  "discriminator": "Report raw and matched contrasts, balance, close matches, joint RNA increases, influence of each chromosome and two distinct ATAC contrasts.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SOURCES.md",
+    "Research Article/gate3_2R_N2_divekar_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published figures, prior Ravel summaries and source structure were visible. File qualification included headers, sample labels and example values. Earlier steps are exposed. No independent validation or confirmatory inference.",
+  "biological_unit": "Genes assigned once per focal set, with reuse of comparison genes explicitly counted. Two EPSC matrix groups and distinct accessibility clone series.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "RNA and regulatory tracks share a study. P0 and P2 pooled tracks are descriptive. KO clone numbers do not imply pairing across genotypes.",
+  "population_and_selection": "Primary chromosomes, nearest unique-strand GENCODE v47 symbol represented in RNA, 5-prime-most TSS, at most 100 kb away, baseline repeat positive in both groups, above zero single-read mappability, no hg38 blacklist overlap.",
+  "contrast": "Compare P2 versus P0 host log2 ratios to the nearest eligible other LTR controls. Separately examine STM2457 versus WT control and TFAP2C KO versus WT under STM2457.",
+  "endpoint": "Mean paired difference in log2 host response. Accessibility as integrated track-normalized mean signal. P2-only 4C readback.",
+  "methods": "Single nearest standardized Euclidean control with replacement on log1p distance, host and repeat baseline, ATAC and length plus mappability. Distance up to one sensitivity. Remove each chromosome on either side. Adjacency to HERVK-int within 2 kb for descriptive annotation. Fixed external panel KLF17 KLF4 TFCP2L1 DPPA3 DNMT3L from PMC5459756 Fig 6C plus ALPG from Zhang. TSS +/- 2 kb 4C is descriptive. Normalize tracks to integral 1e9 and use a one-unit pseudocount.",
+  "missingness_and_exclusions": "Separate ambiguous background, allRNA, unmapped and missing data. No untreated KO contrast. Omit unassigned gene symbols and ambiguous coordinates.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Exploratory after observing Phase 2 RNA. Proximity cannot establish causal targets or element integrity. Read mappability is approximate. No TFAP2C interaction, recruitment or causal exit claim.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/gene.tsv",
+      "sha256": "a39652fd2d1bd025d48d74cffa3f5fc0efefd9818115522bc70b9f31aa253371",
+      "study_id": "GSE274217",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/loci.tsv",
+      "sha256": "653b80f0dd90fba41628644f16f49d5f586e6164b3a9202469dda16dfd2cba8c",
+      "study_id": "GSE274217",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/background.tsv",
+      "sha256": "b1c1d8b3044fbd3c6022d62967e21ae40f0df0732e1af381a346aa918eb9103b",
+      "study_id": "GSE274217",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/275948.soft",
+      "sha256": "1c03646d4c6c659399d4db90a5f24d54b6f84a5047a4e86d71ad927f33b7e71f",
+      "study_id": "GSE275948",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE275948_EPSC_P0.bw",
+      "sha256": "ec8bc14ec55941a0a0a6819fe076fa47b318e9afb20181797a68935cbbbd8d1a",
+      "study_id": "GSE275948",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE275948_EPSC_P2.bw",
+      "sha256": "cb74484156604b0f6645d8b17d14b90a3bea6d017ffd1728b111a31e7b7d1422",
+      "study_id": "GSE275948",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSM8723039_WT1_Control.bw",
+      "sha256": "43c9c781c0bc07c5d53f1bad0f76be6e956900eca6b95f92d12737ee7601f6b9",
+      "study_id": "GSE275948",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSM8723040_WT2_Control.bw",
+      "sha256": "e4c1d71f8938488630c132f06cb98b0b15ac4b0a8e24c91058f1c89c46edd494",
+      "study_id": "GSE275948",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSM8723041_WT1_STM.bw",
+      "sha256": "8220e65746e0af804ad8c0f6dfd9ba23ea0b277c0c1c57428279d76fa7d2a08a",
+      "study_id": "GSE275948",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSM8723042_WT2_STM.bw",
+      "sha256": "f9f8d50a19f929508c5ac9bf117425e4951bb00beb72d29ec931c01bf499d091",
+      "study_id": "GSE275948",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSM8723043_KO1_STM.bw",
+      "sha256": "aefd00449cb92d547218dd68476216d7279fc16719dfb4ac1afa19f33ed15e41",
+      "study_id": "GSE275948",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSM8723044_KO2_STM.bw",
+      "sha256": "1335deaaffb8b2ae3ae0428a441de1ce9f8b0f7d89cd265074dfc667bfb42a8e",
+      "study_id": "GSE275948",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE276022_P2_LTR5_Hs.bw",
+      "sha256": "a8685b5003b1b5c0f29f0fc87e30d5655792558e470e157eda1156f3c2066469",
+      "study_id": "GSE276022",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/gencode47.gz",
+      "sha256": "3dda5f756942e67138fea8115c70efa01a2b2b5451bcffc92052cc91f649ecce",
+      "study_id": "hg38",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/k100.umap.bed.gz",
+      "sha256": "063c02b0d50334b43f358688b0573a2961480ddc697b13603674620a60b15fd0",
+      "study_id": "hg38",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/rmsk.gz",
+      "sha256": "db60e6aa7ac175f8f5465cd01b48b550e67e1fb0fd828608d8343481867bb276",
+      "study_id": "hg38",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hg38.blacklist.bed.gz",
+      "sha256": "c92e763af17271446194991e71917ac220593a5a3d40a06667be24178ef08cf2",
+      "study_id": "hg38",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_host.py",
+      "sha256": "39f14a2dd182c93748b6767b0360299c257e92d53a238060855afa5b6a6f3388"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_tracks.py",
+      "sha256": "752b35c1887b9ba272eea49f1e4c01f078ea26232961a1ec8394d5e1aeb54528"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_host.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "element.tsv",
+    "tracks.tsv",
+    "anchors.tsv",
+    "integrals.tsv",
+    "pairs.tsv",
+    "host.tsv",
+    "balance.tsv",
+    "selection.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}

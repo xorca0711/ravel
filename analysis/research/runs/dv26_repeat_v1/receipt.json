@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.repeat_v1",
+  "owner": "Di26-P01",
+  "contract": "Research Article/gate3_2R_N2_divekar_2026/Di26.repeat_v1.json",
+  "contract_sha256": "939a74f6cb8047892aa9cf052124a071a6199677048a5d5e680e1a822a631607",
+  "git_commit": "3db0efb772bc29f437f94ca12e6b5cc22c03a5ae",
+  "started_at": "2026-12-25T14:36:09.798779+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N2_divekar_2026/dialogue_repeat.py",
+    "analysis/research/runs/dv26_repeat_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/dv26/274217.soft",
+      "sha256": "ac2ce491659ad74acf65f0d668f95bbf26fbf2abaac856d3d347f0381ba9d669",
+      "study_id": "GSE274217",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE274217_gene_name.csv.gz",
+      "sha256": "579f2c3ccc4c8c982ac008d5fcf1e5099bb17a9d20f12f871d7853231fe69982",
+      "study_id": "GSE274217",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE274217_repName.csv.gz",
+      "sha256": "fe966f6a9ecd1bd1fef6670183a460576eac527f1624d3ad03464bc9bad6a406",
+      "study_id": "GSE274217",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE274217_repLocus.csv.gz",
+      "sha256": "57973f6d7ddaea299991f8ba05a1b66f053ba7343eff4562a3e767a2ca372bdf",
+      "study_id": "GSE274217",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_repeat.py",
+      "sha256": "56c6049e29d7d38cf8036b09a053686244011e750270240075bf62a9a330d158"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/samples.tsv",
+      "sha256": "32c8935bc90b43767d3b112a797b505c230b61b57451be2022b9b9557d624101"
+    },
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/family.tsv",
+      "sha256": "8ae07dde13b1d4046032fa22508d697a5be369a6b1b47bbc574becef883c7a98"
+    },
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/gene.tsv",
+      "sha256": "a39652fd2d1bd025d48d74cffa3f5fc0efefd9818115522bc70b9f31aa253371"
+    },
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/concentration.tsv",
+      "sha256": "f02f8aa766e5bdefcd2ca12ff4b3821e179a59909c88bf5097654034fc47d71a"
+    },
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/reconcile.tsv",
+      "sha256": "59391d1c6f27a80f595c0055d6f50ace05d8c6ba6c8fb5119ca90c5c7e9ce440"
+    },
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/loci.tsv",
+      "sha256": "653b80f0dd90fba41628644f16f49d5f586e6164b3a9202469dda16dfd2cba8c"
+    },
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/background.tsv",
+      "sha256": "b1c1d8b3044fbd3c6022d62967e21ae40f0df0732e1af381a346aa918eb9103b"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-25T14:36:25.627304+00:00"
+}
