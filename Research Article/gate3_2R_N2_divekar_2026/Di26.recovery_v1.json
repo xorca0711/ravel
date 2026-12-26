@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.recovery_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Does the skin lesion versus nonlesion transcript difference change in parallel across barrier and inflammatory markers under treatment?",
+  "decision": "Identify which transcript gaps narrow in complete cases, and whether the result warrants testing later recovery.",
+  "strongest_rival": "Uneven visit loss, shifting reference tissue and probe cross-reactivity may mimic recovery.",
+  "discriminator": "Keep both absolute site means. Compare baseline gaps for incomplete cases, all probe estimates, medians and leave-one-patient ranges.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SOURCES.md",
+    "Research Article/gate3_2R_N2_divekar_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published figures, prior Ravel summaries and source structure were visible. File qualification included headers, sample labels and example values. Earlier steps are exposed. No independent validation or confirmatory inference.",
+  "biological_unit": "Patient with both site classes at weeks 0 and 16.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Repeated biopsies and probes are nested within patients. Week 4 LS changes use their own paired patient set.",
+  "population_and_selection": "All patients in the two trial arms for availability. Complete four-site observations for difference of changes.",
+  "contrast": "Change in LS minus NL gap at week 16 minus baseline, reported by arm and as treated minus placebo.",
+  "endpoint": "GCRMA expression units on released scale for FLG KRT1 WTAP S100A9 and SERPINB3.",
+  "methods": "Use GPL570 exact single-symbol probes. Median across non x/s/a probes per sample if possible, otherwise all corresponding probes with cross-hybridization caveat. Pair by subject. Compare arm means of changes, medians, deletion sensitivity.",
+  "missingness_and_exclusions": "No complete-case imputation. Report incomplete group baseline gaps where calculable. Exclude normals.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Treatment-associated bulk RNA in available biopsies. No inference about barrier function, cell-specific expression, or relapse.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "raw_data/dv26/GSE130588_series_matrix.txt.gz",
+      "sha256": "a701025aa98264ce264fa1e909f1d6a47969ef9b94df65a38ac3973cba24b2d9",
+      "study_id": "GSE130588",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GPL570.annot.gz",
+      "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+      "study_id": "GSE130588",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_recovery.py",
+      "sha256": "0e7f9fdba758cd0e9018f7f04b37ca9eb2e63ae2254280241b4d11846c402bfe"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_recovery.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "availability.tsv",
+    "patient.tsv",
+    "estimates.tsv",
+    "between.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}

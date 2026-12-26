@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.acute_v1",
+  "owner": "Di26-P01",
+  "contract": "Research Article/gate3_2R_N2_divekar_2026/Di26.acute_v1.json",
+  "contract_sha256": "94fc3461aac527d8f3eba96603a05318b2a8a01e6011f60094febe913e2f131d",
+  "git_commit": "137e710a53eec6e7480a002e2ab29d62bcb35080",
+  "started_at": "2026-12-25T14:33:02.626916+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N2_divekar_2026/dialogue_acute.py",
+    "analysis/research/runs/dv26_acute_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/dv26/243634.soft",
+      "sha256": "beb7756bbb53773915470bb8dc53441df51f068b11feace1fb98147b0f443b42",
+      "study_id": "GSE243634",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE243634_counts.csv.gz",
+      "sha256": "2cc40a9b3bc99c5ec101a818ff2615f0c35501c9fd6435d9fda0101fad6bdf5f",
+      "study_id": "GSE243634",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/attr47.gz",
+      "sha256": "bffad95dd13621c07e17ad16ffc5e6a784a478936a35821b10cf78f60833600e",
+      "study_id": "GENCODE47",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_acute.py",
+      "sha256": "20511d16c78086837fbd95b13a9f26d18879fbe3e64d88a5d194548a0f5cc439"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/dv26_acute_v1/samples.tsv",
+      "sha256": "335357002dcc8db6df988f7cded82d55740f860a4d948faf9b51104fa327c8f3"
+    },
+    {
+      "path": "analysis/research/runs/dv26_acute_v1/counts.tsv",
+      "sha256": "1e5230ac0f8e3721b9ebc021925fb6a87af88836e23ea01df1ba2d3991416916"
+    },
+    {
+      "path": "analysis/research/runs/dv26_acute_v1/acute.tsv",
+      "sha256": "5da746b289ead0dc7a34e94a4ecb53c51414804d20e71b38f10bf08f8a1d0778"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-25T14:33:05.922878+00:00"
+}

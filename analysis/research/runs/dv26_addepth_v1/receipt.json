@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.addepth_v1",
+  "owner": "Di26-P01",
+  "contract": "Research Article/gate3_2R_N2_divekar_2026/Di26.addepth_v1.json",
+  "contract_sha256": "6fffd14029b78c1ba155c5ae76bc92e49a771b843de429605f0447c08c083c6c",
+  "git_commit": "9141509898718a590d6c30a45e1fa1dbf24efac1",
+  "started_at": "2026-12-26T02:53:48.182593+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_depth.py",
+    "analysis/research/runs/dv26_addepth_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_adcells_v1/counts.tsv",
+      "sha256": "94c0a8fda2a97031046f3b82db275a00598b767a0d7efa5f2f14b7255140caae",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/paired.tsv",
+      "sha256": "587a1f8e2064272e5539dbaf751e570e3949f61501cdce1522a33c309d144b01",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_depth.py",
+      "sha256": "ed67e15c1611d4a17767140867a9ff890d544e8de7b1263c356b9ebd53435e74"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/dv26_addepth_v1/depth.tsv",
+      "sha256": "4c3264327a6315512f8d83f474080ea92558c848f80fd93b263020590162dfa9"
+    },
+    {
+      "path": "analysis/research/runs/dv26_addepth_v1/sensitivity.tsv",
+      "sha256": "0e6dd0ddf5fe34575ba3fe741da87c2f3517d6142ef8759907f5a46568d6006c"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-26T02:53:52.043571+00:00"
+}

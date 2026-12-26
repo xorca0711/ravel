@@ -1,5 +1,27 @@
 # Current project state
 
+## 2026-12-26 — Divekar skin extension, Phases 8A–C
+
+[Results and execution records](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN.md) · [Skin report](analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf) · [15 figures](analysis/research/runs/dv26_adplates_v1/Divekar_figures.pdf)
+
+All three comparisons ran. WTAP RNA fell in lesional keratinocytes in 8/10 donors, even as S100A9 and SERPINB3 generally rose. Shared states retained most cells but lost much of the FLG signal. Six spatial pairs and 12 repeat-visit participants offered weak support for WTAP tracking regional inflammation or clinical changes. Two contradictory visits and one missing severity score were excluded. Tan et al. used the same longitudinal source.
+
+The next source requirement for 8D is documented healing, matched rechallenge and barrier function with evidence of local WTAP activity. None of the qualified cohorts supports that estimate. No remote settings or claim grades changed.
+
+## 2026-12-26 — Divekar chromatin and skin follow-up
+
+[Phase review](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_FOLLOWUP.md) · [Eleven figures](analysis/research/runs/dv26_publication_v1/Divekar_figures.pdf) · [Integrated report](analysis/research/runs/dv26_publication_v1/Divekar_integrated_report.pdf) · [Source audit](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_AUDIT.md)
+
+Phases 6 and 7 ran in parallel. H3K27ac changes accompanied accessibility changes across remethylating LTR5_Hs intervals. The cross-study RNA ranking transferred weakly. Seven intervals rose in both lines with sparse methylation coverage. All eleven figures now use the minimal article format.
+
+Phase 8 is a metadata assessment. The first spatial check stopped at missing AD_4_NL. The amended audit verified all 19 available archives and retained six complete processed pairs. Next qualify the remaining GSE204762 single-cell files, then compare donor-matched lesional and nonlesional compartments under a new contract. No qualified source connects prior-site recovery with rechallenge and epithelial WTAP activity. Local analysis only. No claim grades, permissions or remote settings changed.
+
+## 2026-12-25 — Divekar dialogue extension
+
+The [seven questions and results](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md) now have a [archived print report](analysis/research/runs/dv26_gallery_v2/Divekar_extension_report.pdf) and [execution ledger](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_EVIDENCE.md). The LTR5_Hs response recurred across expanded-potential groups. Tighter host matching attenuated the association. Normal capacitation showed heterogeneous methylation and accessibility changes. Skin studies separated acute, treatment and cell-source evidence. Nine receipts verified, including both print editions. Governance, arithmetic and unit checks passed with one skipped test. No claim grades or external settings changed.
+
+Direct H9 reanalysis still needs a public release and key for PRJNA1477060. Phase 4 ended at source qualification because Fig. 1 lacks matched donor profiles. Reopen the direct memory comparisons only with a documented challenge and matched pre-stimulus measurements. No current evidence establishes WTAP-mediated inflammatory memory.
+
 ## 2026-12-26 — Pestal Phases 5–8
 
 [Eight questions and twelve figures](Research%20Article/gate3_2R_B2_pestal_2025/README.md) · [Estimates, amendments and receipts](Research%20Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md). Accessibility matching attenuated distal PU.1 overlap, with a reversal in 35 Tang pairs and +2.94 points in 136 Lavin pairs. Injury references gave mixed origin differences. *Marco* diverged between genetic and pharmacological comparisons. Three selected adult decreases were present at E18 after Cebpb loss. Five receipts verified, including the post hoc ATAC check. Phase 7 v1 stopped on missing probe IDs and Phase 8 v1 on scaffold annotations. Both v2 runs retain the failures. The first CI checkout lacked two derived tables because their names matched raw-data ignore rules. Both tables are now explicitly tracked at their recorded hashes.

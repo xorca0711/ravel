@@ -1,0 +1,24 @@
+# Skin extension for the inflammatory memory question
+
+**Di26-P01 · Q7 · 26 December 2026.** Use the owner's latest numbering. Phase 8A covers cell types, 8B covers spatial context and 8C covers repeated biopsies. The original [source review](DIALOGUE_AUDIT.md#skin-studies) predates that split. Its acute patch experiment stays separate. These are exposed exploratory comparisons, with no new clinical or causal claims. The [first skin analyses](DIALOGUE_RESULTS.md#phase-5--what-can-skin-data-reveal-about-inflammatory-memory) found no reliable one-to-one correspondence between WTAP and barrier transcripts. WTAP was detectable in several populations.
+
+## What is being compared?
+
+A persistent keratinocyte response after prior inflammation could affect later barrier renewal. Active disease can instead change the mixture of cells, the proportion of differentiating keratinocytes or the signals arriving from adjacent tissue. These cohorts can locate expression during active disease and evaluate whether it varies with severity. None documents prior lesions through healing and a matched rechallenge. The five transcripts carried forward are WTAP, FLG, KRT1, S100A9 and SERPINB3. RNA does not measure protein abundance, barrier permeability, RNA modification or DNA methylation.
+
+- **8A.** Verify released count layers, subject, site, tissue pieces and annotations for every donor with both conditions in GSE204762. Pool pieces within donor and site. Compare keratinocytes and broad compartments, explicitly separating cell proportions from within-group RNA. Inspect the dependence on differentiation and site matching. A signal confined to cell mixture would shift attention toward niche composition.
+- **8B.** Verify filtered Visium matrices, tissue locations, hexagonal adjacency and usable pairs in GSE197023. In epithelial-marker-rich spots ask how target expression varies with immune or stromal RNA in adjacent spots. Assess shared tissue structure and composition within the central spot. Concordance across independent donors would motivate regional localization. Neighbor association cannot establish signaling or identify individual cells.
+- **8C.** Reconcile dates, severity and biopsy labels against the raw count columns in GSE193309. Compare paired sites at repeated valid visits, accounting for repeated pieces and changing anatomical regions. Check expression changes against EASI and SCORAD within each donor. A shrinking lesion contrast can arise from either site. Keep both components visible. No uniform treatment or recovery event is assumed.
+
+The initial metadata inspection revealed conflicting dates and scores in two visits. Exclude a complete visit if the date or either severity score disagrees between pieces or is missing. Retain a flag and compare results excluding the affected donor. Keep donors with incomplete site coverage out of paired estimates. Regions, visits, cells and spots never supply independent replication. Preserve unfavorable and equivocal results.
+
+## Literature context
+
+Searches on 26 December 2026 included “WTAP-Mediated filaggrin Tan WTAP keratinocytes expression atopic dermatitis figure”, “Multi-modal skin atlas cornification atopic dermatitis Figure 2026”, “atopic dermatitis lesional spatial temporal transcriptomic signatures skin variability severity GSE193309 EASI GSE197023 niches inflammation” and “Spatial and Temporal Variation in the Skin Transcriptome temporal variation biopsies results Fig Gentofte lesions transcriptome”. Targeted primary articles, indexed results and GEO records supplement the [earlier search](DIALOGUE_AUDIT.md). No systematic review or novelty inference.
+
+- [Tan et al., 2024](https://www.sciencedirect.com/science/article/pii/S0022202X23031135), abstract and keratinocyte results. WTAP manipulation affected differentiation and inflammatory transcripts in culture. A tissue difference in endogenous WTAP RNA is a separate question.
+- [Skin atlas, 2026](https://www.nature.com/articles/s41467-026-69587-7), Fig. 2 and section on altered differentiation. The distribution of cornified keratinocytes changes in lesional skin. This motivates the within-type sensitivity in the same source.
+- [Mitamura et al.](https://onlinelibrary.wiley.com/doi/full/10.1111/all.15781), abstract, combined spatial and single-cell results. Immune and stromal neighborhoods motivate using adjacent marker RNA. The archive lacks one processed nonlesional section.
+- [GENAD](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA795775), study design and [GSE193309](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193309) family SOFT sample characteristics. Multiple biopsies at different locations constrain what an apparent longitudinal change can mean.
+
+All three are separate reanalyses of public sources. The studies cannot be joined at the individual level. Stage-specific contracts record thresholds, prior exposure and exclusions before descriptive estimation.

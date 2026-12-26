@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.addepth_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Do the observed keratinocyte RNA fraction differences agree with captured transcript UMIs per cell and positive fractions?",
+  "decision": "Bound the interpretation of the negative WTAP share and sensitivity of FLG to state coverage.",
+  "strongest_rival": "Total RNA captured per cell can change with library depth or biological state. Rare states may concentrate a transcript.",
+  "discriminator": "Display the direction of paired RNA-share changes, raw counts per cell, total depth and positive cell proportions alongside transcript fractions omitted by common-state restriction.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_AUDIT.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_FOLLOWUP.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Post-result descriptive sensitivity. WTAP fell by CPM in eight donors despite variable counts of positive cells. The median FLG contrast changed sign after shared-state restriction. Compare the entire five-gene panel without modifying the earlier estimand.",
+  "biological_unit": "Paired samples from ten AD donors in GSE204762.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Reuse Phase 8A counts for internal arithmetic sensitivity only.",
+  "population_and_selection": "All captured author-labeled keratinocytes including cornified cells and the subset in shared states with >=20 cells on both sides.",
+  "contrast": "LS minus NL within donor across the original five genes.",
+  "endpoint": "Median paired differences and sign discordance for captured UMIs per cell, percent detected, depth and log2(1+CPM).",
+  "methods": "Pool raw counts and positive cell counts separately. Compute transcript share omitted by the shared-state restriction relative to the full signal in each site. Verify the primary CPM arithmetic.",
+  "missingness_and_exclusions": "Excluded RNA fraction undefined for zero total count of that gene. Show ties separately by subtraction.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Capture-sensitive checks cannot provide absolute transcript abundance, transcription rate, expression per identical cell or protein activity.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_adcells_v1/counts.tsv",
+      "sha256": "94c0a8fda2a97031046f3b82db275a00598b767a0d7efa5f2f14b7255140caae",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/paired.tsv",
+      "sha256": "587a1f8e2064272e5539dbaf751e570e3949f61501cdce1522a33c309d144b01",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_depth.py",
+      "sha256": "ed67e15c1611d4a17767140867a9ff890d544e8de7b1263c356b9ebd53435e74"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_depth.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "depth.tsv",
+    "sensitivity.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}

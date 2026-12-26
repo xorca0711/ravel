@@ -1,5 +1,7 @@
 # Source tables, scripts and verification
 
+The [extension evidence ledger](DIALOGUE_EVIDENCE.md) links the subsequent runs, source qualification and independent arithmetic checks.
+
 [CD55 guide-screen scores and the three APEX2 proximity tables](SOURCE_MANIFEST.md). The [figure gallery](FIGURES.md) connects each panel to its measurements, generating code and interpretation.
 
 | Evidence | Local record |

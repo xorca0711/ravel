@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.cells_v1",
+  "owner": "Di26-P01",
+  "contract": "Research Article/gate3_2R_N2_divekar_2026/Di26.cells_v1.json",
+  "contract_sha256": "7e02ad160ea45f897ea9608309fc15216fa548e02e788aa21d23f7eb5640a013",
+  "git_commit": "dc0d797aad1e5aa7da52d9f9552fb5ed173e0e36",
+  "started_at": "2026-12-25T14:42:34.030244+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_cells.py",
+    "analysis/research/runs/dv26_cells_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/dv26/158432.soft",
+      "sha256": "006e2178f0b64d2e5ed7d3eb7772b14c3f187bd36a4f8cd6e6278bf9f9b9e11f",
+      "study_id": "GSE158432",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE158432_RAW.tar",
+      "sha256": "0346d315035496ede7b58b2fb924ba78275b66611b8b32d52d6beb154829f519",
+      "study_id": "GSE158432",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_cells.py",
+      "sha256": "783dd3caea4d8bfc441f6378e97b5577fdbccf4ebd4d077eaea726631f2f2a88"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/dv26_cells_v1/qc.tsv",
+      "sha256": "6ea70c6f893bea6be769f45e48935b59d202138539ef6a0ac1faca677651c8c5"
+    },
+    {
+      "path": "analysis/research/runs/dv26_cells_v1/source.tsv",
+      "sha256": "7f5cc5e4c89796b1bcc5504a413792a07bbf8d9579fafa551de154f6bd0b7fab"
+    },
+    {
+      "path": "analysis/research/runs/dv26_cells_v1/summary.tsv",
+      "sha256": "928e4564e09acc070bdb2d64b3adfffbef47dd0bc2c44460143f6643e743a579"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-25T14:42:44.602288+00:00"
+}

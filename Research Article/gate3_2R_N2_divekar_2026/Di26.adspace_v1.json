@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.adspace_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "In epithelial-rich skin regions, is local WTAP or barrier RNA associated with immune or stromal RNA in adjacent spots?",
+  "decision": "Identify regional patterns worth testing with cell-level resolution.",
+  "strongest_rival": "Tissue depth, geometry, spot mixtures and local marker abundance can induce associations across spots.",
+  "discriminator": "Contrast raw and adjusted within-section ranks, an outer ring, donor-specific contrasts and depth rules.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_AUDIT.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_FOLLOWUP.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published figures, prior Ravel summaries and source structure were visible. File qualification included headers, sample labels and example values. Earlier steps are exposed. No independent validation or confirmatory inference.",
+  "biological_unit": "Six human AD participants with paired processed sections.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "One summary per participant, site and rule. Adjacent Visium spots overlap. No spot-level significance tests.",
+  "population_and_selection": "GSE197023 AD pairs excluding patient 4. H5 count geometry, bands and coverage reviewed in the metadata audit.",
+  "contrast": "LS and NL within-section coefficients and paired differences. Secondary pooled log2(1+CPM) difference in selected tissue.",
+  "endpoint": "Spearman and partial Spearman between central transcript CPM and adjacent mean marker CPM among epithelial-enriched spots.",
+  "methods": "Five genes per marker set in code. Six hex neighbors, at least two with >=500 UMIs, same depth for center. Positive epi marker sums at or above 2/3 quantile of eligible spot CPM, >=15 selected. Rank residuals conditional on own epi, immune and stromal marker CPM, depth and neighbor count. Compare top half, 1000 UMI depth, two-hop outer ring excluding the first. Leave one paired donor out.",
+  "missingness_and_exclusions": "No coefficient for constant ranks, insufficient spots or missing pairs. Report per-section detection and paired denominators.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Association across mixed tissue locations. No ligand, signaling direction, cell attribution or memory inferred.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "raw_data/dv26/197023.soft.gz",
+      "sha256": "6d0f40ec80de1e82e435a589b3c8856a9dd29d22311bea5e3e947fbbbda7102b",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE197023_RAW.tar",
+      "sha256": "9fee00552a3c3a63f2526f9cdf6967a5d065902f59452e74bdd7eefad136e4bf",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_space.py",
+      "sha256": "610bac4889c8aad4d876ca8d7d17eded6b0aed50608e753e11dd247727531635"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_concordance.py",
+      "sha256": "c2c31bbe13c6e768e9847c133073eb7e64d6aaa8ffc388ec44cbd33c4050ce1f"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_audit_v2.py",
+      "sha256": "aedfb92a385d1209d12b8cbe4996108c25e40f44bdba0aa969533e8dda9ad7d1"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_sources.py",
+      "sha256": "eb8695a8a9e5e9d5827763d82890720163989e32a1191317df2669a97d9615a4"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_space.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "sections.tsv",
+    "spatial.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}

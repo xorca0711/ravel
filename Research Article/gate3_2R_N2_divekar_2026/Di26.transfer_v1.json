@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.transfer_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Do individual expanded-potential METTL3 responses rank the same genomic intervals by normal developmental methylation or accessibility change?",
+  "decision": "Decide whether responding LTRs appear selectively developmentally regulated.",
+  "strongest_rival": "Starting chromatin, RNA detectability and genomic properties may drive a rank association in distinct cell systems.",
+  "discriminator": "Compare rank and partial rank associations, leave one chromosome out and test the already exposed top deciles selected before intersection.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_EVIDENCE.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_CONTINUATION.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published figures, prior Ravel summaries and source structure were visible. File qualification included headers, sample labels and example values. Earlier steps are exposed. No independent validation or confirmatory inference.",
+  "biological_unit": "Two EPSC matrix groups, separate drug tracks and two developmental cell lines.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Exact genomic coordinates link features, never samples. The two EPSC groups and inhibitor contrasts share a publication. The inhibitor contrasts share their treated WT arm.",
+  "population_and_selection": "hg38 LTR5_Hs intervals identical by chromosome, endpoints, family and strand in prior Phase 2 and 3 tables.",
+  "contrast": "RNA and ATAC P2 versus P0, inhibitor versus control and TFAP2C knockout versus WT on inhibitor against normal day 10 minus day 0.",
+  "endpoint": "Within-line Spearman coefficients for methylation gain and accessibility change, top-group medians and coverage.",
+  "methods": "Rank both variables and correlate residuals after linear projection on ranked baseline RNA or ATAC in EPSC, developmental starting methylation and ATAC, length, CpG density and mappability. Compare raw, chromosome omission, three sites, depth two, shared lines, half mappable and active at baseline. Top 10 percent by linear increase in each full group before joining. Record both-up subset.",
+  "missingness_and_exclusions": "Exact one-to-one only. No forcing unmatched copies. No correlations with insufficient or constant data.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Cross-study rank agreement does not infer m6A marking of a copy, causal effects, recruitment, or a shared trajectory.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/joint.tsv",
+      "sha256": "17213badc4324fcf670f5e1c337c3fcc0f18f749597b1ca3b81057c48cc10859",
+      "study_id": "GSE218512",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_host_v1/element.tsv",
+      "sha256": "eba08559c598521834dac7eefd322edad2136da3428b2510cf3ab4ff7cc28abb",
+      "study_id": "GSE275738",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_transfer.py",
+      "sha256": "986b908a252dde4537cf31ce23553ae83b8b89f5b5c58bfe255e4ada94123bd2"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_concordance.py",
+      "sha256": "c2c31bbe13c6e768e9847c133073eb7e64d6aaa8ffc388ec44cbd33c4050ce1f"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_transfer.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "flow.tsv",
+    "links.tsv",
+    "ranks.tsv",
+    "groups.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
