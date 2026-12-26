@@ -1,8 +1,16 @@
 # Current project state
 
+## 2026-12-26 — Divekar chromatin and skin follow-up
+
+[Phase review](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_FOLLOWUP.md) · [Eleven figures](analysis/research/runs/dv26_publication_v1/Divekar_figures.pdf) · [Integrated report](analysis/research/runs/dv26_publication_v1/Divekar_integrated_report.pdf) · [Source audit](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_AUDIT.md)
+
+Phases 6 and 7 ran in parallel. H3K27ac changes accompanied accessibility changes across remethylating LTR5_Hs intervals. The cross-study RNA ranking transferred weakly. Seven intervals rose in both lines with sparse methylation coverage. All eleven figures now use the minimal article format.
+
+Phase 8 is a metadata assessment. The first spatial check stopped at missing AD_4_NL. The amended audit verified all 19 available archives and retained six complete processed pairs. Next qualify the remaining GSE204762 single-cell files, then compare donor-matched lesional and nonlesional compartments under a new contract. No qualified source connects prior-site recovery with rechallenge and epithelial WTAP activity. Local analysis only. No claim grades, permissions or remote settings changed.
+
 ## 2026-12-25 — Divekar dialogue extension
 
-The [seven questions and results](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md) now have a [print report](analysis/research/runs/dv26_gallery_v2/Divekar_extension_report.pdf) and [execution ledger](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_EVIDENCE.md). The LTR5_Hs response recurred across expanded-potential groups. Tighter host matching attenuated the association. Normal capacitation showed heterogeneous methylation and accessibility changes. Skin studies separated acute, treatment and cell-source evidence. Nine receipts verified, including both print editions. Governance, arithmetic and unit checks passed with one skipped test. No claim grades or external settings changed.
+The [seven questions and results](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md) now have a [archived print report](analysis/research/runs/dv26_gallery_v2/Divekar_extension_report.pdf) and [execution ledger](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_EVIDENCE.md). The LTR5_Hs response recurred across expanded-potential groups. Tighter host matching attenuated the association. Normal capacitation showed heterogeneous methylation and accessibility changes. Skin studies separated acute, treatment and cell-source evidence. Nine receipts verified, including both print editions. Governance, arithmetic and unit checks passed with one skipped test. No claim grades or external settings changed.
 
 Direct H9 reanalysis still needs a public release and key for PRJNA1477060. Phase 4 ended at source qualification because Fig. 1 lacks matched donor profiles. Reopen the direct memory comparisons only with a documented challenge and matched pre-stimulus measurements. No current evidence establishes WTAP-mediated inflammatory memory.
 

@@ -1,6 +1,8 @@
 # Di26-P01 figure gallery
 
-The [seven extension figures](DIALOGUE_FIGURES.md) and [annotated report](../../analysis/research/runs/dv26_gallery_v2/Divekar_extension_report.pdf) cover the additional datasets. The panels below document the initial reproduction.
+[Eleven publication figures](../../analysis/research/runs/dv26_publication_v1/Divekar_figures.pdf) · [Figure captions, SVGs and data tables](DIALOGUE_FIGURES.md)
+
+The [seven extension figures](DIALOGUE_FIGURES.md) and [annotated report](../../analysis/research/runs/dv26_publication_v1/Divekar_integrated_report.pdf) cover the additional datasets. The panels below document the initial reproduction.
 
 All plots regenerate from the October 22 bioRxiv v1 supplements (DOI 10.64898/2026.10.21.760774, PMC13738763). They are original plots of author-processed source values, a shared-source reproduction. [Generating script](supplement_replay_v2.py) · [Frozen contract](supplement_contract_v2.json) · [Result receipt](../../analysis/research/runs/n2_divekar_2026_supplement_v2/receipt.json) · [Source manifest](SOURCE_MANIFEST.md)
 

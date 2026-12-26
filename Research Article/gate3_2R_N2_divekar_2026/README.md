@@ -35,19 +35,23 @@ Early proximity is consistent with m⁶A machinery acting during establishment. 
 
 ## Seven questions about epigenetic memory
 
-[Extension results](DIALOGUE_RESULTS.md) · [Overview and seven figures](../../analysis/research/runs/dv26_gallery_v2/Divekar_extension_report.pdf) · [Full gallery](DIALOGUE_FIGURES.md) · [Evidence and source decisions](DIALOGUE_EVIDENCE.md) · [Phase plan](DIALOGUE_PLAN.md)
+[Phases 0–5](DIALOGUE_RESULTS.md) · [Phases 6–8](DIALOGUE_FOLLOWUP.md) · [Integrated report and eleven figures](../../analysis/research/runs/dv26_publication_v1/Divekar_integrated_report.pdf) · [Full gallery](DIALOGUE_FIGURES.md) · [Evidence and source decisions](DIALOGUE_EVIDENCE.md) · [Phase plan](DIALOGUE_PLAN.md)
 
 **Where does the signal recur?** Of 223 genes on both early proximity lists, 82 favored CRISPRoff in both guide libraries. In an independent stem-cell dataset, 53 of the top 56 LTR5_Hs RNA increases in one group occurred in the other. Reversing the selection gave 50 of 56. The nearby host-gene difference became smaller under tighter matching. Only one of six preselected naïve-state genes entered the matched comparison.
 
-![Repeat RNA at the family and individual interval levels](../../analysis/research/runs/dv26_gallery_v2/Di26_F02.png)
+![Repeat RNA at the family and individual interval levels](../../analysis/research/runs/dv26_publication_v1/Di26_F02.png)
 
 **What else changed where DNA methylation increased?** During normal human stem-cell capacitation, 310 of 446 methylation-gaining LTR5_Hs intervals in HNES1 and 219 of 267 in reset H9 lost accessibility. By contrast, mean LTR7 accessibility rose. The signals were measured at two stages. Their temporal order remains open.
 
-![DNA methylation and accessibility in two stem-cell lines](../../analysis/research/runs/dv26_gallery_v2/Di26_F04.png)
+![DNA methylation and accessibility in two stem-cell lines](../../analysis/research/runs/dv26_publication_v1/Di26_F04.png)
 
-**What would demonstrate memory?** The strongest test requires a matched later challenge. Public T-cell data did not provide paired responses for the two writer fusions. In separate skin datasets, the two donors differed in their acute FLG response, only 21 of 52 trial patients had complete biopsy sets and WTAP RNA was detected in several cell groups. These observations constrain how a future study could distinguish epithelial history from changing immune or stromal populations.
+**Which chromatin features tracked accessibility?** Among 250 LTR5_Hs regions gaining methylation in both lines, seven showed a clear rise in ATAC signal in both. Coverage limits interpretation of these seven. Across all gainers within each line, H3K27ac change tracked accessibility change (adjusted rank correlations 0.56 and 0.57). RNA responses to METTL3 loss in expanded-potential cells gave little indication of the rank of developmental methylation gain. [Comparison and alternatives](DIALOGUE_FOLLOWUP.md)
 
-![Within-patient changes and trial attrition](../../analysis/research/runs/dv26_gallery_v2/Di26_F06.png)
+![Histone context of the ATAC change](../../analysis/research/runs/dv26_publication_v1/Di26_F09.png)
+
+**What would demonstrate memory?** The strongest test requires a matched later challenge. Public T-cell data did not provide paired responses for the two writer fusions. In separate skin datasets, the two donors differed in their acute FLG response, only 21 of 52 trial patients had complete biopsy sets and WTAP RNA was detected in several cell groups. These observations constrain how a future study could distinguish epithelial history from changing immune or stromal populations. A [patient and file audit](DIALOGUE_AUDIT.md#skin-studies) identified ten donors with matched single-cell skin sites and six processed spatial pairs. A test of recall after documented recovery still needs a separate design.
+
+![Within-patient changes and trial attrition](../../analysis/research/runs/dv26_publication_v1/Di26_F06.png)
 
 ## Figures and supporting documentation
 

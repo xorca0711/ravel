@@ -1,6 +1,6 @@
 # RNA methylation, gene silencing and inflammatory memory
 
-[Eight-page report](../../analysis/research/runs/dv26_gallery_v2/Divekar_extension_report.pdf) · [Figures and plotted data](DIALOGUE_FIGURES.md) · [Source decisions and execution](DIALOGUE_EVIDENCE.md) · [Original proposal](DIALOGUE_PLAN.md)
+[Integrated report](../../analysis/research/runs/dv26_publication_v1/Divekar_integrated_report.pdf) · [Figures and plotted data](DIALOGUE_FIGURES.md) · [Source decisions and execution](DIALOGUE_EVIDENCE.md) · [Original proposal](DIALOGUE_PLAN.md) · [Follow-up across the same genomic regions](DIALOGUE_FOLLOWUP.md)
 
 **Di26-P01 · 25 December 2026 · Exploratory reanalysis.** In the [Divekar preprint](https://pmc.ncbi.nlm.nih.gov/articles/PMC13738763/), loss of RNA writer factors interfered with the establishment of promoter methylation. An already silent reporter remained largely silent during the short maintenance assay. The seven questions ask where the effect is selective, what methylation accompanies during a change of cell state, and how a cell’s earlier history might affect its later response.
 
@@ -128,7 +128,7 @@ The [independent single-cell study](https://www.ncbi.nlm.nih.gov/geo/query/acc.c
 
 **Review.** The evidence weakens a simple expectation that WTAP RNA will closely track barrier RNA. It leaves epithelial memory open. The relevant outcome would be the restoration of filaggrin protein and barrier function after a matched later challenge in previously affected and never-affected regions from the same person. Persistent cell composition and ongoing immune signals remain competing explanations. Neither a higher relapse risk nor WTAP-dependent DNA methylation in skin follows from these data.
 
-## Overall conclusion
+## Conclusion after Phase 5
 
 The strongest next question is why some LTR5_Hs intervals gain methylation while retaining accessibility. A comparable test across the same copies, cell states and time points would help separate chromatin context from common assay effects. The skin results identify a complementary requirement for inflammatory-memory research. Separate the cellular source of a signal from the response it predicts after recovery. None of the datasets connects all of these steps in a single system.
 
