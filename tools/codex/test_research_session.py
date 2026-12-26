@@ -64,7 +64,7 @@ class SessionTests(unittest.TestCase):
             with self.subTest(source=source):
                 result = self.call(source=source, cwd=str(self.root / "RQ_Specified/Q1"))
                 self.assertEqual(result["hookSpecificOutput"]["hookEventName"], "SessionStart")
-                self.assertIn(str(self.root).replace("\\", "\\\\"), result["hookSpecificOutput"]["additionalContext"])
+                self.assertIn(json.dumps(str(self.root.resolve())), result["hookSpecificOutput"]["additionalContext"])
 
     def test_preexisting_dirty_and_untracked_work_are_not_attributed(self):
         self.write(self.result, "# Preexisting work")

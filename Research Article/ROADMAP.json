@@ -898,11 +898,8 @@
   "topic_reading": {
     "3_2R": {
       "gate": "3",
-      "title": "Barton and Chen second-round papers",
+      "title": "Second-round studies in macrophage biology, haematopoiesis, gene regulation and lymphocyte responses",
       "index": "README.md#gate-3-second-round",
-      "selection_date": "2026-11-26",
-      "note_status": "Brief owner read reported for all four papers, 2026-11-26.",
-      "trial_status": "All four packages completed their eligible comparisons. Each results report records stage-specific limits.",
       "papers": [
         {
           "id": "gate3_2R_B1",
@@ -947,8 +944,75 @@
           "analysis_plan": "gate3_2R_C2_song_2024/ANALYSIS_PLAN.md",
           "results": "gate3_2R_C2_song_2024/RESULTS.md",
           "figures": "gate3_2R_C2_song_2024/FIGURES.md"
+        },
+        {
+          "id": "gate3_2R_N1",
+          "author": "Nuñez et al.",
+          "year": 2021,
+          "title": "Genome-wide programmable transcriptional memory by CRISPR-based epigenome editing",
+          "doi": "10.1016/j.cell.2021.03.025",
+          "folder": "gate3_2R_N1_nunez_2021",
+          "analysis_plan": "gate3_2R_N1_nunez_2021/ANALYSIS_PLAN.md",
+          "results": "gate3_2R_N1_nunez_2021/RESULTS.md",
+          "figures": "gate3_2R_N1_nunez_2021/FIGURES.md"
+        },
+        {
+          "id": "gate3_2R_N2",
+          "author": "Divekar et al.",
+          "year": 2026,
+          "title": "RNA m⁶A mediates de novo DNA methylation and heritable epigenetic silencing in human cells",
+          "doi": "10.64898/2026.10.21.760774",
+          "folder": "gate3_2R_N2_divekar_2026",
+          "analysis_plan": "gate3_2R_N2_divekar_2026/ANALYSIS_PLAN.md",
+          "results": "gate3_2R_N2_divekar_2026/RESULTS.md",
+          "figures": "gate3_2R_N2_divekar_2026/FIGURES.md"
+        },
+        {
+          "id": "gate3_2R_M1",
+          "author": "Mann et al.",
+          "year": 2024,
+          "title": "Different signaling interpretations by PKC eta and theta control T cell function and exhaustion",
+          "doi": "10.1101/2024.09.26.615103",
+          "folder": "gate3_2R_M1_mann_2024",
+          "analysis_plan": "gate3_2R_M1_mann_2024/ANALYSIS_PLAN.md",
+          "results": "gate3_2R_M1_mann_2024/CLOSEOUT.md",
+          "figures": "gate3_2R_M1_mann_2024/FIGURES.md"
+        },
+        {
+          "id": "gate3_2R_M2",
+          "author": "Ma et al.",
+          "year": 2025,
+          "title": "Nutrient-driven histone code determines exhausted CD8⁺ T cell fates",
+          "doi": "10.1126/science.adj3020",
+          "folder": "gate3_2R_M2_ma_2025",
+          "analysis_plan": "gate3_2R_M2_ma_2025/ANALYSIS_PLAN.md",
+          "results": "gate3_2R_M2_ma_2025/RESULTS.md",
+          "figures": "gate3_2R_M2_ma_2025/FIGURES.md"
+        },
+        {
+          "id": "gate3_2R_R1",
+          "author": "Jo, Karampatzakis et al.",
+          "year": 2026,
+          "title": "ITPKB and reversibility of NK-cell desensitization",
+          "doi": "10.64898/2026.07.12.738073",
+          "folder": "gate3_2R_R1_jo_2026",
+          "analysis_plan": "gate3_2R_R1_jo_2026/ANALYSIS_PLAN.md",
+          "results": "gate3_2R_R1_jo_2026/ANALYSIS_PHASES.md",
+          "figures": "gate3_2R_R1_jo_2026/FIGURES.md"
         }
-      ]
+      ],
+      "initial_selection": {
+        "title": "Barton and Chen second-round papers",
+        "selection_date": "2026-11-26",
+        "note_status": "Brief owner read reported for all four papers, 2026-11-26.",
+        "trial_status": "All four packages completed their eligible comparisons. Each results report records stage-specific limits.",
+        "paper_ids": [
+          "gate3_2R_B1",
+          "gate3_2R_B2",
+          "gate3_2R_C1",
+          "gate3_2R_C2"
+        ]
+      }
     },
     "4M": {
       "gate": "4",

@@ -4,10 +4,26 @@
 
 Prospective substantive analyses now follow [research governance](docs/RESEARCH_GOVERNANCE.md). Run `python analysis/scripts/research_gate.py check` and, against an integration base, `python analysis/scripts/research_gate.py check --base origin/main`. Historical scripts retain their original dependencies and may overwrite outputs; use their archived evidence for verification.
 
-This repository supports three levels of verification. The first two use only
-tracked files. Scientific reruns require each analysis's pinned inputs,
-dependencies and commands; later question-specific analyses extend beyond the
-original two-atlas pipeline described below.
+The documentation can be read directly from the repository. Verification
+requires full Git history and the published Choi outputs. Numerical reruns
+additionally require the inputs, dependencies and commands of the relevant
+study. The two-atlas pipeline below covers the original analyses.
+
+## Documentation-only checkout
+
+For reading on a laptop, a sparse checkout includes all Markdown files, the six
+README figures, license, citation, paper roadmap and question registry. The
+[checkout patterns](docs/guides/reading-checkout.txt) specify the included files.
+Run these commands from the parent directory of a new clone.
+
+```sh
+git clone --filter=blob:none --depth 1 --no-tags --sparse https://github.com/xorca0711/ravel.git ravel-reading
+git -C ravel-reading show HEAD:docs/guides/reading-checkout.txt | git -C ravel-reading sparse-checkout set --no-cone --stdin
+```
+
+The pattern file belongs to the revision being read. A reading checkout omits
+most figures, tables, scripts and history. Those links still work on GitHub.
+Use a separate full clone for [verification](#2-validate-the-tracked-repository).
 
 ## 1. Review the result without computation
 
@@ -21,22 +37,44 @@ logs rather than maintained as a second handwritten method description.
 
 ## 2. Validate the tracked repository
 
-Python 3.12 is recommended; no third-party package is needed:
+Use Python 3.12 from the repository root. The historical link checks read
+earlier revisions. A shallow checkout lacks those revisions. Both the
+[repository checks](.github/workflows/repository-checks.yml) and
+[research governance checks](.github/workflows/research-governance.yml)
+use full history and restore the published outputs before verification.
+
+The [Choi release record](analysis/research/published_outputs/choi_figure1_v1.json)
+identifies 15 archived outputs. The restoration command downloads the release
+archive, verifies its contents and checks the installed files. With a previously
+downloaded archive, use `--archive PATH` with the same command instead. If the
+archive is unavailable, record the affected verification as incomplete. Preserve
+any conflicting local files and investigate the mismatch before proceeding.
+
+On Windows, use a fresh clone when verifying a checkout created before the
+[December line-ending correction](docs/audits/2026-12-26-repository-review/README.md#windows-checkout-integrity).
+Older working files may still use CRLF even if Git reports a clean tree. A
+fresh checkout applies the tracked attributes without disturbing local edits.
+
+These are the principal local checks. For the full set, including study-specific
+verification and the comparison with the integration base, see both workflows.
 
 ```bash
+python analysis/scripts/restore_published_outputs.py
 python analysis/scripts/validate_repository.py
 python analysis/scripts/claim_contract.py --check
 python analysis/scripts/research_gate.py check
 python "Research Article/gate1_03_nabhan_2018/nb1/verify_outputs.py"
 python RQ_Specified/A16_cd177_state_attribution/scripts/verify_stage1_evidence.py
 python -m unittest discover -s analysis/tests -q
-python -m compileall -q -x '[/\\]\.tools[/\\]' analysis "Research Article" RQ_Specified
+python tools/check_python_sources.py
 ```
 
-The validator checks local documentation links, parses every tracked JSON
+The source check verifies the recorded syntax failure in the archived Song v1
+script and compiles the remaining Python sources. The repository validator
+checks local documentation links, parses every tracked JSON
 artefact, and recomputes the headline counts, medians, cluster purity, and
-lineage-tracing range from the tracked CSV tables. GitHub Actions runs the same
-checks on every push and pull request. The generated claim manifest binds
+lineage-tracing range from the tracked CSV tables. The two GitHub Actions workflows
+also check the registered evidence and the governance rules. The generated claim manifest binds
 selected values to explicit artifacts, filters and aggregation rules. Its
 coverage is stated per row; CI does not reproduce all biological claims.
 The archived A16 verifier checks the original Stage 1 artifacts. Later
@@ -47,7 +85,7 @@ superseded interpretations.
 
 Local portable runtimes may contain ignored third-party Python 2 files. In a
 workspace containing `analysis/corrections/statistics/.tools/`, compile the
-repository sources with `python -m compileall -q -x '[/\\]\.tools[/\\]' analysis "Research Article" RQ_Specified`.
+repository sources with `python tools/check_python_sources.py`.
 Those ignored runtime files are absent from a clean checkout and CI.
 
 ## Nabhan 2018 and Nb1

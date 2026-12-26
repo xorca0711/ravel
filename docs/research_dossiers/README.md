@@ -1,10 +1,61 @@
 # Research development index
 
-**Recent additions.** [A33](A33.md), [A34](A34.md) and [A35](A35.md) develop distinct DuPage-derived Treg comparisons. [A36](A36.md) develops the Navarro-derived question about later neuronal output after transient IL-10 exposure. The [question homes](../../RQ_Specified/README.md#current-questions) link their current evidence.
+[Biological topic map](../guides/RESEARCH_TOPICS.md) · [Current findings](../../RQ_Specified/README.md#current-questions) · [Question register](../../RESEARCH_QUESTIONS.md)
 
-[Biological topic map](../guides/RESEARCH_TOPICS.md) · [Current RQ findings](../../RQ_Specified/README.md#current-questions).
+## Scientific dossiers
 
-**Current navigation:** all [37 question homes](../../RQ_Specified/README.md) have a local README, literature context and visual hypothesis. These central dossiers retain the full scientific argument; current result reports and amendments own the measured evidence. Wp score corrections supersede affected earlier summaries; registration is not acceptance.
+The [question index](../../RQ_Specified/README.md#current-questions) reports
+current findings. The dossiers develop the biological rationale, alternative
+explanations and proposed comparisons. Dated reviews retain their original scope.
+
+| Question | Dossier | Question home |
+|---|---|---|
+| [A0](../../RESEARCH_QUESTIONS.md#a0) | [Cross-tissue epithelial conservation](A0.md) | [Evidence and plans](../../RQ_Specified/A0_conserved_epithelial_transition_program/README.md) |
+| [A1](../../RESEARCH_QUESTIONS.md#a1) | [Regulatory competence](A1.md) | [Evidence and plans](../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md) |
+| [A2](../../RESEARCH_QUESTIONS.md#a2) | [AREG source and delivery](A2.md) | [Evidence and plans](../../RQ_Specified/A2_areg_source_delivery/README.md) |
+| [A3](../../RESEARCH_QUESTIONS.md#a3) | [Macrophage exposure history](A3.md) | [Evidence and plans](../../RQ_Specified/A3_macrophage_injury_history/README.md) |
+| [A4](../../RESEARCH_QUESTIONS.md#a4) | [Wnt history and IL-1 response](A4.md) | [Evidence and plans](../../RQ_Specified/A4_wnt_history_il1_response/README.md) |
+| [A5](../../RESEARCH_QUESTIONS.md#a5) | [Developmental reuse](A5.md) | [Evidence and plans](../../RQ_Specified/A5_developmental_programme_reuse/README.md) |
+| [A6](../../RESEARCH_QUESTIONS.md#a6) | [IPF macrophage change](A6.md) | [Evidence and plans](../../RQ_Specified/A6_ipf_macrophage_state_composition/README.md) |
+| [A7](../../RESEARCH_QUESTIONS.md#a7) | [CEBPA starting-state dependence](A7.md) | [Evidence and plans](../../RQ_Specified/A7_cebpa_baseline_state_dependence/README.md) |
+| [A8](../../RESEARCH_QUESTIONS.md#a8) | [Maturation component and later AT1 output](A8.md) | [Evidence and plans](../../RQ_Specified/A8_maturation_component_at1_contribution/README.md) |
+| [A9](../../RESEARCH_QUESTIONS.md#a9) | [AREG recipient competence](A9.md) | [Evidence and plans](../../RQ_Specified/A9_areg_recipient_competence/README.md) |
+| [A10](../../RESEARCH_QUESTIONS.md#a10) | [Organoid growth prediction](A10.md) | [Evidence and plans](../../RQ_Specified/A10_organoid_growth_outcome/README.md) |
+| [A11](../../RESEARCH_QUESTIONS.md#a11) | [Lesion information beyond plasticity](A11.md) | [Evidence and plans](../../RQ_Specified/A11_lesion_programme_addition/README.md) |
+| [A12](../../RESEARCH_QUESTIONS.md#a12) | [Inflammatory recipient context](A12.md) | [Evidence and plans](../../RQ_Specified/A12_recipient_context/README.md) |
+| [A13](../../RESEARCH_QUESTIONS.md#a13) | [Fibroblast contribution beyond macrophage IL1B](A13.md) | [Evidence and plans](../../RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/README.md) |
+| [A14](../../RESEARCH_QUESTIONS.md#a14) | [Recovery after exposure ends](A14.md) | [Evidence and plans](../../RQ_Specified/A14_withdrawal_recovery_and_reception/README.md) |
+| [A15](../../RESEARCH_QUESTIONS.md#a15) | [Epithelial ITGB6 and TGF-beta activation](A15.md) | [Evidence and plans](../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/README.md) |
+| [A16](../../RESEARCH_QUESTIONS.md#a16) | [CD177 as a prospective marker](A16.md) | [Evidence and plans](../../RQ_Specified/A16_cd177_state_attribution/README.md) |
+| [A17](../../RESEARCH_QUESTIONS.md#a17) | [Clonal growth persistence](A17.md) | [Evidence and plans](../../RQ_Specified/A17_clonal_growth_persistence/README.md) |
+| [A18](../../RESEARCH_QUESTIONS.md#a18) | [Neighboring WT expansion versus identity](A18.md) | [Evidence and plans](../../RQ_Specified/A18_neighbor_wt_expansion_identity/README.md) |
+| [A19](../../RESEARCH_QUESTIONS.md#a19) | [Fzd input, maturation and reserve](A19.md) | [Evidence and plans](../../RQ_Specified/A19_fzd_response_reversibility/README.md) |
+| [A20](../../RESEARCH_QUESTIONS.md#a20) | [Fzd2 versus Fzd1 fibroblast support](A20.md) | [Evidence and plans](../../RQ_Specified/A20_fibroblast_fzd_context/README.md) |
+| [A21](../../RESEARCH_QUESTIONS.md#a21) | [Fzd4 capillary biology](A21.md) | [Evidence and plans](../../RQ_Specified/A21_fzd4_capillary_function/README.md) |
+| [A22](../../RESEARCH_QUESTIONS.md#a22) | [Epithelial identity and fibroblast output](A22.md) | [Evidence and plans](../../RQ_Specified/A22_epithelial_identity_niche_response/README.md) |
+| [A23](../../RESEARCH_QUESTIONS.md#a23) | [SLC34A2 and transition occupancy](A23.md) | [Evidence and plans](../../RQ_Specified/A23_slc34a2_transition_homeostasis/README.md) |
+| [A24](../../RESEARCH_QUESTIONS.md#a24) | [Bladder stromal ageing](A24.md) | [Evidence and plans](../../RQ_Specified/A24_bladder_stromal_urothelial_maintenance/README.md) |
+| [A25](../../RESEARCH_QUESTIONS.md#a25) | [Microglial midlife configuration](A25.md) | [Evidence and plans](../../RQ_Specified/A25_microglial_midlife_configuration/README.md) |
+| [A26](../../RESEARCH_QUESTIONS.md#a26) | [CD8 repertoire ageing across tissues](A26.md) | [Evidence and plans](../../RQ_Specified/A26_tissue_context_cd8_ageing/README.md) |
+| [A27](../../RESEARCH_QUESTIONS.md#a27) | [CD8 repertoire redistribution](A27.md) | [Evidence and plans](../../RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md) |
+| [A28](../../RESEARCH_QUESTIONS.md#a28) | [Regulatory and inflammatory RNA arms](A28.md) | [Evidence and plans](../../RQ_Specified/A28_th17_arm_asymmetry/README.md) |
+| [A29](../../RESEARCH_QUESTIONS.md#a29) | [PGAM-associated effector output](A29.md) | [Evidence and plans](../../RQ_Specified/A29_pgam_effector_mechanism/README.md) |
+| [A30](../../RESEARCH_QUESTIONS.md#a30) | [CSF-associated effector RNA](A30.md) | [Evidence and plans](../../RQ_Specified/A30_csf_compartment_effector_state/README.md) |
+| [A31](../../RESEARCH_QUESTIONS.md#a31) | [GRIA1 fibroblast response](A31.md) | [Evidence and plans](../../RQ_Specified/A31_gria1_fibroblast_response/README.md) |
+| [A32](../../RESEARCH_QUESTIONS.md#a32) | [Myeloid ARG1 and recovery](A32.md) | [Evidence and plans](../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/README.md) |
+| [A33](../../RESEARCH_QUESTIONS.md#a33) | [TIGIT-responsive AREG output](A33.md) | [Evidence and plans](../../RQ_Specified/A33_ezh2_tigit_areg_output/README.md) |
+| [A34](../../RESEARCH_QUESTIONS.md#a34) | [CCR2 movement and fitness](A34.md) | [Evidence and plans](../../RQ_Specified/A34_ezh2_ccr2_movement_fitness/README.md) |
+| [A35](../../RESEARCH_QUESTIONS.md#a35) | [IGFBP4 source and IGF response](A35.md) | [Evidence and plans](../../RQ_Specified/A35_treg_igfbp4_source_igf_response/README.md) |
+| [A36](../../RESEARCH_QUESTIONS.md#a36) | [Transient IL-10 and later neuronal output](A36.md) | [Evidence and plans](../../RQ_Specified/A36_aged_il10_sustained_neuronal_output/README.md) |
+
+**A36.** Mixed captured representation, later survival unestimated.
+
+<details>
+<summary>Question origins and earlier reviews, October–November 2026</summary>
+
+**November 2026 registrations.** [A33](A33.md), [A34](A34.md) and [A35](A35.md) develop distinct DuPage-derived Treg comparisons. [A36](A36.md) develops the Navarro-derived question about later neuronal output after transient IL-10 exposure. The [question homes](../../RQ_Specified/README.md#current-questions) link their current evidence.
+
+**Question records.** all [37 question homes](../../RQ_Specified/README.md) have a local README, literature context and visual hypothesis. These central dossiers retain the full scientific argument; current result reports and amendments own the measured evidence. Wp score corrections supersede affected earlier summaries; registration is not acceptance.
 
 **Historical review coverage.** The [7 October readiness review](../audits/2026-10-07-repository-readiness/REPORT.md) and its [31-question review ledger](../audits/2026-10-07-repository-readiness/QUESTION_REVIEW.md) describe the October checkpoint.
 
@@ -38,42 +89,7 @@ to complete these records. The endpoint, measurement validity and source/lab
 feasibility must supply those choices. Dossiers describe comparisons at the
 scientific-design level; they are not laboratory procedures.
 
-| Question | Biological question → what current evidence changes | Dossier |
-|---|---|---|
-| A0 | Cross-tissue epithelial conservation → frozen lung-to-intestine transfer failed; the boundary is the tested programme and state mapping. | [Evidence and next discriminator](A0.md) |
-| A1 | Regulatory competence → source-specific histone features are described; no early-regulatory/later-output prediction has been tested. | [Evidence and next discriminator](A1.md) |
-| A2 | AREG source and delivery → source/resource audits corrected attribution; the donor RNA association does not select effective delivery as the explanation. | [Evidence and next discriminator](A2.md) |
-| A3 | Macrophage exposure history → Egr2/Irf4 RNA remains above control after a pulse in a separate source; matched control timing and maintenance mechanism remain unresolved. | [Evidence and next discriminator](A3.md) |
-| A4 | Wnt history and IL-1 response → present-state RNA cannot distinguish acquired responsiveness from selection of starting lineages. | [Evidence and next discriminator](A4.md) |
-| A5 | Developmental reuse → a positive fixed component narrows to junction/polarity-associated RNA with mixed members; productive repair versus prolonged transition remains open. | [Evidence and next discriminator](A5.md) |
-| A6 | IPF macrophage change → composition and sparse donor/state support limit within-state interpretation; no reproducible effector has been selected. | [Evidence and next discriminator](A6.md) |
-| A7 | CEBPA starting-state dependence → panel contrasts differ across contexts under a post-treatment RNA reference; a pre-intervention state interaction remains unestimated. | [Evidence and next discriminator](A7.md) |
-| A8 | Maturation component and later AT1 output → member/depth sensitivity limits the small RNA panels; linked later output remains unmeasured. | [Evidence and next discriminator](A8.md) |
-| A9 | AREG recipient competence → EGFR/ERRFI1 RNA are lower in all 19 supported recipient-label pairs, with mixed family/feedback targets; receptor activity and effective inhibition remain unmeasured. | [Evidence and next discriminator](A9.md) |
-| A10 | Organoid growth prediction → a score block adds within-screen information, while absolute plate transfer is usually poor and measurements are concurrent. | [Evidence and next discriminator](A10.md) |
-| A11 | Lesion information beyond plasticity → positive association persists, but a duplicate-feature control undermines the claimed distinct predictive information. | [Evidence and next discriminator](A11.md) |
-| A12 | Inflammatory recipient context → prediction improves in epithelium and worsens in fibroblasts; receptor/feedback composition remains an explanation to distinguish. | [Evidence and next discriminator](A12.md) |
-| A13 | Fibroblast contribution beyond macrophage IL1B → the tested pathway-proxy extension worsens prediction; no mediator was selected. | [Evidence and next discriminator](A13.md) |
-| A14 | Recovery after exposure ends → the published withdrawal endpoint is identified; preparation-linked values and mature-output effects remain unavailable. | [Evidence and next discriminator](A14.md) |
-| A15 | Epithelial ITGB6 and TGF-beta activation → corrected perturbation RNA supports a matrix contrast, without measuring active ligand or excluding epithelial mediation. | [Evidence and next discriminator](A15.md) |
-| A16 | CD177 as a prospective marker → matching attenuates the RNA contrast; source attribution and later response are unresolved. | [Evidence and next discriminator](A16.md) |
-| A17 | Clonal growth persistence → unconstrained detection can make competing models observationally identical; empirical mechanism selection is not justified. | [Evidence and next discriminator](A17.md) |
-| A18 | Neighboring WT expansion versus identity → spatial descriptions separate the readouts, but missing mouse/clone linkage prevents assigning two causal channels. | [Evidence and next discriminator](A18.md) |
-| A19 | Fzd input, maturation and reserve → culture-context RNA helps define starting state; receptor-specific withdrawal and joint mature-output/reserve effects remain untested. | [Evidence and next discriminator](A19.md) |
-| A20 | Fzd2 versus Fzd1 fibroblast support → expression/support context narrows the proposal; separate RNA and functional donors do not establish receptor-dependent support. | [Evidence and next discriminator](A20.md) |
-| A21 | Fzd4 capillary biology → gCap expression is supported but the cycling rationale is inconsistent; maintenance, survival and lineage effects remain alternatives. | [Evidence and next discriminator](A21.md) |
-| A22 | Epithelial identity and fibroblast output → the broad predictor fails plate transfer; focal NKX2-1 RNA findings motivate a separate extracellular-output question. | [Evidence and next discriminator](A22.md) |
-| A23 | SLC34A2 and transition occupancy → the external marker result is unfavorable and increased-transporter RNA is unsupported; transport activity and entry versus exit remain unresolved. | [Evidence and next discriminator](A23.md) |
-| A24 | Bladder stromal ageing → opposing compartment RNA patterns restrict generic senescence interpretations; barrier function and a stromal mediator remain unmeasured. | [Evidence and next discriminator](A24.md) |
-| A25 | Microglial midlife configuration → an extra component improves on endpoint mixture but has mixed gain over flexible age; a distinct state is not established. | [Evidence and next discriminator](A25.md) |
-| A26 | CD8 repertoire ageing across tissues → exact paired marrow/CD8 coverage is insufficient; this is an unestimated tissue contrast, not a negative biological effect. | [Evidence and next discriminator](A26.md) |
-| A27 | CD8 repertoire redistribution → nominal-state receptor concentration changes with eligibility rules; label construction and uneven mouse/state support limit the age interpretation. | [Evidence and next discriminator](A27.md) |
-| A28 | Regulatory and inflammatory RNA arms → decomposition explains different composite-score changes across contexts; it does not demonstrate a functional switch. | [Evidence and next discriminator](A28.md) |
-| A29 | PGAM-associated effector output → corrected RNA/metabolic-proxy results do not choose PEP signaling over demand or stress explanations. | [Evidence and next discriminator](A29.md) |
-| A30 | CSF-associated effector RNA → paired association remains in narrower observed-state support; activation exclusion, local induction and regulatory equivalence are not established. | [Evidence and next discriminator](A30.md) |
-| A31 | GRIA1 fibroblast response → alveolar expression and heterogeneous partners nominate conditional RNA contexts, including CNIH3; acute function remains unmeasured. | [Evidence and proposed baseline](A31.md) |
-| A32 | Myeloid ARG1 and recovery → supported myeloid/matrix RNA contexts coexist with unsupported epithelial contrasts; matrix reduction cannot stand in for regeneration. | [Evidence and next discriminator](A32.md) |
-| A36 | Transient IL-10 and later neuronal output → mixed captured representation, later survival unestimated. | [Evidence and next discriminator](A36.md) |
+</details>
 
 ## Nb5 review and proposed registrations
 
@@ -108,7 +124,9 @@ The [3 October review](review_2026-10-03/README.md) checks established precedent
 
 The [qualification stage](qualification_2026-10-03/README.md) contains four executed metadata contracts, five versioned GEO sources, all-question dispositions and exact enabling exports. Fresh metadata resolves source identities without inventing biological replication or laboratory access.
 
-## Current follow-up
+<a id="current-follow-up"></a>
+
+## Follow-up records of 3 October 2026
 
 [Jobs 2, 3, 4 and 6](followup_2026-10-03/README.md) now have checkout consolidation, BioSample recovery, outcome-linkage decisions and a precise novelty ledger. Missing biological joins and actual laboratory capabilities remain explicit.
 

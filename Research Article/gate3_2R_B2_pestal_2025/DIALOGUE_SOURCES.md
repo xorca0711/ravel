@@ -13,6 +13,13 @@ The contracts below bind the exact input and code hashes. Deposits were retrieve
 | 3 · Peritoneal binding | [GSE288282](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288282) combined anti-GFP versus IgG BED, three libraries per antibody. [GSE62826](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62826) untreated C57BL/6 LPM calls from [PU.1](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM1533894), [H3K4me2](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM1533892) and [H3K27ac](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM1533890). GSM1533895 is the PU.1 input. | Use the deposited calls. No new peak calling or per-mouse estimates. The cultured GSM1533966 is excluded. An interval is a genomic feature. |
 | 4 · C/EBPβ | [GSE173970](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173970) RNAseq_samples_gene_counts, adult BAL RNA-seq only. WT GSM5283638–41, low GSM5283642–45 and high GSM5283646–49. Metadata confirm a fourth low library. | [Dörr Fig. 2D](https://pubmed.ncbi.nlm.nih.gov/36112694/) reports four mice per genotype. Two sorted KO strata may share donors and both use the same WT. Counts are normalized by all gene counts before excluding ambiguous symbols. Age and gating differences, unknown sample pairing and unresolved batch effects limit cross-study comparison. |
 
+**Coordinate verification, 26 December 2026.** The GEO processing notes for
+GSM1533894, GSM1533892 and GSM1533890 (comparison 3) specify mm10
+(NCBI 38) for the deposited genomic coordinates. All three compressed
+files matched the SHA-256 values in the [phase 3 contract](dialogue_phase3_v1.json)
+and [execution record](../../analysis/research/runs/pestal_dialogue_phase3_v1/receipt.json).
+The sample records establish the assembly. The hashes identify the files used.
+
 ## Reproducing the comparisons
 
 The [plan](ANALYSIS_PLAN.md) defines contrasts and library sensitivities. All logged RNA contrasts use log₂(value + 1) before group averaging. Compute within-study differences and compare directions or ranks. The studies share neither an absolute expression scale nor interchangeable experimental conditions. No new significance tests were performed.

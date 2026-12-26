@@ -26,7 +26,7 @@ The illustration presents the registered question and untested relationships. Th
 
 ## What the analysis changed
 
-The retrospective predictor uses 672 wells across 201 targets. Adding the inherited AT2 identity score reduces equal-target mean squared error by 0.64% in target holdouts, increases it by 35.00% in whole-plate holdouts, and loses the small target-held-out gain without NKX2-1. Day-14 RNA and imaging are concurrent; day-7 imaging is also post-perturbation. Whole-screen TMM normalization was not refitted within folds, so held-out count distributions contributed to upstream processing. Adjustment for these treatment-dependent proxies does not identify mediation or an epithelial-amount effect. These are processing-conditional screen diagnostics, not independent preparation-level or clean prospective validation.
+The retrospective predictor uses 672 wells across 201 targets. Adding the inherited AT2 identity score reduces equal-target mean squared error by 0.64% in target holdouts and increases it by 35.00% in whole-plate holdouts. Excluding the four wells targeting NKX2-1 leaves 668 wells across 200 targets. In that subset, adding the score increases target-held-out error by 0.97%. Day-14 RNA and imaging are concurrent; day-7 imaging is also post-perturbation. Whole-screen TMM normalization was not refitted within folds, so held-out count distributions contributed to upstream processing. Adjustment for these treatment-dependent proxies does not identify mediation or an epithelial-amount effect. These are processing-conditional screen diagnostics, not independent preparation-level or clean prospective validation.
 
 [Current result, design and limits](reports/identity_amount_v2/RESULTS.md).
 
@@ -80,7 +80,7 @@ results and original plans below retain their recorded scope.
 ## Evidence, analyses and next steps
 
 <!-- full-priority-screening-20261103:start -->
-**Screening follow-through — 3 November 2026.** All seven focal chemokine RNA effects are already available after NKX2-1 perturbation. The small broad-identity predictor gain fails whole-plate transfer and disappears without NKX2-1.
+**Screening follow-through — 3 November 2026.** All seven focal chemokine RNA effects are already available after NKX2-1 perturbation. The small broad-identity predictor gain fails whole-plate transfer and disappears after excluding the four wells targeting NKX2-1.
 
 **Remaining discriminator:** Viable source-cell amount, extracellular protein output and recipient selection are not jointly measured. Reuse the focal RNA screen; do not repeat the broad predictor or infer secretion from RNA.
 

@@ -1,5 +1,15 @@
 # Research questions
 
+[Current findings](RQ_Specified/README.md#current-questions) · [Biological hypotheses and evidence](#biological-hypotheses-and-evidence) · [Hypothesis cards](#hypothesis-cards) · [A33](#a33)–[A36](#a36) · [Topic map](docs/guides/RESEARCH_TOPICS.md)
+
+The register contains **37 questions (A0–A36)**. Each card preserves the
+question, its biological rationale and the comparison that could change its
+interpretation. Current measurements and amendments appear in the
+[question homes](RQ_Specified/README.md).
+
+<details>
+<summary>Registration history and original lung-repair rationale, September–November 2026</summary>
+
 **Current registration — 10 November 2026:** owner-authorized [A36](#a36) brings the register to **37 questions, A0–A36**. It owns transient D25K exposure and later surviving neuronal output; source reproduction stays with Nn26-P01. Registration is not acceptance.
 
 **Registration update — 7 November 2026:** the owner requested distinct homes for the three DuPage routes after overlap and literature review. Proposed **A33–A35** bring the register to **36 questions, A0–A35**. [Derivation, overlap and corrections](Research%20Article/gate3_09_dupage_2015/rq_derivation/README.md). Dp1-P01 keeps the frozen source evidence; A0–A32 and all scientific acceptance states are preserved. Earlier dated counts remain historical.
@@ -30,11 +40,6 @@ remain valid. Feasible follow-up source/design work is now technically reviewed
 complete; the three empirical tracks retain exact linked-data/model/assay holds.
 
 **Portfolio extension, 7 October 2026:** [grouped audit and new runs](docs/portfolio_extensions/2026-10-07/README.md) review all earlier questions. Proposed [A31](#a31) develops a distinct GRIA1 acute-response endpoint from Nb4-P09; the original 31 questions and article candidates remain preserved.
-
-Ravel develops questions from published studies and their reanalysis across
-relevant biological contexts. Each card retains its own tissue, organism,
-endpoint, rival and interpretation limits. The broader project identity does not
-generalize existing results or change question IDs and scientific acceptance.
 
 **Wp derivation, 5 October 2026:** the
 [Wang PGAM package derivation](Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/README.md)
@@ -108,6 +113,8 @@ and A18 to the A13 and A15 niche-signalling questions,
 but each retains its own test and decision.
 Related questions share evidence but retain separate tests and decisions.
 
+</details>
+
 The [claim register](CLAIMS.md) grades the original measurements. A new biological
 interpretation does not inherit a historical claim's status. Here **motivation**
 describes the connection to observations; **readiness** describes whether a
@@ -133,7 +140,7 @@ recovery endpoint, and population persistence does not trace the same cells.
 |---|---|---|---|
 | [A0](#a0) | Conservation aim; frozen cross-tissue transfer failed | Related transitional RNA states across repair and development; shared fate control remains a hypothesis | [Pilot complete](RQ_Specified/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md): 50-gene lung signature fails the mature intestinal endpoint; P4 pruned; universal/causal fate claims unresolved |
 | [A1](#a1) | Regulatory competence beyond RNA; feature still missing | Direct marks, lineage, perturbation and paired CD44 context contrasts | Adaptive batch complete; matched replicated regulatory/fate linkage remains missing |
-| [A2](#a2) | AREG delivery through availability versus recipient competence | Seven register rows do not establish a depth-independent epithelial source hierarchy; delivery is a distinct hypothesis | [Both legs run](RQ_Specified/A2_areg_source_delivery/reports/STAGE5_SYNTHESIS.md): no Areg decrement is established; epithelial Itgb6 is associated with -0.938 log2 CPM in three readable split wells; depth-standardized rho 0.293 is inconclusive, not evidence of no coupling |
+| [A2](#a2) | AREG delivery through availability versus recipient competence | Seven register rows do not establish a depth-independent epithelial source hierarchy; delivery is a distinct hypothesis | [Interpretation correction](RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md) · [Earlier synthesis](RQ_Specified/A2_areg_source_delivery/reports/STAGE5_SYNTHESIS.md). No Areg decrement is established. Epithelial Itgb6 is associated with −0.938 log2 CPM in three readable split wells. The depth-standardized correlation is positive and inconclusive (ρ = 0.293, nominal p = 0.186, 22 donors). |
 | [A3](#a3) | Macrophage injury history beyond origin, age and current context | Late population composition | Age-matched controls and comparable sampling needed |
 | [A4](#a4) | Wnt-history AT2 lineages acquiring IL-1 response versus selection | Transcript/source observations; sequence untested | Measured activity/history and lineage-linked response needed |
 | [A5](#a5) | Replicate the fixed developmental component without claiming function | Neonatal coexpression and label-excluded ADI enrichment; outside developmental list now sourced | Revised external-signature test positive in 24 mice and after identity/control exclusions; lineage/function untested |
@@ -434,8 +441,8 @@ absence or of how much was caused by technical depth. The
 [interpretation correction](RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md)
 also withdraws the automatic recommendation to rerun at 100 molecules. The first freeze, which
 declared a rank test with an exact null, is
-[withdrawn](RQ_Specified/A2_areg_source_delivery/reports/STAGE2_WITHDRAWN.md). Read the
-[synthesis](RQ_Specified/A2_areg_source_delivery/reports/STAGE5_SYNTHESIS.md). Secreted
+[withdrawn](RQ_Specified/A2_areg_source_delivery/reports/STAGE2_WITHDRAWN.md). The
+[original synthesis](RQ_Specified/A2_areg_source_delivery/reports/STAGE5_SYNTHESIS.md) predates this correction. Secreted
 ligand, receptor engagement (C36) and proximity remain outside the repository, and the
 decisive delivery-versus-abundance contrast needs controlled source presentation,
 ligand dose and recipient engagement, beyond spatial RNA proximity alone.
@@ -1738,6 +1745,10 @@ Retain direct homeostatic disturbance and secondary mineral/inflammatory injury
 as rival routes. The operational next question is when SLC34A2 impairment
 produces stress; ordering before identity loss and recovery remain separate
 predictions. [Strict extension review](RQ_Specified/A23_slc34a2_transition_homeostasis/reports/transporter_context_v1/RESULTS.md).
+
+## Additional research questions, A33–A36
+
+[Question index](RQ_Specified/README.md#current-questions) · [Biological topics](docs/guides/RESEARCH_TOPICS.md)
 
 <a id="a33"></a>
 
