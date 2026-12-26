@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.adpairs_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Do lesional keratinocytes show a consistent change in WTAP transcript abundance after matching donor and differentiation mixture?",
+  "decision": "Distinguish the WTAP hypothesis from changes in captured cell proportions and keratinocyte states, alongside the four other transcripts.",
+  "strongest_rival": "Changes in differentiation, biopsy region, RNA capture or repeat pieces can produce apparent paired differences.",
+  "discriminator": "Compare keratinocyte RNA with captured mix, common-state and fixed-state weights, cell number, piece and region checks.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_AUDIT.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_FOLLOWUP.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published findings and prior analyses including spatial and repeated-visit results were reviewed before this comparison. The design was written during single-cell count qualification. No independent validation.",
+  "biological_unit": "Ten human donors, each contributing at most one paired contrast per target, cell label and rule.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Aggregate all pieces of each donor-site. All labels and sensitivity comparisons reuse these cells. Broad and subtype groups overlap.",
+  "population_and_selection": "Paired AD skin in GSE204762. All captured cells, broad epithelial, immune and stromal, keratinocytes including cornified (primary), cornified alone, other keratinocytes, fibroblasts and T/NK cells.",
+  "contrast": "LS minus NL donor differences in expression or cell percentages.",
+  "endpoint": "Median paired change in log2(1+CPM) across donors and positive count. Share of captured cells in percentage points.",
+  "methods": "Pool counts per donor and site, require 20 cells per side. Check 100 cells, equal weighting of available piece-level logs and exact common region text. In fine KC labels shared by both samples at >=20 then >=100 cells per state, compare pooled levels restricted to common states with levels computed using the average of the two normalized UMI weight vectors. Show leave-one-out medians.",
+  "missingness_and_exclusions": "Retain low detection as observed. Omit insufficient populations and absent regions from those comparisons. No weights for unassigned states.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "RNA fractions in captured cells, with shared label weights conditional on detection. No cell density, protein activity, treatment effect or inflammatory memory inference.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_adcells_v1/counts.tsv",
+      "sha256": "94c0a8fda2a97031046f3b82db275a00598b767a0d7efa5f2f14b7255140caae",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adcells_v1/libraries.tsv",
+      "sha256": "2bb75b7de09002ad44f3c158b9e6e66b8c7bbcc458e6edb8386fa16506b1fd99",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_pairs.py",
+      "sha256": "883c9b43c8221210be5ed497cd1dd1ee4533acffaa4079784842a110bb521015"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_pairs.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "paired.tsv",
+    "capture.tsv",
+    "states.tsv",
+    "transcripts.tsv",
+    "composition.tsv",
+    "standardization.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
