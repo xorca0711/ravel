@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.concordance_v1",
+  "owner": "Di26-P01",
+  "contract": "Research Article/gate3_2R_N2_divekar_2026/Di26.concordance_v1.json",
+  "contract_sha256": "85bb5f8bed81970831b2384ea52be1749c9809bbf1c6abef8267bf331d0a3306",
+  "git_commit": "cd86f7cafb24f8e943b4865f8df052f4b0a92599",
+  "started_at": "2026-12-26T02:06:01.505936+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N2_divekar_2026/dialogue_concordance.py",
+    "analysis/research/runs/dv26_concordance_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/joint.tsv",
+      "sha256": "17213badc4324fcf670f5e1c337c3fcc0f18f749597b1ca3b81057c48cc10859",
+      "study_id": "GSE218512",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_concordance.py",
+      "sha256": "c2c31bbe13c6e768e9847c133073eb7e64d6aaa8ffc388ec44cbd33c4050ce1f"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/dv26_concordance_v1/directions.tsv",
+      "sha256": "c6fd7a275238229a59ea32f693e0a93c9c20d6d97461fb2651cbc268d3bdd5ba"
+    },
+    {
+      "path": "analysis/research/runs/dv26_concordance_v1/coverage.tsv",
+      "sha256": "bc07257c856f568ae7b208ac83c5351783106b469e8dcecf2a965e9050ee9ddc"
+    },
+    {
+      "path": "analysis/research/runs/dv26_concordance_v1/shared.tsv",
+      "sha256": "89342c61f980c35dbcd44d0eab777e9a6acd725f904f8c074ecf14d13d51ef56"
+    },
+    {
+      "path": "analysis/research/runs/dv26_concordance_v1/agreement.tsv",
+      "sha256": "e103ea5c5eef5ef8b05f92eb75530335e24face7a79e7c50ecfe026e94881821"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-26T02:06:06.214998+00:00"
+}
