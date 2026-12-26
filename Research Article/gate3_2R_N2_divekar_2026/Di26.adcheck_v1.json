@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.adcheck_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "metadata",
+  "question": "Do the spatial matrices supply mapped neighbors and do repeated biopsies have unambiguous visit scores?",
+  "decision": "Qualify 8B and 8C separately before estimating transcript contrasts.",
+  "strongest_rival": "Missing neighbors or conflicting dates and scores invalidate some comparisons.",
+  "discriminator": "Validate unique mapped identifiers and integer count matrices, neighborhood degree and participant keys. Count clinical conflicts.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_AUDIT.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_FOLLOWUP.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published figures, prior Ravel summaries and source structure were visible. File qualification included headers, sample labels and example values. Earlier steps are exposed. No independent validation or confirmatory inference.",
+  "biological_unit": "Public donor, tissue section and clinical visit labels. No effect estimates.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Spots within sections, biopsies within visits. Studies are kept separate.",
+  "population_and_selection": "GSE197023 linked sections and GSE193309 released count columns.",
+  "contrast": "Eligibility for paired spatial and repeated clinical sampling.",
+  "endpoint": "Number of mapped spots and consistent visit and severity keys.",
+  "methods": "Verify barcode, grid and feature mapping. At least two adjacent spots and 500 UMIs for eligibility. Require one date and both unique severity scores per visit.",
+  "missingness_and_exclusions": "Retain incomplete visits and site counts as flags. AD_4_NL has no linked archive.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Sample and measurement availability only. No clinical change can be inferred.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "raw_data/dv26/197023.soft.gz",
+      "sha256": "6d0f40ec80de1e82e435a589b3c8856a9dd29d22311bea5e3e947fbbbda7102b",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE197023_RAW.tar",
+      "sha256": "9fee00552a3c3a63f2526f9cdf6967a5d065902f59452e74bdd7eefad136e4bf",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/193309.soft.gz",
+      "sha256": "a00fba8d94eac8e2c2ef2c763b1831320e6c5f1e3f96c1e61de2ea234abd3c5d",
+      "study_id": "GSE193309",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE193309_count_matrix.csv.gz",
+      "sha256": "f69dd792fd83869f13df04e6e2d1d4a55230e42ec79ad4610d6f81159c3a1311",
+      "study_id": "GSE193309",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_sources.py",
+      "sha256": "eb8695a8a9e5e9d5827763d82890720163989e32a1191317df2669a97d9615a4"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_concordance.py",
+      "sha256": "c2c31bbe13c6e768e9847c133073eb7e64d6aaa8ffc388ec44cbd33c4050ce1f"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_audit_v2.py",
+      "sha256": "aedfb92a385d1209d12b8cbe4996108c25e40f44bdba0aa969533e8dda9ad7d1"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_sources.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "spatial_checks.tsv",
+    "visit_checks.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
