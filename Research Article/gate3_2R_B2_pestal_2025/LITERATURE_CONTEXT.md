@@ -1,5 +1,9 @@
 # Tissue competence, subset selection and the KLF2/KLF4 comparison
 
+## 26 December 2026 · How the public evidence changes the models
+
+[Study-by-study follow-up review](DIALOGUE_EXTENSIONS.md) · [Revised questions and models](README.md). Rosas et al. (2014) already distinguished TIM-4 retention on residual macrophages from abundance. Buechler et al. (2019) tested RAR-dependent maintenance in stromal coculture. Those results narrow Q1 and Q5 to mature uptake and early induction. Tang et al. (2020) offer resting accessibility for Q4, and McQuattie-Pimentel et al. (2021) offer earlier origin comparisons for Q6. The review lists exact figures, sample groups, repeated data sources and limits. The four analyses below retain their original interpretation scope.
+
 ## What the external studies change · 25 December 2026
 
 | Primary evidence | Implication for interpreting the new comparisons |

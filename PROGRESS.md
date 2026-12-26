@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-12-26 — Pestal question development and source review
+
+The [Pestal guide](Research%20Article/gate3_2R_B2_pestal_2025/README.md) now traces eight questions through six measured figures and four proposed models. The [extension review](Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_EXTENSIONS.md) identifies resting ATAC and early versus recovery AM cohorts as the most direct challenges to the current interpretation. Next qualify reciprocal mm10–mm9 placement of existing pairs before an accessibility comparison. The early lung gates differ by Siglec-F and recipient pairing needs confirmation. No new biological estimates, claim changes or external configuration changes.
+
 ## 2026-12-25 — Pestal and Roberts follow-up
 
 [Four exploratory comparisons and six figures](Research%20Article/gate3_2R_B2_pestal_2025/README.md) connect the eight questions to clearance genes, individual lung libraries, PU.1 occupancy and C/EBPβ loss. [Results and checks](Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_SOURCES.md) retain the initial empty origin join, the failed rank check and the correction to 11,121 complete effect pairs. All final numerical checks passed. No grade or portfolio decision changed. The next biological evidence needed for Q6 is origin and deletion status within residual AMs and the functional consequence of altering KLF2 in that setting. No external compute configuration changed.

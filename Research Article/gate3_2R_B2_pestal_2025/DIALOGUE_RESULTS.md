@@ -1,5 +1,7 @@
 # What changes with KLF loss in cavity and lung macrophages?
 
+**Interpretation update · 26 December 2026.** The [eight revised questions](README.md) and [literature addendum](DIALOGUE_EXTENSIONS.md) link the original comparisons below to specific published precedents and proposed tests. The added sample checks establish availability only. All measured values and corrected denominators below are unchanged.
+
 **Pe25-P01 · 25 December 2026 · exploratory results.** Four comparisons extend [Pestal et al.](https://doi.org/10.1084/jem.20240379). Previous outcomes were visible, including the direction of the Klf2 RNA change in lung. Each comparison addresses a narrower question than the proposed mechanism. The [figure guide](FIGURES.md) links all plotted data. [Source details](DIALOGUE_SOURCES.md) give the library and interval definitions.
 
 ## 1. Q1 and Q5 · Which genes follow cavity exposure?
