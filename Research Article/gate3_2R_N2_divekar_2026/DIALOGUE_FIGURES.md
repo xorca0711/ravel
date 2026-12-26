@@ -1,8 +1,10 @@
 # Divekar extension figures
 
-[All 11 plates](../../analysis/research/runs/dv26_publication_v1/Divekar_figures.pdf) · [Integrated report](../../analysis/research/runs/dv26_publication_v1/Divekar_integrated_report.pdf) · [New results only](../../analysis/research/runs/dv26_publication_v1/Divekar_followup.pdf) · [Figures 8–11](#figure-8-track-agreement) · [Reproduction gallery](FIGURES.md)
+[All 15 figures](../../analysis/research/runs/dv26_adplates_v1/Divekar_figures.pdf) · [Integrated report](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf) · [Skin report](../../analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf) · [Phases 6–8](../../analysis/research/runs/dv26_publication_v1/Divekar_followup.pdf) · [Figures 8–11](#figure-8-track-agreement) · [Reproduction gallery](FIGURES.md)
 
 The [article renderer](dialogue_publication.py) uses the repository palette and the [Nb3 publication format](../gate2_N2_nabhan_2026/FIGURES.md). Each figure has a concise caption, panel letters and labeled axes, with vector PDF, editable SVG and 300-dpi PNG versions. Dense points are rasterized where needed. [Contract](Di26.publication_v1.json) · [Receipt](../../analysis/research/runs/dv26_publication_v1/receipt.json) · [Phases 0–5](DIALOGUE_RESULTS.md) · [Phases 6–8](DIALOGUE_FOLLOWUP.md)
+
+[Skin results and ledger](DIALOGUE_SKIN.md) · [Skin renderer](dialogue_ad_plates.py) · [Figures 12–15](#figure-12-paired-keratinocyte-expression)
 
 ## Figure 1. Where the CD55 libraries agree
 
@@ -91,3 +93,35 @@ A and B show Spearman and adjusted rank correlations. The lines connect estimate
 A distinguishes sample labels from patient counts. B counts available participants at each visit. C specifies which processed files and pairing rules were checked. The audit estimates no exposure effects.
 
 [Vector PDF](../../analysis/research/runs/dv26_publication_v1/Di26_F11.pdf) · [SVG](../../analysis/research/runs/dv26_publication_v1/Di26_F11.svg) · [PNG](../../analysis/research/runs/dv26_publication_v1/Di26_F11.png) · [availability](../../analysis/research/runs/dv26_skinaudit_v2/availability.tsv) · [visits](../../analysis/research/runs/dv26_skinaudit_v2/visits.tsv) · [cell keys](../../analysis/research/runs/dv26_skinaudit_v2/cell_keys.tsv) · [assays](../../analysis/research/runs/dv26_skinaudit_v2/assays.tsv) · [missing](../../analysis/research/runs/dv26_skinaudit_v2/missing.tsv) · [series](../../analysis/research/runs/dv26_skinaudit_v2/series.tsv) · [screened titles](../../analysis/research/runs/dv26_skinaudit_v2/screened_titles.tsv)
+
+## Figure 12. Paired keratinocyte expression
+
+![Paired keratinocyte expression](../../analysis/research/runs/dv26_adplates_v1/Di26_F12.png)
+
+A links the two sites for each donor. B shows within-donor transcript contrasts. C gives the change in captured proportions. Keratinocyte fractions are nested within epithelial cells. D tests repeat pieces, region labels and common differentiation states. Fixed weights use the mean of both samples’ state-specific UMI shares.
+
+[Vector PDF](../../analysis/research/runs/dv26_adplates_v1/Di26_F12.pdf) · [SVG](../../analysis/research/runs/dv26_adplates_v1/Di26_F12.svg) · [PNG](../../analysis/research/runs/dv26_adplates_v1/Di26_F12.png) · [paired](../../analysis/research/runs/dv26_adpairs_v1/paired.tsv) · [capture](../../analysis/research/runs/dv26_adpairs_v1/capture.tsv) · [states](../../analysis/research/runs/dv26_adpairs_v1/states.tsv) · [transcripts](../../analysis/research/runs/dv26_adpairs_v1/transcripts.tsv) · [composition](../../analysis/research/runs/dv26_adpairs_v1/composition.tsv) · [standardization](../../analysis/research/runs/dv26_adpairs_v1/standardization.tsv)
+
+## Figure 13. Spatial context in atopic dermatitis
+
+![Spatial context in atopic dermatitis](../../analysis/research/runs/dv26_adplates_v1/Di26_F13.png)
+
+A aggregates epithelial-rich spots within sections. B displays adjusted correlations of WTAP with neighboring marker RNA. C compares the paired change in these correlations for stromal markers. D checks the S100A9 result under different spot selections and distance.
+
+[Vector PDF](../../analysis/research/runs/dv26_adplates_v1/Di26_F13.pdf) · [SVG](../../analysis/research/runs/dv26_adplates_v1/Di26_F13.svg) · [PNG](../../analysis/research/runs/dv26_adplates_v1/Di26_F13.png) · [sections](../../analysis/research/runs/dv26_adspace_v1/sections.tsv) · [spatial](../../analysis/research/runs/dv26_adspace_v1/spatial.tsv)
+
+## Figure 14. Longitudinal skin contrasts
+
+![Longitudinal skin contrasts](../../analysis/research/runs/dv26_adplates_v1/Di26_F14.png)
+
+A compares changes in EASI and the WTAP expression gap. B links first and last eligible visits. C reports donor changes for five genes. D shows the association between each gap change and two clinical scores. Horizontal ranges show sensitivity to omitting one person.
+
+[Vector PDF](../../analysis/research/runs/dv26_adplates_v1/Di26_F14.pdf) · [SVG](../../analysis/research/runs/dv26_adplates_v1/Di26_F14.svg) · [PNG](../../analysis/research/runs/dv26_adplates_v1/Di26_F14.png) · [visits](../../analysis/research/runs/dv26_advisits_v1/visits.tsv) · [changes](../../analysis/research/runs/dv26_advisits_v1/changes.tsv) · [severity](../../analysis/research/runs/dv26_advisits_v1/severity.tsv)
+
+## Figure 15. RNA capture and state selection
+
+![RNA capture and state selection](../../analysis/research/runs/dv26_adplates_v1/Di26_F15.png)
+
+A and B compare WTAP molecules and the fraction of cells with detectable transcripts. C reports the share of each transcript excluded by restricting to common states. D shows how this changes the FLG comparison.
+
+[Vector PDF](../../analysis/research/runs/dv26_adplates_v1/Di26_F15.pdf) · [SVG](../../analysis/research/runs/dv26_adplates_v1/Di26_F15.svg) · [PNG](../../analysis/research/runs/dv26_adplates_v1/Di26_F15.png) · [depth](../../analysis/research/runs/dv26_addepth_v1/depth.tsv) · [sensitivity](../../analysis/research/runs/dv26_addepth_v1/sensitivity.tsv)

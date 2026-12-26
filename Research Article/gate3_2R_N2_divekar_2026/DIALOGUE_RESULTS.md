@@ -1,6 +1,8 @@
 # RNA methylation, gene silencing and inflammatory memory
 
-[Integrated report](../../analysis/research/runs/dv26_publication_v1/Divekar_integrated_report.pdf) · [Figures and plotted data](DIALOGUE_FIGURES.md) · [Source decisions and execution](DIALOGUE_EVIDENCE.md) · [Original proposal](DIALOGUE_PLAN.md) · [Follow-up across the same genomic regions](DIALOGUE_FOLLOWUP.md)
+[Subsequent paired skin analyses](DIALOGUE_SKIN.md) · [Current integrated report](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf)
+
+[Previous 12-page edition](../../analysis/research/runs/dv26_publication_v1/Divekar_integrated_report.pdf) · [Figures and plotted data](DIALOGUE_FIGURES.md) · [Source decisions and execution](DIALOGUE_EVIDENCE.md) · [Original proposal](DIALOGUE_PLAN.md) · [Follow-up across the same genomic regions](DIALOGUE_FOLLOWUP.md)
 
 **Di26-P01 · 25 December 2026 · Exploratory reanalysis.** In the [Divekar preprint](https://pmc.ncbi.nlm.nih.gov/articles/PMC13738763/), loss of RNA writer factors interfered with the establishment of promoter methylation. An already silent reporter remained largely silent during the short maintenance assay. The seven questions ask where the effect is selective, what methylation accompanies during a change of cell state, and how a cell’s earlier history might affect its later response.
 

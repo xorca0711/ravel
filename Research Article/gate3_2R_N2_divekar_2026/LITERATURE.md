@@ -1,5 +1,7 @@
 # Literature synthesis · Di26-P01
 
+The [paired skin extension](DIALOGUE_SKIN.md#why-these-three-comparisons) uses the same GSE193309 resource as Tan et al., Fig. 5a. The new comparison separates changes within people from cross-sample associations. See [design and literature](DIALOGUE_SKIN_PLAN.md).
+
 The [26 December follow-up](DIALOGUE_CONTINUATION.md) distinguishes the HERV-K RNA measurement from a specific LTR5_Hs sequence. The [skin-source comparison](DIALOGUE_AUDIT.md#skin-studies) separates disease, repeated visits and acute challenge.
 
 The [25 December 2026 source review](DIALOGUE_SOURCES.md) adds reader and writer mechanisms, stem-cell datasets and inflammatory recovery comparisons. The [execution review](DIALOGUE_EVIDENCE.md) records further source checks and the [results](DIALOGUE_RESULTS.md) distinguish what the new measurements add. The original review follows.

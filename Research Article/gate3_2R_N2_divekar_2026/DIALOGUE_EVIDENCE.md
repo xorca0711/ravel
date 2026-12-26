@@ -1,6 +1,6 @@
 # Divekar extension evidence and reproducibility
 
-For the later analyses, see the [Phase 6–8 source audit and execution ledger](DIALOGUE_AUDIT.md). Earlier print editions remain archived. The [current gallery](DIALOGUE_FIGURES.md) covers all eleven panels.
+For the later analyses, see the [Phase 6–8 source audit and execution ledger](DIALOGUE_AUDIT.md). Earlier print editions remain archived. The [current gallery](DIALOGUE_FIGURES.md) covers all fifteen figures. The [skin analysis ledger](DIALOGUE_SKIN.md#reproduction) covers the three paired comparisons.
 
 [Results](DIALOGUE_RESULTS.md) · [Gallery](DIALOGUE_FIGURES.md) · [Proposal](DIALOGUE_PLAN.md) · [Literature and source search](DIALOGUE_SOURCES.md)
 

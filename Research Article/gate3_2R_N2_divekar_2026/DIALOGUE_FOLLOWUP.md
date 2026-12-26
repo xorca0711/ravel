@@ -1,6 +1,8 @@
 # Which chromatin changes track accessibility during remethylation?
 
-[Five-page review](../../analysis/research/runs/dv26_publication_v1/Divekar_followup.pdf) · [All 12 pages](../../analysis/research/runs/dv26_publication_v1/Divekar_integrated_report.pdf) · [Figures 8–11](DIALOGUE_FIGURES.md#figure-8-track-agreement) · [Source audit and execution](DIALOGUE_AUDIT.md) · [Original questions and results](DIALOGUE_RESULTS.md)
+[Subsequent paired skin analyses](DIALOGUE_SKIN.md) · [Current integrated report](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf)
+
+[Five-page review](../../analysis/research/runs/dv26_publication_v1/Divekar_followup.pdf) · [Previous 12-page edition](../../analysis/research/runs/dv26_publication_v1/Divekar_integrated_report.pdf) · [Figures 8–11](DIALOGUE_FIGURES.md#figure-8-track-agreement) · [Source audit and execution](DIALOGUE_AUDIT.md) · [Original questions and results](DIALOGUE_RESULTS.md)
 
 **Di26-P01 · 26 December 2026 · Exploratory.** At HERV-K-associated LTR5_Hs regions, the change in H3K27ac tracked the change in accessibility in both stem-cell lines. The RNA response to METTL3 loss in expanded-potential cells gave little indication of which regions would acquire the most methylation during the transition from naïve to primed pluripotency in culture. The two results address different biological questions. The first describes chromatin changes within a transition. The second asks whether responses transfer between systems.
 

@@ -1,5 +1,7 @@
 # Evidence and source decisions for Phases 6–8
 
+[Subsequent paired skin analyses](DIALOGUE_SKIN.md) · [Current integrated report](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf)
+
 [Findings](DIALOGUE_FOLLOWUP.md) · [Prospective rationale](DIALOGUE_CONTINUATION.md) · [Figures and source tables](DIALOGUE_FIGURES.md) · [Earlier inputs and evidence](DIALOGUE_EVIDENCE.md)
 
 **Di26-P01 · 26 December 2026, Asia/Seoul.** The owner requested parallel comparisons of chromatin context and transfer of METTL3 response across systems, plus a source assessment for skin memory. Numerical comparisons are exploratory. Previously seen tables and published observations are recorded in the contracts.

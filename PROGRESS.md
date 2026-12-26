@@ -1,5 +1,13 @@
 # Current project state
 
+## 2026-12-26 — Divekar skin extension, Phases 8A–C
+
+[Results and execution records](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN.md) · [Skin report](analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf) · [15 figures](analysis/research/runs/dv26_adplates_v1/Divekar_figures.pdf)
+
+All three comparisons ran. WTAP RNA fell in lesional keratinocytes in 8/10 donors, even as S100A9 and SERPINB3 generally rose. Shared states retained most cells but lost much of the FLG signal. Six spatial pairs and 12 repeat-visit participants offered weak support for WTAP tracking regional inflammation or clinical changes. Two contradictory visits and one missing severity score were excluded. Tan et al. used the same longitudinal source.
+
+The next source requirement for 8D is documented healing, matched rechallenge and barrier function with evidence of local WTAP activity. None of the qualified cohorts supports that estimate. No remote settings or claim grades changed.
+
 ## 2026-12-26 — Divekar chromatin and skin follow-up
 
 [Phase review](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_FOLLOWUP.md) · [Eleven figures](analysis/research/runs/dv26_publication_v1/Divekar_figures.pdf) · [Integrated report](analysis/research/runs/dv26_publication_v1/Divekar_integrated_report.pdf) · [Source audit](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_AUDIT.md)
