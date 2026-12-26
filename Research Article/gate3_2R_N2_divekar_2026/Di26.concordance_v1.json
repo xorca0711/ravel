@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.concordance_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Among LTR5_Hs intervals gaining DNA methylation, how often is a nondecrease in accessibility separated across all stage tracks?",
+  "decision": "Determine whether to interpret the Phase 3 exceptions as reproducible features or unresolved measurements.",
+  "strongest_rival": "Averaging near-zero or variable signals creates an apparently retained accessible class.",
+  "discriminator": "Separate zero, overlapping and strictly separated track ranges. Check depth, baseline signal, mappability and line concordance.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_EVIDENCE.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_CONTINUATION.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published figures, prior Ravel summaries and source structure were visible. File qualification included headers, sample labels and example values. Earlier steps are exposed. No independent validation or confirmatory inference.",
+  "biological_unit": "HNES1 and reset H9 stage-specific PBAT preparations and ATAC tracks.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Same files as Phase 3. Day groups are unpaired. Intervals are dependent genomic features.",
+  "population_and_selection": "All clean LTR5_Hs intervals with shared CpG dyads for each line.",
+  "contrast": "Day 10 versus 0 in each line, followed by the exact shared genomic subset.",
+  "endpoint": "Change in methylation percentage points and track-range classification of accessibility.",
+  "methods": "Strict rise if both late ATAC tracks exceed both early ones. Converse for fall. Count all-zero separately. Require at least one or three dyads at depth one or two. Inspect baseline-detected and at least half mappable subsets.",
+  "missingness_and_exclusions": "Exclude unavailable methylation. Do not call overlapping ranges stable. No inferential threshold.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Track separation cannot establish an active enhancer or a persistent state in single cells.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/joint.tsv",
+      "sha256": "17213badc4324fcf670f5e1c337c3fcc0f18f749597b1ca3b81057c48cc10859",
+      "study_id": "GSE218512",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_concordance.py",
+      "sha256": "c2c31bbe13c6e768e9847c133073eb7e64d6aaa8ffc388ec44cbd33c4050ce1f"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_concordance.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "directions.tsv",
+    "coverage.tsv",
+    "shared.tsv",
+    "agreement.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
