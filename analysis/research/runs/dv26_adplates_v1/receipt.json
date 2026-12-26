@@ -1,0 +1,354 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.adplates_v1",
+  "owner": "Di26-P01",
+  "contract": "Research Article/gate3_2R_N2_divekar_2026/Di26.adplates_v1.json",
+  "contract_sha256": "0c694f84f5bb28613d1b38608adcfcc7cd831c39857816548a94cfface3e06d7",
+  "git_commit": "9e661bc6551d17a0ca18100f83c8e6f50cc74945",
+  "started_at": "2026-12-26T02:55:42.725901+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_plates.py",
+    "analysis/research/runs/dv26_adplates_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/paired.tsv",
+      "sha256": "587a1f8e2064272e5539dbaf751e570e3949f61501cdce1522a33c309d144b01",
+      "study_id": "adpairs_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/capture.tsv",
+      "sha256": "b6bc3e36938c575875f17fe2e9bb9313ca2407abc6f6f6d501570cfcf17af4d0",
+      "study_id": "adpairs_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/states.tsv",
+      "sha256": "b1d3f0d920c2dafe36a68b6fae6360c0ab405637cb9f3b0c53360a37c1468c7a",
+      "study_id": "adpairs_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/transcripts.tsv",
+      "sha256": "5fe1f6c8da033003f77e14a2b5a039e14d5ef6a1db5a750410f3c2c4b3c0a0ff",
+      "study_id": "adpairs_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/composition.tsv",
+      "sha256": "49d7dd79b4855462a4a69465a5b07b5afb9bfbc12ec023f055479f66025e0f99",
+      "study_id": "adpairs_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/standardization.tsv",
+      "sha256": "63b0c5ceb7ea406c5ff885578fe4fefc76a7cd070d1258843d4a248473469f4c",
+      "study_id": "adpairs_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adcells_v1/counts.tsv",
+      "sha256": "94c0a8fda2a97031046f3b82db275a00598b767a0d7efa5f2f14b7255140caae",
+      "study_id": "adcells_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adcells_v1/libraries.tsv",
+      "sha256": "2bb75b7de09002ad44f3c158b9e6e66b8c7bbcc458e6edb8386fa16506b1fd99",
+      "study_id": "adcells_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adcheck_v1/visit_checks.tsv",
+      "sha256": "192f7b8e1bc65a2fc50dbdecc83d53f476fa2c3726a71b94645aa1306e09da78",
+      "study_id": "adcheck_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adcheck_v1/spatial_checks.tsv",
+      "sha256": "3bf4b600f3927ec5ea2dbc9ac266ec25e64e871185687454babc880be35138cc",
+      "study_id": "adcheck_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adspace_v1/sections.tsv",
+      "sha256": "103be10c751956c047bda79426ca8649dc2b6199d3dd260554419bed2052dbb4",
+      "study_id": "adspace_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adspace_v1/spatial.tsv",
+      "sha256": "d4821ab9e05896e7403f70369c1de909d5b35836631db69f72fc7c7bb9cfe2bc",
+      "study_id": "adspace_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_advisits_v1/changes.tsv",
+      "sha256": "f89bd9590d5678ae5bdbc633ffb975434ecd7adea682e6b578508afeca3fe7cd",
+      "study_id": "advisits_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_advisits_v1/visits.tsv",
+      "sha256": "8c9b7dd545f8e62bcbd0af3a45ed2cbbb7e07e310fb05e173f4a243b7fa819ea",
+      "study_id": "advisits_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_advisits_v1/severity.tsv",
+      "sha256": "a1f4f46a43afb11d61f26ecc8c962673ae1a2e080887375f77e540a3ed84bceb",
+      "study_id": "advisits_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F01.pdf",
+      "sha256": "9576dae2dbaecf676b254e2eddf06a710383208dd4f43a852c0d42b32f8235ba",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F02.pdf",
+      "sha256": "94450d8f2bac0b560e731d91088e574f5d63295ce149dec95c7086f908e3ecb4",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F03.pdf",
+      "sha256": "c5c8c60de52f2db443cfd7ff4a7c9baaceb54304fb23896691823ee4e9cb6f36",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F04.pdf",
+      "sha256": "0c80a8c31faefc1580e68e637f8fcdcb21b10d0812ffe3936c7d21d425977a6c",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F05.pdf",
+      "sha256": "007fb18ca0fd1029d3881af83152be09c6ca6261668ee7357bafe3095095f0fc",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F06.pdf",
+      "sha256": "602155fa62ac622f938b85a10adefe57a47a8c36522f7137c2d1901966ae7a53",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F07.pdf",
+      "sha256": "d03736d6759599fb7811814df35fe28d7683185510f1bc2acc5a8298ec8a7f28",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F08.pdf",
+      "sha256": "8cfb7758d55db657e91504a459f0b3b80fdae9d39a72de9d069f16d1b4e8535a",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F09.pdf",
+      "sha256": "d6429697384921907f23560e4671817d48a4d9d4aa49f35a49c7868becf0cdb3",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F10.pdf",
+      "sha256": "76000298bccc62e70d59644cb77d4bfd831717721ecdafd23ca7228a787b9d16",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F11.pdf",
+      "sha256": "707ceb766a430c146a42e2144ed79b1b3b328c1e8b8169a6d2a0db14df42b9b0",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_addepth_v1/depth.tsv",
+      "sha256": "4c3264327a6315512f8d83f474080ea92558c848f80fd93b263020590162dfa9",
+      "study_id": "addepth_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_addepth_v1/sensitivity.tsv",
+      "sha256": "0e6dd0ddf5fe34575ba3fe741da87c2f3517d6142ef8759907f5a46568d6006c",
+      "study_id": "addepth_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_plates.py",
+      "sha256": "b7d56e4daf43c32879eea78ab771c0512ab120fd60a0e5bdf8a298590a1ffd66"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/verify_ad_skin.py",
+      "sha256": "c1d5a405a5db283fffaff477185b0aee6f963bdef62ad7cc6455808db436538d"
+    },
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Di26_F12.pdf",
+      "sha256": "530b5641434aa11b8f453eca686a0de1cf24d444e9c49bc15399ea0cc81b5813"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Di26_F12.svg",
+      "sha256": "eb1f8351c0b15943922eb4d7b3804888556261b7d10e11e50994f4929f8f5397"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Di26_F12.png",
+      "sha256": "160370cd7b729ca4497967078ede5da42b00db8b120bf9414b69fc1a9156a326"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Di26_F13.pdf",
+      "sha256": "18577aa22b13b2f3f852bc9543f03a7499f565c09cd6969ca50736cf79e55ca7"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Di26_F13.svg",
+      "sha256": "aafd0911e37c971df2213e6567ac55ad7737ab656bb2cc07a797512ad1fa03b3"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Di26_F13.png",
+      "sha256": "e400ccf76b014a0b62f37b19bb7ac9b4eac5e030fae6617c6f15dea72cd1dbb6"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Di26_F14.pdf",
+      "sha256": "fcac10cc073cc9ff9157f358581bc7e0e69d1416ffe9c7393b990d1a962f4452"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Di26_F14.svg",
+      "sha256": "8213dfd37232e01a2d653795b7ec1853669e81184511534c32368ba999c812f8"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Di26_F14.png",
+      "sha256": "d040e26792b9569bffc6f8eec1d5813486e8afa461f6db98cc5489748fdd7c1e"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Divekar_figures.pdf",
+      "sha256": "5ea6a4c4a658569b842e73c3881b06cb283244c023a9f0088f88a023fa69d00f"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf",
+      "sha256": "c823a5b67764564d009b5d08fe8408f3b7cb175f93f8f386de236472c1d58b85"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf",
+      "sha256": "93c2b906e1ab29efea2d9b6ae4481d6deabe8c15241fa02fd808e2c9b9c6279d"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Di26_F15.pdf",
+      "sha256": "2598e0263b3e70031a13abd2cd43f2ca127757e9b0bfa47c5be141e1677fe81f"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Di26_F15.svg",
+      "sha256": "12e0c399373a6cce5cec15eae68a08f19775b9ab1338eee7bb58f9416e9aff6c"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adplates_v1/Di26_F15.png",
+      "sha256": "0fc29a6b28e1fe5452febbbacf4f43dd7f85a2746bb5d537c2e6cbcdb28d16da"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-26T02:55:58.620199+00:00"
+}
