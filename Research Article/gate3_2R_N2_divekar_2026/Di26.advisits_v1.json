@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.advisits_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Does the lesional versus nonlesional skin RNA contrast change as clinical severity changes within people?",
+  "decision": "Separate lesion-side change, nonlesional change and mixed-site shifts in the longitudinal cohort.",
+  "strongest_rival": "Changing body regions, variable clinical trajectories and site-specific composition can resemble recovery.",
+  "discriminator": "Estimate each site and the gap at first and last eligible paired visit. Check same-region gaps when available, robust normalization, alternate severity and repeated-visit ranks.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_AUDIT.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_FOLLOWUP.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exploratory. Published figures, prior Ravel summaries and source structure were visible. File qualification included headers, sample labels and example values. Earlier steps are exposed. No independent validation or confirmatory inference.",
+  "biological_unit": "Individual participants with repeated valid LS and NL visits in GENAD.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Average log expression over pieces within site, visit and donor. Each donor contributes one primary change.",
+  "population_and_selection": "GSE193309 AD, samples where dates and both scores agree within visit. Exposed to metadata, severity values and previous clinical results.",
+  "contrast": "Last minus first change versus EASI change, separately for LS minus NL gap, LS and NL expression. Secondary SCORAD.",
+  "endpoint": "Log2(1+counts per million retained gene counts). Spearman over donor changes, group medians for falling or rising scores.",
+  "methods": "Sort by date. Omit one donor at a time and show without AD_13. Inspect median within-donor rank relationship for >=3 eligible visits. Take mean gap over shared regions per visit as a sensitivity. Repeat with median ratios among strictly positive genes scaled to median library.",
+  "missingness_and_exclusions": "Omit missing or conflicting dates or scores, incomplete site pairs and undefined ranks. Same-region comparison requires both endpoints, no change to endpoint choice.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Descriptive skin transcript and global severity co-variation. No inference of same-lesion recovery, a treatment effect, future susceptibility or barrier function.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "raw_data/dv26/193309.soft.gz",
+      "sha256": "a00fba8d94eac8e2c2ef2c763b1831320e6c5f1e3f96c1e61de2ea234abd3c5d",
+      "study_id": "GSE193309",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE193309_count_matrix.csv.gz",
+      "sha256": "f69dd792fd83869f13df04e6e2d1d4a55230e42ec79ad4610d6f81159c3a1311",
+      "study_id": "GSE193309",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_visits.py",
+      "sha256": "ecf4a14c0d6a4c09e36167df05c6dadd4d5502551ce376dc1d84a3eb58730654"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_concordance.py",
+      "sha256": "c2c31bbe13c6e768e9847c133073eb7e64d6aaa8ffc388ec44cbd33c4050ce1f"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_audit_v2.py",
+      "sha256": "aedfb92a385d1209d12b8cbe4996108c25e40f44bdba0aa969533e8dda9ad7d1"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_sources.py",
+      "sha256": "eb8695a8a9e5e9d5827763d82890720163989e32a1191317df2669a97d9615a4"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_visits.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "visits.tsv",
+    "changes.tsv",
+    "severity.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
