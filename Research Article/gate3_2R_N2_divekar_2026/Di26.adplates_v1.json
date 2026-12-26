@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.adplates_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "How do the three paired skin comparisons refine the clinical extension to the seven questions?",
+  "decision": "Deliver interpretable donor-level panels and check arithmetic against the recorded results.",
+  "strongest_rival": "Confusion between participants, library pieces, spatial spots and visits or between site and temporal comparisons.",
+  "discriminator": "Display donor contrasts, reference group, state weights, left-out donor ranges and matched sample counts.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_AUDIT.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_FOLLOWUP.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "All results and draft layouts reviewed. No new experimental observations.",
+  "biological_unit": "One participant per paired summary within each study.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Visual review of prior comparisons. GSE193309 overlaps Tan et al., Fig 5a. No data pooling between studies.",
+  "population_and_selection": "Recorded Phase 8A-C visits, paired cells and sections, with the earlier eleven figures retained.",
+  "contrast": "LS versus NL and first versus last as specified in each source analysis.",
+  "endpoint": "Publication figures 12-15 with three compiled PDFs.",
+  "methods": "Redraw from tables. Independently verify library and keratinocyte counts, fixed-state WTAP, coverage, section-level pair estimates, visit ordering and severity correlations.",
+  "missingness_and_exclusions": "Show informative denominators. Preserve unavailable paired comparisons as missing.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Presentation and arithmetic verification only. No new estimates or acceptance of a causal claim.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/paired.tsv",
+      "sha256": "587a1f8e2064272e5539dbaf751e570e3949f61501cdce1522a33c309d144b01",
+      "study_id": "adpairs_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/capture.tsv",
+      "sha256": "b6bc3e36938c575875f17fe2e9bb9313ca2407abc6f6f6d501570cfcf17af4d0",
+      "study_id": "adpairs_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/states.tsv",
+      "sha256": "b1d3f0d920c2dafe36a68b6fae6360c0ab405637cb9f3b0c53360a37c1468c7a",
+      "study_id": "adpairs_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/transcripts.tsv",
+      "sha256": "5fe1f6c8da033003f77e14a2b5a039e14d5ef6a1db5a750410f3c2c4b3c0a0ff",
+      "study_id": "adpairs_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/composition.tsv",
+      "sha256": "49d7dd79b4855462a4a69465a5b07b5afb9bfbc12ec023f055479f66025e0f99",
+      "study_id": "adpairs_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/standardization.tsv",
+      "sha256": "63b0c5ceb7ea406c5ff885578fe4fefc76a7cd070d1258843d4a248473469f4c",
+      "study_id": "adpairs_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adcells_v1/counts.tsv",
+      "sha256": "94c0a8fda2a97031046f3b82db275a00598b767a0d7efa5f2f14b7255140caae",
+      "study_id": "adcells_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adcells_v1/libraries.tsv",
+      "sha256": "2bb75b7de09002ad44f3c158b9e6e66b8c7bbcc458e6edb8386fa16506b1fd99",
+      "study_id": "adcells_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adcheck_v1/visit_checks.tsv",
+      "sha256": "192f7b8e1bc65a2fc50dbdecc83d53f476fa2c3726a71b94645aa1306e09da78",
+      "study_id": "adcheck_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adcheck_v1/spatial_checks.tsv",
+      "sha256": "3bf4b600f3927ec5ea2dbc9ac266ec25e64e871185687454babc880be35138cc",
+      "study_id": "adcheck_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adspace_v1/sections.tsv",
+      "sha256": "103be10c751956c047bda79426ca8649dc2b6199d3dd260554419bed2052dbb4",
+      "study_id": "adspace_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adspace_v1/spatial.tsv",
+      "sha256": "d4821ab9e05896e7403f70369c1de909d5b35836631db69f72fc7c7bb9cfe2bc",
+      "study_id": "adspace_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_advisits_v1/changes.tsv",
+      "sha256": "f89bd9590d5678ae5bdbc633ffb975434ecd7adea682e6b578508afeca3fe7cd",
+      "study_id": "advisits_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_advisits_v1/visits.tsv",
+      "sha256": "8c9b7dd545f8e62bcbd0af3a45ed2cbbb7e07e310fb05e173f4a243b7fa819ea",
+      "study_id": "advisits_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_advisits_v1/severity.tsv",
+      "sha256": "a1f4f46a43afb11d61f26ecc8c962673ae1a2e080887375f77e540a3ed84bceb",
+      "study_id": "advisits_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F01.pdf",
+      "sha256": "9576dae2dbaecf676b254e2eddf06a710383208dd4f43a852c0d42b32f8235ba",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F02.pdf",
+      "sha256": "94450d8f2bac0b560e731d91088e574f5d63295ce149dec95c7086f908e3ecb4",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F03.pdf",
+      "sha256": "c5c8c60de52f2db443cfd7ff4a7c9baaceb54304fb23896691823ee4e9cb6f36",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F04.pdf",
+      "sha256": "0c80a8c31faefc1580e68e637f8fcdcb21b10d0812ffe3936c7d21d425977a6c",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F05.pdf",
+      "sha256": "007fb18ca0fd1029d3881af83152be09c6ca6261668ee7357bafe3095095f0fc",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F06.pdf",
+      "sha256": "602155fa62ac622f938b85a10adefe57a47a8c36522f7137c2d1901966ae7a53",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F07.pdf",
+      "sha256": "d03736d6759599fb7811814df35fe28d7683185510f1bc2acc5a8298ec8a7f28",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F08.pdf",
+      "sha256": "8cfb7758d55db657e91504a459f0b3b80fdae9d39a72de9d069f16d1b4e8535a",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F09.pdf",
+      "sha256": "d6429697384921907f23560e4671817d48a4d9d4aa49f35a49c7868becf0cdb3",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F10.pdf",
+      "sha256": "76000298bccc62e70d59644cb77d4bfd831717721ecdafd23ca7228a787b9d16",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_publication_v1/Di26_F11.pdf",
+      "sha256": "707ceb766a430c146a42e2144ed79b1b3b328c1e8b8169a6d2a0db14df42b9b0",
+      "study_id": "dv26_publication_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_addepth_v1/depth.tsv",
+      "sha256": "4c3264327a6315512f8d83f474080ea92558c848f80fd93b263020590162dfa9",
+      "study_id": "addepth_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_addepth_v1/sensitivity.tsv",
+      "sha256": "0e6dd0ddf5fe34575ba3fe741da87c2f3517d6142ef8759907f5a46568d6006c",
+      "study_id": "addepth_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_plates.py",
+      "sha256": "b7d56e4daf43c32879eea78ab771c0512ab120fd60a0e5bdf8a298590a1ffd66"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/verify_ad_skin.py",
+      "sha256": "c1d5a405a5db283fffaff477185b0aee6f963bdef62ad7cc6455808db436538d"
+    },
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_plates.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "Di26_F12.pdf",
+    "Di26_F12.svg",
+    "Di26_F12.png",
+    "Di26_F13.pdf",
+    "Di26_F13.svg",
+    "Di26_F13.png",
+    "Di26_F14.pdf",
+    "Di26_F14.svg",
+    "Di26_F14.png",
+    "Divekar_figures.pdf",
+    "Divekar_integrated_report.pdf",
+    "Divekar_skin.pdf",
+    "Di26_F15.pdf",
+    "Di26_F15.svg",
+    "Di26_F15.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
