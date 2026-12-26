@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.skinaudit_v2",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "metadata",
+  "question": "Which public skin studies resolve cell source, longitudinal recovery or an acute challenge, with an explicit participant key?",
+  "decision": "Separate usable partial designs for Q7 from a history-specific rechallenge test.",
+  "strongest_rival": "Replicate pieces, intact biopsies, mixed spots, post-treatment cohorts or acute challenges may be mistaken for paired epithelial memory observations.",
+  "discriminator": "Verify participant and site/visit tags, repeated libraries, gene identifiers and file structure. Missing history or recovery fields prevent a direct memory comparison.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_EVIDENCE.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_CONTINUATION.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Discovery. Prior skin results, designs and sample metadata, examples of HDF5 headers, available fields and counts format seen during file qualification. No test of biological effects.",
+  "biological_unit": "Released human participant labels and technical sample identifiers. No outcome estimation.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Repeated libraries, tissue pieces, spots, capture batches and site pairs remain nested. Do not merge participants across studies.",
+  "population_and_selection": "Targeted GEO coverage, with sample design and file audits for GSE204762, GSE197023, GSE193309 and GSE184509.",
+  "contrast": "Look for lesional versus nonlesional skin within patient, longitudinal sampling and prior history with a common challenge.",
+  "endpoint": "Availability by data type, participant, visit or site and target column availability, with five transcript names from Phase 5.",
+  "methods": "Check series metadata, four single-cell layers for two selected pairs P3 and P11, all spatial archive dimensions and positions, longitudinal matrix key and challenge sample tags. No expression or clinical effect estimates.",
+  "missingness_and_exclusions": "Do not infer subject identity from adjacent numbers. Label incomplete file and coverage checks separately. No replacement or imputation.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Only source qualification. A usable contrast does not establish clinical recovery, cell identity or memory.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "raw_data/dv26/admeta.json",
+      "sha256": "941973b081d54e0d31a8c247b6c320de573ed1873e163f7ff3c124a5ebf9bc01",
+      "study_id": "GEO-query",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/adsearch.json",
+      "sha256": "2073543bbc67d56aeff442ae735ac7b2241f253561488878e30a0ac6ede71252",
+      "study_id": "GEO-query",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/147424.soft.gz",
+      "sha256": "56624eb973020ddebc32e4db8535170da966615b1eb3aefe2771039f563f1010",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/153760.soft.gz",
+      "sha256": "1e6180a0044ff7a0e63b84b40a8007841b5d184939fed7345c4eda7663b0eea9",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/183953.soft.gz",
+      "sha256": "34bf9f41be1f62509e7c57972f19b60050f15a17adda450aaa33c50290aa6128",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/184509.soft.gz",
+      "sha256": "b717c76428ffa26e874a14c9db536259f220b3cf6806a624143f11048379fff4",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/193309.soft.gz",
+      "sha256": "a00fba8d94eac8e2c2ef2c763b1831320e6c5f1e3f96c1e61de2ea234abd3c5d",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/197023.soft.gz",
+      "sha256": "6d0f40ec80de1e82e435a589b3c8856a9dd29d22311bea5e3e947fbbbda7102b",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/204762.soft.gz",
+      "sha256": "91fc0164dd8fcbdfa3c43e809047be09d4385aaa47253ea3587e19ce308c4f6f",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/204763.soft.gz",
+      "sha256": "be5915f375c6349dc23faca5dd52fa26a4b58eed5f9e1a5cbd056ff81e5bb5b2",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/218510.soft.gz",
+      "sha256": "a13b283ae4dd54b2dc0572fcf5a8fcf7ef3d0aad929ac6152bd2c3f2a3d0d86a",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/307017.soft.gz",
+      "sha256": "3ef02ae00dca4418cbc6ec50fa6882c7cf6c438f9661207a74e962933630d6b6",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/328048.soft.gz",
+      "sha256": "30db6bc926218a65a4c0e9cf63740a0ec6ff0a8d30d03c5628c01a44ca0e1ef4",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/330551.soft.gz",
+      "sha256": "a2af4ebfdcffb270d9baa92d6c8823bf2ddf988b4755fe443412aa430ab77cbd",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/334533.soft.gz",
+      "sha256": "00452e7a7f36d9b161c96c2da850ee3308fc8ad2d37f3c282b25446ffb5b9483",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/335624.soft.gz",
+      "sha256": "b2d7ce7a34d02ddc6cb8238e1c26891fc8a73d87b2b646eca9bc91ee426e3ac9",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/351141.soft.gz",
+      "sha256": "b32abc40c01888e26df3a95587b23066a77a6bf83d421ae4acc5ff44cf13cf17",
+      "study_id": "GEO-subset",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE193309_count_matrix.csv.gz",
+      "sha256": "f69dd792fd83869f13df04e6e2d1d4a55230e42ec79ad4610d6f81159c3a1311",
+      "study_id": "GSE193309",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE197023_RAW.tar",
+      "sha256": "9fee00552a3c3a63f2526f9cdf6967a5d065902f59452e74bdd7eefad136e4bf",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSM6190740_BCH05-NL.h5ad.gz",
+      "sha256": "06c9626bbf6d6b88271c5aa7077d0f75ab64da626c09466e79fa643154ae8576",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSM6190741_BCH05-L.h5ad.gz",
+      "sha256": "00eebf05ef70bd0d59f0c46d51833e1f0c2e5c1dc7afa1b6f7121a53a6ba2314",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSM6190762_MGH110-NL.h5ad.gz",
+      "sha256": "727cb0cf9954e8ffc50646059192c416e1873d72cff9209cb6f0f5ff24e51d81",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSM6190763_MGH110-L.h5ad.gz",
+      "sha256": "28ab5beac8ebdaa4fc51da21f2670aff2d05f69cd06b335ef6fcaeea16675d03",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE184509_Gex0_clean_taged.h5ad.gz",
+      "sha256": "52ffc685137a0a8b9a182bed1c0b612ab48810152c73ad81ab34fb0444652f54",
+      "study_id": "GSE184509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE184509_Gex1_clean_taged.h5ad.gz",
+      "sha256": "66b0d01dc9a9d67afa555200d04a2a3f5f8628059db0676de48e4fbe75038b33",
+      "study_id": "GSE184509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE184509_Gex2_clean_taged.h5ad.gz",
+      "sha256": "cfeb0b59ea465a140c09a5402356c46541e304625bccff6490e504475cfbccc5",
+      "study_id": "GSE184509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE184509_Gex3_clean_taged.h5ad.gz",
+      "sha256": "90583b75169473fbf0e08cc8da1e3ca7425714af1369aad8d6b457ad0f920a52",
+      "study_id": "GSE184509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE184509_Gex4_clean_taged.h5ad.gz",
+      "sha256": "f896d2aaab337b9e3750d10410d1008e52061da87775739beb2b4ec312586a5f",
+      "study_id": "GSE184509",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_audit_v2.py",
+      "sha256": "aedfb92a385d1209d12b8cbe4996108c25e40f44bdba0aa969533e8dda9ad7d1"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_concordance.py",
+      "sha256": "c2c31bbe13c6e768e9847c133073eb7e64d6aaa8ffc388ec44cbd33c4050ce1f"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_audit_v2.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "screened_titles.tsv",
+    "series.tsv",
+    "cell_keys.tsv",
+    "assays.tsv",
+    "visits.tsv",
+    "availability.tsv",
+    "missing.tsv"
+  ],
+  "amendment_of": "Research Article/gate3_2R_N2_divekar_2026/Di26.skinaudit_v1.json",
+  "amendment_reason": "GSE197023 has 20 titles but only 19 file links. GSM5907087 lists NONE. Preserve and report the missing AD_4_NL file explicitly and require exact coverage of all available spatial archives. Prior run stopped at this qualification check. Correct regex escape notation without changing the pattern."
+}
