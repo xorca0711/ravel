@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.publication_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Which interval differences survived cross-line, histone and external comparison and which skin studies are usable?",
+  "decision": "Render eleven consistent standalone plates and the summary, integrated and follow-up PDFs.",
+  "strongest_rival": "Missingness, sparse measurements or changes of denominator could suggest false agreement.",
+  "discriminator": "Recompute original ATAC directions, matching and partial correlations by independent formulas. Label line-specific counts, raw versus adjusted estimates and distinct skin designs.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_EVIDENCE.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_CONTINUATION.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "All phases reviewed. Numerical results and draft layouts already seen. Presentation amendment only.",
+  "biological_unit": "Units follow each underlying exploratory contract: assay preparations per stage or patient sample keys.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Results already examined. Only visual synthesis and arithmetic checks. No additional tests or independent data.",
+  "population_and_selection": "All previously recorded strata relevant to the main figures. Separate complete-case from metadata availability.",
+  "contrast": "Show accessibility groups, mark changes, rank relationships and paired key availability.",
+  "endpoint": "Eleven figures in PDF, SVG and PNG, a gallery PDF and two report editions.",
+  "methods": "Use the previously registered numerical outputs. Check key arithmetic and redraw all panels with consistent sans serif, axes, symbols and concise captions in the repository style. No model fitting.",
+  "missingness_and_exclusions": "Missing measurements retain the earlier exclusion rules and no absent arm is imputed.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Technical and descriptive summary only. No new claim grade or biological effect.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/joint.tsv",
+      "sha256": "17213badc4324fcf670f5e1c337c3fcc0f18f749597b1ca3b81057c48cc10859",
+      "study_id": "joint_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/stages.tsv",
+      "sha256": "e0cc2bb5cb5f296ddc11d1644e213d876d4a9a2a64e085ccc9b63fdb7b8afc71",
+      "study_id": "joint_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_host_v1/element.tsv",
+      "sha256": "eba08559c598521834dac7eefd322edad2136da3428b2510cf3ab4ff7cc28abb",
+      "study_id": "host_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_concordance_v1/coverage.tsv",
+      "sha256": "bc07257c856f568ae7b208ac83c5351783106b469e8dcecf2a965e9050ee9ddc",
+      "study_id": "concordance_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_concordance_v1/agreement.tsv",
+      "sha256": "e103ea5c5eef5ef8b05f92eb75530335e24face7a79e7c50ecfe026e94881821",
+      "study_id": "concordance_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_transfer_v1/flow.tsv",
+      "sha256": "a2bb6b9a714c639b667273ba75a5a593f52f3f0d937c104aac841e668c90391f",
+      "study_id": "transfer_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_transfer_v1/groups.tsv",
+      "sha256": "bcc0801171bd99c51ff1fddf5e0141d24fd1cdfe85c3a037f2937468ffb1ea90",
+      "study_id": "transfer_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_transfer_v1/ranks.tsv",
+      "sha256": "0ccded6f8f8d4bb72b0b7a414d659fbb099d63b8296489d0743c3cda03a36808",
+      "study_id": "transfer_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_transfer_v1/links.tsv",
+      "sha256": "218193a6c729dcaaa6906a5d07fc0133c3c1a5115e466c68cbe969dbe864aae8",
+      "study_id": "transfer_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_chromatin_v1/context.tsv",
+      "sha256": "b19546d7d8802e57526977e3027680187d7e6fb7adf4d2197e946fe422cb50e7",
+      "study_id": "chromatin_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_chromatin_v1/directions.tsv",
+      "sha256": "e66fcec30a776b423e256a5ff47efd4a6c1f73a8fd821e2f917a07f17b3d5365",
+      "study_id": "chromatin_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_chromatin_v1/associations.tsv",
+      "sha256": "06b220d92ea17460dbe3e759e1df1a56bf114f7710e3ae84c23781b465e759d3",
+      "study_id": "chromatin_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_chromatin_v1/shared_higher.tsv",
+      "sha256": "e31cbe717767cf4bb1d8b64269d4206015e5f91c30830990f873e868466a6268",
+      "study_id": "chromatin_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_chromatin_v1/source_checks.tsv",
+      "sha256": "3ba2f0eccfb4f3a969491cb2282c810ca0a7d7962c9c79f1297952e0f407289e",
+      "study_id": "chromatin_v1",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_skinaudit_v2/availability.tsv",
+      "sha256": "ef6d24fa1483d170bf4dfcbd3a96f33c7d86c7e5be61762cf85f2b7e62cbc4f1",
+      "study_id": "skinaudit_v2",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_skinaudit_v2/visits.tsv",
+      "sha256": "34f42659ce617568d6133794a3118e9ced110e1fe13c1fb408972b8d25b4892d",
+      "study_id": "skinaudit_v2",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_skinaudit_v2/assays.tsv",
+      "sha256": "cf3240955941956e67065ede99798f2cd539a38e13cc39d54fea065ca92d6d13",
+      "study_id": "skinaudit_v2",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_skinaudit_v2/cell_keys.tsv",
+      "sha256": "ecf09a9611b66eaa975f65757c8d10c3d22756cff8b350ad2d348b665c0fac4a",
+      "study_id": "skinaudit_v2",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_screen_v1/groups.tsv",
+      "sha256": "7897f16d1b84749ba5ca3fff9d186c96ceb9aa308d76271c648f1c6e91fc180f",
+      "study_id": "dv26_screen",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_screen_v1/scores.tsv",
+      "sha256": "8546d6d764fe33cc190ad378858636d7623091ea5cb020bd82faa985a925b1cc",
+      "study_id": "dv26_screen",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_screen_v1/adjustment.tsv",
+      "sha256": "618819ef4e57782a6cc0ec09be86f3f8cc53bf5dbc35245aa4c517e7e16fb29d",
+      "study_id": "dv26_screen",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/family.tsv",
+      "sha256": "8ae07dde13b1d4046032fa22508d697a5be369a6b1b47bbc574becef883c7a98",
+      "study_id": "dv26_repeat",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/loci.tsv",
+      "sha256": "653b80f0dd90fba41628644f16f49d5f586e6164b3a9202469dda16dfd2cba8c",
+      "study_id": "dv26_repeat",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_repeat_v1/concentration.tsv",
+      "sha256": "f02f8aa766e5bdefcd2ca12ff4b3821e179a59909c88bf5097654034fc47d71a",
+      "study_id": "dv26_repeat",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_host_v1/host.tsv",
+      "sha256": "bf2c944f9c7a464df06f4d32c3d7c20f2c086aa96242da123df860fd245dbf7e",
+      "study_id": "dv26_host",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_host_v1/balance.tsv",
+      "sha256": "d2bd8cdb62a521bc161900975f5dece4ba0795a7fa16ee7c1b5eec4d32fd88ca",
+      "study_id": "dv26_host",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_host_v1/pairs.tsv",
+      "sha256": "ec205651c98b42cf0bee067852c64f21e9f7f1bab3bb8242d36410a65171ef3b",
+      "study_id": "dv26_host",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/matched.tsv",
+      "sha256": "7c88f43291dbec33e4aaa00a6d1de3a478c7d40e8949cb242fe2d63db6b9dbc9",
+      "study_id": "dv26_joint",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_acute_v1/acute.tsv",
+      "sha256": "5da746b289ead0dc7a34e94a4ecb53c51414804d20e71b38f10bf08f8a1d0778",
+      "study_id": "dv26_acute",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recovery_v1/estimates.tsv",
+      "sha256": "1595f47c0f068c0e6e8734cfb019308e1a4fd08a48d1741dc6078d489caf88f1",
+      "study_id": "dv26_recovery",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recovery_v1/availability.tsv",
+      "sha256": "5a54a13f6a0e5da5ce7c4ccd6b3c25b24e098b3a50687634d32000472eaa3a5f",
+      "study_id": "dv26_recovery",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recovery_v1/patient.tsv",
+      "sha256": "55ae558dfac73c5fa11af258da6c9aa3206235f8b74f8ddf1d2e42b9171bb1bf",
+      "study_id": "dv26_recovery",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_cells_v1/source.tsv",
+      "sha256": "7f5cc5e4c89796b1bcc5504a413792a07bbf8d9579fafa551de154f6bd0b7fab",
+      "study_id": "dv26_cells",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_publication.py",
+      "sha256": "d2d3755b0a727a555823b78cf3e89e84f4e3c7a4de4263e9b46fe94fbdb7b372"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/verify_continuation.py",
+      "sha256": "50196d74a1b624b475ec3d1354987a7869cb111efa5b1f822e402695e3a02337"
+    },
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_publication.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "Divekar_figures.pdf",
+    "Divekar_followup.pdf",
+    "Divekar_integrated_report.pdf",
+    "Di26_F01.pdf",
+    "Di26_F01.png",
+    "Di26_F01.svg",
+    "Di26_F02.pdf",
+    "Di26_F02.png",
+    "Di26_F02.svg",
+    "Di26_F03.pdf",
+    "Di26_F03.png",
+    "Di26_F03.svg",
+    "Di26_F04.pdf",
+    "Di26_F04.png",
+    "Di26_F04.svg",
+    "Di26_F05.pdf",
+    "Di26_F05.png",
+    "Di26_F05.svg",
+    "Di26_F06.pdf",
+    "Di26_F06.png",
+    "Di26_F06.svg",
+    "Di26_F07.pdf",
+    "Di26_F07.png",
+    "Di26_F07.svg",
+    "Di26_F08.pdf",
+    "Di26_F08.png",
+    "Di26_F08.svg",
+    "Di26_F09.pdf",
+    "Di26_F09.png",
+    "Di26_F09.svg",
+    "Di26_F10.pdf",
+    "Di26_F10.png",
+    "Di26_F10.svg",
+    "Di26_F11.pdf",
+    "Di26_F11.png",
+    "Di26_F11.svg"
+  ],
+  "amendment_of": "Research Article/gate3_2R_N2_divekar_2026/Di26.followup_v1.json",
+  "amendment_reason": "Owner requested a minimal research-figure format following Nb3 without top or bottom page furniture. Create standalone captions, axis spines and a combined report in figure order. Earlier versions remain available."
+}
