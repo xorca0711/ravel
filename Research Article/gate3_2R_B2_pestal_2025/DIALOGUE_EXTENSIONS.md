@@ -1,5 +1,7 @@
 # Which comparisons could distinguish the revised macrophage models?
 
+**Historical search record.** This review preceded execution. See [Phases 5–8](EXTENSION_RESULTS.md) for the observed estimates, the additional Lavin track comparison and the unresolved endpoints.
+
 **Pe25-P01 · 26 December 2026 · literature and public-data feasibility review.** [Eight questions and models](README.md) · [Existing measurements](DIALOGUE_RESULTS.md) · [Study and correction history](DIALOGUE_SOURCES.md)
 
 The original outcomes were already known when these comparisons were selected. This note records a search and sample checks. No new expression or occupancy estimates were computed. “Available” means the relevant public groups and file types were located. Biological replication, quality control and exact feature mapping still need qualification before estimation.

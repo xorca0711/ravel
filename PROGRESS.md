@@ -1,5 +1,11 @@
 # Current project state
 
+## 2026-12-26 — Pestal Phases 5–8
+
+[Eight questions and twelve figures](Research%20Article/gate3_2R_B2_pestal_2025/README.md) · [Estimates, amendments and receipts](Research%20Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md). Accessibility matching attenuated distal PU.1 overlap, with a reversal in 35 Tang pairs and +2.94 points in 136 Lavin pairs. Injury references gave mixed origin differences. *Marco* diverged between genetic and pharmacological comparisons. Three selected adult decreases were present at E18 after Cebpb loss. Five receipts verified, including the post hoc ATAC check. Phase 7 v1 stopped on missing probe IDs and Phase 8 v1 on scaffold annotations. Both v2 runs retain the failures.
+
+Next obtain stage-matched Klf4 loss before ordering lung factors and direct mature-cell uptake before inferring clearance. Recipient pairing and cell fate remain unverified. No claim grade or external settings changed.
+
 ## 2026-12-26 — Pestal question development and source review
 
 The [Pestal guide](Research%20Article/gate3_2R_B2_pestal_2025/README.md) now traces eight questions through six measured figures and four proposed models. The [extension review](Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_EXTENSIONS.md) identifies resting ATAC and early versus recovery AM cohorts as the most direct challenges to the current interpretation. Next qualify reciprocal mm10–mm9 placement of existing pairs before an accessibility comparison. The early lung gates differ by Siglec-F and recipient pairing needs confirmation. No new biological estimates, claim changes or external configuration changes.

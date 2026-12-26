@@ -1,5 +1,9 @@
 # Tissue competence, subset selection and the KLF2/KLF4 comparison
 
+## Results of the four proposed extensions · 26 December 2026
+
+The [pre-execution literature review](DIALOGUE_EXTENSIONS.md) motivated [Phases 5–8](EXTENSION_RESULTS.md). For Q4, the distal PU.1 excess was sensitive to matching accessible sites in Tang and in the additional [Lavin et al. ATAC tracks, Fig. 5A](https://doi.org/10.1016/j.cell.2014.11.018). For Q6, donor origin had no consistent *Klf2* direction across injuries. For Q1 and Q5, recovered Gata6-deficient macrophages and pharmacologically treated cocultures differed in their *Marco* response. For Q7, the three selected shared decreases were already detectable under prenatal Cebpb loss. Adult chromatin evidence distinguishes *Perp* and *Cpne5* from *Car4*. [Revised questions](README.md) retain the alternatives of cell selection and locus-specific regulation. The new comparisons reuse the original Pestal observations.
+
 ## 26 December 2026 · How the public evidence changes the models
 
 [Study-by-study follow-up review](DIALOGUE_EXTENSIONS.md) · [Revised questions and models](README.md). Rosas et al. (2014) already distinguished TIM-4 retention on residual macrophages from abundance. Buechler et al. (2019) tested RAR-dependent maintenance in stromal coculture. Those results narrow Q1 and Q5 to mature uptake and early induction. Tang et al. (2020) offer resting accessibility for Q4, and McQuattie-Pimentel et al. (2021) offer earlier origin comparisons for Q6. The review lists exact figures, sample groups, repeated data sources and limits. The four analyses below retain their original interpretation scope.

@@ -1,5 +1,45 @@
 # Pestal · tissue macrophage identity
 
+## Figures 7–12 · 26 December 2026
+
+[How the questions changed](README.md) · [Numerical results and audit trail](EXTENSION_RESULTS.md) · [Source designs](DIALOGUE_EXTENSIONS.md)
+
+### Figure 7 · PU.1 overlap after matching resting ATAC peaks
+
+![Figure 7. PU.1 overlap after matching resting ATAC peaks](../../analysis/research/runs/pestal_dialogue_phase5_v1/accessibility.png)
+
+Only 35 distal pairs survive the strictest peak-based rule. Each row reports the number of pairs retained and the range of the difference after omitting individual chromosomes.
+
+### Figure 8 · PU.1 overlap using exact-window ATAC signal
+
+![Figure 8. PU.1 overlap using exact-window ATAC signal](../../analysis/research/runs/pestal_dialogue_phase5b_v1/tracks.png)
+
+With signal within twofold in both Lavin tracks, the distal comparison includes 136 pairs. Only eight of these also satisfy the tight Tang rule. The two selections share the original PU.1 calls.
+
+### Figure 9 · Klf2 expression and AM origin across four injury contexts
+
+![Figure 9. Klf2 expression and AM origin across four injury contexts](../../analysis/research/runs/pestal_dialogue_phase6_v1/origin.png)
+
+Each dot or diamond at left represents a library. At right, the comparison omits the KLFs and sort markers. Early gates differ between origins. The time filter removes shared temporal shifts.
+
+### Figure 10 · Cavity gene responses across Gata6 loss, simultaneous cues and stromal maintenance
+
+![Figure 10. Cavity gene responses across Gata6 loss, simultaneous cues and stromal maintenance](../../analysis/research/runs/pestal_dialogue_phase7_v2/cavity.png)
+
+Compare directions within each study. Detection flags matter especially for Gata6 in the precursor arrays. The near-zero Tlr9 contrasts include conditions with no count signal.
+
+### Figure 11 · Embryonic and adult Cebpb loss beside adult Klf4 loss
+
+![Figure 11. Embryonic and adult Cebpb loss beside adult Klf4 loss](../../analysis/research/runs/pestal_dialogue_phase8_v2/development.png)
+
+Each contrast uses its own study controls. The first three genes decrease in every column. Fcgr2b moves in opposite directions under the two deletions. No embryonic Klf4 arm was available.
+
+### Figure 12 · Adult C/EBPβ binding and local ATAC changes at AM genes
+
+![Figure 12. Adult C/EBPβ binding and local ATAC changes at AM genes](../../analysis/research/runs/pestal_dialogue_phase8_v2/chromatin.png)
+
+Car4 loses accessibility in the absence of a local WT ChIP call. Perp and Cpne5 have peaks in both WT samples. Both assays use the same ±2 kb windows around annotated gene starts.
+
 ## Six follow-up figures · 25 December 2026
 
 [Interpretation and limitations](DIALOGUE_RESULTS.md) · [Inputs, verification and corrections](DIALOGUE_SOURCES.md)
