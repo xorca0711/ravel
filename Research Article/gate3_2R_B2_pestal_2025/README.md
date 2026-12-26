@@ -71,7 +71,7 @@ The Phase 7 *Marco* increase illustrates why the remaining cells can look distin
 
 **Original question.** [Gosselin et al. (2014), Fig. 4C](https://pubmed.ncbi.nlm.nih.gov/25480297/) found KLF motifs at PU.1 sites. Pestal Fig. 4B found ETS motifs at KLF2 sites. Does PU.1 prepare these regions for KLF2, or does KLF2 help maintain PU.1 occupancy?
 
-Phase 3 moved from sequence motifs to **occupied genomic positions**. Of 5,018 matched pairs, 28.3% of KLF2-centered windows intersected a PU.1 peak versus 22.7% of controls. The difference was 10.5 percentage points at least 2 kb from a transcription start site (TSS) and 2.9 points closer to a TSS. Requiring both windows to fit inside a marked domain left the distal difference at 9.1 points.
+Phase 3 moved from sequence motifs to **occupied genomic positions**. Of 5,018 matched pairs, 28.3% of KLF2-centered windows intersected a PU.1 peak versus 22.7% of controls. The difference was 10.5 percentage points at least 2 kb from a transcription start site (TSS) and 2.9 points closer to a TSS. Requiring both windows to fit inside a marked domain left the distal difference at 9.1 points. This excess has not been shown to survive accessibility matching; see [Phase 5](EXTENSION_RESULTS.md#phase-5--how-much-pu1-overlap-survives-accessibility-matching).
 
 ![Figure 3. Matched PU.1 overlap by distance and chromatin marks](../../analysis/research/runs/pestal_dialogue_phase3_v1/occupancy.png)
 

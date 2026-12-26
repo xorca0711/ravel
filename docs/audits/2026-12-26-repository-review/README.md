@@ -16,7 +16,7 @@ grades, frozen evidence and the interpretation of unresolved experiments intact.
 | Paper and question indexes | The [nine topics](../../guides/RESEARCH_TOPICS.md) now cover every study. The [roadmap](../../../Research%20Article/ROADMAP.json) retains the original second-round selection alongside all nine entries. Dossiers link to the owning results. |
 | Sources | The [source register](../../DATASETS.md#article-source-updates) gained 107 GEO series and 21 other identifiers from the article folders. All 274 article series returned matching GEO summaries. Fifty appeared in several studies. A shared series needs a sample-level check before a claim of independent replication. |
 | Older sources | Of 302 additional series, 298 returned matching summaries. Four direct GEO records reported private access. The register retains earlier source observations, including a conflicting public listing. |
-| Numerical evidence | Selected statistics were recomputed from saved values for 20 questions. Eleven more received contrast checks and five received coverage checks. [A14](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/README.md) lacked eligible source measurements. No checked current direction reversed. This leaves untested calculations and source assignments open. |
+| Numerical evidence | Of the 37 questions, 36 were checked at varying depth and [A14](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/README.md) was not checkable, because it lacks eligible source measurements. Selected statistics were recomputed from saved values for 20 questions, eleven more received contrast checks and five received coverage checks. No checked current direction reversed. This leaves untested calculations and source assignments open. [The list of these checks is not in the repository](#evidence-for-this-review). |
 | Historical links | Ten references in nine frozen documents predate the Gate 4M migration. The [cross-reference table](../../../Research%20Article/README.md#historical-cross-references) maps their five destinations. The original links remain in those documents. |
 
 ## Interpretation corrections and sensitivities
@@ -53,7 +53,19 @@ illustrate how the reference changes interpretation.
 The last column subtracts the same constant from both medians. It leaves the
 difference between groups unchanged. A negative relative value can occur at
 zero observed change. This arithmetic supplies no evidence of an error in the
-original normalization. The [library sensitivity](../../../Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md)
+original normalization.
+
+Two further facts matter when reading the page. Both support its conclusion
+that the resemblance to the reference is weak.
+
+- The direction counts change. The page reports 38 of 66 and 22 of 46 genes
+  agreeing in direction. Relative to the median of all genes these become 35 of
+  66 and 30 of 46. Before centering, 59.8% of all 10,358 genes are above zero,
+  so 38 of 66 (57.6%) is no more than background.
+- One library carries most of the offset. The median is +0.230 without knockout
+  library 1 and +0.009 without knockout library 2.
+
+The [library sensitivity](../../../Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md)
 and the small number of libraries still limit inference.
 
 ## Execution records and file integrity
@@ -97,11 +109,40 @@ size, 41 were recorded outputs and 11 were legacy evidence. The other three
 were a bound annotation snapshot, an input to a second analysis and a linked
 historical portfolio. The 533 empty files were logs.
 
+Being listed in a receipt means that the bytes must be recoverable. It does not
+mean that another analysis needs them, or that they must live in Git. Of the 55
+files over 5 MB (717 MB), 24 (361 MB) are inputs to another recorded run or
+summary and 7 (57 MB) are read or written by a named script. The remaining 24
+(300 MB) are bound only to their own record. A recorded output can be held in a
+hash-locked release, as the 15 Choi files already are. None was moved here. On
+27 December 2026 the owner decided to keep the large outputs in the tree.
+[Use of each file](storage_uses.tsv)
+
 An isolated copy of [seven earlier outputs](../../../analysis/research/runs/wp_human_signature_transfer_v1/receipt.json)
-round-tripped through a ZIP archive with all seven hashes intact. Compression
-saved 12,956 bytes out of 5,075,783. No evidence was removed or relocated.
+round-tripped through a ZIP archive with all seven hashes intact, saving 12,956
+bytes out of 5,075,783. This measures compression of files that are already
+compressed. It says nothing about relocation.
 
 The [reading checkout](../../../REPRODUCIBILITY.md#documentation-only-checkout)
 used 20,092,958 bytes for all 1,526 Markdown files, six homepage figures and
 four reference files at the reviewed revision. Sizes exclude Git metadata and
 local data. A full clone and restored outputs are still required for verification.
+
+## Evidence for this review
+
+[The check script](verify_review.py) recomputes the
+[RNA reference figures](rna_reference.tsv) and the [use of each large file](storage_uses.tsv)
+from committed files. It needs only Python and a full clone.
+
+```bash
+python docs/audits/2026-12-26-repository-review/verify_review.py
+```
+
+The storage table describes the tree at this review, so it will differ once large
+files are added. Uses that receipts cannot show were found by reading. The script
+confirms only that each cited file still names the table.
+
+**Missing.** The numerical review of the 37 questions produced its own tables and
+scripts. They were not committed, and neither was the assignment of question IDs
+to the recomputed, contrast and coverage groups. Until they are added here, those
+counts rest on the reviewer's report and cannot be checked from the repository.

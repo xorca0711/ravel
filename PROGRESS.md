@@ -1,6 +1,6 @@
 # Current project state
 
-## 2026-12-26 — Repository structure and evidence review
+## 2026-12-26 — Documentation and evidence review
 
 [Audit and scope](docs/audits/2026-12-26-repository-review/README.md) · [Source register](docs/DATASETS.md#article-source-updates) · [Numerical checks](docs/methods/NUMERICAL_REVIEW.md) · [Reading checkout](REPRODUCIBILITY.md#documentation-only-checkout)
 
@@ -17,6 +17,16 @@ Next, independently review the source dispositions, numerical qualifications and
 historical cross-references against main before integration. Ten links in frozen
 records retain their old paths. Four older GEO series returned private access
 notices. No research execution, claim grade or remote setting changed.
+
+**Corrections, 27 December 2026.** The [audit](docs/audits/2026-12-26-repository-review/README.md)
+now separates files that another run needs from files bound only to their own
+record, and includes a script for its reference and storage figures. The Pestal
+pages point from the original distal difference to the Phase 5 follow-up.
+
+Decided by the owner: question folders and large outputs stay where they are.
+Still open: the question labels, the reasoning-skill section, the Stop hook, and
+intervals and multiplicity. The tables behind the numerical review of the
+questions are not in the repository and need to be added or marked unverified.
 
 ## 2026-12-26 — Divekar skin extension, Phases 8A–C
 
