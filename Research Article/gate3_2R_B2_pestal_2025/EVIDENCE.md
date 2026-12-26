@@ -1,5 +1,7 @@
 # B2 · Pestal 2025 · source files and scripts
 
+The [follow-up analyses](DIALOGUE_RESULTS.md) and [extensions with all five additional run records](EXTENSION_RESULTS.md#reproduction-and-corrections) build on these measurements. The [figure gallery](FIGURES.md) pairs the estimates with their limits. The extension report preserves both failed input checks and their superseding runs.
+
 The [results report](RESULTS.md) identifies the current analyses and their interpretation limits. The table includes earlier runs where a reference or method was subsequently amended. Each receipt records the generating command, source identifiers and output checksums.
 
 | Analysis | Original outputs | Analysis code and provenance |

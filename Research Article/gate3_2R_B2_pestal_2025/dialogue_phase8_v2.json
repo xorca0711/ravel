@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase8_v2",
+  "owner": "Pe25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Are shared adult AM traits already associated with Cebpb loss at E18, and which have adult binding and accessibility evidence?",
+  "decision": "Assess the following unresolved explanation after outcome-exposed public-data exploration. Are shared adult AM traits already associated with Cebpb loss at E18, and which have adult binding and accessibility evidence?",
+  "strongest_rival": "Stage, basal expression, cell composition and motif-independent binding can create different directions.",
+  "discriminator": "Within-stage log2 expression differences, adult promoter ChIP support across two IPs and local ATAC differences for focal and abundance-comparable genes.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_SOURCES.md",
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_EXTENSIONS.md",
+    "Research Article/gate3_2R_B2_pestal_2025/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_B2_pestal_2025/EXTENSION_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Prior transfer, matched occupancy and adult lung results including Klf2 were inspected. Published group effects, metadata and file headers were visible before freeze. Exploratory only. Version 1 halted on noncanonical scaffold annotation gaps before any feature output. Use one-to-one primary chromosome IDs for the specified windows, retaining all count rows for normalization. All 83,385 primary IDs matched the input review. Retain the failed receipt.",
+  "biological_unit": "Three WT and four KO pre-AM libraries, previously compared adult strata, six adult ATAC libraries and two adult WT ChIP peak sets. Embryo and litter IDs unresolved.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Use observed units. Reused libraries and datasets are shared evidence. Features, channels and time labels do not supply independent animals. No cross-study pooling.",
+  "population_and_selection": "Three WT and four KO pre-AM libraries, previously compared adult strata, six adult ATAC libraries and two adult WT ChIP peak sets. Embryo and litter IDs unresolved.",
+  "contrast": "Within-stage log2 expression differences, adult promoter ChIP support across two IPs and local ATAC differences for focal and abundance-comparable genes.",
+  "endpoint": "Within-stage log2 expression differences, adult promoter ChIP support across two IPs and local ATAC differences for focal and abundance-comparable genes.",
+  "methods": "Compare pre-AM contrasts with complete adult effect pairs. Restrict local binding to two reported peaks sets and aggregate promoter ATAC counts within 2 kb of an annotated TSS. Exact selection rules, checks and plotting choices in the implementation and extension plan.",
+  "missingness_and_exclusions": "Require matching inputs. Keep source-specific coverage and restrict to interpretable features as detailed in the code. No imputation of missing genes or sample labels.",
+  "multiplicity": "Descriptive comparisons with prespecified sensitivity summaries and no new significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Biological independence and selection into recovered samples limit inference.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "No matched KLF4 occupancy, direct cooperation, causal factor order or isoform claim.",
+  "stop_rule": "Hold a missing or nonidentifiable comparison. Preserve low detection, loss of matching, disagreement and empty strata. Stop on failed checks of source identity or arithmetic.",
+  "inputs": [
+    {
+      "path": "raw_data/barton/extensions/GSE173970_counts_matrix.xlsx",
+      "sha256": "66f9cb499b20bb093b3d671283af44ff22e7494be8d1e2ef85076da82f085aae",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/GSE173970_peak_annotation.xlsx",
+      "sha256": "1f953a2204493ef2991ddfc8b52dacb94e03ba04f7bc93499259a0021291da2e",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/GSM6138980_Peaks1_peaks.narrowPeak.gz",
+      "sha256": "da3dc69328a86ecd4bed398364f4544408a639cc94b837401a4135681c6c85f2",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/GSM6138982_Peaks2_peaks.narrowPeak.gz",
+      "sha256": "afe1354a30fbce5d6edb427a489105052f8d54817a866e1f0a7af4dcda4ceb4f",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/GRCm38.gtf.gz",
+      "sha256": "6d572c7a7f94d03e884853e1b8330d453a88d7c7c448549b61e967d2466c5665",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/GSE173970_RNAseq_samples_gene_counts.csv.gz",
+      "sha256": "e7e44080b22235b28e249b78f7d2ed0f843afed3a3a0640a7eb1ab08d0ab0333",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/review20261226/GSE173970.txt",
+      "sha256": "d913862c2e11e6dabbab444b74863d6fe29a3b27c0c6bdcafd6e4cb6cf23d54f",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_verify_v2/joined.tsv",
+      "sha256": "4e70079e32864547ce4f441679334fbe2173c0f9b2c9a92555c997e54943de15",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "AdultPanel",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/failed8_v1/receipt.json",
+      "sha256": "8f474042951322107532d33e3a749a741cab484c03c404727af6cff9269bbdba",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "failed_run",
+      "unit_ids": []
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase8_v2.py",
+      "sha256": "ffa56c50862727d9a67848686a6746c522825e39f7cb5d6b378838fd1b5e11d9"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_extension.py",
+      "sha256": "4c08c5a5a51feaf764672e53c9ff1a840a8c726b247dc8c6a358393eefc33b86"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase8_v2.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "features.tsv",
+    "stage.tsv",
+    "context.tsv",
+    "peak_links.tsv",
+    "development.png",
+    "chromatin.png",
+    "checks.tsv",
+    "failed_receipt.json"
+  ],
+  "amendment_of": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase8_v1.json",
+  "amendment_reason": "Version 1 halted on noncanonical scaffold annotation gaps before any feature output. Use one-to-one primary chromosome IDs for the specified windows, retaining all count rows for normalization. All 83,385 primary IDs matched the input review. Retain the failed receipt."
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase4_v1",
+  "owner": "Pe25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Do both strata of Cebpb deficiency show shared RNA responses with Klf4 deficiency?",
+  "decision": "Do both strata of Cebpb deficiency show shared RNA responses with Klf4 deficiency? Use the direction, disagreement and sensitivity described in the plan to prioritize or narrow this interpretation.",
+  "strongest_rival": "Broad maturation and recovery differences can produce concordance without direct regulation.",
+  "discriminator": "Compare KO minus WT log2(CPM+1) separately in adult low and high CD11b strata with the lung log2 TPM contrast. Report rank correlation, leave-one-out and panel exclusion results.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_FEASIBILITY.md",
+    "Research Article/gate3_2R_B2_pestal_2025/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_B2_pestal_2025/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_B2_pestal_2025/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Earlier Pe25-P01 and corrected Roberts results were reviewed, including Timd4 and Klf2 effects, with the public headers and label records. This is outcome-exposed exploration.",
+  "biological_unit": "Twelve adult BAL libraries with shared WT controls in the external reference and four sorted Pestal lung libraries.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Deposited records may be pools. Labels do not prove pairing. Reference and Pestal studies differ in design. Shared libraries, genes and genomic intervals are not new animals.",
+  "population_and_selection": "Twelve adult BAL libraries with shared WT controls in the external reference and four sorted Pestal lung libraries.",
+  "contrast": "Compare KO minus WT log2(CPM+1) separately in adult low and high CD11b strata with the lung log2 TPM contrast. Report rank correlation, leave-one-out and panel exclusion results.",
+  "endpoint": "Compare KO minus WT log2(CPM+1) separately in adult low and high CD11b strata with the lung log2 TPM contrast. Report rank correlation, leave-one-out and panel exclusion results.",
+  "methods": "Compare KO minus WT log2(CPM+1) separately in adult low and high CD11b strata with the lung log2 TPM contrast. Report rank correlation, leave-one-out and panel exclusion results. Details and thresholds are in the bound implementation and study plan.",
+  "missingness_and_exclusions": "Require matching inputs. Keep source-specific coverage and restrict to interpretable features as detailed in the code. No imputation of missing genes or sample labels.",
+  "multiplicity": "Descriptive comparisons with prespecified sensitivity summaries and no new significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Biological independence and selection into recovered samples limit inference.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "No within-cell activity, causal order or isoform inference. Different ages, backgrounds, gates and modalities may explain divergence.",
+  "stop_rule": "Stop for missing or mismatched required files or a failed numerical verification. Retain null and mixed directions.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/effects.tsv",
+      "sha256": "7fe9c72689471f13aec7797ba6a3714878353ec78f2bd47a49f8cdf8ba1f7ea6",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSE173970_RNAseq_samples_gene_counts.csv.gz",
+      "sha256": "e7e44080b22235b28e249b78f7d2ed0f843afed3a3a0640a7eb1ab08d0ab0333",
+      "study_id": "Doerr2022",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase4.py",
+      "sha256": "591d326b8154cf31bc3427b92b6a69c8dba8cf6a072a8ec2895c213fca8fad25"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase4.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "joined.tsv",
+    "concordance.tsv",
+    "convergence.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First descriptive extension under the published-data discussion plan."
+}

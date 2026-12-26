@@ -1,5 +1,23 @@
 # Current project state
 
+## 2026-12-26 — Pestal Phases 5–8
+
+[Eight questions and twelve figures](Research%20Article/gate3_2R_B2_pestal_2025/README.md) · [Estimates, amendments and receipts](Research%20Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md). Accessibility matching attenuated distal PU.1 overlap, with a reversal in 35 Tang pairs and +2.94 points in 136 Lavin pairs. Injury references gave mixed origin differences. *Marco* diverged between genetic and pharmacological comparisons. Three selected adult decreases were present at E18 after Cebpb loss. Five receipts verified, including the post hoc ATAC check. Phase 7 v1 stopped on missing probe IDs and Phase 8 v1 on scaffold annotations. Both v2 runs retain the failures. The first CI checkout lacked two derived tables because their names matched raw-data ignore rules. Both tables are now explicitly tracked at their recorded hashes.
+
+Next obtain stage-matched Klf4 loss before ordering lung factors and direct mature-cell uptake before inferring clearance. Recipient pairing and cell fate remain unverified. No claim grade or external settings changed.
+
+## 2026-12-26 — Pestal question development and source review
+
+The [Pestal guide](Research%20Article/gate3_2R_B2_pestal_2025/README.md) now traces eight questions through six measured figures and four proposed models. The [extension review](Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_EXTENSIONS.md) identifies resting ATAC and early versus recovery AM cohorts as the most direct challenges to the current interpretation. Next qualify reciprocal mm10–mm9 placement of existing pairs before an accessibility comparison. The early lung gates differ by Siglec-F and recipient pairing needs confirmation. No new biological estimates, claim changes or external configuration changes.
+
+## 2026-12-25 — Pestal and Roberts follow-up
+
+[Four exploratory comparisons and six figures](Research%20Article/gate3_2R_B2_pestal_2025/README.md) connect the eight questions to clearance genes, individual lung libraries, PU.1 occupancy and C/EBPβ loss. [Results and checks](Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_SOURCES.md) retain the initial empty origin join, the failed rank check and the correction to 11,121 complete effect pairs. All final numerical checks passed. No grade or portfolio decision changed. The next biological evidence needed for Q6 is origin and deletion status within residual AMs and the functional consequence of altering KLF2 in that setting. No external compute configuration changed.
+
+## 2026-12-24 — Pestal discussion questions
+
+The [eight-question feasibility review](Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_FEASIBILITY.md) maps existing transfer, binding and lung results to possible extensions. No analyses or grades changed. The next local step is a descriptive contract comparing seven clearance and inflammatory-response genes across the corrected Roberts withdrawal tables and Pestal acquisition and overexpression contrasts. The lung follow-up requires restoring four H5 files and the matching transcript map. External comparison cohorts still need sample qualification.
+
 ## 2026-12-23 — Nabhan article guide
 
 The [Nabhan 2026 README](Research%20Article/gate2_N2_nabhan_2026/README.md) now connects the eight reading questions to the seven exploratory phases, summarizes the biological comparisons and links Figures 1–19 and S1–S3. Figures 12, 16, 17 and 19 appear inline. This documentation update preserves the existing analyses, claim grades and source limitations. The next evidence needed for the budding question is AT1 and AT2 staining linked to bud and lumen boundaries within the same organoid.

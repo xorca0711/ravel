@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase6_v1",
+  "owner": "Pe25-P01",
+  "contract": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase6_v1.json",
+  "contract_sha256": "563a9d34a7e2c033819f3b42a4b4f8d3e4ba8990b6b7f022aadcbd5b4e8b6aba",
+  "git_commit": "8dd000289e3ae41a151acfd7f2986cb51d80d146",
+  "started_at": "2026-12-26T02:42:14.400144+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase6.py",
+    "analysis/research/runs/pestal_dialogue_phase6_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/barton/extensions/GSE134397_RNAseq_rawcounts_table.txt.gz",
+      "sha256": "3ba76ed7560a05a675cc3faac3936d30965320ff5abfae0f66eb6555f64382e4",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "McQuattie2021",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/review20261226/GSE134397.txt",
+      "sha256": "29820958d3b07be07982b3fff9ffd56ee83921dc6f15b68c806898008370c825",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "McQuattie2021",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/GRCm38.gtf.gz",
+      "sha256": "6d572c7a7f94d03e884853e1b8330d453a88d7c7c448549b61e967d2466c5665",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Ensembl90",
+      "unit_ids": []
+    },
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/effects.tsv",
+      "sha256": "7fe9c72689471f13aec7797ba6a3714878353ec78f2bd47a49f8cdf8ba1f7ea6",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Pestal2025",
+      "unit_ids": []
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase6.py",
+      "sha256": "b330a409d48b12d7cff709cfbfc803502a9388817c7c45743c006e5cee17bd55"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_extension.py",
+      "sha256": "4c08c5a5a51feaf764672e53c9ff1a840a8c726b247dc8c6a358393eefc33b86"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase6_v1/libraries.tsv",
+      "sha256": "ddf2bfed59245f269a3a0f4d0b2f146fdea35f0cd35fb95d8158645b62cec7d9"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase6_v1/comparison.tsv",
+      "sha256": "cb8bc3f939c4855e23631954550cbb1c2d25672efc940ecebcefa97ef5539995"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase6_v1/genes.tsv",
+      "sha256": "949e79b410d20f9b877b8e167ab5350389f47b565155ef6ac0f51cddc3349468"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase6_v1/markers.tsv",
+      "sha256": "a4d6013f4b165df407c7b1e0b9a1270a66e0fe9dbeaa57c1de820da1c60a3e7d"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase6_v1/origin.png",
+      "sha256": "df6a9123b005d482f499937d515259a71a66ce8eefadc8bff5b772e38202f303"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase6_v1/checks.tsv",
+      "sha256": "0c040e0859518547e9e722c087d298991c27065539a2d7994db669e897264b92"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-26T02:42:28.824916+00:00"
+}
