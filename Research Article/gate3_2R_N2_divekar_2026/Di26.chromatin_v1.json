@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.chromatin_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Which histone profiles and TFAP2C motif feature accompany changes in ATAC accessibility at remethylating LTR5_Hs intervals?",
+  "decision": "Determine whether residual accessibility is accompanied by enhancer-associated signal in both lines and merits a functional test.",
+  "strongest_rival": "Smaller methylation gains, starting signal, shared mapping quality and cell mixture may produce apparent co-variation. Seven intervals rise in both lines, with strong selection.",
+  "discriminator": "Distinguish ChIP change within methylation gainers from baseline-adjusted rank association. Compare peak calls to quantitative tracks, both lines, and chromosome omissions.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_EVIDENCE.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_CONTINUATION.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Exposed to Phase 6A counts and gain medians, Phase 7 results, source metadata, track headers and earlier analyses. Conditional exploration. No held-out inference.",
+  "biological_unit": "Two chromatin tracks per stage per mark within each of two lines, on the same development series as Phase 3.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Unpaired tracks aggregated by line and stage. Intervals and marks overlap and are not independent units. Day means cannot prove simultaneous changes inside a cell.",
+  "population_and_selection": "All Phase 6A intervals gaining methylation under original shared-CpG rule. Recheck at least three sites, deeper-site availability, half mappable and shared separated directions.",
+  "contrast": "Day 10 minus 0 in HNES1 and reset H9, split by complete separation of tracks, with continuous changes across all gainers as primary.",
+  "endpoint": "Mean normalized locus ChIP coverage log2 plus one, change in H3K27ac and H3K9me3, five MACS2 peak overlaps, and best TFAP2C log odds.",
+  "methods": "Rescale each track to integral 1e9. Sum reported MACS2 overlaps by tracks at each stage for five histone marks with any positive width. Scan ACGT on both strands with MA0814.3, 0.5 pseudocount per base per position and uniform background. Use Spearman with ATAC change and partial rank sensitivity adjusting genomic length, mappability, CpG density, GC, starting ATAC and methylation, methylation gain and initial mark for its change. Report leave-chromosome-out range.",
+  "missingness_and_exclusions": "No peak or uncovered base counts as no measured signal. Drop incomplete sequences for motif and adjusted comparisons. Report sparse subsets without population inference.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Chromatin co-occurrence and motif potential alone do not demonstrate occupancy, gene regulation or epigenetic memory.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_joint_v1/joint.tsv",
+      "sha256": "17213badc4324fcf670f5e1c337c3fcc0f18f749597b1ca3b81057c48cc10859",
+      "study_id": "GSE218512",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_concordance_v1/directions.tsv",
+      "sha256": "c6fd7a275238229a59ea32f693e0a93c9c20d6d97461fb2651cbc268d3bdd5ba",
+      "study_id": "GSE218512-directions",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/218510.soft.gz",
+      "sha256": "a13b283ae4dd54b2dc0572fcf5a8fcf7ef3d0aad929ac6152bd2c3f2a3d0d86a",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE218510_peaks.tar.gz",
+      "sha256": "031724faa14d4254f6c1119c7ea7872cbe93fcb82469f2e55dae9b0e4a04c09d",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/HNES1_d0_R1.mLb.clN_H3K27ac.bigWig",
+      "sha256": "2c5279d2a9cc6d679f9b39ead08cf94ac08c1ee0c77fb72d4f1dee012bf8f1c4",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/HNES1_d0_R1.mLb.clN_H3K9me3.bigWig",
+      "sha256": "ca6fa2bdc941c35ca0dcc474250b19bcaeffda2f5e4baa9a0c5d688de28df272",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/HNES1_d0_R2.mLb.clN_H3K27ac.bigWig",
+      "sha256": "076cc25050e0500d9fe4bfc0263de0034512d7c4795ada2c597c23173ba16a3f",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/HNES1_d0_R2.mLb.clN_H3K9me3.bigWig",
+      "sha256": "116967b463b8e24cda446122a5188b320fb2b309e1b8e0922c31d2e124516cab",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/HNES1_d10_R1.mLb.clN_H3K27ac.bigWig",
+      "sha256": "348a011c57e619b74a744dc55c856ef3ca6c0ac197f212488088caea0cdb9d81",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/HNES1_d10_R1.mLb.clN_H3K9me3.bigWig",
+      "sha256": "6a1ed0d30fb29fc05e4a9035f56098a7430cd7a7bda25d7dc99005528279772d",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/HNES1_d10_R2.mLb.clN_H3K27ac.bigWig",
+      "sha256": "0132e0488257508c560391937d1d5d9563e38761a3b947c30d700921eaf2fc19",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/HNES1_d10_R2.mLb.clN_H3K9me3.bigWig",
+      "sha256": "286a14c5e6aa22f953ce808f9cc393b6b621a9838bc92b26aaaf9ca132617b86",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/cR_H9_EOS_d0_R1.mLb.clN_H3K27ac.bigWig",
+      "sha256": "b3ecd7af82e95d88f5dac14136b578d554535a679450af97ac7bdc10a8051e28",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/cR_H9_EOS_d0_R1.mLb.clN_H3K9me3.bigWig",
+      "sha256": "9531f9291111c425898e965bedeb64e076f59418df4b120302384908e7f92ec1",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/cR_H9_EOS_d0_R2.mLb.clN_H3K27ac.bigWig",
+      "sha256": "bdd67dff5e45eae4e684237d0a3b7bfdcd147bc401aad36495890082b47cd8f7",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/cR_H9_EOS_d0_R2.mLb.clN_H3K9me3.bigWig",
+      "sha256": "358c9b7725feb190e03f6919ea9bab8022363ea1ef24f839b15f41825f4bf692",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/cR_H9_EOS_d10_R1.mLb.clN_H3K27ac.bigWig",
+      "sha256": "78d22031e1ef9861b647bc22ed9a1a69547c988b5e95c608b4ce72f8da29f555",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/cR_H9_EOS_d10_R1.mLb.clN_H3K9me3.bigWig",
+      "sha256": "0e5bffea7972198020fedf1e3b7762dc7f56f50f1e5dde7b0f00cb615f183f69",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/cR_H9_EOS_d10_R2.mLb.clN_H3K27ac.bigWig",
+      "sha256": "6d58594bf80d324726f51a9aeee3bd5cc29098851741858fa1abac2e598435ce",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hmod/cR_H9_EOS_d10_R2.mLb.clN_H3K9me3.bigWig",
+      "sha256": "1ce6beebbd30c5ac0835dca7058514aeac7b2367657795261568ae58300a1f6f",
+      "study_id": "GSE218510",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/MA0814.3.pfm",
+      "sha256": "b688ae99ab5848284804da7aedc225f3f10898bee8e1dc7466f704a319838dd7",
+      "study_id": "JASPAR",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/hg38.2bit",
+      "sha256": "1f67aaa17a77b327738fe750ab37430a85dddf73c7d9189385ad1839259acec0",
+      "study_id": "UCSC",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_chromatin.py",
+      "sha256": "80d60a9fa66c771c688616dee0476c9fee8e30e644e0a1fdd956f8bcc6c3b17f"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_concordance.py",
+      "sha256": "c2c31bbe13c6e768e9847c133073eb7e64d6aaa8ffc388ec44cbd33c4050ce1f"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_transfer.py",
+      "sha256": "986b908a252dde4537cf31ce23553ae83b8b89f5b5c58bfe255e4ada94123bd2"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_tracks.py",
+      "sha256": "752b35c1887b9ba272eea49f1e4c01f078ea26232961a1ec8394d5e1aeb54528"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_pbat.py",
+      "sha256": "4ef0aedce2dd278ff91067ee3ac01b2b6377cff3b80a6c04aa78a5a02f6856c0"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_chromatin.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "context.tsv",
+    "source_checks.tsv",
+    "directions.tsv",
+    "peaks.tsv",
+    "associations.tsv",
+    "shared_higher.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
