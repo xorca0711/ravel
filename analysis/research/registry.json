@@ -1823,7 +1823,8 @@
     "Research Article/gate3_2R_N2_divekar_2026/Di26.publication_v1.json",
     "Research Article/gate3_2R_N2_divekar_2026/Di26.adcheck_v1.json",
     "Research Article/gate3_2R_N2_divekar_2026/Di26.adspace_v1.json",
-    "Research Article/gate3_2R_N2_divekar_2026/Di26.advisits_v1.json"
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.advisits_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.adcells_v1.json"
   ],
   "frozen_source_tables": {
     "Research Article/gate3_2R_M2_ma_2025/source/fig7_pixel_readback_v1.tsv": "analysis/research/runs/m2_ma_2025_s4_fig7_v1/receipt.json",
@@ -2190,7 +2191,9 @@
     "analysis/research/runs/dv26_skinaudit_v2/receipt.json",
     "analysis/research/runs/dv26_followup_v1/receipt.json",
     "analysis/research/runs/dv26_publication_v1/receipt.json",
-    "analysis/research/runs/dv26_adcheck_v1/receipt.json"
+    "analysis/research/runs/dv26_adcheck_v1/receipt.json",
+    "analysis/research/runs/dv26_adspace_v1/receipt.json",
+    "analysis/research/runs/dv26_advisits_v1/receipt.json"
   ],
   "infrastructure_paths": [
     "analysis/lib/research_governance.py",
