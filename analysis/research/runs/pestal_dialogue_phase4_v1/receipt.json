@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase4_v1",
+  "owner": "Pe25-P01",
+  "contract": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase4_v1.json",
+  "contract_sha256": "fca560514e062d10304947b78a2e4a640f8d4c136c0910b8b76cfa9672442315",
+  "git_commit": "d8de84838f8de91725db0dd19f7fd1a5c13f957f",
+  "started_at": "2026-12-25T08:51:41.483867+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase4.py",
+    "analysis/research/runs/pestal_dialogue_phase4_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/effects.tsv",
+      "sha256": "7fe9c72689471f13aec7797ba6a3714878353ec78f2bd47a49f8cdf8ba1f7ea6",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSE173970_RNAseq_samples_gene_counts.csv.gz",
+      "sha256": "e7e44080b22235b28e249b78f7d2ed0f843afed3a3a0640a7eb1ab08d0ab0333",
+      "study_id": "Doerr2022",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase4.py",
+      "sha256": "591d326b8154cf31bc3427b92b6a69c8dba8cf6a072a8ec2895c213fca8fad25"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase4_v1/joined.tsv",
+      "sha256": "bdc6e009810dbc190a0e73ce488cf386673a17f2038c1765d211632602a81251"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase4_v1/concordance.tsv",
+      "sha256": "17977b17deb68842b2c4977a154525c25ac7752166211f81e7c24a8650ec8cd6"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase4_v1/convergence.png",
+      "sha256": "bcc6bdb4b6368756736ab644aa8b4ed4bb7e3234854bcb1c2f0d949eb5e7ed3f"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-25T08:51:47.158687+00:00"
+}

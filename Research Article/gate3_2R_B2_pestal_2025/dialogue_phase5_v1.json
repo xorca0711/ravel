@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase5_v1",
+  "owner": "Pe25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Does shared resting accessibility account for excess PU.1 overlap among KLF2 windows?",
+  "decision": "Assess the following unresolved explanation after outcome-exposed public-data exploration. Does shared resting accessibility account for excess PU.1 overlap among KLF2 windows?",
+  "strongest_rival": "Accessibility can be a result of collaboration, and restricting to union peaks can induce selection.",
+  "discriminator": "PU.1 overlap percentage point differences within original pair strata, restricted by mm9 callability and resting peak abundance.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_SOURCES.md",
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_EXTENSIONS.md",
+    "Research Article/gate3_2R_B2_pestal_2025/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_B2_pestal_2025/EXTENSION_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Prior transfer, matched occupancy and adult lung results including Klf2 were inspected. Published group effects, metadata and file headers were visible before freeze. Exploratory only.",
+  "biological_unit": "Existing interval pairs and four untreated peritoneal ATAC libraries across two runs. A naive BHLHE40 track supplies additional positional context.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Use observed units. Reused libraries and datasets are shared evidence. Features, channels and time labels do not supply independent animals. No cross-study pooling.",
+  "population_and_selection": "Existing interval pairs and four untreated peritoneal ATAC libraries across two runs. A naive BHLHE40 track supplies additional positional context.",
+  "contrast": "PU.1 overlap percentage point differences within original pair strata, restricted by mm9 callability and resting peak abundance.",
+  "endpoint": "PU.1 overlap percentage point differences within original pair strata, restricted by mm9 callability and resting peak abundance.",
+  "methods": "Compare retained pairs across strict reciprocal mapping, union intersection, both-run signal and log-intensity calipers. Use chromosome omission and a naive BHLHE40 locus check. Exact selection rules, checks and plotting choices in the implementation and extension plan.",
+  "missingness_and_exclusions": "Require matching inputs. Keep source-specific coverage and restrict to interpretable features as detailed in the code. No imputation of missing genes or sample labels.",
+  "multiplicity": "Descriptive comparisons with prespecified sensitivity summaries and no new significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Biological independence and selection into recovered samples limit inference.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "No causal ordering, independent animal precision or direct molecular interaction.",
+  "stop_rule": "Hold a missing or nonidentifiable comparison. Preserve low detection, loss of matching, disagreement and empty strata. Stop on failed checks of source identity or arithmetic.",
+  "inputs": [
+    {
+      "path": "raw_data/barton/extensions/GSE116107_ATACSeqIL4cMacs_union_peaks_max100.txt.gz",
+      "sha256": "e077e6a6a1152178d33809eb7f543b3dae71b6b6a7bf90924d0c4d02cb7bd798",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Tang2020",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/review20261226/GSE116107.txt",
+      "sha256": "8969480195c443ad0b41f5da61a8a251b401e6e6cebb165bb09ca5ef02760615",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Tang2020",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/GSM3581128_lpm_naive_light_peaks.bed.gz",
+      "sha256": "b2d719cfcaa26a8d96a78df5a81ad9b8593277809e835d00f6adae0d11e03846",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Jarjour2019",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/mm10ToMm9.over.chain.gz",
+      "sha256": "4c69dc674336e86ffdf16a47e1f924f41960f9ad05c54596662d1f6814bb62db",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "UCSC",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/mm9ToMm10.over.chain.gz",
+      "sha256": "3368aa2ad89cfdb2c4afa3ef7e8fda9eaa15a385ae92b0516a9f6d60f40aeafc",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "UCSC",
+      "unit_ids": []
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_detail_v1/loci.tsv",
+      "sha256": "65f392fcf2260e961a7f34f0f60c28190b39a59489cf9a679cf72e1a8b64081f",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Phase3",
+      "unit_ids": []
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase3_v1/pairs.tsv",
+      "sha256": "37745142a6dca580707d4d46e28e4092a0fad7efa304b2f3444dcdb5d6003e3a",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Phase3",
+      "unit_ids": []
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase3_v1/peaks.tsv",
+      "sha256": "bb60f7e763203b7496ca440ed964ec2f4d66959b34cc530c3b005315e379e8c2",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Phase3",
+      "unit_ids": []
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase5.py",
+      "sha256": "881f5e63999322280c6c72f1eaef5259564efea77f17d134af7f7b01b820b792"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_extension.py",
+      "sha256": "4c08c5a5a51feaf764672e53c9ff1a840a8c726b247dc8c6a358393eefc33b86"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase3.py",
+      "sha256": "92f1424a8c5837f8f39505a2ccab93990da5fb29d9a608fdf412e1022591aec6"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase5.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "paired_accessibility.tsv",
+    "retention.tsv",
+    "locus_context.tsv",
+    "accessibility.png",
+    "checks.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial extension of existing exploratory comparisons using additional public data."
+}

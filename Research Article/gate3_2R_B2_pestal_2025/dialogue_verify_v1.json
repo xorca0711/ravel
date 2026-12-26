@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_verify_v1",
+  "owner": "Pe25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Do separate calculations recover the reported contrasts, genomic overlaps and library values?",
+  "decision": "Verify primary endpoints before reporting the four comparisons and distinguish the unmapped Rarb peak in the display.",
+  "strongest_rival": "Swapped group labels, an incorrect join or interval endpoints can produce misleading directions.",
+  "discriminator": "Recompute gene differences from counts and log ratios, count interval hits using sorted endpoints and verify exact sample labels and ranks.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_FEASIBILITY.md",
+    "Research Article/gate3_2R_B2_pestal_2025/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_B2_pestal_2025/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_B2_pestal_2025/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "All original and detail outputs were visible before numerical verification. The display clarifies a previously blank row.",
+  "biological_unit": "Same aggregated intervals and lung libraries as the parent comparisons.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Shared samples and effects. No new independent units or validation cohort.",
+  "population_and_selection": "Retain paired intervals and identifiable loci, the prior lung marker panel and genes in the common origin-reference universe.",
+  "contrast": "Verify original within-study differences and overlap counts without changing their eligibility.",
+  "endpoint": "Rows verified for archived and public quantitative comparisons plus a clarified display of the same loci.",
+  "methods": "Independent target summation and ratio, geometric means for two-group contrasts, bisect for interval endpoints, SciPy ranks. Label the failed Rarb mapping on the locus display.",
+  "missingness_and_exclusions": "Require matching inputs. Keep source-specific coverage and restrict to interpretable features as detailed in the code. No imputation of missing genes or sample labels.",
+  "multiplicity": "Descriptive comparisons with prespecified sensitivity summaries and no new significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Biological independence and selection into recovered samples limit inference.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Sensitivity to feature definition or selection cannot determine causality or fate. TPM filters also condition on recovery.",
+  "stop_rule": "Stop for missing or mismatched required files or a failed numerical verification. Retain null and mixed directions.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/roberts17_b1_withdrawal_exp1_r84_v1/withdrawal.tsv",
+      "sha256": "4cdb2429b6a985676910bbf4fe109b827d61c9b8d1f3bd0fe65d682ea1fde6fa",
+      "study_id": "Roberts2017",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/roberts17_b1_withdrawal_exp2_r84_v1/withdrawal.tsv",
+      "sha256": "3e26c02aed12224bbf3f0b966654414a7793eadaa2683f4f9a6e1a7fd5a30a70",
+      "study_id": "Roberts2017",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_transfer_v1/effects.tsv",
+      "sha256": "98690924f575ac7c077d6e43dfb057befa2f1d8990a50a9602059cd8210ebde6",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_regulatory_v1/effects.tsv",
+      "sha256": "3253c478cc913a139e7d61d044993a5c6e0e85909e225dd6c22cfa7ae6d18f4a",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GRCm38.gtf.gz",
+      "sha256": "6d572c7a7f94d03e884853e1b8330d453a88d7c7c448549b61e967d2466c5665",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM8763481_KLF4WTAM1.h5",
+      "sha256": "d997430f32083cc468b2c185f7ef805e47eb22a3844352c4f1eb1fb46a055d08",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM8763482_KLF4KOAM1.h5",
+      "sha256": "411cbafebb98c9c8690547646905a2ca619a2c90616d8ea1a8d8cc55e57f8b91",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM8763483_KLF4WTAM2.h5",
+      "sha256": "7478fa2a1ee37bfa2976d6d700e0b31bdcc5d40bd64fcbf9bdda32de64207f65",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM8763484_KLF4KOAM2.h5",
+      "sha256": "307d089de50932cbb65ca01fea2e134aeca38be179a9f88ebf299cb7cab22434",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/markers.tsv",
+      "sha256": "2ba73dbe49da9ad88a36a586ca506fa365a2b85467c796d18e93640236c8b836",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/effects.tsv",
+      "sha256": "7fe9c72689471f13aec7797ba6a3714878353ec78f2bd47a49f8cdf8ba1f7ea6",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSE82158_shielded_chimera_norm_counts.txt.gz",
+      "sha256": "524aa63af479759d6bc5835c7f127046a922adc991955d6b75e66fa4b40a75e4",
+      "study_id": "Misharin2017",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM1533894_LPM.PU.1.notx.C57BL6.peaks.txt.gz",
+      "sha256": "1ee0bf40e63f54f54cd1a8f57fc195db91a43a264db5d5b6f47c7d78ee0d3270",
+      "study_id": "Gosselin2014",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSE173970_RNAseq_samples_gene_counts.csv.gz",
+      "sha256": "e7e44080b22235b28e249b78f7d2ed0f843afed3a3a0640a7eb1ab08d0ab0333",
+      "study_id": "Doerr2022",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase1_v1/contrasts.tsv",
+      "sha256": "4244a9537b5a150b764cb5673dfbb7a51bbf7b8fbb86482c078ff9f541bedeb8",
+      "study_id": "RavelShared",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/id_map.tsv",
+      "sha256": "01bcd8fafb3a8079a7cc966ad32fca3d6f6beb53d6957d26c41c8356497deaa4",
+      "study_id": "RavelShared",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/origin_reference.tsv",
+      "sha256": "28df2435713c14c28b198124f47864da4d13814e4d72af29afd5f24dd793d988",
+      "study_id": "RavelShared",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/origin_summary.tsv",
+      "sha256": "d9ad04fa0d5d834f6fc1801a4b6d8622b2416b0884a49044556e2f6def6c4334",
+      "study_id": "RavelShared",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/recovered.tsv",
+      "sha256": "67f6546888a7d5aceb4d96379e2d1d10ef9f64237b2ffc292448c5c357a584da",
+      "study_id": "RavelShared",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase3_v1/overlap.tsv",
+      "sha256": "654de1984f524464d4f6d04722bd7f8d276057efe882ff4f4ccdb872ba8ae3f8",
+      "study_id": "RavelShared",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase3_v1/pairs.tsv",
+      "sha256": "37745142a6dca580707d4d46e28e4092a0fad7efa304b2f3444dcdb5d6003e3a",
+      "study_id": "RavelShared",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase3_v1/peaks.tsv",
+      "sha256": "bb60f7e763203b7496ca440ed964ec2f4d66959b34cc530c3b005315e379e8c2",
+      "study_id": "RavelShared",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase4_v1/concordance.tsv",
+      "sha256": "17977b17deb68842b2c4977a154525c25ac7752166211f81e7c24a8650ec8cd6",
+      "study_id": "RavelShared",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase4_v1/joined.tsv",
+      "sha256": "bdc6e009810dbc190a0e73ce488cf386673a17f2038c1765d211632602a81251",
+      "study_id": "RavelShared",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_detail_v1/loci.tsv",
+      "sha256": "65f392fcf2260e961a7f34f0f60c28190b39a59489cf9a679cf72e1a8b64081f",
+      "study_id": "RavelShared",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_detail_v1/locus_summary.tsv",
+      "sha256": "354845a82fa79413a4535950046f07399c0a843a47f1321b51ca56e581c8c9f7",
+      "study_id": "RavelShared",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_verify.py",
+      "sha256": "0b0bad9a9759ac7f1b6018fca193b8601a26f6dc440480ef4a828d4ec8320c33"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_B2_pestal_2025/dialogue_verify.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "verification.tsv",
+    "loci.png"
+  ],
+  "amendment_of": "Research Article/gate3_2R_B2_pestal_2025/dialogue_detail_v1.json",
+  "amendment_reason": "Add separate arithmetic checks and show missing Rarb placement explicitly. Detail results remain authoritative."
+}

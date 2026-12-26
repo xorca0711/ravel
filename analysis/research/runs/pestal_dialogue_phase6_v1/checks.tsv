@@ -1,0 +1,21 @@
+check	n	max_error
+B21 geometric mean contrast	42547	3.696695727306576e-15
+B60 geometric mean contrast	42547	4.1598668953923834e-15
+F4 geometric mean contrast	42547	3.635980405647388e-15
+F60 geometric mean contrast	42547	3.1086244689504383e-15
+B21 common matched ranks	10545	1.3877787807814457e-17
+B21 remove_time matched ranks	9946	7.632783294297951e-17
+B21 stable_1 matched ranks	156	2.7755575615628914e-17
+B21 stable_0.5 matched ranks	554	1.1102230246251565e-16
+B60 common matched ranks	10545	1.5265566588595902e-16
+B60 remove_time matched ranks	9946	8.326672684688674e-17
+B60 stable_1 matched ranks	40	2.7755575615628914e-17
+B60 stable_0.5 matched ranks	136	2.7755575615628914e-17
+F4 common matched ranks	10545	2.7755575615628914e-17
+F4 remove_time matched ranks	9946	1.249000902703301e-16
+F4 stable_1 matched ranks	131	0.0
+F4 stable_0.5 matched ranks	552	5.551115123125783e-17
+F60 common matched ranks	10545	2.7755575615628914e-17
+F60 remove_time matched ranks	9946	5.551115123125783e-17
+F60 stable_1 matched ranks	97	5.551115123125783e-17
+F60 stable_0.5 matched ranks	418	8.326672684688674e-17

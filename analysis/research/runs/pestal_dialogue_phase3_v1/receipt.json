@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase3_v1",
+  "owner": "Pe25-P01",
+  "contract": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase3_v1.json",
+  "contract_sha256": "c1097c99332ea79848862739bf047df93336534122faee61d1b6bba5c3611128",
+  "git_commit": "e0293b4c6b01eb2f909a20a4fbd4fb3ce0607119",
+  "started_at": "2026-12-25T08:54:13.496736+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase3.py",
+    "analysis/research/runs/pestal_dialogue_phase3_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/barton/GSE288282_antiGFP.vs.IgG.bed.gz",
+      "sha256": "1d4901ef5bea2bd1d82554576fcf0b181130ef0d7f97a4065d464700e4368e67",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/k50.umap.bed.gz",
+      "sha256": "2287369ebfa61f0dbff5cd5770d38b0686df6f216f9e16d9452bc7242daa5b20",
+      "study_id": "Umap",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/mm10-blacklist.v2.bed.gz",
+      "sha256": "febafb843c6df492f9a9fc418f8796762ee899d9864330fb509ae2d38ddc0b46",
+      "study_id": "Blacklist",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/mm10.2bit",
+      "sha256": "4de06ca0bfca5417ae3782c09cf2caf7afc97c190172f60dc07b783f1bc6f39d",
+      "study_id": "UCSC",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/mm10ToMm39.over.chain.gz",
+      "sha256": "5e7589d8374e299706b5ef0ef06dbbc5818f3bd0aef72003f2d3b767225af9a1",
+      "study_id": "UCSC",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/mm39ToMm10.over.chain.gz",
+      "sha256": "da8e150bf79ddaa763f8a0c1784fdb20b50be0aa13207b4c74de6d06d5c7d793",
+      "study_id": "UCSC",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/refGene.txt.gz",
+      "sha256": "fab8ea8282ea60cf6d9bd17ac3ef2c91bbf3abd47c3ca7c0054b3196a7276fa1",
+      "study_id": "UCSC",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM1533890_LPM.H3K27Ac.notx.C57BL6.regions.txt.gz",
+      "sha256": "38ddd8ce040cb853009fc9fc477978cec6137dc5809febfbad66eb0a7a1bca3d",
+      "study_id": "Gosselin2014",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM1533892_LPM.H3K4me2.notx.C57BL6.regions.txt.gz",
+      "sha256": "b93710581263f015739f1f080b39561836a9cf1f417fd0c643f486c1faa244f6",
+      "study_id": "Gosselin2014",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM1533894_LPM.PU.1.notx.C57BL6.peaks.txt.gz",
+      "sha256": "1ee0bf40e63f54f54cd1a8f57fc195db91a43a264db5d5b6f47c7d78ee0d3270",
+      "study_id": "Gosselin2014",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase3.py",
+      "sha256": "92f1424a8c5837f8f39505a2ccab93990da5fb29d9a608fdf412e1022591aec6"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase3_v1/peaks.tsv",
+      "sha256": "bb60f7e763203b7496ca440ed964ec2f4d66959b34cc530c3b005315e379e8c2"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase3_v1/pairs.tsv",
+      "sha256": "37745142a6dca580707d4d46e28e4092a0fad7efa304b2f3444dcdb5d6003e3a"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase3_v1/overlap.tsv",
+      "sha256": "654de1984f524464d4f6d04722bd7f8d276057efe882ff4f4ccdb872ba8ae3f8"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase3_v1/occupancy.png",
+      "sha256": "a734f4db8df794cbfc5e55e1ac16b2ec245d72ec0112e4e097f5f43a8b115a31"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-25T08:54:28.297910+00:00"
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase1_v1",
+  "owner": "Pe25-P01",
+  "contract": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase1_v1.json",
+  "contract_sha256": "16c5cce1084b8aae446a4f7e4bff4c546b66586474d572feb9095e21cdef61db",
+  "git_commit": "d8de84838f8de91725db0dd19f7fd1a5c13f957f",
+  "started_at": "2026-12-25T08:51:14.323271+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase1.py",
+    "analysis/research/runs/pestal_dialogue_phase1_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/roberts17_b1_withdrawal_exp1_r84_v1/withdrawal.tsv",
+      "sha256": "4cdb2429b6a985676910bbf4fe109b827d61c9b8d1f3bd0fe65d682ea1fde6fa",
+      "study_id": "Roberts2017",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/roberts17_b1_withdrawal_exp2_r84_v1/withdrawal.tsv",
+      "sha256": "3e26c02aed12224bbf3f0b966654414a7793eadaa2683f4f9a6e1a7fd5a30a70",
+      "study_id": "Roberts2017",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_transfer_v1/effects.tsv",
+      "sha256": "98690924f575ac7c077d6e43dfb057befa2f1d8990a50a9602059cd8210ebde6",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_regulatory_v1/effects.tsv",
+      "sha256": "3253c478cc913a139e7d61d044993a5c6e0e85909e225dd6c22cfa7ae6d18f4a",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase1.py",
+      "sha256": "1bd5ca801d1708ea216240ab65d36ee8704af1ce95f109885ab16f3da8c69b9d"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase1_v1/contrasts.tsv",
+      "sha256": "4244a9537b5a150b764cb5673dfbb7a51bbf7b8fbb86482c078ff9f541bedeb8"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase1_v1/clearance.png",
+      "sha256": "33ccf8243ffacf6315a0bf33ab84030f44124fbcde960cf5404bfdc7329d6c29"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-25T08:51:25.660598+00:00"
+}

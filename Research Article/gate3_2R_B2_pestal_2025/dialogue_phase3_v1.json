@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase3_v1",
+  "owner": "Pe25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Is peritoneal KLF2 occupancy concentrated at PU.1 positions within comparable marked chromatin?",
+  "decision": "Is peritoneal KLF2 occupancy concentrated at PU.1 positions within comparable marked chromatin? Use the direction, disagreement and sensitivity described in the plan to prioritize or narrow this interpretation.",
+  "strongest_rival": "Promoter proximity, mapping bias and shared regulatory chromatin can create apparent enrichment.",
+  "discriminator": "Use strict reciprocal mm39 and mm10 conversion. Compare overlap of KLF2 and matched windows with PU.1 peaks across chromatin and promoter strata. Report absolute fractions and reference selection losses.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_FEASIBILITY.md",
+    "Research Article/gate3_2R_B2_pestal_2025/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_B2_pestal_2025/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_B2_pestal_2025/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Earlier Pe25-P01 and corrected Roberts results were reviewed, including Timd4 and Klf2 effects, with the public headers and label records. This is outcome-exposed exploration.",
+  "biological_unit": "Combined native LCM peak intervals and separately called untreated LPM chromatin features. No replicate-level peak estimates.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Deposited records may be pools. Labels do not prove pairing. Reference and Pestal studies differ in design. Shared libraries, genes and genomic intervals are not new animals.",
+  "population_and_selection": "Combined native LCM peak intervals and separately called untreated LPM chromatin features. No replicate-level peak estimates.",
+  "contrast": "Use strict reciprocal mm39 and mm10 conversion. Compare overlap of KLF2 and matched windows with PU.1 peaks across chromatin and promoter strata. Report absolute fractions and reference selection losses.",
+  "endpoint": "Use strict reciprocal mm39 and mm10 conversion. Compare overlap of KLF2 and matched windows with PU.1 peaks across chromatin and promoter strata. Report absolute fractions and reference selection losses.",
+  "methods": "Use strict reciprocal mm39 and mm10 conversion. Compare overlap of KLF2 and matched windows with PU.1 peaks across chromatin and promoter strata. Report absolute fractions and reference selection losses. Details and thresholds are in the bound implementation and study plan.",
+  "missingness_and_exclusions": "Require matching inputs. Keep source-specific coverage and restrict to interpretable features as detailed in the code. No imputation of missing genes or sample labels.",
+  "multiplicity": "Descriptive comparisons with prespecified sensitivity summaries and no new significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Biological independence and selection into recovered samples limit inference.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Between-study spatial overlap does not imply causal order, shared alleles or cell-level occupancy.",
+  "stop_rule": "Stop for missing or mismatched required files or a failed numerical verification. Retain null and mixed directions.",
+  "inputs": [
+    {
+      "path": "raw_data/barton/GSE288282_antiGFP.vs.IgG.bed.gz",
+      "sha256": "1d4901ef5bea2bd1d82554576fcf0b181130ef0d7f97a4065d464700e4368e67",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/k50.umap.bed.gz",
+      "sha256": "2287369ebfa61f0dbff5cd5770d38b0686df6f216f9e16d9452bc7242daa5b20",
+      "study_id": "Umap",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/mm10-blacklist.v2.bed.gz",
+      "sha256": "febafb843c6df492f9a9fc418f8796762ee899d9864330fb509ae2d38ddc0b46",
+      "study_id": "Blacklist",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/mm10.2bit",
+      "sha256": "4de06ca0bfca5417ae3782c09cf2caf7afc97c190172f60dc07b783f1bc6f39d",
+      "study_id": "UCSC",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/mm10ToMm39.over.chain.gz",
+      "sha256": "5e7589d8374e299706b5ef0ef06dbbc5818f3bd0aef72003f2d3b767225af9a1",
+      "study_id": "UCSC",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/mm39ToMm10.over.chain.gz",
+      "sha256": "da8e150bf79ddaa763f8a0c1784fdb20b50be0aa13207b4c74de6d06d5c7d793",
+      "study_id": "UCSC",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/refGene.txt.gz",
+      "sha256": "fab8ea8282ea60cf6d9bd17ac3ef2c91bbf3abd47c3ca7c0054b3196a7276fa1",
+      "study_id": "UCSC",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM1533890_LPM.H3K27Ac.notx.C57BL6.regions.txt.gz",
+      "sha256": "38ddd8ce040cb853009fc9fc477978cec6137dc5809febfbad66eb0a7a1bca3d",
+      "study_id": "Gosselin2014",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM1533892_LPM.H3K4me2.notx.C57BL6.regions.txt.gz",
+      "sha256": "b93710581263f015739f1f080b39561836a9cf1f417fd0c643f486c1faa244f6",
+      "study_id": "Gosselin2014",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/barton/GSM1533894_LPM.PU.1.notx.C57BL6.peaks.txt.gz",
+      "sha256": "1ee0bf40e63f54f54cd1a8f57fc195db91a43a264db5d5b6f47c7d78ee0d3270",
+      "study_id": "Gosselin2014",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase3.py",
+      "sha256": "92f1424a8c5837f8f39505a2ccab93990da5fb29d9a608fdf412e1022591aec6"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase3.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "peaks.tsv",
+    "pairs.tsv",
+    "overlap.tsv",
+    "occupancy.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First descriptive extension under the published-data discussion plan."
+}

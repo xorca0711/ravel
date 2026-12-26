@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase8_v2",
+  "owner": "Pe25-P01",
+  "contract": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase8_v2.json",
+  "contract_sha256": "d679815bf9215227420ff7935ec537f783c59d734dcc736cbbe7be42dd15d7b7",
+  "git_commit": "55000ca5d795d15a8e7d8fdeff5b7f48b4e1e0fb",
+  "started_at": "2026-12-26T02:49:13.030963+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase8_v2.py",
+    "analysis/research/runs/pestal_dialogue_phase8_v2"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/barton/extensions/GSE173970_counts_matrix.xlsx",
+      "sha256": "66f9cb499b20bb093b3d671283af44ff22e7494be8d1e2ef85076da82f085aae",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/GSE173970_peak_annotation.xlsx",
+      "sha256": "1f953a2204493ef2991ddfc8b52dacb94e03ba04f7bc93499259a0021291da2e",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/GSM6138980_Peaks1_peaks.narrowPeak.gz",
+      "sha256": "da3dc69328a86ecd4bed398364f4544408a639cc94b837401a4135681c6c85f2",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/GSM6138982_Peaks2_peaks.narrowPeak.gz",
+      "sha256": "afe1354a30fbce5d6edb427a489105052f8d54817a866e1f0a7af4dcda4ceb4f",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/GRCm38.gtf.gz",
+      "sha256": "6d572c7a7f94d03e884853e1b8330d453a88d7c7c448549b61e967d2466c5665",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/GSE173970_RNAseq_samples_gene_counts.csv.gz",
+      "sha256": "e7e44080b22235b28e249b78f7d2ed0f843afed3a3a0640a7eb1ab08d0ab0333",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/review20261226/GSE173970.txt",
+      "sha256": "d913862c2e11e6dabbab444b74863d6fe29a3b27c0c6bdcafd6e4cb6cf23d54f",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_verify_v2/joined.tsv",
+      "sha256": "4e70079e32864547ce4f441679334fbe2173c0f9b2c9a92555c997e54943de15",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "AdultPanel",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/failed8_v1/receipt.json",
+      "sha256": "8f474042951322107532d33e3a749a741cab484c03c404727af6cff9269bbdba",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "failed_run",
+      "unit_ids": []
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase8_v2.py",
+      "sha256": "ffa56c50862727d9a67848686a6746c522825e39f7cb5d6b378838fd1b5e11d9"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_extension.py",
+      "sha256": "4c08c5a5a51feaf764672e53c9ff1a840a8c726b247dc8c6a358393eefc33b86"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase8_v2/features.tsv",
+      "sha256": "30a8379b306616fa17d3f40f38e56401d7451cad93fae3eba33b039860d3325e"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase8_v2/stage.tsv",
+      "sha256": "c63fc0cae7e6006619a6f72ee7ddc57d97f0f7a663d268975c7a17885c2b30a2"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase8_v2/context.tsv",
+      "sha256": "57c0cb93ac78ad1bce4d57bd09b695a8b437b2fc4cea975fab9e77cc3554d3ae"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase8_v2/peak_links.tsv",
+      "sha256": "20d65e7af831f8b896be16a84942269fd06a9351369dea314af6849c5aefa36f"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase8_v2/development.png",
+      "sha256": "c66c8ab32c3641e77eb2dac4e08b33ab66d24b746cca86000a2d152d1d59c1d9"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase8_v2/chromatin.png",
+      "sha256": "fedcea2dc4cfd4a44b3a1987768c1407ef95bcad42fe37133895795a42c3d972"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase8_v2/checks.tsv",
+      "sha256": "e816a1e5b3afa0715cc215eefc83780885797759e3006bab5d94c174b1e96e52"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase8_v2/failed_receipt.json",
+      "sha256": "8f474042951322107532d33e3a749a741cab484c03c404727af6cff9269bbdba"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-26T02:51:16.275111+00:00"
+}

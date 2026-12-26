@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase6_v1",
+  "owner": "Pe25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Does the Klf4-loss contrast resemble early donor-derived AMs more closely than recovery AMs?",
+  "decision": "Assess the following unresolved explanation after outcome-exposed public-data exploration. Does the Klf4-loss contrast resemble early donor-derived AMs more closely than recovery AMs?",
+  "strongest_rival": "Differential Siglec-F sorting and time-specific injury exposure can resemble an origin change.",
+  "discriminator": "Mean donor-minus-resident log2(CPM + 1) and rank agreement with Pestal KO minus WT per gene. Exclude both KLF and gate markers from correlations.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_SOURCES.md",
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_EXTENSIONS.md",
+    "Research Article/gate3_2R_B2_pestal_2025/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_B2_pestal_2025/EXTENSION_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Prior transfer, matched occupancy and adult lung results including Klf2 were inspected. Published group effects, metadata and file headers were visible before freeze. Exploratory only.",
+  "biological_unit": "First-injury libraries for two exposures and two stages from GSE134397. SC codes define omission blocks without claiming pairing. Four external Pestal libraries.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Use observed units. Reused libraries and datasets are shared evidence. Features, channels and time labels do not supply independent animals. No cross-study pooling.",
+  "population_and_selection": "First-injury libraries for two exposures and two stages from GSE134397. SC codes define omission blocks without claiming pairing. Four external Pestal libraries.",
+  "contrast": "Mean donor-minus-resident log2(CPM + 1) and rank agreement with Pestal KO minus WT per gene. Exclude both KLF and gate markers from correlations.",
+  "endpoint": "Mean donor-minus-resident log2(CPM + 1) and rank agreement with Pestal KO minus WT per gene. Exclude both KLF and gate markers from correlations.",
+  "methods": "Construct raw-count CPM donor vs resident contrasts per injury and time. Retain common symbols and inspect the effect of dropping SC codes and large shared time shifts. Exact selection rules, checks and plotting choices in the implementation and extension plan.",
+  "missingness_and_exclusions": "Require matching inputs. Keep source-specific coverage and restrict to interpretable features as detailed in the code. No imputation of missing genes or sample labels.",
+  "multiplicity": "Descriptive comparisons with prespecified sensitivity summaries and no new significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Biological independence and selection into recovered samples limit inference.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Do not infer composition, direct compensation or lineage from cross-study rank agreement.",
+  "stop_rule": "Hold a missing or nonidentifiable comparison. Preserve low detection, loss of matching, disagreement and empty strata. Stop on failed checks of source identity or arithmetic.",
+  "inputs": [
+    {
+      "path": "raw_data/barton/extensions/GSE134397_RNAseq_rawcounts_table.txt.gz",
+      "sha256": "3ba76ed7560a05a675cc3faac3936d30965320ff5abfae0f66eb6555f64382e4",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "McQuattie2021",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/review20261226/GSE134397.txt",
+      "sha256": "29820958d3b07be07982b3fff9ffd56ee83921dc6f15b68c806898008370c825",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "McQuattie2021",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/GRCm38.gtf.gz",
+      "sha256": "6d572c7a7f94d03e884853e1b8330d453a88d7c7c448549b61e967d2466c5665",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Ensembl90",
+      "unit_ids": []
+    },
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/effects.tsv",
+      "sha256": "7fe9c72689471f13aec7797ba6a3714878353ec78f2bd47a49f8cdf8ba1f7ea6",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Pestal2025",
+      "unit_ids": []
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase6.py",
+      "sha256": "b330a409d48b12d7cff709cfbfc803502a9388817c7c45743c006e5cee17bd55"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_extension.py",
+      "sha256": "4c08c5a5a51feaf764672e53c9ff1a840a8c726b247dc8c6a358393eefc33b86"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase6.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "libraries.tsv",
+    "comparison.tsv",
+    "genes.tsv",
+    "markers.tsv",
+    "origin.png",
+    "checks.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Initial extension of existing exploratory comparisons using additional public data."
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase8_v1",
+  "owner": "Pe25-P01",
+  "contract": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase8_v1.json",
+  "contract_sha256": "951190a728a4d34453fcb4a56c0889d0e33f3d2cf8ece8746f337db1a63b3a16",
+  "git_commit": "228a484782eaba37046b419ca7900430ea4dae6e",
+  "started_at": "2026-12-26T02:46:42.628564+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase8.py",
+    "analysis/research/runs/pestal_dialogue_phase8_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/barton/extensions/GSE173970_counts_matrix.xlsx",
+      "sha256": "66f9cb499b20bb093b3d671283af44ff22e7494be8d1e2ef85076da82f085aae",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/GSE173970_peak_annotation.xlsx",
+      "sha256": "1f953a2204493ef2991ddfc8b52dacb94e03ba04f7bc93499259a0021291da2e",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/GSM6138980_Peaks1_peaks.narrowPeak.gz",
+      "sha256": "da3dc69328a86ecd4bed398364f4544408a639cc94b837401a4135681c6c85f2",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/GSM6138982_Peaks2_peaks.narrowPeak.gz",
+      "sha256": "afe1354a30fbce5d6edb427a489105052f8d54817a866e1f0a7af4dcda4ceb4f",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/GRCm38.gtf.gz",
+      "sha256": "6d572c7a7f94d03e884853e1b8330d453a88d7c7c448549b61e967d2466c5665",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/GSE173970_RNAseq_samples_gene_counts.csv.gz",
+      "sha256": "e7e44080b22235b28e249b78f7d2ed0f843afed3a3a0640a7eb1ab08d0ab0333",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/review20261226/GSE173970.txt",
+      "sha256": "d913862c2e11e6dabbab444b74863d6fe29a3b27c0c6bdcafd6e4cb6cf23d54f",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Doerr2022",
+      "unit_ids": []
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_verify_v2/joined.tsv",
+      "sha256": "4e70079e32864547ce4f441679334fbe2173c0f9b2c9a92555c997e54943de15",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "AdultPanel",
+      "unit_ids": []
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase8.py",
+      "sha256": "b535e9cfe0a3b5a662b4b2ab0e3ad7048dbef9c173d7700e9ff0652326bbbbc0"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_extension.py",
+      "sha256": "4c08c5a5a51feaf764672e53c9ff1a840a8c726b247dc8c6a358393eefc33b86"
+    }
+  ],
+  "status": "execution_failed",
+  "outputs": [],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 1,
+  "error": "Missing file: features.tsv",
+  "finished_at": "2026-12-26T02:47:56.830256+00:00"
+}

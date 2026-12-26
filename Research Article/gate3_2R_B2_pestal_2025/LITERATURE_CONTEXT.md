@@ -1,5 +1,37 @@
 # Tissue competence, subset selection and the KLF2/KLF4 comparison
 
+## Results of the four proposed extensions · 26 December 2026
+
+The [pre-execution literature review](DIALOGUE_EXTENSIONS.md) motivated [Phases 5–8](EXTENSION_RESULTS.md). For Q4, the distal PU.1 excess was sensitive to matching accessible sites in Tang and in the additional [Lavin et al. ATAC tracks, Fig. 5A](https://doi.org/10.1016/j.cell.2014.11.018). For Q6, donor origin had no consistent *Klf2* direction across injuries. For Q1 and Q5, recovered Gata6-deficient macrophages and pharmacologically treated cocultures differed in their *Marco* response. For Q7, the three selected shared decreases were already detectable under prenatal Cebpb loss. Adult chromatin evidence distinguishes *Perp* and *Cpne5* from *Car4*. [Revised questions](README.md) retain the alternatives of cell selection and locus-specific regulation. The new comparisons reuse the original Pestal observations.
+
+## 26 December 2026 · How the public evidence changes the models
+
+[Study-by-study follow-up review](DIALOGUE_EXTENSIONS.md) · [Revised questions and models](README.md). Rosas et al. (2014) already distinguished TIM-4 retention on residual macrophages from abundance. Buechler et al. (2019) tested RAR-dependent maintenance in stromal coculture. Those results narrow Q1 and Q5 to mature uptake and early induction. Tang et al. (2020) offer resting accessibility for Q4, and McQuattie-Pimentel et al. (2021) offer earlier origin comparisons for Q6. The review lists exact figures, sample groups, repeated data sources and limits. The four analyses below retain their original interpretation scope.
+
+## What the external studies change · 25 December 2026
+
+| Primary evidence | Implication for interpreting the new comparisons |
+| --- | --- |
+| [Roberts et al. (2017), Figs. 2 and 6–7](https://doi.org/10.1016/j.immuni.2017.10.006) separately examine recognition of dying cells and responses to their contents. Pestal Figs. 3–5 measure acquisition, binding and induction. | The cross-study pattern includes *Socs3* alongside two receptors but splits *Dusp1* from those genes. The niche withdrawal response cannot stand in for deletion of KLF2 in mature cells. |
+| [Misharin et al. (2017), Fig. 7 and Table S5](https://pubmed.ncbi.nlm.nih.gov/28694385/) found convergence after prolonged residence following lung injury. | A late reference is a weak discriminator for new recruitment. The near-zero agreement limits one composition explanation without eliminating others. |
+| [Gosselin et al. (2014), Fig. 4C](https://pubmed.ncbi.nlm.nih.gov/25480297/) and [Pestal et al. (2025), Fig. 4B](https://doi.org/10.1084/jem.20240379) provide reciprocal motif observations. | The position comparison gives the strongest distance-stratified difference away from TSSs. Absence of a called PU.1 overlap at both mapped *Gata6* intervals cautions against a uniform recruitment model. |
+| [Dörr et al. (2022), Figs. 2D and 3](https://pubmed.ncbi.nlm.nih.gov/36112694/) distinguish adult CD11b strata in the transcriptome and examine functional consequences of losing C/EBPβ. | Comparing both strata with Pestal Table S5 reveals selective marker agreement. The gene-level contrast cannot test the PPARγ2 mechanism. |
+| [Han et al. (2026), Figs. 1 and 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13551560/) used joint phenotypes and lineage evidence. | Retain the alternative-route explanation. No new bulk score could supply the missing lineage endpoint. |
+
+[Four analyses and remaining questions](DIALOGUE_RESULTS.md) · [Public sources and versions](DIALOGUE_SOURCES.md). The earlier feasibility search was extended with targeted web, PubMed, article and GEO lookups on 25 December 2026. Published figures, abstracts, indexed full-text excerpts and deposited sample records were used. The new comparisons used the actual gene matrices, sequence annotation and interval files. Searches included the following queries.
+
+- `Cebpb AM CD11blow Pparg cell AM RNAseq C/EBPβ Dörr CD11bhigh loss alveolar macrophage 2022 Figure`
+- `Misharin SH_B_MoAM SH_B_TRAM 10 months differential expression alveolar macrophages GSE82158 Figure lineage`
+- `PU.1 LPM H3K4me2 Gosselin macrophage LPM Figure 4C KLF 2014 GSE62826`
+- `2025 2026 KLF2 compensates KLF4 alveolar macrophages KLF transcription factor lung signature differentiation Pestal`
+- `Roberts apoptotic macrophage Tlr9 Socs3 KLF2 Timd4 Marco figure 2017 Immunity`
+- `"10 mo" "Mo-AMs" "TR-AMs" Misharin 2017  differences  Figure 8 number genes post injury`
+- `"CD11b" "C/EBPβ" "Pparg" Fig. 2 RNAseq adult Cebpb knockout alveolar macrophages Dörr 2022 figure Fig. 4`
+- `2025 2026 peritoneal macrophage transcription factor PU.1 KLF2 Gata6 enhancer macrophages lysm 2026 tissue cell identity KLF2`
+- `2025 2026 KLF4 alveolar macrophage identity Klf2 CEBPB KO lipid metabolism alveolar macrophages transcriptional plasticity`
+
+[December literature and data review](DIALOGUE_FEASIBILITY.md) covers candidate PU.1, C/EBPβ and macrophage-origin references, with the interpretation limits for each comparison.
+
 **Question for interpreting B2.** A precursor can fail to sense a tissue cue, fail to enter or survive in a niche, or mature along a different route. Each would change the cells recovered from a cavity. The within-host competition, transfer, native binding and overexpression experiments address different parts of this problem.
 
 | Primary study and locator | Finding or alternative | Consequence for the planned analysis |

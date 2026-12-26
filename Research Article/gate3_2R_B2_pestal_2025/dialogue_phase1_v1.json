@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase1_v1",
+  "owner": "Pe25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Do clearance receptors track the same transcriptional shifts as inhibitory regulators?",
+  "decision": "Do clearance receptors track the same transcriptional shifts as inhibitory regulators? Use the direction, disagreement and sensitivity described in the plan to prioritize or narrow this interpretation.",
+  "strongest_rival": "Culture withdrawal, genotype, sorting and overexpression affect distinct populations and processes.",
+  "discriminator": "Compare seven log2 RNA differences spanning two culture exposures, Klf2 loss at input and day seven with WT omission sensitivity and two overexpression arms. Retain retinoid genes as context.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_FEASIBILITY.md",
+    "Research Article/gate3_2R_B2_pestal_2025/ANALYSIS_PLAN.md",
+    "Research Article/gate3_2R_B2_pestal_2025/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_B2_pestal_2025/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Earlier Pe25-P01 and corrected Roberts results were reviewed, including Timd4 and Klf2 effects, with the public headers and label records. This is outcome-exposed exploration.",
+  "biological_unit": "Each original library or culture pool remains in its experiment, with shared empty vector and unknown animal identities.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Deposited records may be pools. Labels do not prove pairing. Reference and Pestal studies differ in design. Shared libraries, genes and genomic intervals are not new animals.",
+  "population_and_selection": "Each original library or culture pool remains in its experiment, with shared empty vector and unknown animal identities.",
+  "contrast": "Compare seven log2 RNA differences spanning two culture exposures, Klf2 loss at input and day seven with WT omission sensitivity and two overexpression arms. Retain retinoid genes as context.",
+  "endpoint": "Compare seven log2 RNA differences spanning two culture exposures, Klf2 loss at input and day seven with WT omission sensitivity and two overexpression arms. Retain retinoid genes as context.",
+  "methods": "Compare seven log2 RNA differences spanning two culture exposures, Klf2 loss at input and day seven with WT omission sensitivity and two overexpression arms. Retain retinoid genes as context. Details and thresholds are in the bound implementation and study plan.",
+  "missingness_and_exclusions": "Require matching inputs. Keep source-specific coverage and restrict to interpretable features as detailed in the code. No imputation of missing genes or sample labels.",
+  "multiplicity": "Descriptive comparisons with prespecified sensitivity summaries and no new significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Biological independence and selection into recovered samples limit inference.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Transcriptional coherence cannot establish efferocytosis, basal RA necessity or post-maturation dependence.",
+  "stop_rule": "Stop for missing or mismatched required files or a failed numerical verification. Retain null and mixed directions.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/roberts17_b1_withdrawal_exp1_r84_v1/withdrawal.tsv",
+      "sha256": "4cdb2429b6a985676910bbf4fe109b827d61c9b8d1f3bd0fe65d682ea1fde6fa",
+      "study_id": "Roberts2017",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/roberts17_b1_withdrawal_exp2_r84_v1/withdrawal.tsv",
+      "sha256": "3e26c02aed12224bbf3f0b966654414a7793eadaa2683f4f9a6e1a7fd5a30a70",
+      "study_id": "Roberts2017",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_transfer_v1/effects.tsv",
+      "sha256": "98690924f575ac7c077d6e43dfb057befa2f1d8990a50a9602059cd8210ebde6",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_regulatory_v1/effects.tsv",
+      "sha256": "3253c478cc913a139e7d61d044993a5c6e0e85909e225dd6c22cfa7ae6d18f4a",
+      "study_id": "Pestal2025",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase1.py",
+      "sha256": "1bd5ca801d1708ea216240ab65d36ee8704af1ce95f109885ab16f3da8c69b9d"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase1.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "contrasts.tsv",
+    "clearance.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First descriptive extension under the published-data discussion plan."
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.dialogue_phase5b_v1",
+  "owner": "Pe25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Does the distal PU.1 overlap difference survive conditioning on exact-window ATAC intensity?",
+  "decision": "Assess the following unresolved explanation after outcome-exposed public-data exploration. Does the distal PU.1 overlap difference survive conditioning on exact-window ATAC intensity?",
+  "strongest_rival": "A selected subset with union peaks may behave differently from broadly accessible regions. Conditional selection can remove real biological differences.",
+  "discriminator": "Prior paired PU.1 differences by distance conditional on increasing agreement in both peritoneal BigWigs.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_SOURCES.md",
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_EXTENSIONS.md",
+    "Research Article/gate3_2R_B2_pestal_2025/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_B2_pestal_2025/EXTENSION_PLAN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Prior transfer, matched occupancy and adult lung results including Klf2 were inspected. Published group effects, metadata and file headers were visible before freeze. Exploratory only. Added post hoc after seeing the Tang result of 35 balanced distal pairs and a reversed difference. The supplementary tracks and metadata were available before inspecting Phase 5, their paired signal results had not been computed.",
+  "biological_unit": "The same reciprocally mapped mouse genomic window pairs from Phase 5, two peritoneal ATAC tracks, no new animal-level comparisons.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Use observed units. Reused libraries and datasets are shared evidence. Features, channels and time labels do not supply independent animals. No cross-study pooling.",
+  "population_and_selection": "The same reciprocally mapped mouse genomic window pairs from Phase 5, two peritoneal ATAC tracks, no new animal-level comparisons.",
+  "contrast": "Prior paired PU.1 differences by distance conditional on increasing agreement in both peritoneal BigWigs.",
+  "endpoint": "Prior paired PU.1 differences by distance conditional on increasing agreement in both peritoneal BigWigs.",
+  "methods": "Compare positive track areas per 200 bp across both files with within-track ratios bounded at twofold, with fourfold and square-root-of-two sensitivity, leave one chromosome out and cross-tabulate Tang support. Exact selection rules, checks and plotting choices in the implementation and extension plan.",
+  "missingness_and_exclusions": "Require matching inputs. Keep source-specific coverage and restrict to interpretable features as detailed in the code. No imputation of missing genes or sample labels.",
+  "multiplicity": "Descriptive comparisons with prespecified sensitivity summaries and no new significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Biological independence and selection into recovered samples limit inference.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Dependent sensitivity using the same outcomes, no inference of direction, co-binding or causal effect.",
+  "stop_rule": "Hold a missing or nonidentifiable comparison. Preserve low detection, loss of matching, disagreement and empty strata. Stop on failed checks of source identity or arithmetic.",
+  "inputs": [
+    {
+      "path": "raw_data/barton/extensions/GSM1545949_MA_g09_ATAC_Perit1.bigWig",
+      "sha256": "67d96c6ef4513a7aa15d2ffa6417dabdc6aa0e7dd6131fb54e3c1ec0d670b9d3",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Lavin2014",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/extensions/GSM1545950_MA_g10_ATAC_Perit2.bigWig",
+      "sha256": "a06a89f29ec2c29d32e514d70ed8c3052a0a5ea65ce84e7c975105de9df226cf",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Lavin2014",
+      "unit_ids": []
+    },
+    {
+      "path": "raw_data/barton/review20261226/GSE63338.txt",
+      "sha256": "233bcb0c7d779e8f57cfbafa5bf8dc69f2c936b2a4f15ad209d267776ad6698b",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "Lavin2014",
+      "unit_ids": []
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase5_v1/paired_accessibility.tsv",
+      "sha256": "4aa33b7b5dac72bf5dd0dddf6f89edaef87f27287c77efa5e9953ebebd9361cc",
+      "role": "context",
+      "exposure": "exposed",
+      "independence": "unknown",
+      "study_id": "phase5",
+      "unit_ids": []
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase5b.py",
+      "sha256": "ede604c8a3af51d746033df04df44775d3fc710749f95ecb06ff7c63e2e3e405"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_common.py",
+      "sha256": "c51e061bf55d4e6497143754a0cf4cd9450d0b8e073946e157834ba198d7a736"
+    },
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/dialogue_extension.py",
+      "sha256": "4c08c5a5a51feaf764672e53c9ff1a840a8c726b247dc8c6a358393eefc33b86"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_B2_pestal_2025/dialogue_phase5b.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "areas.tsv",
+    "sensitivity.tsv",
+    "tracks.png",
+    "checks.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "Added post hoc after seeing the Tang result of 35 balanced distal pairs and a reversed difference. The supplementary tracks and metadata were available before inspecting Phase 5, their paired signal results had not been computed."
+}
