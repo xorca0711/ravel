@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-12-27 — Mu extension sequence
+
+The [five-phase plan](Research%20Article/gate3_2R_C1_mu_2026/DIALOGUE_FEASIBILITY.md#execution-order) orders the eight questions by data readiness. Next verify Fig. 7f normalization and donor grouping for a descriptive contract. Serial transplantation can proceed independently. The bulk and single-nucleus studies use separate samples, and the latter still lacks a mouse key. Close with the existing transfer and blockade evidence. No new estimates, claims or external settings changed.
+
 ## 2026-12-27 — Independent review of the restructuring
 
 The [question matrix and arithmetic checks](docs/audits/2026-12-26-repository-review/README.md#numerical-evidence)

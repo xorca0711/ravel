@@ -33,6 +33,8 @@ Extended Data Fig. 1 supplies cytokine readouts for four combinations of stem-ce
 
 ## Interpretation and open questions
 
+The [five-phase plan for eight questions](DIALOGUE_FEASIBILITY.md#execution-order) starts with lung morphology after lineage transfer and blood reconstitution after serial transplantation. Bulk chromatin and single-nucleus comparisons can proceed independently. The final phase asks which effects have been observed in recipients and which would require a new challenge.
+
 Recall may depend on priming in HSCs, differentiated myeloid cells or both. The aging and transfer experiments then ask how altered myeloid supply, inflammatory activity within macrophages and amplification in a young recipient contribute. Continued hematopoietic SIRT3 expression leaves persistence after withdrawal open.
 
 ## Figures and supporting documentation
