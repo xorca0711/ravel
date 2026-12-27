@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.recall_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "After prior skin inflammation, is the mouse Wtap wound response different, and how comparable are the clinically clear human AD groups with different local outcomes?",
+  "decision": "Assess whether Wtap RNA supports a history-dependent response in this system and whether clinical strata could support a subsequent ExL molecular contrast.",
+  "strongest_rival": "Baseline library heterogeneity and differences in immune activity or treatment histories may mimic persistent epithelial changes.",
+  "discriminator": "Vary scaling and baseline references and retain library ranges. Recompute between-outcome clinical comparisons within therapy and sex and at a common biopsy site.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RECALL_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_NINE.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RELAPSE.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Known prior S4, S4B and S6C summaries, panel annotation multiplicity, Table I scores and outcomes, Phase 9 and prior paper findings. No independence or confirmation.",
+  "biological_unit": "Mouse RNA or pooled ATAC library without identified animals, and one clinical entry per ExL participant.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Shared Naik libraries across frozen analyses, repeated IDs and windows. Clinical pairs share participants. No pooling across sources.",
+  "population_and_selection": "All versioned identifiers in the named panel. Day 30 baseline and wound at 6 or 12 h. All 24 clinical keys for accounting and 22 evaluable outcomes.",
+  "contrast": "Post-inflammatory minus control RNA difference at wound minus day 30 difference. Compare overall severity in later relapsers versus nonrelapsers.",
+  "endpoint": "Log2 normalized RNA, ATAC proxy percentile differences, clinical follow-up frequencies, severity medians and fractions of higher clinical scores.",
+  "methods": "Retain all Wtap, Mettl3, Ythdc1, Krt1, Flg, S100a9 and Aim2 records. Compare MOR, total scaling, library combinations, both baseline alternatives and ATAC widths. Ties count half in within-stratum clinical pairs. Remove each person to assess sensitivity.",
+  "missingness_and_exclusions": "Keep zero expression and mapping gaps. Discontinued outcomes excluded from clinical contrasts. No imputation of unlinked molecular measurements.",
+  "multiplicity": "Fixed descriptive panel with all times, windows, scales and both severity measures. No hypothesis tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "No identified mouse effect, human rechallenge, recurrence prediction, molecular relapse association or mechanism. RNA and ATAC ranks do not measure barrier repair or methylation.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/naik2017_s4_recall_description_v1/gene_effects.tsv.gz",
+      "sha256": "432e7e2893683ac68cbc6a54226eb977953fec90542f9992af3c8dea57c2176b",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/naik2017_s4b_baseline_reference_v1/reference_effects.tsv.gz",
+      "sha256": "00660e567a0e92ac60850c99946f1d8fe3c07b5d5cd6a87011ce1c942b5d7440",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/naik2017_s6c_d180_proxy_v1_retry1/gene_window_map.tsv.gz",
+      "sha256": "62160bdb49084a8e3da43ae12648f61898503bd392f24a8313c8cda358b52c96",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/naik2017_s6c_d180_proxy_v1_retry1/window_effects.tsv.gz",
+      "sha256": "e39a2896724ff075935b22ff74e5d790189555d29c57f14f67444717216c7bdf",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/p9/relapse_key.tsv",
+      "sha256": "97e3c8ae7ca1b4cc5c55e39b93e754dfab24693e3029902ced48b9aad62cec9d",
+      "study_id": "PMID40562080",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_recall.py",
+      "sha256": "4be86ba9b1a84aeb490f5af2c3ab7d2c41d07c6c481ce33691dbb09104d10db4"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_recall.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "rna.tsv",
+    "response.tsv",
+    "accessibility.tsv",
+    "followup.tsv",
+    "clinical.tsv",
+    "overlap.tsv",
+    "comparisons.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
