@@ -6,6 +6,8 @@
 
 **The published clinical key is available.** The missing component is a verified expression matrix with sample and cell labels that join to that key. The proposed association remains unestimated. The clinical counts below are published findings.
 
+**Follow-up to qualification.** The [clinical analysis](DIALOGUE_RECALL.md) now quantifies overlap and the sensitivity of overall severity comparisons using Table I. No cell-by-biopsy expression join was established. The [proposed within-person hypothesis](DIALOGUE_RECALL.md#a-narrower-hypothesis) additionally requires paired uninvolved skin. The clinical endpoint in this cohort is spontaneous local recurrence.
+
 ## What the study supplies
 
 [Subclinical inflammation precedes atopic dermatitis relapses](https://www.sciencedirect.com/science/article/pii/S0091674925006864), final article, J Allergy Clin Immunol 156 (2025), 1234–1246.e9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/40562080/).

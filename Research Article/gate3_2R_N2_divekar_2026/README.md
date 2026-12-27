@@ -59,6 +59,8 @@ Early proximity is consistent with m⁶A machinery acting during establishment. 
 
 **What survived donor matching?** All six eligible donors showed a more positive WTAP lesion contrast in KC5 than KC4. KC5 itself changed little at the median in the four donors with shared depth. Relative position changed the interpretation of superficial FLG, while S100A9 remained higher across the sampled regions. No expression matrix linked to later relapse was verified. [Phase 9 results](DIALOGUE_NINE.md) · [Clinical source review](DIALOGUE_RELAPSE.md) · [Figures 17–19](../../analysis/research/runs/dv26_nineplates_v2/Di26_Phase9.pdf)
 
+**Does the WTAP difference survive recovery?** In a mouse wound model, Wtap rose in both groups. Changing the baseline libraries reversed the apparent history effect. The day 30 difference in relative accessibility near Wtap was more consistent, but both day 180 ranges included zero. In a separate human remission cohort, 15 of 22 evaluable people had an opposite-outcome counterpart of the same sex and treatment at the cubital fossa. The next test is whether the difference between two granular states persists at a healed site relative to matched uninvolved skin. [Phase 8D and 9B evidence](DIALOGUE_RECALL.md) · [Figures 20–21](../../analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf)
+
 ![WTAP across granular states with fixed donors and depth matching](../../analysis/research/runs/dv26_nineplates_v2/Di26_F17.png)
 
 ![Matched keratinocyte expression and captured cell fractions](../../analysis/research/runs/dv26_adplates_v1/Di26_F12.png)

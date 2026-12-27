@@ -1,5 +1,13 @@
 # Current project state
 
+## 2026-12-27 — Divekar 8D and 9B, response to injury and local relapse
+
+[Results and refined hypothesis](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RECALL.md) · [Design and sources](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RECALL_PLAN.md) · [Figures 20–21](analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf)
+
+The 8D mouse comparison reused Naik libraries. Wtap RNA rose after wounding in both groups. The response contrast was sensitive to baseline choice despite a day 30 ATAC rank difference. The human 9B clinical comparison used 22 evaluable outcomes, with only 15 people represented in same-treatment, same-sex cubital-fossa comparisons. No ExL-linked expression matrix was verified. Direct server access had DNS failures. The GitHub comparison showed no file differences between available integration base 0e92d653 and main 2435aa29.
+
+Next obtain authorized ExL-linked counts and cell annotations for a descriptive recurrence analysis. Test human persistence separately using paired former lesions and uninvolved sites through recovery, then a matched challenge with functional barrier measurements. No scientific promotion or independent replication.
+
 ## 2026-12-27 — Divekar Phase 9, skin differentiation and relapse
 
 [Results and receipts](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_NINE.md) · [Source qualification](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RELAPSE.md) · [Figures 17–19](analysis/research/runs/dv26_nineplates_v2/Di26_Phase9.pdf)

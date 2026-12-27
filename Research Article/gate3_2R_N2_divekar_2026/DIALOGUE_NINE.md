@@ -2,6 +2,8 @@
 
 **Di26-P01 · Phases 9A–C · 27 December 2026 · Exploratory analysis**
 
+[Follow-up on prior inflammation and relapse](DIALOGUE_RECALL.md) · [Figures 20–21](../../analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf). A mouse wound comparison and the clinical part of 9B have since been analyzed. Both direct human molecular questions remain open.
+
 [Three-page figure PDF](../../analysis/research/runs/dv26_nineplates_v2/Di26_Phase9.pdf) · [Tan comparison](DIALOGUE_TAN.md) · [Phase 8](DIALOGUE_SKIN.md) · [Relapse evidence](DIALOGUE_RELAPSE.md) · [Execution records](#execution-records)
 
 **The clearest WTAP result is a difference between two granular cell states.** In all six people with enough cells from both states, the lesion-associated change in normalized WTAP RNA was more positive in KC5 than KC4. A consistent increase in KC5 itself had much weaker support. The spatial analysis identifies a second reason for caution. The sign of the superficial FLG difference depended on how the epidermis was sampled. S100A9 remained higher at every depth examined.

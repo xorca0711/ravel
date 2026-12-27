@@ -1,5 +1,7 @@
 # Divekar extension figures
 
+[Figures 20–21](../../analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf) · [Inflammatory history and relapse](DIALOGUE_RECALL.md)
+
 [Combined figures 1–15](../../analysis/research/runs/dv26_adplates_v1/Divekar_figures.pdf) · [Integrated report](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf) · [Skin report](../../analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf) · [Phases 6–8](../../analysis/research/runs/dv26_publication_v1/Divekar_followup.pdf) · [Figures 8–11](#figure-8-track-agreement) · [Reproduction gallery](FIGURES.md)
 
 The [article renderer](dialogue_publication.py) uses the repository palette and the [Nb3 publication format](../gate2_N2_nabhan_2026/FIGURES.md). Each figure has a concise caption, panel letters and labeled axes, with vector PDF, editable SVG and 300-dpi PNG versions. Dense points are rasterized where needed. [Contract](Di26.publication_v1.json) · [Receipt](../../analysis/research/runs/dv26_publication_v1/receipt.json) · [Phases 0–5](DIALOGUE_RESULTS.md) · [Phases 6–8](DIALOGUE_FOLLOWUP.md)
@@ -161,3 +163,19 @@ A–C show paired RNA changes in fixed-width bands and traced epidermal halves. 
 The lines trace the outer edge and approximate inner boundary drawn from low-resolution histology. Each scale bar represents five spot spacings. Tissue sections have different orientations and thicknesses. The maps provide a check on the traces and spot locations without assigning precise cell layers.
 
 [Vector PDF](../../analysis/research/runs/dv26_nineplates_v2/Di26_F19.pdf) · [SVG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F19.svg) · [PNG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F19.png) · [Tables and interpretation](DIALOGUE_NINE.md) · [Renderer](dialogue_nine_plates_v2.py)
+
+## Figure 20. Mouse epidermal responses to a common wound
+
+![Wtap response and accessibility](../../analysis/research/runs/dv26_recallplates_v1/Di26_F20.png)
+
+A and B separate the change after wounding from the difference between inflammatory histories. C shows relative ATAC ranks at two widths. D places Wtap alongside five other genes with sufficient expression. All seven Flg records remain in the tables.
+
+[Vector PDF, page 1](../../analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf#page=1) · [SVG](../../analysis/research/runs/dv26_recallplates_v1/Di26_F20.svg) · [PNG](../../analysis/research/runs/dv26_recallplates_v1/Di26_F20.png) · [Tables and interpretation](DIALOGUE_RECALL.md) · [Renderer](dialogue_recall_plates.py)
+
+## Figure 21. Clinical overlap after local clearance
+
+![Relapse counts and overall clinical severity](../../analysis/research/runs/dv26_recallplates_v1/Di26_F21.png)
+
+A and B describe reported recurrence and group composition. C compares overall severity under different restrictions. The same participant may contribute to several comparisons. WTAP was unavailable for these participants.
+
+[Vector PDF, page 2](../../analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf#page=2) · [SVG](../../analysis/research/runs/dv26_recallplates_v1/Di26_F21.svg) · [PNG](../../analysis/research/runs/dv26_recallplates_v1/Di26_F21.png) · [Tables and interpretation](DIALOGUE_RECALL.md) · [Renderer](dialogue_recall_plates.py)
