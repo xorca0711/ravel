@@ -1,0 +1,526 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Nb3-D6.standard_d_v1",
+  "owner": "Nb3-D6",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "How can the Nabhan gallery show the original comparisons in Ravel D while preserving the plotted units and uncertainty?",
+  "decision": "Render the current gallery from deposited plots and values. Keep each original comparison available and label the displayed unit.",
+  "strongest_rival": "Treating genes, libraries or reused observations as independent replicates could produce misleading error bars.",
+  "discriminator": "Preserve matched relationships, summaries, missing entries and sensitivity ranges. Do not introduce new precision estimates.",
+  "evidence_refs": [
+    "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+    "Research Article/gate2_N2_nabhan_2026/reports/FOLLOWUP_RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Existing charts, source values and outcomes were visible before this display-only update.",
+  "biological_unit": "Organoid wells, published effects, gene pairs, samples, sections and donors as specified per panel. Technical wells can share a preparation.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Same-source display. Components reuse the original study samples and contrasts.",
+  "population_and_selection": "All currently illustrated comparisons in the Nabhan study gallery, retaining its original exclusions.",
+  "contrast": "Keep the published Ravel contrasts, within-study directions and comparison units identified in the panel captions.",
+  "endpoint": "Epithelial identity, niche readouts, source and sensitivity comparisons for the reproduction and Nb3-D1 through D7. Nb3-D6 is the gallery custodian only.",
+  "methods": "Transfer numeric vector layers to D and remap their existing linear heat scales, maintaining coordinates, text and original markers. Update warm colour references.",
+  "missingness_and_exclusions": "Keep the source detection and eligibility rules. Leave missing values absent or marked. No imputation.",
+  "multiplicity": "Display of existing results only. No new tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Use the source summaries. Omission ranges quantify sensitivity. No new inferential uncertainty.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "The original interpretation limits apply. This display creates no independent observations or new biological evidence.",
+  "stop_rule": "Stop on missing inputs or mismatched page inventory. Keep all legacy evidence intact.",
+  "inputs": [
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_F01_imaging.svg",
+      "sha256": "87bbb9e004afd3c924617bd0c9df8d867ee6d1410715c2c1de4ed1a1150c1e56",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_F01_imaging.pdf",
+      "sha256": "016a65f599db017f591dde389d544c760c0a686a9850942af243dd35d0bfe2e8",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_F02_source_concordance.svg",
+      "sha256": "be0d90d336f1d5be7864c7bef85a9f130e928e397889471e9bf74cccc7a3ffcc",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_F02_source_concordance.pdf",
+      "sha256": "d5204d02304339f7c2e63d6249f42a63f7e32b55e8ce0d06ee8cd6cc35331dda",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_F03_fixed_panels.svg",
+      "sha256": "ab9ff40d781ccd4714fb7c958949250a859a31b7e74ffc9aa2a8ebb2151b72a5",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_F03_fixed_panels.pdf",
+      "sha256": "0f7e84fc4d70d93f1b32ed15f82fbb0f6a9e1c75982612fb53918c038541c1f0",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_F04_paired_niche.svg",
+      "sha256": "3ed4ac3f2437a054042ad22ae0bcb516634b671e30c5940219070b66e71e343c",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_F04_paired_niche.pdf",
+      "sha256": "0cbc17d225db8b98e4d6f13f338912d8b09905760df49a9b38130bced3bdffc5",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_F05_candidate_patterns.svg",
+      "sha256": "acdb4d9e6ae49e0928dc6f7c36ac97432a52075442862be33b81684efdcdf1b5",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_F05_candidate_patterns.pdf",
+      "sha256": "0ddd63c757cfb7e510edf68c8b217f3a1bfa1f66161109a4dc1f859f58def8f6",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_F06_receptor_context.svg",
+      "sha256": "0e15143d3ffec50293dfdbdfaba411580d62e7f8928b7a88f3a74e1862559ab6",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_F06_receptor_context.pdf",
+      "sha256": "32586e1b93c8bdab9f8753dc4dce6f71310a22a2afa1f77f2d62ce8f6a3a9d5f",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/followup_v1/Nb3_F07_followup_sensitivity.svg",
+      "sha256": "b26f68a0748fca6e856a50ec24d5667ad69fcc3b51e21100de2661b38f9d6724",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/followup_v1/Nb3_F07_followup_sensitivity.pdf",
+      "sha256": "29f7d14fd62a3a2efc006496772ca1ea79e656d4cdd1fde84b3ab4a7181d527c",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/followup_v1/Nb3_F08_hallmark_context.svg",
+      "sha256": "4ec528521c9f05f964b0799f7b1841420ec5464c796d31768f2702eeba56e91e",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/followup_v1/Nb3_F08_hallmark_context.pdf",
+      "sha256": "e6688171b06577232987ce03fb37e1e70881fc5e0f71752b6a0c97ca344f6088",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/E5_external_v2/Nb3_F09_E5_external_pilot.svg",
+      "sha256": "c6af5eac473b7eeb42ce7c29b85aca41b4c4f9af1b24da4553c3fd4946e5b88d",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/E5_external_v2/Nb3_F09_E5_external_pilot.pdf",
+      "sha256": "b8ea4a7db55adba2f9afeb409edf18456e0116064ecef5fe70ca6e1dc86248fd",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery_v4/Nb3_F10_human.svg",
+      "sha256": "9cb11881353a084074e3b370a4ae3f1bb8077cc45e2cae9b820de4350da55d4d",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery_v4/Nb3_F10_human.pdf",
+      "sha256": "c9e805f51fa17dfc500eeb54ec891d220e7761a5295bc8954b55ad21ac7c40f4",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery_v4/Nb3_F11_mouse.svg",
+      "sha256": "e3e89267f1dfdcaf6ce07914a55274c947d5c2fd3a926dee8095fb933dc068a5",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery_v4/Nb3_F11_mouse.pdf",
+      "sha256": "b7cee697784a7031ff0768ade7d91bca650c93748d15bfcfea4757710ecba279",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery_v4/Nb3_F12_binding.svg",
+      "sha256": "8f084e9b66ac3164d84b9e76bc98710fc8286d3b04356c3bd465e5897906d804",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery_v4/Nb3_F12_binding.pdf",
+      "sha256": "4dea030a55d00c51860290906b33bd84604aad775e5fe4f258d76cf3fd42735e",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery34_v1/Nb3_F13_matching.svg",
+      "sha256": "4ea0b37c99cf445376627198de7fa1ca73936af2fb859f2072cd74b4b1b8ecbd",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery34_v1/Nb3_F13_matching.pdf",
+      "sha256": "d43ba74e2cf1537ecbe850f3ee4943bae505466de6e89e97499aad34e32d6a38",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery34_v1/Nb3_F14_spatial.svg",
+      "sha256": "2b3ecb789514d8e1c5ec107cbdd3e1a10049d75144ff1e95ac9d3574d7b2e065",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery34_v1/Nb3_F14_spatial.pdf",
+      "sha256": "7b208b82b1a2d560dd93ead63a99f39a9b56241968fa81b0eeae9370e32be2bb",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery34_v1/Nb3_F15_sensitivity.svg",
+      "sha256": "1ea46631eed2c356a104a5978c166f9c897a6fd93fe49520fdbbea812ab84e64",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery34_v1/Nb3_F15_sensitivity.pdf",
+      "sha256": "0b31abdb33249d90f3507c882cf9c7d10bdf2398562f8b766a81ab0c54ca87f1",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery57_v1/Nb3_F16_chromatin.svg",
+      "sha256": "f1779e20bbb43e1246a4cc288793a6d7ff96e5ef546eb0f7c8c04bbcd0a480f8",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery57_v1/Nb3_F16_chromatin.pdf",
+      "sha256": "995ab86449565279d11306f2892f851ec72913601001f997eeb7c0aba3d0a902",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery57_v1/Nb3_F17_time.svg",
+      "sha256": "5e145dfce74f7e39f34a9fc3349507a0be1bc5793d094b2b06632ef949e8e9f2",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery57_v1/Nb3_F17_time.pdf",
+      "sha256": "1979888297a763dcaa43badab5df2903e1ad0ba5887fc266b4c489c25ecb2270",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery57_v1/Nb3_F18_sections.svg",
+      "sha256": "9d719858f4db813d996b918024861b54a28f5084adcdea9c84f3c1e64e4f73e7",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery57_v1/Nb3_F18_sections.pdf",
+      "sha256": "a9157574aa507397c654a87184fd6c2fedc5ab39b979e5caf43534078521c1d5",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery57_v1/Nb3_F19_autophagy.svg",
+      "sha256": "325ab6f6b5c7948f194371f586a3ed99f59db7b62ed0b0d7ab4ddf1bf0d087bd",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/nb3_gallery57_v1/Nb3_F19_autophagy.pdf",
+      "sha256": "44ab97aba900b366012a291d922f8bcc313e55353a8c17d88a38ba5e8638f91c",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_S01_QC_and_scaling.svg",
+      "sha256": "b02226aa02f37dfdc47d5ad83de1416818696a6940e801ca413e6389853637b4",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_S01_QC_and_scaling.pdf",
+      "sha256": "7ace542507deb3ef349b5f1f7e027fc07eb7368eeea56227fb9461f5598235fa",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_S02_source_components_and_budding.svg",
+      "sha256": "09eaaba5955ba1544780feef7a16336db31800cfd43fcec63a49f66839269ede",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/Nb3_S02_source_components_and_budding.pdf",
+      "sha256": "99306720f1563cd207d0fe274a8c4ed2f8061644777b958d34041758b765d9e6",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/S03_layout_v2/Nb3_S03_depth_and_influence.svg",
+      "sha256": "590d2156c65f71c417525ef9e768ee650a0543e4affab894a98553bb0fd3133d",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "Research Article/gate2_N2_nabhan_2026/figures/publication_v1/S03_layout_v2/Nb3_S03_depth_and_influence.pdf",
+      "sha256": "3ce58f4f188636acb0a5ec135139e2740456ec39a25e61d6dcd46dbdbceaa168",
+      "study_id": "Nb3",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "analysis/scripts/standard_gallery_v1.py",
+      "sha256": "1980bee9ab3c99e3b994cfee946679a1e9869d117fca0096696a394be64d9e33"
+    },
+    {
+      "path": "analysis/lib/figure_style_v1.py",
+      "sha256": "06c11cc3df678d958d5a7bca506718bb3df869b883d324ce795c6c20ffde6f87"
+    },
+    {
+      "path": "analysis/config/figure_style_v1.json",
+      "sha256": "24bc3ec8bfb96b287cf9be97f13614a84683e7927483b173f3acf8c2c0bb1618"
+    },
+    {
+      "path": "analysis/lib/figure_layers_v1.py",
+      "sha256": "d86e84319253166ce4a8d964742b3021acae6911fe71b316bf657a33b19ea04e"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "analysis/scripts/standard_gallery_v1.py",
+  "arguments": [
+    "Research Article/gate2_N2_nabhan_2026/standard_d_v1.json",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "Nabhan_gallery.pdf",
+    "Nb3_F01_imaging.pdf",
+    "Nb3_F01_imaging.svg",
+    "Nb3_F01_imaging.png",
+    "Nb3_F02_source_concordance.pdf",
+    "Nb3_F02_source_concordance.svg",
+    "Nb3_F02_source_concordance.png",
+    "Nb3_F03_fixed_panels.pdf",
+    "Nb3_F03_fixed_panels.svg",
+    "Nb3_F03_fixed_panels.png",
+    "Nb3_F04_paired_niche.pdf",
+    "Nb3_F04_paired_niche.svg",
+    "Nb3_F04_paired_niche.png",
+    "Nb3_F05_candidate_patterns.pdf",
+    "Nb3_F05_candidate_patterns.svg",
+    "Nb3_F05_candidate_patterns.png",
+    "Nb3_F06_receptor_context.pdf",
+    "Nb3_F06_receptor_context.svg",
+    "Nb3_F06_receptor_context.png",
+    "Nb3_F07_followup_sensitivity.pdf",
+    "Nb3_F07_followup_sensitivity.svg",
+    "Nb3_F07_followup_sensitivity.png",
+    "Nb3_F08_hallmark_context.pdf",
+    "Nb3_F08_hallmark_context.svg",
+    "Nb3_F08_hallmark_context.png",
+    "Nb3_F09_E5_external_pilot.pdf",
+    "Nb3_F09_E5_external_pilot.svg",
+    "Nb3_F09_E5_external_pilot.png",
+    "Nb3_F10_human.pdf",
+    "Nb3_F10_human.svg",
+    "Nb3_F10_human.png",
+    "Nb3_F11_mouse.pdf",
+    "Nb3_F11_mouse.svg",
+    "Nb3_F11_mouse.png",
+    "Nb3_F12_binding.pdf",
+    "Nb3_F12_binding.svg",
+    "Nb3_F12_binding.png",
+    "Nb3_F13_matching.pdf",
+    "Nb3_F13_matching.svg",
+    "Nb3_F13_matching.png",
+    "Nb3_F14_spatial.pdf",
+    "Nb3_F14_spatial.svg",
+    "Nb3_F14_spatial.png",
+    "Nb3_F15_sensitivity.pdf",
+    "Nb3_F15_sensitivity.svg",
+    "Nb3_F15_sensitivity.png",
+    "Nb3_F16_chromatin.pdf",
+    "Nb3_F16_chromatin.svg",
+    "Nb3_F16_chromatin.png",
+    "Nb3_F17_time.pdf",
+    "Nb3_F17_time.svg",
+    "Nb3_F17_time.png",
+    "Nb3_F18_sections.pdf",
+    "Nb3_F18_sections.svg",
+    "Nb3_F18_sections.png",
+    "Nb3_F19_autophagy.pdf",
+    "Nb3_F19_autophagy.svg",
+    "Nb3_F19_autophagy.png",
+    "Nb3_S01_QC_and_scaling.pdf",
+    "Nb3_S01_QC_and_scaling.svg",
+    "Nb3_S01_QC_and_scaling.png",
+    "Nb3_S02_source_components_and_budding.pdf",
+    "Nb3_S02_source_components_and_budding.svg",
+    "Nb3_S02_source_components_and_budding.png",
+    "Nb3_S03_depth_and_influence.pdf",
+    "Nb3_S03_depth_and_influence.svg",
+    "Nb3_S03_depth_and_influence.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "New display-only gallery combining prior runs. All scientific contrasts and original evidence stay frozen."
+}
