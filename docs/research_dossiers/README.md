@@ -55,7 +55,7 @@ explanations and proposed comparisons. Dated reviews retain their original scope
 
 **November 2026 registrations.** [A33](A33.md), [A34](A34.md) and [A35](A35.md) develop distinct DuPage-derived Treg comparisons. [A36](A36.md) develops the Navarro-derived question about later neuronal output after transient IL-10 exposure. The [question homes](../../RQ_Specified/README.md#current-questions) link their current evidence.
 
-**Question records.** all [37 question homes](../../RQ_Specified/README.md) have a local README, literature context and visual hypothesis. These central dossiers retain the full scientific argument; current result reports and amendments own the measured evidence. Wp score corrections supersede affected earlier summaries; registration is not acceptance.
+**Question records.** all 45 question homes are listed in [RQ_Specified](../../RQ_Specified/README.md). The 37 homes of A0–A36 have a local README, literature context and visual hypothesis; the eight package-held homes of A37–A44 have a README alone. These central dossiers retain the full scientific argument; current result reports and amendments own the measured evidence. Wp score corrections supersede affected earlier summaries; registration is not acceptance.
 
 **Historical review coverage.** The [7 October readiness review](../audits/2026-10-07-repository-readiness/REPORT.md) and its [31-question review ledger](../audits/2026-10-07-repository-readiness/QUESTION_REVIEW.md) describe the October checkpoint.
 
@@ -67,7 +67,7 @@ The [3 October source-mapping closeout](source_mapping_closeout_2026-10-03/READM
 records the bounded recovery task and the work deferred at that checkpoint.
 Current owner pages record subsequent reviews and remaining evidence limits.
 
-All 45 current questions remain available; A37–A44 are package-held, so their dossiers link to the Nabhan 2026, Pestal 2025 and Mu 2026 packages in place of a question home; A24–A27 derive from Nb5, A28–A30 from Wp, proposed A31 from the Nb4-P09 functional-endpoint extension, and proposed A32 from Yd1-P02's joint matrix/mature-output question. Registration is not acceptance.
+All 45 current questions remain available; A37–A44 are package-held, so their dossiers link to the Nabhan 2026, Pestal 2025 and Mu 2026 packages, and their question homes are pointer pages holding no evidence of their own; A24–A27 derive from Nb5, A28–A30 from Wp, proposed A31 from the Nb4-P09 functional-endpoint extension, and proposed A32 from Yd1-P02's joint matrix/mature-output question. Registration is not acceptance.
 The canonical register owns question identity; these dossiers develop the missing
 scientific discriminator and experimental bridge. A completed computational
 analysis is not an experiment-ready hypothesis. Published background and

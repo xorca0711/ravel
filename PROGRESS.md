@@ -1,5 +1,26 @@
 # Current project state
 
+## 2026-12-27 — Question homes for the package-held entries A37–A44
+
+Each package-held question now has a home in
+[RQ_Specified](RQ_Specified/README.md#all-45-current-questions) beside the A0–A36 homes, at the
+owner's request. Each home is a pointer page: it carries the question, a table saying where the
+evidence lives, a link to the dossier that holds the pinned working hypothesis, and the
+measurement that would settle the question. It carries no numbers, tables or figures, so the
+paper package stays the only copy of the evidence and nothing in the home can drift from it.
+The working hypothesis is linked rather than repeated, because a second copy would drift from
+the hash the registry pins and a reworded one fails the governance check by design.
+
+The registry is unchanged: the entries stay package-held, each guide still names the paper
+package as its entry point, and no check was loosened or added. Nothing in the governance code
+knows about these folders; the repository validator checks their links and anchors like any
+other page.
+
+Three statements that were already stale were corrected with this pass: the topic map and
+AI_CONTEXT said 37 question homes, and the dossier index said all 37 homes carry a literature
+context and a visual hypothesis, which is true of A0–A36 and not of the eight new homes. No
+analysis, claim, number or question ID changed.
+
 ## 2026-12-27 — Package-held questions A42–A44
 
 Three questions from the December Mu 2026 round are

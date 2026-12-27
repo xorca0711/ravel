@@ -42,7 +42,9 @@ gates in the order they opened.
 
 **Where it stands.** The [article index](Research%20Article/README.md) covers
 38 papers, and the [question register](RESEARCH_QUESTIONS.md) holds 45 questions,
-A0–A44. A0–A36 were developed in [RQ_Specified](RQ_Specified/README.md).
+A0–A44. A0–A36 were developed in [RQ_Specified](RQ_Specified/README.md), which lists
+all 45; the homes of A37–A44 are pointer pages, because their evidence stays in the
+packages.
 [A37–A44](RESEARCH_QUESTIONS.md#package-held-research-questions-a37a44) came from the
 Nabhan 2026, Pestal 2025 and Mu 2026 rounds. Their evidence stays in those paper
 packages, where new questions are now developed.
