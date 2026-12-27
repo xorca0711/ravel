@@ -65,6 +65,12 @@ Direct H9 reanalysis still needs a public release and key for PRJNA1477060. Phas
 
 [Eight questions and twelve figures](Research%20Article/gate3_2R_B2_pestal_2025/README.md) · [Estimates, amendments and receipts](Research%20Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md). Accessibility matching attenuated distal PU.1 overlap, with a reversal in 35 Tang pairs and +2.94 points in 136 Lavin pairs. Injury references gave mixed origin differences. *Marco* diverged between genetic and pharmacological comparisons. Three selected adult decreases were present at E18 after Cebpb loss. Five receipts verified, including the post hoc ATAC check. Phase 7 v1 stopped on missing probe IDs and Phase 8 v1 on scaffold annotations. Both v2 runs retain the failures. The first CI checkout lacked two derived tables because their names matched raw-data ignore rules. Both tables are now explicitly tracked at their recorded hashes.
 
+**Wording correction, 27 December 2026.** "Attenuated" is too strong for these
+pairs. The distal PU.1 excess has not been shown to survive accessibility
+matching, and these two strictest sets are too small to show how much of it
+accessibility explains. The [wider matched set](Research%20Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md)
+of 1,072 Lavin pairs gave +4.29 points. The entry above is kept as written.
+
 Next obtain stage-matched Klf4 loss before ordering lung factors and direct mature-cell uptake before inferring clearance. Recipient pairing and cell fate remain unverified. No claim grade or external settings changed.
 
 ## 2026-12-26 — Pestal question development and source review
