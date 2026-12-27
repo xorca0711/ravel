@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mu26-P01.dialogue_layout_v1",
+  "owner": "Mu26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Q5. How much of the observed T3 contrast remains after balancing marker groups and depth?",
+  "decision": "Make the original descriptive contrasts legible on page eight.",
+  "strongest_rival": "Recipient effects could reflect cell mixture, dose history or systemic response during continuing exposure. Concordant ranked changes can be driven by individual libraries.",
+  "discriminator": "Show all original marker definitions and depth filters without recomputation.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_FEASIBILITY.md",
+    "Research Article/gate3_2R_C1_mu_2026/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_C1_mu_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "All numerical results and the original gallery were visible. This amendment changes only presentation.",
+  "biological_unit": "Published recipient or preparation measurement, promoter or barcode within a deposited library. Unknown source clustering.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Each figure reuses the stated source run. No new replication or animal-level pairing. Five reference slots per target can reuse promoters.",
+  "population_and_selection": "Same lineage-negative marrow barcodes, two deposited genotype files, all original marker classes.",
+  "contrast": "Display original raw, class-balanced and depth-balanced file differences.",
+  "endpoint": "Mean barcode-level panel fragment rate per 10000 fragments.",
+  "methods": "Use the unchanged archived marker and depth values. Set the keys below the divider and annotate signed differences. Preserve other pages, grouping, sources and interpretation.",
+  "missingness_and_exclusions": "Retain all plotted marker groups, including unassigned barcodes.",
+  "multiplicity": "Descriptive endpoints and contrasts only. No significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Source clustering or biological replication unresolved. No population intervals or tests.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "A blockade-sensitive phenotype does not demonstrate direct mediation of T3, recipient memory, or epithelial repair. Repeated-source visualization only.",
+  "stop_rule": "Stop if the source does not have nine pages. Do not change any underlying estimand or numerical table.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/mu26d_gallery_v1/Mu_2026_gallery.pdf",
+      "sha256": "5695410bfd6fd73129c5a2173cf97d0889a3f20a55bc90e42baebf179d4217a9",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_fragments_v1/composition.tsv",
+      "sha256": "f9ff9bb0e25c59f0f53d613a80e0ad7a780996963bedb04955d4378945f47230",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_fragments_v1/standardized.tsv",
+      "sha256": "b6a54413d30559cb6f63163f4cbc457f910094332b582738347f3e2fa6d14360",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_marrow_layout.py",
+      "sha256": "cdf2f87ce358ebc29396ecc900bb1469ce9c246dc971d0a3fb4e406450415150"
+    },
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_gallery.py",
+      "sha256": "dac6d866bd7d5b2be33a8367e7a9113f466a14e9ff0d5120ae95d8a77dc2c154"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_C1_mu_2026/dialogue_marrow_layout.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "marrow.pdf",
+    "marrow.png",
+    "Mu_2026_gallery.pdf"
+  ],
+  "amendment_of": "Research Article/gate3_2R_C1_mu_2026/dialogue_gallery_contract_v1.json",
+  "amendment_reason": "Supersedes the layout of Figure 8 and the assembled PDF only. A rule overlapped the legends in the first version. Show archived differences beside the points."
+}
