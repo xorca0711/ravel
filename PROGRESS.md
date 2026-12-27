@@ -1,5 +1,11 @@
 # Current project state
 
+## 2026-12-27 — WTAP and inflammatory memory
+
+[Biological reassessment](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_MECHANISM.md) · [Primary studies and search record](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_MECHANISM_SOURCES.md)
+
+Numerical extensions paused. The closest skin precedent is a meeting abstract on METTL3. Whether WTAP acts during the first AD flare to alter later barrier repair remains open. Next revisit the timing question when fuller skin evidence separates initial injury, recovery and recall. No new analysis, registered question or claim promotion. During review Git could not resolve github.com. The GitHub connector verified that main 16ce49e7 and integrated 8d6df869 had identical files. The earlier numerical history needs its original commit IDs preserved when Git transport returns.
+
 ## 2026-12-27 — Divekar Phase 10, skin state identity and barrier recovery
 
 [Results](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_TEN.md) · [Source decisions](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_TEN_PLAN.md) · [Figures 22–23](analysis/research/runs/dv26_tenplates_v1/Di26_phase10.pdf)

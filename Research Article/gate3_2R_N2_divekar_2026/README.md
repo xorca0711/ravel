@@ -31,6 +31,8 @@ Ravel extracted author-reported enrichment scores and proximity-labeling hit lis
 
 ## Interpretation and open questions
 
+**What might an epidermal cell remember after a flare?** The [three-part literature review](DIALOGUE_MECHANISM.md) separates a change in RNA methylation during inflammation, a regulatory state retained after recovery and a different response to later injury. Mouse skin studies support the last step. A role for WTAP in establishing that state in atopic dermatitis remains a hypothesis. [Primary sources and limits](DIALOGUE_MECHANISM_SOURCES.md)
+
 Early proximity is consistent with m⁶A machinery acting during establishment. The order of protein recruitment remains open. The eight-day CLTA assay reports median fluorescence. Culture-level gated counts or source fractions would show how many cells reopened the reporter. Results for endogenous repeats remain published observations, with related HERV-H evidence pointing to a different role in an open chromatin state. [Results](RESULTS.md) · [Literature and HERV-H comparison](LITERATURE.md)
 
 ## Seven questions about epigenetic memory
