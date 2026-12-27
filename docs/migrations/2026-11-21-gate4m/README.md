@@ -14,6 +14,16 @@ The [article roadmap](../../../Research%20Article/README.md#gate-4-topic-centere
 
 **Owner review.** The proposed Damani-specific second-move rule checks the first record in the intermediate source revision, the source bytes from both revisions, the file at its final path and the absence of both archived originals. The gate rejects unrelated chains, duplicate endpoints and further moves. Archive records can be verified through both original addresses. The runner refuses replay through migrated paths. PR review governs acceptance of this change.
 
+## Historical cross-references
+
+Ten links in the original Naik, Nagaraja and Damani–Yokota records point to
+directories that predate Gate 4M. The preserved files have the following locations.
+
+| Former directory | Corresponding records |
+|---|---|
+| `ungated_arozamena_2026_inflammatory_memory` | [Original overview](../../../Research%20Article/gate4M_05_arozamena_2026/HISTORICAL_PACKAGE_OVERVIEW.md) · [Question connections](../../../Research%20Article/gate4M_05_arozamena_2026/RQ_CONNECTIONS.md) · [Accessibility results](../../../Research%20Article/gate4M_05_arozamena_2026/ACCESSIBILITY_RESULTS.md) |
+| `ungated_damani_yokota_2026` | [Original paper entry](../../../Research%20Article/gate4M_04_damani_yokota_2026/HISTORICAL_PAPER_POINTER.md) · [Original discordance question](../../../Research%20Article/gate4M_04_damani_yokota_2026/rq_discordance/HISTORICAL_QUESTION_POINTER.md) |
+
 ## Verification against main
 
 At `9ffb1d1`, every Damani source path on main (`544c7bb`) had a Gate 4M counterpart. Comparing unfiltered Git blob bytes confirmed 125 identical files. The remaining file was the paper README with the revised reading classification. The equivalent Nagaraja inventory found 87 identical files and accounted for the two navigation pages above. The old Nagaraja directory had no remaining tracked files.

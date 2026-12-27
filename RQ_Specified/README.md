@@ -1,6 +1,14 @@
 # Research question homes
 
-All **37 canonical questions (A0–A36)** have a dedicated home here. Folder presence
+**Earlier working area.** The A-series questions were developed here from September
+to November 2026. The folders are kept as the record and still hold those results.
+New question work happens in the [paper packages](../Research%20Article/README.md),
+beside the analyses it comes from. The [question register](../RESEARCH_QUESTIONS.md)
+remains the current list of question identities, because the paper packages cite
+those IDs.
+
+**A0–A36** each have a dedicated home here. The package-held entries **A37–A41**
+do not: their evidence stays in the paper package that produced it. Folder presence
 does not imply completed analysis, scientific acceptance or experimental readiness.
 The [canonical register](../RESEARCH_QUESTIONS.md) owns identity; the
 [registry](../analysis/research/registry.json) binds each home, context and figure.
@@ -54,7 +62,8 @@ The confirmed agenda groups questions by what the existing evidence allows.
 two completed studies worth discussing. **Waiting on data** identifies a
 missing measurement or link. **Retired** applies to further analysis of the
 current material. The last group identifies a measurement or comparison that
-could reopen each question. All 37 questions, evidence records and scientific assessments
+could reopen each question. The five package-held entries registered on 27 December are
+all waiting on data. All 42 questions, evidence records and scientific assessments
 remain in place.
 
 | Carried question | Current evidence |

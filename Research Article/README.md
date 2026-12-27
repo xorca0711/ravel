@@ -1,5 +1,7 @@
 # Research articles and reading roadmap
 
+The gate number says why a paper is being read. It is not a grade of evidence. Gate 1 covers lung injury and repair, Gate 2 what shapes the outcome, and Gate 3 cytokine and regulatory T-cell control. Gate 4 takes one topic at a time, starting with inflammatory memory (4M). The gates opened in that order, and the nine-paper second round of Gate 3 followed Gate 4M in late November 2026. [How the project developed](../README.md#how-the-project-developed)
+
 Use this index to find a paper, its measured results and the evidence behind each figure. The original lung-repair sequence and the Gate 4 topic series have separate identifiers. [Machine-readable roadmap](ROADMAP.json) · [Question index](../RQ_Specified/README.md) · [Current project state](../PROGRESS.md)
 
 | Looking for | Entry point |
@@ -66,16 +68,6 @@ The **Gate 4M · Epigenetic & Inflammatory Memory** series asks what a tissue re
 | [4M-04 · Damani–Yokota et al. (2026)](gate4M_04_damani_yokota_2026/README.md) | Lung macrophage abundance and molecular state after type 2 inflammation, with tissue tolerance assessed in a separate challenge | [DY1 synthesis](gate4M_04_damani_yokota_2026/ANALYSIS_INVENTORY_AND_SYNTHESIS_2026-10-30.md) · [Figure gallery](gate4M_04_damani_yokota_2026/FIGURES.md) |
 | [4M-05 · Arozamena et al. (2026)](gate4M_05_arozamena_2026/README.md) | How stem-cell and dedifferentiated intestinal lineages recover after irradiation and respond to a second injury | Full read pending. [Existing four-locus comparison](gate4M_05_arozamena_2026/ACCESSIBILITY_RESULTS.md) · [Figure gallery](gate4M_05_arozamena_2026/FIGURES.md) |
 
-### Historical cross-references
-
-Ten links in the original Naik, Nagaraja and Damani–Yokota records point to
-directories that predate Gate 4M. The preserved files have the following locations.
-
-| Former directory | Corresponding records |
-|---|---|
-| `ungated_arozamena_2026_inflammatory_memory` | [Original overview](gate4M_05_arozamena_2026/HISTORICAL_PACKAGE_OVERVIEW.md) · [Question connections](gate4M_05_arozamena_2026/RQ_CONNECTIONS.md) · [Accessibility results](gate4M_05_arozamena_2026/ACCESSIBILITY_RESULTS.md) |
-| `ungated_damani_yokota_2026` | [Original paper entry](gate4M_04_damani_yokota_2026/HISTORICAL_PAPER_POINTER.md) · [Original discordance question](gate4M_04_damani_yokota_2026/rq_discordance/HISTORICAL_QUESTION_POINTER.md) |
-
 <a id="ungated-source-papers"></a>
 
 ## Studies outside the reading sequence
@@ -95,7 +87,9 @@ Peng, Murthy, Schmid and Merino contribute data and comparisons outside the numb
 
 The [reading records](#order-and-status) track the owner’s study notes, and the [study inventory](#studies-with-executed-analyses) links completed analyses and remaining source limitations. Naik, Nagaraja and Damani–Yokota have measured results and galleries in Gate 4M. Cowley’s overview connects its published regions to the Naik analysis. Arozamena is queued for a full read. Its existing analyses remain available in the paper package. The Saxton IL-10, DuPage and Zhang packages also report completed comparisons. The separate Niethamer/S1 cytokine-phase and D1 lung-Treg pilots remain unrun.
 
-Earlier ordering decisions are retained below and in the [historical index](INDEX_HISTORY_2026-11-02.md). The [Saxton migration record](../docs/migrations/2026-11-10-saxton-gate3a/README.md) and the [Gate 4M relocation record](../docs/migrations/2026-11-21-gate4m/README.md) identify where archived evidence now lives.
+<a id="historical-cross-references"></a>
+
+Earlier ordering decisions are retained below and in the [historical index](INDEX_HISTORY_2026-11-02.md). The [Saxton migration record](../docs/migrations/2026-11-10-saxton-gate3a/README.md) and the [Gate 4M relocation record](../docs/migrations/2026-11-21-gate4m/README.md) identify where archived evidence now lives, including the [current locations of ten older links](../docs/migrations/2026-11-21-gate4m/README.md#historical-cross-references).
 
 <details>
 <summary>Historical comparison sequence and cross-field reading candidates</summary>

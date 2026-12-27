@@ -1,5 +1,25 @@
 # Current project state
 
+## 2026-12-27 — Project history in the root README
+
+The [root README](README.md#how-the-project-developed) now explains how the reading
+gates developed, what each covers and where the work stands. It also states the
+revised research interests. The [article index](Research%20Article/README.md) opens
+with the same gate order. [RQ_Specified](RQ_Specified/README.md) is marked as the
+earlier working area. The question register stays canonical, and new question work
+happens in the paper packages.
+
+Dates and counts come from the repository record. The reasoning given for Gate 4,
+the second round of Gate 3 and the October rename is wording the owner agreed on
+27 December. Earlier records did not state it. The "Where it stands" paragraph is
+now written against the merged register: 38 papers and 42 questions, A0–A41, with
+A37–A41 package-held in the Nabhan 2026 and Pestal 2025 packages. "Recent work" now
+also names the Mu 2026 round, from that package's own results.
+The [structure guide](docs/guides/REPOSITORY_STRUCTURE.md) still
+describes the question homes as the current entry point and needs the owner's
+review before it changes.
+No file moved. No analysis, claim, number or question ID changed.
+
 ## 2026-12-27 — Four-gallery review and Pestal S6
 
 [Updated S6](analysis/research/runs/pe25_standard_s6_v2/Pe25_S06.pdf) groups WT and KO libraries and labels each value on one sequential scale. The renderer checked all 48 labels and the unchanged first 17 pages. The [current index](analysis/research/runs/ravel_d_audit_v2/page_index.tsv) verifies the four books. Local Git could not resolve GitHub, so publication uses the GitHub connector with matching file trees and distinct commit IDs. Review alongside [the Divekar comparison](https://github.com/xorca0711/ravel/pull/208). Before extending the palette to older galleries, check the measurement unit, scale and preserved figure records. No external settings changed.
