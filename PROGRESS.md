@@ -15,9 +15,9 @@ the second round of Gate 3 and the October rename is wording the owner agreed on
 now written against the merged register: 38 papers and 42 questions, A0–A41, with
 A37–A41 package-held in the Nabhan 2026 and Pestal 2025 packages. "Recent work" now
 also names the Mu 2026 round, from that package's own results.
-The [structure guide](docs/guides/REPOSITORY_STRUCTURE.md) still
-describes the question homes as the current entry point and needs the owner's
-review before it changes.
+The [structure guide](docs/guides/REPOSITORY_STRUCTURE.md) now
+gives the question inventory to the register, a one-sentence correction the owner
+approved on 27 December.
 No file moved. No analysis, claim, number or question ID changed.
 
 ## 2026-12-27 — Four-gallery review and Pestal S6
