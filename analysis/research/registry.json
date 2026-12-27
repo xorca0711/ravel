@@ -588,6 +588,56 @@
         "RQ_Specified/A36_aged_il10_sustained_neuronal_output/FIGURES.md",
         "Research Article/gate3_12_navarro_negredo_2026/QUESTION_DEVELOPMENT_20261110.md"
       ]
+    },
+    {
+      "id": "A37",
+      "card": "RESEARCH_QUESTIONS.md#a37",
+      "dossier": "docs/research_dossiers/A37.md",
+      "evidence": [
+        "Research Article/gate2_N2_nabhan_2026/README.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/PHASE57_RESULTS.md",
+        "Research Article/gate2_N2_nabhan_2026/DATASETS.md"
+      ]
+    },
+    {
+      "id": "A38",
+      "card": "RESEARCH_QUESTIONS.md#a38",
+      "dossier": "docs/research_dossiers/A38.md",
+      "evidence": [
+        "Research Article/gate2_N2_nabhan_2026/README.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_DESIGN.md"
+      ]
+    },
+    {
+      "id": "A39",
+      "card": "RESEARCH_QUESTIONS.md#a39",
+      "dossier": "docs/research_dossiers/A39.md",
+      "evidence": [
+        "Research Article/gate2_N2_nabhan_2026/README.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/PHASE57_RESULTS.md",
+        "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md"
+      ]
+    },
+    {
+      "id": "A40",
+      "card": "RESEARCH_QUESTIONS.md#a40",
+      "dossier": "docs/research_dossiers/A40.md",
+      "evidence": [
+        "Research Article/gate3_2R_B2_pestal_2025/README.md",
+        "Research Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md",
+        "Research Article/gate3_2R_B1_roberts_2017/RESULTS.md"
+      ]
+    },
+    {
+      "id": "A41",
+      "card": "RESEARCH_QUESTIONS.md#a41",
+      "dossier": "docs/research_dossiers/A41.md",
+      "evidence": [
+        "Research Article/gate3_2R_B2_pestal_2025/README.md",
+        "Research Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md",
+        "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md"
+      ]
     }
   ],
   "article_candidates": [
@@ -1308,7 +1358,8 @@
       "evidence": [
         "Research Article/gate3_2R_C1_mu_2026/LITERATURE_CONTEXT.md",
         "Research Article/gate3_2R_C1_mu_2026/RESULTS.md",
-        "Research Article/gate3_2R_C1_mu_2026/CLOSEOUT.md"
+        "Research Article/gate3_2R_C1_mu_2026/CLOSEOUT.md",
+        "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md"
       ]
     },
     {
@@ -1738,6 +1789,21 @@
     "Research Article/gate3_2R_C1_mu_2026/s1_contract_v1.json",
     "Research Article/gate3_2R_C1_mu_2026/s2_contract_v1.json",
     "Research Article/gate3_2R_C1_mu_2026/s3_contract_v1.json",
+    "Research Article/gate3_2R_C1_mu_2026/dialogue_lung_contract_v1.json",
+    "Research Article/gate3_2R_C1_mu_2026/dialogue_context_contract_v1.json",
+    "Research Article/gate3_2R_C1_mu_2026/dialogue_blood_contract_v1.json",
+    "Research Article/gate3_2R_C1_mu_2026/dialogue_fragments_contract_v1.json",
+    "Research Article/gate3_2R_C1_mu_2026/dialogue_promoters_contract_v1.json",
+    "Research Article/gate3_2R_C1_mu_2026/dialogue_gallery_contract_v1.json",
+    "Research Article/gate3_2R_C1_mu_2026/dialogue_layout_contract_v1.json",
+    "Research Article/gate3_2R_C1_mu_2026/dialogue_publication_contract_v1.json",
+    "Research Article/gate3_2R_C1_mu_2026/dialogue_sem_contract_v1.json",
+    "Research Article/gate2_N2_nabhan_2026/standard_d_v1.json",
+    "Research Article/gate3_2R_B2_pestal_2025/standard_d_v1.json",
+    "Research Article/gate3_2R_B2_pestal_2025/standard_s6_v2.json",
+    "Research Article/gate3_2R_N2_divekar_2026/standard_d_v1.json",
+    "Research Article/gate3_2R_C1_mu_2026/standard_d_audit_v1.json",
+    "Research Article/gate3_2R_C1_mu_2026/standard_d_audit_v2.json",
     "Research Article/gate3_2R_C1_mu_2026/s4_rna_contract_v1.json",
     "Research Article/gate3_2R_C1_mu_2026/s4_rna_figure_contract_v1.json",
     "Research Article/gate3_2R_C2_song_2024/contracts/S0.v1.json",
@@ -1847,7 +1913,21 @@
     "Research Article/gate3_2R_N2_divekar_2026/Di26.adcells_v1.json",
     "Research Article/gate3_2R_N2_divekar_2026/Di26.adpairs_v1.json",
     "Research Article/gate3_2R_N2_divekar_2026/Di26.addepth_v1.json",
-    "Research Article/gate3_2R_N2_divekar_2026/Di26.adplates_v1.json"
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.adplates_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tan_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tanplot_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.granular_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.location_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.location_v2.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.support_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.nineplates_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.nineplates_v2.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.recall_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.recallplates_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tenskin_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tenskin_v2.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tencontext_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tenplates_v1.json"
   ],
   "frozen_source_tables": {
     "Research Article/gate3_2R_M2_ma_2025/source/fig7_pixel_readback_v1.tsv": "analysis/research/runs/m2_ma_2025_s4_fig7_v1/receipt.json",
@@ -2129,6 +2209,21 @@
     "analysis/research/runs/pestal_lung_v1/receipt.json",
     "analysis/research/runs/pestal_route_v1/receipt.json",
     "analysis/research/runs/pestal_figures_v1/receipt.json",
+    "analysis/research/runs/mu26d_lung_v1/receipt.json",
+    "analysis/research/runs/mu26d_context_v1/receipt.json",
+    "analysis/research/runs/mu26d_blood_v1/receipt.json",
+    "analysis/research/runs/mu26d_promoters_v1/receipt.json",
+    "analysis/research/runs/mu26d_fragments_v1/receipt.json",
+    "analysis/research/runs/mu26d_gallery_v1/receipt.json",
+    "analysis/research/runs/mu26d_layout_v1/receipt.json",
+    "analysis/research/runs/mu26d_publication_v1/receipt.json",
+    "analysis/research/runs/mu26d_sem_v1/receipt.json",
+    "analysis/research/runs/nb3_standard_d_v1/receipt.json",
+    "analysis/research/runs/pe25_standard_d_v1/receipt.json",
+    "analysis/research/runs/pe25_standard_s6_v2/receipt.json",
+    "analysis/research/runs/di26_standard_d_v1/receipt.json",
+    "analysis/research/runs/ravel_d_audit_v1/receipt.json",
+    "analysis/research/runs/ravel_d_audit_v2/receipt.json",
     "analysis/research/runs/mu2026_s1_v1/receipt.json",
     "analysis/research/runs/mu2026_s2_v1/receipt.json",
     "analysis/research/runs/mu2026_s3_v1/receipt.json",
@@ -2232,7 +2327,18 @@
     "analysis/research/runs/dv26_adcells_v1/receipt.json",
     "analysis/research/runs/dv26_adpairs_v1/receipt.json",
     "analysis/research/runs/dv26_addepth_v1/receipt.json",
-    "analysis/research/runs/dv26_adplates_v1/receipt.json"
+    "analysis/research/runs/dv26_adplates_v1/receipt.json",
+    "analysis/research/runs/dv26_tan_v1/receipt.json",
+    "analysis/research/runs/dv26_tanplot_v1/receipt.json",
+    "analysis/research/runs/dv26_granular_v1/receipt.json",
+    "analysis/research/runs/dv26_location_v2/receipt.json",
+    "analysis/research/runs/dv26_support_v1/receipt.json",
+    "analysis/research/runs/dv26_nineplates_v2/receipt.json",
+    "analysis/research/runs/dv26_recall_v1/receipt.json",
+    "analysis/research/runs/dv26_recallplates_v1/receipt.json",
+    "analysis/research/runs/dv26_tenskin_v2/receipt.json",
+    "analysis/research/runs/dv26_tencontext_v1/receipt.json",
+    "analysis/research/runs/dv26_tenplates_v1/receipt.json"
   ],
   "infrastructure_paths": [
     "analysis/lib/research_governance.py",
@@ -2624,6 +2730,46 @@
       "source_revision": "fcf1c39bcc8849013b3800a2d7c798faa887b371",
       "schematic_sha256": "17984396a646c0f2e5d3c5311133ce0a5e381e513c73bc6632bd94ccaef5fc80",
       "hypothesis_sha256": "f948a3606995150928f3759768b184d8adcb3e42040b4dcd432ac8b6aaa90ae4"
+    },
+    {
+      "question": "A37",
+      "context": "Research Article/gate2_N2_nabhan_2026/reports/PHASE57_RESULTS.md",
+      "entrypoint": "Research Article/gate2_N2_nabhan_2026/README.md",
+      "kind": "package_held",
+      "source_revision": "16ce49e7ea9518402b8dcb7927aefe87b7e22066",
+      "hypothesis_sha256": "5edd4aaa45d75d56c44f0d85559da298e3da4a90742bd8c60631f2413339937e"
+    },
+    {
+      "question": "A38",
+      "context": "Research Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md",
+      "entrypoint": "Research Article/gate2_N2_nabhan_2026/README.md",
+      "kind": "package_held",
+      "source_revision": "16ce49e7ea9518402b8dcb7927aefe87b7e22066",
+      "hypothesis_sha256": "781e1ac5bd2bbff1b8ffd519b339e35de4614b05dd3e7e8e7e9e8a57e5ddacae"
+    },
+    {
+      "question": "A39",
+      "context": "Research Article/gate2_N2_nabhan_2026/reports/DIALOGUE_RESULTS.md",
+      "entrypoint": "Research Article/gate2_N2_nabhan_2026/README.md",
+      "kind": "package_held",
+      "source_revision": "16ce49e7ea9518402b8dcb7927aefe87b7e22066",
+      "hypothesis_sha256": "a0189206e51ebc65e7f4bb1da0c5cdd0357714ca23d6b9c952409ec81b8c6866"
+    },
+    {
+      "question": "A40",
+      "context": "Research Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md",
+      "entrypoint": "Research Article/gate3_2R_B2_pestal_2025/README.md",
+      "kind": "package_held",
+      "source_revision": "16ce49e7ea9518402b8dcb7927aefe87b7e22066",
+      "hypothesis_sha256": "6b70397a4d47bf90f0f742ad9b67ed243d134bd67ffbd554253b0702e7368384"
+    },
+    {
+      "question": "A41",
+      "context": "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md",
+      "entrypoint": "Research Article/gate3_2R_B2_pestal_2025/README.md",
+      "kind": "package_held",
+      "source_revision": "16ce49e7ea9518402b8dcb7927aefe87b7e22066",
+      "hypothesis_sha256": "a200a51c03d71bd0568f8381da126ed9a31985a4312aa7747b9e78cb9ec51545"
     }
   ],
   "question_raster_provenance": [

@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mu26-P01.dialogue_promoters_v1",
+  "owner": "Mu26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Q2–3. Do the deposited HSC tracks jointly shift at the same inflammatory promoters relative to comparable loci?",
+  "decision": "Evaluate directional agreement in relative signal. Read-level reconstruction stays held. Use the exported tracks as a distinct descriptive endpoint.",
+  "strongest_rival": "Track processing, selection on noisy baseline control ranks, HSC mixtures, arbitrary normalization and unverified WT equivalence can mimic or obscure concordance.",
+  "discriminator": "Assess matched background, coverage restriction, rank versus proportional direction and leave-one-library-out stability.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_FEASIBILITY.md",
+    "Research Article/gate3_2R_C1_mu_2026/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_C1_mu_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published results, S1-S4, archive headers, GEO genotype, assembly, sample IDs, ENA run mapping and annotation coverage known before this freeze. No new signal estimates inspected before freeze.",
+  "biological_unit": "Deposited library. Mouse identities and possible pools unresolved.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "ENA runs within one experiment map to one library. No paired animals assumed between samples or assays.",
+  "population_and_selection": "Aged HSC bulk ATAC (3+3), H3K18la (2+2) and H3K4me3 (3+3). GEO WT-labelled controls in the last assay are not silently renamed Cre. Curated mm10 RefSeq autosomal NM transcripts, longest span per gene, then accession. Independent of signal, freeze 16 inflammatory loci from dialogue_sources.PANEL.",
+  "contrast": "Mean T3 minus control within-library percentile rank in each assay. Compare percentage with both marks agreeing and all three decreasing or increasing among eligible panel, full universe and matched loci.",
+  "endpoint": "Mean exported signal over [TSS-1000,TSS+1000), missing bases zero, ranked among promoters per library. No peak or read count estimator.",
+  "methods": "pybigtools 0.3.0 base resolution with interval cross-checks and exact bedGraph integration. Average ties. Check scaling by sum across promoter windows and omit one library at a time. Match five nonpanel promoters with replacement between targets by Euclidean distance in control ranks of all three assays, within 10 percentile points per assay and excluding overlapping target windows.",
+  "missingness_and_exclusions": "Report every promoter. Require positive signal in at least one library of each group in each assay. Repeat requiring all libraries positive. Omit from matched set when fewer than five candidates. Zero is not directional agreement.",
+  "multiplicity": "Descriptive endpoints and contrasts only. No significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Small groups with unassigned mice or pools. No population inference.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Relative location in deposited HSC tracks only. No calibrated occupancy, co-binding, causal turnover, recovery or withdrawal. Genotypes and libraries are not paired.",
+  "stop_rule": "Stop on invalid track mapping, incompatible build or invalid coverage. No raw interpretation without full FASTQ QC, normalization and control documentation.",
+  "inputs": [
+    {
+      "path": "raw_data/mu26d/GSE307123_RAW.tar",
+      "sha256": "29d72b16d1fcac6a2b263183c985739982cbf3af0c523bd20f3444652e5cefb4",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/GSE307432_RAW.tar",
+      "sha256": "49ae85c9da2fb9fc49becf3ee4b2fddfba9c94b9657a9a750e468293597dc4bc",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/GSE335257_RAW.tar",
+      "sha256": "d57f20a2f3105b19caaa0ed4d97cf09db023be4ae80f29c9615c1b8bbe02e96a",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/mm10.txt.gz",
+      "sha256": "fab8ea8282ea60cf6d9bd17ac3ef2c91bbf3abd47c3ca7c0054b3196a7276fa1",
+      "study_id": "UCSC",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/GSE307123.soft.gz",
+      "sha256": "ae4205b26bbd7f5accf8c021269313ef041bc933fe2309bcece8f7b8924944e4",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/GSE307432.soft.gz",
+      "sha256": "e6a4107ec23a482b8500e88c6bb659016ae8f8a1c470d380bffee38a162f246f",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/GSE335257.soft.gz",
+      "sha256": "9f3639629c83e9f85074487421de96a96dfddfd137c9a6b4450e62ebd49aa8e8",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/PRJNA1314590.tsv",
+      "sha256": "985436fac11eba2b31a1ba815dfe694b7df3b6c4d0ed12aaa5eaef9153bf5010",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/PRJNA1321691.tsv",
+      "sha256": "699be40149cfd81f4b1b2267192a8a7a165e1c0d3f4333e5a7f1f772b49f2d6a",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/PRJNA1477819.tsv",
+      "sha256": "e0bf2c777ea6e478cae364630ec74d2aa6c64bf78fe3a5e037b213d8ef6299ca",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_promoters.py",
+      "sha256": "bd8c3efe42d7c74ad8dd3fd51fc961757bbf0b0bce192cfe5243fdd3c1e6dd13"
+    },
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_sources.py",
+      "sha256": "3273111449d48bbade1a6b70a874f21164a55b5f386f843305c3d3430ff80b58"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_C1_mu_2026/dialogue_promoters.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "libraries.tsv",
+    "signal.tsv",
+    "promoters.tsv",
+    "panel.tsv",
+    "matches.tsv",
+    "summary.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "New exploratory comparison extending the original descriptive replay. Prior outputs stay frozen."
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.standard_s6_v2",
+  "owner": "Pe25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Can the reader compare individual lung RNA library values without relying on subtle differences in the higher end of the colour scale?",
+  "decision": "Annotate all 48 cells, group columns by genotype and keep one absolute scale across rows. Carry the remaining 17 pages forward unchanged.",
+  "strongest_rival": "Row standardisation or clipping could make small differences look large. Numeric suffixes alone cannot establish biological pairing.",
+  "discriminator": "Retain the original expression transform, verify the position and label of each cell against the source and check the 17 other rendered pages.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "The existing heatmap, source TPM values and owner feedback about low contrast were reviewed before this display amendment.",
+  "biological_unit": "Four alveolar macrophage RNA libraries, two per genotype. Independent mouse identities are unresolved.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "All 12 genes reuse the same four libraries. The original S6 uses these same data.",
+  "population_and_selection": "All 12 original marker rows and four lung library columns in the Pestal gallery.",
+  "contrast": "WT and Klf4 KO library values. Group columns by genotype while keeping the original sample names. No assumed pairing.",
+  "endpoint": "Displayed log2(gene TPM + 1) per library to two decimal places.",
+  "methods": "Render the sequential YlGnBu scale from 0 to 11 with contrast-aware values and explicit group labels. Verify searchable cell labels. Embed S6 as the last page and compare earlier pages at 72 dpi against the previous book.",
+  "missingness_and_exclusions": "No row-wise scaling, imputation, clipping or omitted markers.",
+  "multiplicity": "Display of existing results only. No new tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Use the source summaries. Omission ranges quantify sensitivity. No new inferential uncertainty.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "The original interpretation limits apply. This display creates no independent observations or new biological evidence.",
+  "stop_rule": "Stop on missing or out-of-range data, a changed label, an unexpected page order or a difference in another panel.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/markers.tsv",
+      "sha256": "2ba73dbe49da9ad88a36a586ca506fa365a2b85467c796d18e93640236c8b836",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pestal_gallery.pdf",
+      "sha256": "f503d89a1b8f10001e07084995f4371acd2302f0e929e0fdd5c05631acf655f2",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_B2_pestal_2025/standard_s6_v2.py",
+      "sha256": "4a4dc8b3fbc3a69aa7f7d3d52f7af56e653aed0d3ff4c151ec8618ef28918488"
+    },
+    {
+      "path": "analysis/lib/figure_style_v1.py",
+      "sha256": "06c11cc3df678d958d5a7bca506718bb3df869b883d324ce795c6c20ffde6f87"
+    },
+    {
+      "path": "analysis/config/figure_style_v1.json",
+      "sha256": "24bc3ec8bfb96b287cf9be97f13614a84683e7927483b173f3acf8c2c0bb1618"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_B2_pestal_2025/standard_s6_v2.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "Pestal_gallery.pdf",
+    "Pe25_S06.pdf",
+    "Pe25_S06.png",
+    "Pe25_S06.svg"
+  ],
+  "amendment_of": "Research Article/gate3_2R_B2_pestal_2025/standard_d_v1.json",
+  "amendment_reason": "Improve S6 colour discrimination in the D gallery without changing expression values. Preserve the archived v1 rendering."
+}

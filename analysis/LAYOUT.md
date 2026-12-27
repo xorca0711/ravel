@@ -16,7 +16,7 @@ analysis/
 ├── scripts/          the pipeline (run_scrna_analysis.py; --dataset selects the series),
 │                     the focused analyses of the mouse series (06 to 13), the generators
 │                     (03, 05, 14, 15), shared RQ figures (16, 18–21) and the validator
-├── config/           the one validated palette; the x86-64 environment lock
+├── config/           Ravel D figure style, archived palette and x86-64 environment lock
 ├── figures/          repository-level claims and question figures
 │   └── rq/           shared RQ PNG/SVGs; il1b_context/ holds tables and provenance
 ├── lib/              reusable provenance and validation helpers

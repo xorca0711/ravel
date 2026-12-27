@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.recallplates_v1",
+  "owner": "Di26-P01",
+  "contract": "Research Article/gate3_2R_N2_divekar_2026/Di26.recallplates_v1.json",
+  "contract_sha256": "d3269b30a5c3650415f8941d0b913788e4b3a1e7b63a910b43d338c5a0294757",
+  "git_commit": "a1d0e25ecd539a0e5328d45775e14d5b14fd4b98",
+  "started_at": "2026-12-27T04:39:51.312008+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N2_divekar_2026/dialogue_recall_plates.py",
+    "analysis/research/runs/dv26_recallplates_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_recall_v1/rna.tsv",
+      "sha256": "abbe3801778f86413d5ac668ad6ab86d7a53de498e0db99f3b5a2aba0f5790d0",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recall_v1/response.tsv",
+      "sha256": "71dc9ad9f34a56627984d05f8a574fc64845c431cedfa5b30445ce76ec0cf11f",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recall_v1/accessibility.tsv",
+      "sha256": "0fbf096a1483ba171b81ec471f3a0f02dd45c69ddd0b84d8cff81a1261215cdc",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recall_v1/followup.tsv",
+      "sha256": "4c64606a8d3e7884eb4a4a5e55aa8243116dc259b090ae7c879de4c40f23e9b6",
+      "study_id": "PMID40562080",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recall_v1/clinical.tsv",
+      "sha256": "e0d2a674d585790851ad6e5827d0f845b970ede7ceed3ec1d0f5a380dfd3bef7",
+      "study_id": "PMID40562080",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recall_v1/overlap.tsv",
+      "sha256": "b4cfcb9edb7dd352acae43dd0b31c681a3c6f15e29eff35a052a642f255962f2",
+      "study_id": "PMID40562080",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recall_v1/comparisons.tsv",
+      "sha256": "d2c687b1f94ffaf8cb0858891f830ab32238a680f71ad0d261a13e47588fdd36",
+      "study_id": "PMID40562080",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_recall_plates.py",
+      "sha256": "f8f662f743d451390fa11e3d3e2f6bbde45356b18922cec12a8791cabbc1302c"
+    },
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/dv26_recallplates_v1/Di26_F20.svg",
+      "sha256": "fd6184dc6b6c9f4c1b4a3938f050bd699698bd9ebe6b152b98117f9b46d8d8bb"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recallplates_v1/Di26_F20.png",
+      "sha256": "355ead9038cf3836c4331e8b6f53d18d0a4886fb4a61fdbf59c8c5e8ee7fda2b"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recallplates_v1/Di26_F21.svg",
+      "sha256": "57ea68470672b3006fef32d00344db612f30a845b44bcadc93a040c93dd1be73"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recallplates_v1/Di26_F21.png",
+      "sha256": "c3c7af46e08bca5a10505bbc20ae256ebf0bb5f91469a655ae1850ffeaa3654a"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf",
+      "sha256": "78134f37df55f3e2aab2d5fbd5fbe09499d2de00ee61b6920af6b4186b13d56c"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-27T04:39:59.473665+00:00"
+}

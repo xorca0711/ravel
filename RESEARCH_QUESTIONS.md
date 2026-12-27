@@ -1,14 +1,16 @@
 # Research questions
 
-[Current findings](RQ_Specified/README.md#current-questions) · [Biological hypotheses and evidence](#biological-hypotheses-and-evidence) · [Hypothesis cards](#hypothesis-cards) · [A33](#a33)–[A36](#a36) · [Topic map](docs/guides/RESEARCH_TOPICS.md)
+[Current findings](RQ_Specified/README.md#current-questions) · [Biological hypotheses and evidence](#biological-hypotheses-and-evidence) · [Hypothesis cards](#hypothesis-cards) · [A33](#a33)–[A36](#a36) · [A37](#a37)–[A41](#a41) · [Topic map](docs/guides/RESEARCH_TOPICS.md)
 
-The register contains **37 questions (A0–A36)**. Each card preserves the
+The register contains **42 questions (A0–A41)**. Each card preserves the
 question, its biological rationale and the comparison that could change its
 interpretation. Current measurements and amendments appear in the
 [question homes](RQ_Specified/README.md).
 
 <details>
 <summary>Registration history and original lung-repair rationale, September–November 2026</summary>
+
+**Current registration — 27 December 2026:** owner-authorized [A37](#a37)–[A41](#a41) bring the register to **42 questions, A0–A41**. They are the first package-held entries: the evidence stays in the [Nabhan 2026](Research%20Article/gate2_N2_nabhan_2026/README.md) and [Pestal 2025](Research%20Article/gate3_2R_B2_pestal_2025/README.md) packages, so each keeps a dossier and its hypothesis hash but carries no question home, literature file or illustration. A0–A36 keep their existing links and status. Registration is not acceptance.
 
 **Current registration — 10 November 2026:** owner-authorized [A36](#a36) brings the register to **37 questions, A0–A36**. It owns transient D25K exposure and later surviving neuronal output; source reproduction stays with Nn26-P01. Registration is not acceptance.
 
@@ -1819,3 +1821,246 @@ predictions. [Strict extension review](RQ_Specified/A23_slc34a2_transition_homeo
 **Next comparison.** Direct D25K, WT IL-10 and vehicle contrasts with documented transient exposure, early progenitor response and later birthdated neuronal survival/output. Independent mice are the units; cells and sections are nested. Existing broad-bin representation and marker differences can inform design without supplying this later endpoint.
 
 **Boundary.** Similar ligand benefits, early-only changes, direct neural effects, capture and within-bin mixture remain alternatives. Later interval, exposure specification, meaningful effect and sample-size rationale are unresolved. Young vehicle cannot identify age modification; physiological aging is not a lesion. Registration and execution do not establish scientific acceptance.
+
+## Package-held research questions, A37–A41
+
+[Question index](RQ_Specified/README.md#current-questions) · [Biological topics](docs/guides/RESEARCH_TOPICS.md)
+
+**Format change, 27 December 2026.** From this registration a new question's evidence stays in the paper package that produced it. The entry keeps its dossier, and the dossier keeps the hypothesis hash that the governance check pins, but there is no separate question home, literature file or illustration: the links below go to the dossier and to the package where the work lives. A0–A36 keep the links and the illustration requirement they already have, and this change does not alter their status.
+
+<a id="a37"></a>
+
+### A37. Does the resident fibroblast compartment stay altered after AT2 identity RNA has returned?
+
+**Proposed registration, 27 December 2026.** Home · Dossier · Literature.
+
+**Hypothesis and biology.** After a fibrosing injury resolves by epithelial criteria, the
+resident alveolar fibroblast compartment may remain in an altered state, and that lag may
+limit what the recovered AT2 population can do. The rival accounts are that the resident
+deficit is a sampling or capture artefact, that it reflects a persisting change in cell
+composition rather than in state, and that it has no consequence for AT2 renewal. They can
+coexist. This is a question about the niche's recovery timetable, not a claim that the
+fibroblast state causes an epithelial deficit.
+
+**Current evidence.** In the Nabhan Phase 6 time course over GSE264278, the AT2 score falls
+from 2.266 untreated to 1.591 at day 14 after low-dose bleomycin, returns to 2.281 by day 42
+and is 2.138 at day 63. The resident fibroblast score falls from 1.066 to 0.552 and is still
+0.879 at day 63; single-tag omission ranges are 1.052–1.073 untreated and 0.876–0.884 at day
+63. After LPS the resident score is 1.102 at day 42 (1.082–1.103), so the deficit does not
+follow injury in general. Removing *Wnt2* preserves the direction of the day-14 to day-42
+resident increase. The transitional score moves only +0.025 from day 14 to 42 while its
+members separate: *Cldn4* falls 0.38 to 0.04 and *Sprr1a* 0.14 to 0.03 while *Clu* rises 0.99
+to 1.28 and *Krt8* 1.38 to 1.54. The report's own caution holds: each time point summarises
+different samples, so the curves cannot trace a single cell through repair.
+
+**Contribution and overlap.** A3 asks whether prior injury leaves a macrophage programme
+beyond normal ageing; this asks the same shape of question about the resident fibroblast
+compartment and pairs it with an epithelial functional endpoint. A32 shares the bleomycin
+mouse system but concerns source-restricted myeloid ARG1. A13 and A22 concern
+fibroblast–epithelial information and epithelial-to-fibroblast chemokine competence in human
+cohorts, neither of which measures a recovery timetable. A14 concerns recovery after IL-1β
+withdrawal in culture, not a tissue niche after injury.
+
+**Next comparison.** Untreated animals, day-42 and day-63 low-dose bleomycin animals and an
+LPS comparator multiplexed into the same capture, so that arm and capture are no longer
+confounded, with an AT2 functional readout in the same animals: organoid-forming efficiency
+or lineage-traced mature AT1 output. Independent mice are the units.
+
+**Boundary.** All five hashtags of an arm sit in one GSM, so the present omission ranges
+describe variation among animals within a capture and not between captures; a capture-level
+effect could produce the whole gap. The compartment selections enrich for lineage markers and
+may miss injured cells that lose them. Fewer resident-selected fibroblasts are recovered at
+day 63 (560 against 721 untreated), so composition and state are not separated here. A score
+returning to baseline does not establish restored function. Registration does not supply
+scientific acceptance or experimental readiness.
+
+---
+
+<a id="a38"></a>
+
+### A38. Is the AT2 surfactant deficit near CTHRC1-positive fibroblasts about the neighbour or about position in the lesion?
+
+**Proposed registration, 27 December 2026.** Home · Dossier · Literature.
+
+**Hypothesis and biology.** In fibrotic human lung, AT2 nuclei nearer a CTHRC1-positive
+fibroblast carry lower surfactant RNA. That association may reflect something about the
+neighbouring fibroblast, or both measurements may read out position within an injured region.
+A third account is that the apparent deficit follows local capture depth, density or
+segmentation. The question is whether proximity to a remodelling fibroblast adds information
+beyond local injury severity.
+
+**Current evidence.** Across 20 interstitial-lung-disease donors in GSE250346, the median
+near-minus-far surfactant difference is −0.080, lower near in 16 donors, with a
+donor-omission range of −0.090 to −0.070. It is −0.172 when two CTHRC1 transcripts are
+required and −0.313 in the nine donors contributing fibrosis annotations. Shuffling CTHRC1
+labels among fibroblasts within each field 99 times gives an expected −0.007, and the
+observed difference after subtracting each field's shuffle mean is −0.062. Against that, a
+fixed 60 µm split gives −0.004 and using the nearest fibroblast of any included class gives
+−0.004. Within the AT2 label, SFTPC falls (−0.059) more clearly than SFTPD (−0.006), NAPSA
+falls (−0.062), KRT8 rises (+0.061) and NKX2-1 is unchanged (+0.003), while panel depth is
+lower near (−0.032). The near-minus-far AT2 share across the four alveolar labels is −0.56
+percentage points. The report's own reading is that relative position inside an injured
+region remains a plausible explanation and that the data give no common signalling radius.
+
+**Contribution and overlap.** A13 asks whether fibroblast programmes add information about
+epithelial plasticity beyond macrophage IL1B; it is a donor-level joint-prediction question
+gated on complete triads, with no spatial term. A22 runs the other way, from epithelial
+identity to fibroblast chemokine output. A18 concerns neighbour size and identity around
+mutant clones in mouse. None of them separates a neighbour effect from position within a
+lesion.
+
+**Next comparison.** A local injury-severity measure built independently of the panel's own
+remodelling genes, with the near-minus-far surfactant contrast estimated within strata of it
+in the same fields; or fields selected so that CTHRC1-positive fibroblast density varies while
+injury annotation is held comparable. Donors are the units and fields are nested.
+
+**Boundary.** The 343-gene panel cannot recover the full transitional programmes, and KRT8
+alone does not establish a DATP state. Local damage, incomplete field boundaries, density,
+segmentation and capture depth remain alternatives. Cell annotations may themselves depend on
+marker abundance, so the composition comparison cannot formally partition the RNA difference.
+RNA abundance does not measure surfactant secretion or regenerative capacity. Different donor
+coverage and tissue architecture mean the control comparison cannot be read as a disease
+effect. Registration does not supply scientific acceptance or experimental readiness.
+
+---
+
+<a id="a39"></a>
+
+### A39. Does Becn1 targeting shift the same alveolar cells toward a gastric programme, or does the well hold two populations?
+
+**Proposed registration, 27 December 2026.** Home · Dossier · Literature.
+
+**Hypothesis and biology.** *Becn1* targeting in the alveolosphere screen produces the
+largest gastric-marker response outside the *Nkx2-1* comparison. Either edited alveolar cells
+take on gastric markers while retaining alveolar ones, or the well contains separate
+gastric-like and AT2-like populations whose proportions the perturbation changed through
+editing efficiency, survival or outgrowth. Whole-well RNA cannot tell these apart, and they
+can coexist.
+
+**Current evidence.** Against same-plate TIGIT controls, *Becn1* gives a median gastric change
+of +2.600 log₂ units with all four markers up (*Hnf4a* +2.14, *Onecut2* +1.08, *Vsig1* +3.06,
+*Tff1* +5.28), exceeding *Ulk1*, *Atg16l1* and *Tfeb* in each of four matched same-plate
+blocks. Omitting one gastric gene gives +2.136 to +3.064; the tdTomato and combined references
+give +2.731 and +2.631. Yet the relative decrease among genes linked to sites that lost
+accessibility after *Nkx2-1* deletion is −0.179 for *Becn1* and −0.162 for *Atg16l1*, whose
+gastric change is only +0.323; the broad matched *Becn1* difference is −0.024 against −0.283
+for *Nkx2-1*. *Keap1* (+1.309) and *Trp53* (+1.272) also raise gastric RNA. Across 11 targets
+the gastric score correlates −0.47 with ER-stress RNA, falling to −0.07 once *Nkx2-1* and
+*Becn1* are excluded, so a common ER-stress account gets little support. The package's words:
+"Loss of this RNA subset alone is a poor discriminator of the gastric phenotype. An entire
+well can contain separate gastric-like and AT2-like populations."
+
+**Contribution and overlap.** A7 asks whether Cebpa loss attenuates AT2 identity across states
+or preferentially within a transitional state; this is the same within-state-against-mixture
+form in a different system and with a different regulator. A6 and A27 own that form for IPF
+macrophages and for CD8 repertoire concentration. A11 concerns lesion programmes added to
+shared epithelial plasticity. A23 owns the *Slc34a2* branch of the same screen. None of them
+concerns the gastric response or its population structure.
+
+**Next comparison.** A per-cell or per-organoid readout of the same screen wells in which
+gastric markers, alveolar markers and target engagement are scored in the same cell, with
+editing efficiency and recovered-cell number measured alongside. GSE307112 is whole-well bulk,
+so no deposited data settle this.
+
+**Boundary.** Target, guide and plate position are confounded in the screen and preparation
+identities are unresolved, so target differences have no randomised cross-plate
+interpretation. Editing efficiency, growth and survival remain untested, as do autophagic flux
+and within-cell coexpression. A distinctive *Becn1* response within this comparator set leaves
+both Beclin-related functions and broader changes in growth or composition plausible. Four
+wells per target describe technical sensitivity, not biological replication. Registration does
+not supply scientific acceptance or experimental readiness.
+
+---
+
+<a id="a40"></a>
+
+### A40. Does MARCO report cargo handling separately from the TIM-4 identity programme in a cavity macrophage?
+
+**Proposed registration, 27 December 2026.** Home · Dossier · Literature.
+
+**Hypothesis and biology.** MARCO and TIM-4 are read together as a clearance-receptor
+signature of the large cavity macrophage. They may instead report different things: TIM-4
+tracking the GATA6-dependent identity programme and MARCO tracking cargo handling or the
+retinoid environment. A rival is that both track identity and the divergence follows the
+population recovered under each perturbation. Neither account is settled by RNA, because
+neither measures uptake per surviving cell.
+
+**Current evidence.** In the Pestal Phase 7 comparison, *Marco* rose in both myeloid
+Gata6-loss datasets (Rosas +4.09, Okabe +0.51) while *Icam2* fell in both (−0.56, −0.56) and
+*Timd4* fell by differing amounts (−0.70, −0.08). In established LCMs under the RAR inhibitor
+BMS493 against direct stromal coculture, *Timd4* and *Marco* both fell (−3.29, −2.56; the
+separately deposited normalised values give −3.01 and −2.62). In the Buechler culture arm
+*Marco* rose (+1.37) while *Timd4* fell (−5.57). Across the two Roberts 60 h withdrawal
+experiments both fell (*Timd4* −3.34 and −3.95, *Marco* −0.62 and −0.83). In GSE83222, *Marco*
+is the only one of six panel genes with a positive mean paired difference in cargo-positive
+fractions in all three tissues (marrow +1.45 with two of three pairs, intestine +2.19 with two
+of three, spleen +1.21 with three of three), while *Timd4* is positive in marrow (+2.15, three
+of three) and negative in spleen (−0.12). Roberts separately shows that restoring TLR9 restores
+the CpG response while TNF after apoptotic-cell uptake stays near baseline. The package's
+words: "This makes a single clearance gene signature a poor substitute for measuring uptake."
+
+**Contribution and overlap.** No question in A0–A36 concerns macrophage clearance receptors or
+cargo handling. A3 is the only macrophage card and asks whether prior injury leaves a
+programme beyond normal ageing. This question separates two receptors that the literature and
+both Barton packages treat as one readout, and ties them to a measured function rather than to
+RNA.
+
+**Next comparison.** MARCO and TIM-4 protein measured per cell together with an uptake rate in
+the same surviving mature cells, before and after a defined apoptotic-cell challenge, with the
+retinoid environment held comparable and a recovered-cell count reported. Independent animals
+or preparations are the units.
+
+**Boundary.** Every contrast above concerns a recovered population, so changes in composition
+or survival can produce the same pattern; RNA and residual surface protein can also differ,
+as Rosas reported for TIM-4 after Gata6 deletion. The array and RNA-seq contrasts come from
+different platforms, preparations and normalisations and share no randomisation. The Buechler
+series has one macrophage library per batch, and the Roberts external pairs number three per
+tissue with two of nine reversing from near-zero CPM. Higher *Marco* in a cargo-bearing
+fraction is equally consistent with preferential uptake by MARCO-high resident subsets.
+Registration does not supply scientific acceptance or experimental readiness.
+
+---
+
+<a id="a41"></a>
+
+### A41. Do KLF4 and C/EBPβ act at common elements near Perp and Cpne5 while Car4 changes by another route?
+
+**Proposed registration, 27 December 2026.** Home · Dossier · Literature.
+
+**Hypothesis and biology.** Pestal proposed that KLF4 might act upstream of C/EBPβ in
+alveolar macrophage identity. A weak genome-wide correspondence with a handful of strongly
+shared genes fits a different account: parallel inputs converging on selected traits, with
+*Perp* and *Cpne5* responding at shared local elements and *Car4* through a distal element or
+through a change in differentiation state. An early hierarchy remains possible, and selection,
+timing and model differences can also weaken agreement.
+
+**Current evidence.** Across 11,121 complete gene pairs, Spearman ρ between adult Klf4 loss
+and adult Cebpb loss is −0.009 for CD11b-low and +0.018 for CD11b-high cells; removing the 27
+jointly measured panel genes gives −0.010 and +0.017, and library omission gives −0.030 to
++0.028. A 6,442-gene detection filter leaves −0.022 and +0.010. Yet *Car4*, *Perp* and *Cpne5*
+decrease in all three contrasts, and all three were already low at E18 under Cebpb loss
+(−5.44, −6.47, −1.66; three WT and four KO libraries). Both adult WT C/EBPβ ChIP peak sets
+intersect the start ±2 kb window at *Perp* and *Cpne5* (2/2 each) but neither does at *Car4*
+(0/2), where adult ATAC after Cebpb loss still falls (−3.20). *Fcgr2b* has peaks in both IPs
+and opposite RNA directions between the two knockouts (+2.95/+3.88 against −4.28), and among
+100 non-panel genes closest in adult WT expression to each example, 33–52% also have a peak in
+both IP windows, so a local peak is a weak discriminator. *Pparg* is nearly unchanged after
+Klf4 loss (+0.06) while falling in both Cebpb strata.
+
+**Contribution and overlap.** No question in A0–A36 concerns alveolar macrophage identity
+regulators. A1 is nearest in form, asking which regulatory programmes distinguish RNA-similar
+states. A7 concerns a transcription-factor loss in alveolar epithelium. This question is about
+which of two factors acts where, at named loci, rather than about a global ordering.
+
+**Next comparison.** KLF4 occupancy in alveolar macrophages, which this package has never had,
+together with a stage-matched early Klf4 loss, so that the two factors can be ordered at the
+same loci and the shared expression changes dated to the same stage. Independent animals are
+the units; libraries are nested.
+
+**Boundary.** The comparison concerns total gene-level RNA and cannot resolve the PPARγ2
+isoform or C/EBPβ protein activity. Both adult Cebpb strata reuse the same four controls, the
+adult ATAC contrast has three libraries per group with no CD11b split, and embryo and litter
+nesting at E18 are unknown. Differences in surviving cells can affect all these measurements.
+Alternative promoters, distal regulation and isoform usage sit outside the ±2 kb windows used.
+A shared local peak does not establish cooperation, and the absence of one does not exclude
+regulation. Registration does not supply scientific acceptance or experimental readiness.

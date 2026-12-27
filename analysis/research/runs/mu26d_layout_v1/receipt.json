@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mu26-P01.dialogue_layout_v1",
+  "owner": "Mu26-P01",
+  "contract": "Research Article/gate3_2R_C1_mu_2026/dialogue_layout_contract_v1.json",
+  "contract_sha256": "b3f1b7cf1fc0fe8b490b082ba11a3f33b49aa10d6f9b2792f6705b843f9994cd",
+  "git_commit": "6ecbbb38265ac1652aa521b6b6540a79f8139145",
+  "started_at": "2026-12-27T05:31:22.327268+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_C1_mu_2026/dialogue_marrow_layout.py",
+    "analysis/research/runs/mu26d_layout_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/mu26d_gallery_v1/Mu_2026_gallery.pdf",
+      "sha256": "5695410bfd6fd73129c5a2173cf97d0889a3f20a55bc90e42baebf179d4217a9",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_fragments_v1/composition.tsv",
+      "sha256": "f9ff9bb0e25c59f0f53d613a80e0ad7a780996963bedb04955d4378945f47230",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_fragments_v1/standardized.tsv",
+      "sha256": "b6a54413d30559cb6f63163f4cbc457f910094332b582738347f3e2fa6d14360",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_marrow_layout.py",
+      "sha256": "cdf2f87ce358ebc29396ecc900bb1469ce9c246dc971d0a3fb4e406450415150"
+    },
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_gallery.py",
+      "sha256": "dac6d866bd7d5b2be33a8367e7a9113f466a14e9ff0d5120ae95d8a77dc2c154"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/mu26d_layout_v1/marrow.pdf",
+      "sha256": "d6b3f2bb3a4a3f07763bc4e7d3acfc49d94b98cdaed886287ee3dd946d4c4b3b"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_layout_v1/marrow.png",
+      "sha256": "a8e26db0d353d9d0580b310a89e0b3d3ad88f7c263eb4a9fe9cab6540a52d02e"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_layout_v1/Mu_2026_gallery.pdf",
+      "sha256": "f2eb67be31a7f1796486189ef1214908404c575fe2e5424cb99972d1fe2170f4"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-27T05:31:25.964322+00:00"
+}

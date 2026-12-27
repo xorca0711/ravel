@@ -1,5 +1,7 @@
 # Mu C1 results
 
+**Initial replay.** The [five-phase follow-up](DIALOGUE_RESULTS.md) adds alveolar size, serial transplantation, relative promoter ranks and marrow composition. The archived S4 limitations on calibrated occupancy and raw-read analysis still apply. [Nine figures](FIGURES.md)
+
 The cytokine replay shows a smaller initial-priming increment in T3 cultures in both later-priming strata. During aging, the lower blood myeloid fraction coincided with higher absolute lymphocyte counts and little change in absolute neutrophil or monocyte counts in a separate cohort. Liver histology and young-recipient experiments separate macrophage abundance from the inflammatory fraction. The lineage-transfer endurance contrast favors the myeloid arm descriptively.
 
 ## Source and unit map

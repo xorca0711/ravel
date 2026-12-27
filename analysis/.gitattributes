@@ -17,3 +17,12 @@
 
 # Preserve archived CRLF bytes while checking for trailing spaces and tabs.
 claims/manifest.json whitespace=cr-at-eol
+
+# Ravel D renderer inputs
+scripts/standard_gallery_v1.py text eol=lf
+lib/figure_style_v1.py text eol=lf
+config/figure_style_v1.json text eol=lf
+lib/figure_layers_v1.py text eol=lf
+lib/figure_tables_v1.py text eol=lf
+scripts/check_standard_gallery_v1.py text eol=lf
+tests/test_figure_style_v1.py text eol=lf

@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.tenplates_v1",
+  "owner": "Di26-P01",
+  "contract": "Research Article/gate3_2R_N2_divekar_2026/Di26.tenplates_v1.json",
+  "contract_sha256": "08e4c6617f0c12ba54186d3fe1658ed411cf9669df9c61d79b8654a004002f4e",
+  "git_commit": "5ad71b6477ade18529cdcc3b1413253cf0b65629",
+  "started_at": "2026-12-27T05:26:32.384096+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N2_divekar_2026/dialogue_ten_plates.py",
+    "analysis/research/runs/dv26_tenplates_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_tenskin_v2/calibration.tsv",
+      "sha256": "1a1b5516e47528bfff2af76973458295d1f457fb3c7f3b5c434034c441169167",
+      "study_id": "GSE204762_GSE158432",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tenskin_v2/contrasts.tsv",
+      "sha256": "1af709d813ecb6fa1b77e2dd629d11df856b7908c08f0c5147fe4ac0a9a3fa11",
+      "study_id": "GSE204762_GSE158432",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tenskin_v2/compartments.tsv",
+      "sha256": "01118bfff97d6392b08df038e7145d8032f4f5504379badd9b5a5268edbd5b3e",
+      "study_id": "GSE204762_GSE158432",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tencontext_v1/context.tsv",
+      "sha256": "621e4191136e2f48e8c0a442303fd6f7df34bc34882030437e19a29be0085c83",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tencontext_v1/bounds.tsv",
+      "sha256": "e48a327478391b36539abbd876654011b1776e225f14a207cc069a440bd8941e",
+      "study_id": "PMC8655442",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tencontext_v1/tewl.tsv",
+      "sha256": "db9d19868c5558e31bc1999290f975a3cf3c7d5985a5c5ec4bd41ddb05ea15f8",
+      "study_id": "PMC13695803",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ten_plates.py",
+      "sha256": "699f13ac3dec9688719491701dc333eb32681689f231b8ccfb3a565130245a62"
+    },
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/dv26_tenplates_v1/Di26_F22.png",
+      "sha256": "4f2bdd7f5b98990d09caef337abbe1f095645011455addb320b7230f85da136d"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tenplates_v1/Di26_F22.svg",
+      "sha256": "9de37c6f69a4b8e09edb32a403220955437ec1e1b6d93b2e760f212f2808fc51"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tenplates_v1/Di26_F23.png",
+      "sha256": "2e92eaec76c9dae4c3cc3a661ce00f08103dbcace1f1bf826a8f9a5c776d2e86"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tenplates_v1/Di26_F23.svg",
+      "sha256": "743838da326d5fab99d5f83173a22ab49e48e00709207abecfc447fbee1275d1"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tenplates_v1/Di26_phase10.pdf",
+      "sha256": "83d31fc1065057cc3336c8af1ed46bc58f16a5dabaff7d74c546297fa5a8f39b"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-27T05:26:40.382339+00:00"
+}

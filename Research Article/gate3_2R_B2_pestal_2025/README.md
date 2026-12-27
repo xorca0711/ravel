@@ -19,13 +19,15 @@ Eight reading questions guided eight exploratory analyses. **The same apparent l
 
 The figures show RNA, genomic positions and chromatin measurements. **Dashed arrows in the diagrams are proposed relationships.** The comparisons reuse published samples and previously viewed outcomes. The questions below distinguish what an observation supports from what would decide between models.
 
+[Figure gallery](FIGURES.md) · [Ravel D · 18-page PDF](../../analysis/research/runs/pe25_standard_s6_v2/Pestal_gallery.pdf)
+
 ## Q1 · Clearance after maturation
 
 **Original question.** Does KLF2 still support the engulfment of dying cells once an LCM has matured, or does impaired clearance arise because fewer cells acquire LCM identity?
 
 [Roberts et al. (2017), Figs. 2 and 6–7](https://doi.org/10.1016/j.immuni.2017.10.006) distinguish uptake from the response to engulfed material. Phase 1 followed seven genes across two 60-hour culture comparisons, the Pestal transfer and two overexpression arms. *Timd4*, *Marco* and *Socs3* decreased after removal from the cavity, favored wild type (WT) after transfer and increased with KLF2 overexpression. *Dusp1* fell sharply in culture but had a small opposite difference after transfer. *Olr1* changed direction between culture experiments.
 
-![Figure 1. Clearance and retinoid gene expression across culture, transfer and overexpression](../../analysis/research/runs/pestal_dialogue_phase1_v1/clearance.png)
+![Figure 1. Clearance and retinoid gene expression across culture, transfer and overexpression](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F01.png)
 
 **Model 1 · Partial separation of identity and clearance.** *Timd4* and *Marco* responded more strongly in the KLF2 arm than in the GATA6 arm. Each was compared with the same vector control. Those contrasts cannot establish GATA6 independence. Other maturation regulators could mediate both effects.
 
@@ -43,7 +45,7 @@ flowchart LR
 
 **What Phase 7 changed.** In [two myeloid Gata6-loss studies](../../analysis/research/runs/pestal_dialogue_phase7_v2/contrasts.tsv), *Icam2* fell in both and *Marco* rose in both. *Timd4* fell to different degrees. In established LCMs exposed to the RAR inhibitor BMS493, *Timd4* and *Marco* were both lower than in direct stromal coculture. Even the culture comparison differed from Phase 1. *Marco* rose in the Buechler culture arm while *Timd4* fell. This makes a single clearance gene signature a poor substitute for measuring uptake.
 
-![Figure 10. Cavity gene responses across Gata6 loss, simultaneous cues and stromal maintenance](../../analysis/research/runs/pestal_dialogue_phase7_v2/cavity.png)
+![Figure 10. Cavity gene responses across Gata6 loss, simultaneous cues and stromal maintenance](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F10.png)
 
 **Revised question.** If a mature LCM loses KLF2, can it retain MARCO while losing TIM-4 and the ability to ingest dying cells? Measuring uptake and the inflammatory response separately in surviving cells would distinguish two functions that the RNA data leave open. [Culture and transfer](../../analysis/research/runs/pestal_dialogue_phase1_v1/contrasts.tsv) · [Stromal comparison](../../analysis/research/runs/pestal_dialogue_phase7_v2/stromal.tsv)
 
@@ -75,11 +77,11 @@ Phase 3 moved from sequence motifs to **occupied genomic positions**. Of 5,018 m
 
 In [Phase 5](EXTENSION_RESULTS.md#phase-5--how-much-pu1-overlap-survives-accessibility-matching), requiring positive ATAC signal on both sides in both Lavin tracks left 1,072 pairs (+4.29 points). Requiring signals within twofold in each track left 136 pairs (+2.94 points). These filters select different sites and leave too few closely matched pairs to distinguish a small excess from zero. Whether the difference persists at similar accessibility remains unresolved.
 
-![Figure 3. Matched PU.1 overlap by distance and chromatin marks](../../analysis/research/runs/pestal_dialogue_phase3_v1/occupancy.png)
+![Figure 3. Matched PU.1 overlap by distance and chromatin marks](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F03.png)
 
 **Model 2 · Cooperation could depend on the locus.** Neither of the two mapped *Gata6* intervals intersected a PU.1 call. Four of nine *Rara* intervals did. The *Rarb* peak failed genome conversion, so its overlap is unknown. Different cells supplied the two binding assays. Histone marks only approximate accessibility.
 
-![Figure 4. Full intervals versus central windows at individual LCM loci](../../analysis/research/runs/pestal_dialogue_verify_v2/loci.png)
+![Figure 4. Full intervals versus central windows at individual LCM loci](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F04.png)
 
 ```mermaid
 flowchart LR
@@ -94,11 +96,11 @@ flowchart LR
 
 **What Phase 5 changed.** The distal difference was +10.49 percentage points in the original 1,792 pairs. It shrank to +4.44 in 135 pairs with resting ATAC support in both Tang runs. Requiring similar peak counts left **35 pairs** and reversed the sign (16 versus 23 PU.1 hits).
 
-![Figure 7. PU.1 overlap after matching resting ATAC peaks](../../analysis/research/runs/pestal_dialogue_phase5_v1/accessibility.png)
+![Figure 7. PU.1 overlap after matching resting ATAC peaks](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F07.png)
 
 A second check used the same 200 bp windows in two Lavin ATAC tracks because those 35 pairs might be unusual. Within a twofold signal ratio, **136 distal pairs** remained and the difference was +2.94 points. With closer matching it was zero in 37 pairs. Only eight pairs passed the Tang and twofold Lavin filters. We cannot tell how much of the original difference reflects shared accessibility and how much reflects the selection of sites. The small reversal alone gives little reason to infer antagonism. [Peak counts](../../analysis/research/runs/pestal_dialogue_phase5_v1/retention.tsv) · [Track sensitivity](../../analysis/research/runs/pestal_dialogue_phase5b_v1/sensitivity.tsv)
 
-![Figure 8. PU.1 overlap using exact-window ATAC signal](../../analysis/research/runs/pestal_dialogue_phase5b_v1/tracks.png)
+![Figure 8. PU.1 overlap using exact-window ATAC signal](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F08.png)
 
 At *Bhlhe40* and two *Rara* intervals, the KLF2 regions also intersect both PU.1 and naive BHLHE40 peaks. [Jarjour et al. (2019), Fig. 8](https://doi.org/10.1038/s41590-019-0382-5) already studied BHLHE40 with this PU.1 source. These [candidate intervals](../../analysis/research/runs/pestal_dialogue_phase5_v1/locus_context.tsv) bring a third factor into the question. Separate experiments cannot establish simultaneous binding.
 
@@ -108,11 +110,11 @@ At *Bhlhe40* and two *Rara* intervals, the KLF2 regions also intersect both PU.1
 
 **Original question.** Could KLF2 initiate *Gata6* expression and then reinforce it through retinoic acid (RA) receptor expression? How much basal RA signaling would initiation require?
 
-In [Figure 1 above](../../analysis/research/runs/pestal_dialogue_phase1_v1/clearance.png), KLF2 versus vector increased *Rarg* and *Rxra* by 1.48 and 1.23 mean log₂(TPM + 1) units. *Rarb* increased in both overexpression arms. Figure 4 shows uneven PU.1 overlap across these loci. Pestal Fig. 5F added all-trans RA to KLF2-expressing cells. Enhancement after addition does not resolve basal dependence.
+In [Figure 1 above](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F01.png), KLF2 versus vector increased *Rarg* and *Rxra* by 1.48 and 1.23 mean log₂(TPM + 1) units. *Rarb* increased in both overexpression arms. Figure 4 shows uneven PU.1 overlap across these loci. Pestal Fig. 5F added all-trans RA to KLF2-expressing cells. Enhancement after addition does not resolve basal dependence.
 
 [Buechler et al. (2019), Fig. 5A–C](https://doi.org/10.1016/j.immuni.2019.05.010) showed that blocking RAR signaling reduced GATA6 in a stromal coculture of established LCMs. The unresolved step is the first response in an incoming precursor.
 
-**What Phase 7 changed.** In established LCMs *Gata6* and *Rarb* rose with ATRA and with stromal coculture. Both fell under BMS493 relative to coculture. In the 24-hour precursor comparison, neither *Gata6* probe reached the detection criterion in any of the eight arrays. The apparent zero in [Figure 10](../../analysis/research/runs/pestal_dialogue_phase7_v2/cavity.png) tells us little about initiation. [Probe signals](../../analysis/research/runs/pestal_dialogue_phase7_v2/probes.tsv)
+**What Phase 7 changed.** In established LCMs *Gata6* and *Rarb* rose with ATRA and with stromal coculture. Both fell under BMS493 relative to coculture. In the 24-hour precursor comparison, neither *Gata6* probe reached the detection criterion in any of the eight arrays. The apparent zero in [Figure 10](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F10.png) tells us little about initiation. [Probe signals](../../analysis/research/runs/pestal_dialogue_phase7_v2/probes.tsv)
 
 **Model · Two possible inputs to GATA6.** KLF2 may act at *Gata6* and also increase responsiveness to RA through receptor expression. Alternatively, basal receptor activity may be required from the outset. **Would the earliest endogenous *Gata6* response survive loss of RA signaling while the later increase disappears?** Endogenous transcription must be distinguished from an introduced expression construct. [Regulatory evidence](RESULTS.md)
 
@@ -122,7 +124,7 @@ In [Figure 1 above](../../analysis/research/runs/pestal_dialogue_phase1_v1/clear
 
 Phase 2 recovered *Klf2* values of 43.7 and 51.4 TPM in controls versus 199.5 and 159.0 TPM after Klf4 loss. Both knockout libraries also had lower *Car4*, *Perp*, *Epcam*, *Cpne5* and *Fcgr2b* than either control. The overall rank correlation with a late monocyte-derived versus resident AM reference was −0.008 across 10,358 genes. [Misharin et al. (2017), Fig. 7](https://pubmed.ncbi.nlm.nih.gov/28694385/) observed convergence with prolonged residence, making this a weak test of recent recruitment.
 
-![Figure 2. Per-library expression and the post-injury origin comparison](../../analysis/research/runs/pestal_dialogue_phase2_v2/lung.png)
+![Figure 2. Per-library expression and the post-injury origin comparison](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F02.png)
 
 **Model 3 · Partial compensation versus selective recovery.** A shared KLF program could remain active even as KLF4-dependent traits are lost. Alternatively, the recovered gate could contain a larger fraction of cells already high in *Klf2*. The abundance of *Klf4* RNA across a whole gene does not verify deletion in each cell.
 
@@ -136,7 +138,7 @@ flowchart LR
 
 **What Phase 6 changed.** The [earlier injury comparisons](../../analysis/research/runs/pestal_dialogue_phase6_v1/comparison.tsv) address one weakness of the late reference. Across 10,545 genes, correlations with Klf4 loss ranged from −0.089 to +0.096. *Klf2* itself was higher in donor-derived AMs after bleomycin at day 21 (+0.12) and lower after influenza at day 4 (−0.30 mean log₂(CPM + 1)). Recruitment alone gives no consistent explanation across these settings. The early groups were also sorted using different Siglec-F gates, a marker altered by Klf4 loss.
 
-![Figure 9. Klf2 expression and AM origin across four injury contexts](../../analysis/research/runs/pestal_dialogue_phase6_v1/origin.png)
+![Figure 9. Klf2 expression and AM origin across four injury contexts](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F09.png)
 
 **Revised question.** Within AMs of matched origin and verified Klf4 deletion, does higher KLF2 preserve a specific function? Compensation predicts further impairment if KLF2 activity is lost in those cells. The origin references lack that perturbation within a matched cell population. [TPM values](../../analysis/research/runs/pestal_dialogue_phase2_v2/recovered.tsv) · [Gate limitations](S3_LUNG.md)
 
@@ -146,11 +148,11 @@ flowchart LR
 
 Phase 4 compared Klf4 loss with two adult Cebpb-deficient populations from [Dörr et al. (2022), Fig. 2D](https://pubmed.ncbi.nlm.nih.gov/36112694/). Across **11,121 complete gene pairs**, Spearman ρ was −0.009 for CD11b-low and +0.018 for CD11b-high cells. Removing the 27 measured panel genes or restricting to detectable genes also gave little overall agreement.
 
-![Figure 5. Genome-wide correspondence using corrected complete pairs](../../analysis/research/runs/pestal_dialogue_verify_v2/convergence.png)
+![Figure 5. Genome-wide correspondence using corrected complete pairs](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F05.png)
 
 *Car4*, *Cpne5* and *Perp* decreased in all three comparisons. *Klf2* and *Fcgr2b* moved in opposite directions across perturbations. *Pparg* was nearly unchanged after Klf4 loss and fell in both Cebpb strata. The comparison concerns total RNA. It cannot resolve the PPARγ2 isoform.
 
-![Figure 6. Individual shared and divergent marker responses](../../analysis/research/runs/pestal_dialogue_detail_v1/markers.png)
+![Figure 6. Individual shared and divergent marker responses](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F06.png)
 
 **Model 4 · Parallel inputs to selected traits.** The weak global match challenges a simple account in which most of the adult KLF4 response passes through C/EBPβ. Selection, timing and different models can also weaken agreement. An early hierarchy remains possible.
 
@@ -166,11 +168,11 @@ flowchart LR
 
 **What Phase 8 changed.** All three shared decreases were already present in E18 pre-AMs lacking C/EBPβ. The *Fcgr2b* increase was also visible then, in the opposite direction to adult Klf4 loss. The early samples tell us when the Cebpb difference was evident. The timing of KLF4 dependence remains unknown.
 
-![Figure 11. Embryonic and adult Cebpb loss beside adult Klf4 loss](../../analysis/research/runs/pestal_dialogue_phase8_v2/development.png)
+![Figure 11. Embryonic and adult Cebpb loss beside adult Klf4 loss](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F11.png)
 
 Local adult ATAC signal fell near all three genes after Cebpb loss. Both WT C/EBPβ peak sets intersected the ±2 kb windows at *Perp* and *Cpne5*. Neither intersected the *Car4* window. *Fcgr2b* had two positive peak sets despite the opposite RNA responses. Local binding can accompany very different regulatory outcomes. [Stage comparisons](../../analysis/research/runs/pestal_dialogue_phase8_v2/stage.tsv) · [Expression-matched gene context](../../analysis/research/runs/pestal_dialogue_phase8_v2/context.tsv)
 
-![Figure 12. Adult C/EBPβ binding and local ATAC changes at AM genes](../../analysis/research/runs/pestal_dialogue_phase8_v2/chromatin.png)
+![Figure 12. Adult C/EBPβ binding and local ATAC changes at AM genes](../../analysis/research/runs/pe25_standard_d_v1/Pe25_F12.png)
 
 **Revised question.** Do KLF4 and C/EBPβ act at common elements near *Perp* and *Cpne5*, while *Car4* responds through a distal element or a change in differentiation state? An early Klf4 comparison would test whether the shared expression changes arise at the same stage.
 
@@ -207,7 +209,7 @@ The eight sections above follow the shorter discussion order. The longer list ma
 
 ## Evidence and history
 
-- [Original transfer count figure](../../analysis/research/runs/pestal_gallery_counts_v1/cavity_markers.png) · [Pestal RNA series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288281) · [Native KLF2 binding](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288282)
+- [Original transfer count figure](../../analysis/research/runs/pe25_standard_d_v1/Pe25_S01.png) · [Pestal RNA series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288281) · [Native KLF2 binding](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288282)
 - [Study design and earlier results](RESULTS.md) · [Cavity phenotypes](S0_CAVITY.md) · [Lung competition and sorting](S3_LUNG.md) · [Original evidence](EVIDENCE.md)
 - [Literature context](LITERATURE_CONTEXT.md) · [Eight-question feasibility review](DIALOGUE_FEASIBILITY.md) · [Analysis plan](ANALYSIS_PLAN.md)
 - [Phases 5–8, amendments and run records](EXTENSION_RESULTS.md) · [Phases 1–4](DIALOGUE_RESULTS.md) · [Methods and correction history](DIALOGUE_SOURCES.md) · [Numerical verification](../../analysis/research/runs/pestal_dialogue_verify_v2/verification.tsv)

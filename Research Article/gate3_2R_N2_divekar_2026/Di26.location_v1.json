@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.location_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "How much of the lesional RNA difference and stromal association remains after accounting for section geometry?",
+  "decision": "Assess whether a shared spatial gradient limits interpretation of the Phase 8B associations.",
+  "strongest_rival": "Variable thickness, smoothing of boundaries, cell mixtures, ambient RNA and broad gradients can alter regional expression.",
+  "discriminator": "Use image-derived surface and inner boundary, compare depths with sensitivity widths and two rings at the same central spots.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_NINE_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_TAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_NINE_SPACE.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Section images and existing 8B results inspected before tracing. No RNA versus traced position viewed before the design.",
+  "biological_unit": "Participant with paired lesional and nonlesional skin.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Reuse the GSE197023 Phase 8B biopsies. Pieces, spots and rings are nested under section and donor.",
+  "population_and_selection": "Six paired AD sections per site. At least 500 UMIs per spot, 5 spots per band or 15 for rank comparisons.",
+  "contrast": "Donor lesion minus nonlesion differences by depth. Compare immediate and second-ring coefficients using the same central spots.",
+  "endpoint": "Log2(1+CPM), adjusted rank correlations with stromal RNA and geometry in spot pitches.",
+  "methods": "Image traces in low-resolution pixels, scaled spot locations and per-section median neighbor distance. Median donor contrasts, leave-one-out ranges and sensitivity to surface width as specified in the location supplement.",
+  "missingness_and_exclusions": "Donor 4 lacks processed NL data. Omit unsupported regions or constant measures, track the usable pairs per contrast.",
+  "multiplicity": "Describe the S100A9 stromal comparison and four secondary genes plus marker sets. No inference across spots or significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Approximate morphology and RNA of mixed spots only. No layer assignment, direct interaction, functional barrier or memory claim.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "raw_data/dv26/197023.soft.gz",
+      "sha256": "6d0f40ec80de1e82e435a589b3c8856a9dd29d22311bea5e3e947fbbbda7102b",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE197023_RAW.tar",
+      "sha256": "9fee00552a3c3a63f2526f9cdf6967a5d065902f59452e74bdd7eefad136e4bf",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adspace_v1/sections.tsv",
+      "sha256": "103be10c751956c047bda79426ca8649dc2b6199d3dd260554419bed2052dbb4",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_location.py",
+      "sha256": "cda05c785c787fff231c24cab655a1eef279b17ef18ff8ce29dc361086c72536"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_traces.py",
+      "sha256": "6073987792bcdd6bcceda47729673088bf38e2b40aa74ca527a6ed89c8126c08"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_space.py",
+      "sha256": "610bac4889c8aad4d876ca8d7d17eded6b0aed50608e753e11dd247727531635"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_sources.py",
+      "sha256": "eb8695a8a9e5e9d5827763d82890720163989e32a1191317df2669a97d9615a4"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_concordance.py",
+      "sha256": "c2c31bbe13c6e768e9847c133073eb7e64d6aaa8ffc388ec44cbd33c4050ce1f"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_audit_v2.py",
+      "sha256": "aedfb92a385d1209d12b8cbe4996108c25e40f44bdba0aa969533e8dda9ad7d1"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_location.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "sections.tsv",
+    "pairs.tsv",
+    "geometry.tsv",
+    "summary.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}

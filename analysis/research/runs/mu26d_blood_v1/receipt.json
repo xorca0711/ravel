@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mu26-P01.dialogue_blood_v1",
+  "owner": "Mu26-P01",
+  "contract": "Research Article/gate3_2R_C1_mu_2026/dialogue_blood_contract_v1.json",
+  "contract_sha256": "442fbea831ff6777f8a795606ca824b1932c5476652c063a093192bae3fb7def",
+  "git_commit": "e301ce989836aa0c32ce6b2e65dd0dfb9307c893",
+  "started_at": "2026-12-27T05:19:24.609993+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_C1_mu_2026/dialogue_workbooks.py",
+    "blood",
+    "analysis/research/runs/mu26d_blood_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/mu26d/MOESM11.xlsx",
+      "sha256": "5a85c87f33553cef6273a48d79b2ba1f81136d2d5873df12504cfdc4129880ea",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_workbooks.py",
+      "sha256": "0564a8c4679a15dd749a0caf16b4e26c789eaf0138df2ea1203e33b86844b12c"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/mu26d_blood_v1/contrasts.tsv",
+      "sha256": "316fd8f261798899c152acf3162e8045f47763f3d6341a7d7b581a64e371f72d"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_blood_v1/summaries.tsv",
+      "sha256": "0d68618c6d38bb90d0f2a34bbd0ab1384bc7a532642d6c7839656444727a476a"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_blood_v1/observations.tsv",
+      "sha256": "1771c0c12183305e4182218c9eb26bec203a695ed1b517d3bc1aefa6565e3c42"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-27T05:19:26.061737+00:00"
+}

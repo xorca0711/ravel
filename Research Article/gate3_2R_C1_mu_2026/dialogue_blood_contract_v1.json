@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mu26-P01.dialogue_blood_v1",
+  "owner": "Mu26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Q4 and Q6. Does the donor contribution difference remain visible through serial transplantation?",
+  "decision": "Assess the timing of preserved regeneration under continued expression.",
+  "strongest_rival": "Different donor survival, lineage composition or starting fitness can change reconstitution without changing memory.",
+  "discriminator": "Assess direction and omission range separately by week and transplant stage.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_FEASIBILITY.md",
+    "Research Article/gate3_2R_C1_mu_2026/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_C1_mu_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published outcomes, S1-S4 observations, file structure and source qualification were visible before this descriptive extension.",
+  "biological_unit": "Recipient blood observation at each week or stage. HSC viability measurement for ED2c.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Repeated observations and shared donor pools possible. No individual pairing, trajectory or stage matching.",
+  "population_and_selection": "ED2a 4–16 weeks, ED2b primary and secondary, ED2c HSC 7-AAD. All measured values.",
+  "contrast": "T3 minus Cre mean at each time, stage and separately for 7-AAD.",
+  "endpoint": "Peripheral donor percentage and HSC 7-AAD percentage.",
+  "methods": "Verify cell values independently in worksheet XML and group means against stored summaries. Omit one value at a time for descriptive sensitivity.",
+  "missingness_and_exclusions": "Retain all numerical cells at frozen addresses, allow trailing blank cells only where observed counts agree with source.",
+  "multiplicity": "Descriptive endpoints and contrasts only. No significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Source clustering or biological replication unresolved. No population intervals or tests.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "No common cell history, direct memory cost or reversal. Viability is a separate endpoint.",
+  "stop_rule": "Hold on unknown numeric scales, source mismatch or incompatible counts. No paired or clustered inference.",
+  "inputs": [
+    {
+      "path": "raw_data/mu26d/MOESM11.xlsx",
+      "sha256": "5a85c87f33553cef6273a48d79b2ba1f81136d2d5873df12504cfdc4129880ea",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_workbooks.py",
+      "sha256": "0564a8c4679a15dd749a0caf16b4e26c789eaf0138df2ea1203e33b86844b12c"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_C1_mu_2026/dialogue_workbooks.py",
+  "arguments": [
+    "blood",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "contrasts.tsv",
+    "summaries.tsv",
+    "observations.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "New exploratory comparison extending the original descriptive replay. Prior outputs stay frozen."
+}

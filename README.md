@@ -84,9 +84,15 @@ no longer one assay but paper-driven reanalysis across tissues and measurement
 types.
 
 **Where it stands.** The [article index](Research%20Article/README.md) covers
-38 papers, and the [question register](RESEARCH_QUESTIONS.md) holds 37 questions,
-A0–A36. Those questions were developed in [RQ_Specified](RQ_Specified/README.md).
-New questions are now developed inside the paper packages, beside their results.
+38 papers, and the [question register](RESEARCH_QUESTIONS.md) holds 42 questions,
+A0–A41. A0–A36 were developed in [RQ_Specified](RQ_Specified/README.md), which
+keeps their homes, dossiers and illustrations. New questions are now developed
+inside the paper packages, beside their results, and registered as package-held:
+[A37–A41](RESEARCH_QUESTIONS.md#package-held-research-questions-a37a41), added on
+27 December from the Nabhan 2026 and Pestal 2025 rounds, keep a dossier and the
+hypothesis hash the register pins, and their evidence stays in those two packages
+rather than in a question home of its own. Each of the five names a measurement
+that does not exist yet.
 
 **Recent work.** December's rounds took eight questions on alveolar repair from
 [Nabhan 2026](Research%20Article/gate2_N2_nabhan_2026/README.md), eight on macrophage
@@ -100,7 +106,7 @@ Dated work is in [PROGRESS.md](PROGRESS.md), and earlier decisions are in
 
 ## Start here
 
-The [confirmed study priorities](RQ_Specified/README.md#working-priorities) carry four of 37 questions forward, leave 17 awaiting data and retire 16 from further analysis of the current material.
+The [confirmed study priorities](RQ_Specified/README.md#working-priorities) carry four of 42 questions forward, leave 22 awaiting data and retire 16 from further analysis of the current material. The five registered on 27 December 2026 each await a measurement that does not exist yet.
 
 | What you need | Where to start |
 |---|---|
@@ -133,6 +139,8 @@ the full-resolution figure, with methods and source values linked below.
 |---|---|
 | [![Whole-section spatial RNA maps for four genes in paired lung-lesion sections](Research%20Article/gate2_C3_yu_lee_choi_min_2026/figures/human_spatial_measured_maps.png)](Research%20Article/gate2_C3_yu_lee_choi_min_2026/figures/human_spatial_measured_maps.png) | [![Ranked correlations for 83 Compass-scored reaction directions, with PGAM highlighted](analysis/research/runs/wp_figures_v2/figure_5_compass_reactions.png)](analysis/research/runs/wp_figures_v2/figure_5_compass_reactions.png) |
 | Barcode–coordinate checks, spot QC and shared per-gene scales locate RNA in tissue. This illustration shows **two sections from one patient**; mixed-cell spots do not identify direct cell contact. [Methods and data](Research%20Article/gate2_C3_yu_lee_choi_min_2026/trials/u5_spatial_context/REPORT.md). | Spearman correlations between **83 Compass-scored reaction directions** and the pathogenicity score of Th17n micropools. PGAM is highlighted. The figure shows RNA-derived model scores from a bounded version-and-input sensitivity analysis. [Methods and data](Research%20Article/gate2_W2_wagner_Th17_PGAM/FIGURES.md#figure-5-pgam-keeps-the-published-negative-sign-but-is-not-the-most-distinctive-reaction). |
+
+[Ravel figure standard and four current galleries](docs/guides/FIGURE_STANDARD.md)
 
 These figures show measured data and analyses derived from them, with source
 reuse and interpretation limits retained. Complete galleries and current

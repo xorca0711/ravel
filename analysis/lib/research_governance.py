@@ -317,40 +317,51 @@ def question_guide_errors(root: Path, index: dict) -> tuple[list[str], set[str]]
         errors.append('Question guides: missing, duplicate or unregistered question')
     fields = {'question', 'context', 'entrypoint', 'schematic', 'kind',
               'source_revision', 'schematic_sha256', 'hypothesis_sha256'}
+    # A package-held question keeps its dossier and its hypothesis hash pin but
+    # carries no illustration of its own, so its context and entry point are
+    # documents that already exist in the paper package holding the evidence.
+    package_fields = fields - {'schematic', 'schematic_sha256'}
     for guide in guides:
         try:
-            if not isinstance(guide, dict) or set(guide) != fields:
+            if not isinstance(guide, dict):
+                raise ResearchError('invalid guide fields')
+            package_held = guide.get('kind') == 'package_held'
+            if set(guide) != (package_fields if package_held else fields):
                 raise ResearchError('invalid guide fields')
             q = next((q for q in index['questions'] if q['id'] == guide['question']), None)
             if q is None:
                 raise ResearchError('unregistered question')
-            if guide['kind'] != 'qualitative_hypothesis':
+            if not package_held and guide['kind'] != 'qualitative_hypothesis':
                 raise ResearchError('only qualitative hypothesis illustrations are allowed')
             if not re.fullmatch(r'[0-9a-f]{40}', guide['source_revision']):
                 raise ResearchError('source revision must be a full Git revision')
-            for key in ('schematic_sha256', 'hypothesis_sha256'):
+            hashed = ('hypothesis_sha256',) if package_held else ('schematic_sha256', 'hypothesis_sha256')
+            for key in hashed:
                 if not re.fullmatch(r'[0-9a-f]{64}', guide[key]):
                     raise ResearchError(f'invalid {key}')
             context = within(root, guide['context'])
             entry = within(root, guide['entrypoint'])
-            svg = within(root, guide['schematic'])
+            svg = None if package_held else within(root, guide['schematic'])
             if context.suffix != '.md' or entry.suffix != '.md':
                 raise ResearchError('context and entrypoint must be Markdown')
-            if svg.suffix not in {'.svg', '.png'} or 'schematics' not in PurePosixPath(guide['schematic']).parts:
-                raise ResearchError('illustration must be an SVG or PNG in a schematics directory')
-            if guide['schematic'] in assets:
-                raise ResearchError('illustrations cannot be shared between guide records')
+            if not package_held:
+                if svg.suffix not in {'.svg', '.png'} or 'schematics' not in PurePosixPath(guide['schematic']).parts:
+                    raise ResearchError('illustration must be an SVG or PNG in a schematics directory')
+                if guide['schematic'] in assets:
+                    raise ResearchError('illustrations cannot be shared between guide records')
             text = context.read_text(encoding='utf-8-sig')
-            for heading in GUIDE_SECTIONS:
-                match = re.search(rf'^## {re.escape(heading)}\n(.+?)(?=\n## |\Z)', text, re.M | re.S)
-                if not match or len(match.group(1).strip()) < 30:
-                    raise ResearchError(f'missing/incomplete context section: {heading}')
+            if not package_held:
+                for heading in GUIDE_SECTIONS:
+                    match = re.search(rf'^## {re.escape(heading)}\n(.+?)(?=\n## |\Z)', text, re.M | re.S)
+                    if not match or len(match.group(1).strip()) < 30:
+                        raise ResearchError(f'missing/incomplete context section: {heading}')
             if not re.search(r'\]\(https://[^)]+\)', text):
                 raise ResearchError('context needs a primary-source URL; support still requires review')
-            entry_text = entry.read_text(encoding='utf-8-sig')
-            targets = re.findall(r'!\[[^\]]*\]\(([^)]+)\)', entry_text)
-            if not any((entry.parent / unquote(t)).resolve() == svg for t in targets):
-                raise ResearchError('entrypoint does not embed the registered schematic')
+            if not package_held:
+                entry_text = entry.read_text(encoding='utf-8-sig')
+                targets = re.findall(r'!\[[^\]]*\]\(([^)]+)\)', entry_text)
+                if not any((entry.parent / unquote(t)).resolve() == svg for t in targets):
+                    raise ResearchError('entrypoint does not embed the registered schematic')
             dossier = within(root, q['dossier']).read_text(encoding='utf-8-sig')
             match = re.search(r'^## Working hypothesis\n\n(.*?)(?=\n## |\Z)', dossier, re.M | re.S)
             if not match:
@@ -358,6 +369,8 @@ def question_guide_errors(root: Path, index: dict) -> tuple[list[str], set[str]]
             hypothesis = match.group(1).strip().split('\n\n**Specificity/novelty')[0]
             if hashlib.sha256(hypothesis.encode()).hexdigest() != guide['hypothesis_sha256']:
                 raise ResearchError('working hypothesis changed; reconcile context and illustration')
+            if package_held:
+                continue
             if content_hash(svg) != guide['schematic_sha256']:
                 raise ResearchError('illustration hash mismatch; use a versioned correction')
             if svg.suffix == '.png':
@@ -660,6 +673,9 @@ def check_registry(root: Path, *, base: str | None = None) -> list[str]:
                     errors.append(f'Prior raster preview missing or invalid: {exc}')
             # Explanatory drawings are versioned too; preserve prior artwork.
             for guide in previous.get('question_guides', []):
+                # A package-held guide registers no artwork, so there is none to preserve.
+                if guide.get('kind') == 'package_held':
+                    continue
                 try:
                     if content_hash(within(root, guide['schematic'])) != guide['schematic_sha256']:
                         errors.append(f'Prior illustration changed: {guide["schematic"]}; use a new version')

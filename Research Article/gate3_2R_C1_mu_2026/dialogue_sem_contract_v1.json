@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mu26-P01.dialogue_sem_v1",
+  "owner": "Mu26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Which Mu figures can reproduce the publisher's descriptive mean and standard error, and where do existing omission ranges clarify robustness?",
+  "decision": "Show individual measurements and capped ±1 SEM for source-verified groups only. Display existing single-value and single-library ranges separately.",
+  "strongest_rival": "Unknown clustering within harvests, tissue sections or culture preparations can make SEM across observations smaller than between-animal uncertainty.",
+  "discriminator": "Audit source agreement for every displayed whisker. Keep each observation visible. Separate single-omission sensitivity from SEM and preserve original files.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_FEASIBILITY.md",
+    "Research Article/gate3_2R_C1_mu_2026/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_C1_mu_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "All archived observations and prior renderings were available. The existing SEM columns for S1–3 were known. Inspected summary addresses for the extension workbooks before this display revision.",
+  "biological_unit": "Within-arm source values. Cultures may share preparations. Tissue aggregates have unknown section-to-mouse nesting. Serum, blood and recipient outcomes may share donor sources. Library, nuclear and promoter measures are distinct.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Each figure reuses the stated source run. No new replication or animal-level pairing. Five reference slots per target can reuse promoters.",
+  "population_and_selection": "Plotted groups in Mu publication Figures 1–3, 5 and 6A–C. Same selected endpoints in other panels. Additional omission views of lung ratios, donor percentages and ranked promoter signal.",
+  "contrast": "Preserve all original group contrasts and plot the previously frozen min and max after a single omission. Compare three palettes on the same four airway groups.",
+  "endpoint": "Publisher-level mean and SEM of each plotted source group, plus original panel quantities and published Ravel omission ranges.",
+  "methods": "Sample SD with n−1 divisor divided by sqrt(n released values). Check against cached means and SEM in archived summaries or the workbook cell below each mean. Require numerical agreement within relative 1e-6 and absolute 1e-7. Count only observed values. Use a common navy and rose palette and redundant shapes. Add a palette comparison and two descriptive omission plots.",
+  "missingness_and_exclusions": "Retain all source observations in the plotted panels. No imputation. No whiskers on unmatched summaries, RNA libraries, contrast-only bars or summary-level panels.",
+  "multiplicity": "Descriptive endpoints and contrasts only. No significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Workbook SEM reproduces the source convention. It cannot certify independent biological replication. No confidence level or standard errors for inferred contrasts.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Descriptive reproduction of source SEMs and previous omission checks only. Neither supplies new population inference or experimental replication.",
+  "stop_rule": "Suppress unmatched whiskers and record their status. Do not infer P values, independent mice or uncertainty for file-level comparisons.",
+  "inputs": [
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s1_v1/observations.tsv",
+      "sha256": "ad272a1de95bdc0d6d7e6c7e91fd172f34ac963d5ecb22f6b39bd2ecf8152ab4",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s2_v1/observations.tsv",
+      "sha256": "844606bb93e0171ea8e456f84872e2f3ff4b4665518a54004697151f557229fc",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s3_v1/observations.tsv",
+      "sha256": "0cb91e949615df9d0a22e3f3f76f888d660aea9fa421375ea46adf2afae64627",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s1_v1/contrasts.tsv",
+      "sha256": "e17b1d41ed302e9110c0f5c988b1935f5406ddae2de1ad817178589ac0ba29d8",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s4_rna_v1/hsc_counts.tsv",
+      "sha256": "8b3f6adc5c26f3c4e1feb9a53968a091fa3a64f0237d9faba667ac3f31aa3f85",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_lung_v1/observations.tsv",
+      "sha256": "de4b54186d7bb9802501d0a971a226a58157bdcc22b9e7de5796513871a1ae62",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_context_v1/observations.tsv",
+      "sha256": "48a29c9bb60b9ec5b5dca1c89271dc2036a14a5f38464c958820a06e0b737712",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_blood_v1/observations.tsv",
+      "sha256": "1771c0c12183305e4182218c9eb26bec203a695ed1b517d3bc1aefa6565e3c42",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_promoters_v1/panel.tsv",
+      "sha256": "cf28f4616be2ad1a77dd90fcb3aac9190848e966e9f495d43b00158b4161acc5",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_gallery_v1/agreement.tsv",
+      "sha256": "5b39b6492b3a74eac4e4b145dce570991c28473a267e8a77a6912d331b268ce8",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_fragments_v1/composition.tsv",
+      "sha256": "f9ff9bb0e25c59f0f53d613a80e0ad7a780996963bedb04955d4378945f47230",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_fragments_v1/standardized.tsv",
+      "sha256": "b6a54413d30559cb6f63163f4cbc457f910094332b582738347f3e2fa6d14360",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_gallery_v1/recipient.tsv",
+      "sha256": "c0f362b68339d8bf612739557a77ee7a869b8e75242e52d41b3ef6e71ba5778f",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s1_v1/summaries.tsv",
+      "sha256": "cf3ee0cb738b04e9b73d9b54da3036fc0dfefdfb5151f678d2d0b69502e133f8",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s2_v1/summaries.tsv",
+      "sha256": "06d2e2c1c59a3b7bd6f85511ab1de36d160fef52855524d69cb1372997981dfc",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s3_v1/summaries.tsv",
+      "sha256": "802b5f9625cbb84152e9371892eeb6951b2fb8a30fed7f63e3f88f9e93cb8df0",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_lung_v1/summaries.tsv",
+      "sha256": "2d3ffd7d94cc425173859d6e2a90283d515ce3b654cfbe358fe881d7f7da4e92",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_context_v1/summaries.tsv",
+      "sha256": "a309301677c5259aaa83c7010d61689d05408884c196f280b25eff138d4832f8",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_blood_v1/summaries.tsv",
+      "sha256": "0d68618c6d38bb90d0f2a34bbd0ab1384bc7a532642d6c7839656444727a476a",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_lung_v1/contrasts.tsv",
+      "sha256": "53be362efbed1ec2aae4acb4432a689b3c668545f9ab5a04d7db38f07fd6f795",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_context_v1/contrasts.tsv",
+      "sha256": "ef9326c94d213cade89013714f815176792c5699e50d94d2a1b83f33af84c52c",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_blood_v1/contrasts.tsv",
+      "sha256": "316fd8f261798899c152acf3162e8045f47763f3d6341a7d7b581a64e371f72d",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/MOESM5.xlsx",
+      "sha256": "ad32eeccc317ce142fd377a889feb02c2c7ebdde491aa3d7fb1026f0f86f622a",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/MOESM8.xlsx",
+      "sha256": "e0660fbb0472d56bb79b76a8812f5d59a67fdfa5b73dc8d277fc019fd4b83602",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/MOESM9.xlsx",
+      "sha256": "9cf9c4d1bb037a2feae40001ca681a68e1bbacbab8805183484fadcc4e530f5c",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/MOESM11.xlsx",
+      "sha256": "5a85c87f33553cef6273a48d79b2ba1f81136d2d5873df12504cfdc4129880ea",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_uncertainty.py",
+      "sha256": "64fbbf3d7af7cfea488ff68ff7472d89a7cd367bf3b2b6294cac74d94db94168"
+    },
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_publication.py",
+      "sha256": "9fed2e1a8900e47fed5a63bf8c07f5f34d06d798910ed4c655fea9df8ae5d6ba"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_C1_mu_2026/dialogue_uncertainty.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "Mu_2026_gallery.pdf",
+    "Mu26_F01.pdf",
+    "Mu26_F01.svg",
+    "Mu26_F01.png",
+    "Mu26_F02.pdf",
+    "Mu26_F02.svg",
+    "Mu26_F02.png",
+    "Mu26_F03.pdf",
+    "Mu26_F03.svg",
+    "Mu26_F03.png",
+    "Mu26_F04.pdf",
+    "Mu26_F04.svg",
+    "Mu26_F04.png",
+    "Mu26_F05.pdf",
+    "Mu26_F05.svg",
+    "Mu26_F05.png",
+    "Mu26_F06.pdf",
+    "Mu26_F06.svg",
+    "Mu26_F06.png",
+    "Mu26_F07.pdf",
+    "Mu26_F07.svg",
+    "Mu26_F07.png",
+    "Mu26_F08.pdf",
+    "Mu26_F08.svg",
+    "Mu26_F08.png",
+    "Mu26_F09.pdf",
+    "Mu26_F09.svg",
+    "Mu26_F09.png",
+    "palette_comparison.png",
+    "palette_comparison.pdf",
+    "sem_audit.tsv",
+    "Mu26_S1.pdf",
+    "Mu26_S1.png",
+    "Mu26_S1.svg",
+    "Mu26_S2.pdf",
+    "Mu26_S2.png",
+    "Mu26_S2.svg"
+  ],
+  "amendment_of": "Research Article/gate3_2R_C1_mu_2026/dialogue_publication_contract_v1.json",
+  "amendment_reason": "Alternate gallery trial requested by the owner. Compare visible mean and source SEM against the earlier mean-only display. Retain the original shared palette and use an article-only accessibility variant. Reuse omission diagnostics as separate sensitivity panels."
+}

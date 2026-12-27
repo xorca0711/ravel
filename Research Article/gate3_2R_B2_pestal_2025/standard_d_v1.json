@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.standard_d_v1",
+  "owner": "Pe25-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "How can the Pestal gallery show the original comparisons in Ravel D while preserving the plotted units and uncertainty?",
+  "decision": "Render the current gallery from deposited plots and values. Keep each original comparison available and label the displayed unit.",
+  "strongest_rival": "Treating genes, libraries or reused observations as independent replicates could produce misleading error bars.",
+  "discriminator": "Preserve matched relationships, summaries, missing entries and sensitivity ranges. Do not introduce new precision estimates.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md",
+    "Research Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Existing charts, source values and outcomes were visible before this display-only update.",
+  "biological_unit": "RNA libraries, linked SC labels, matched genomic windows, genes and existing study contrasts. Animal independence is unknown.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Same-source display. Components reuse the original study samples and contrasts.",
+  "population_and_selection": "All currently illustrated comparisons in the Pestal study gallery, retaining its original exclusions.",
+  "contrast": "Keep the published Ravel contrasts, within-study directions and comparison units identified in the panel captions.",
+  "endpoint": "RNA and regulator contrasts, PU.1 overlap, library-level abundance and chromatin comparisons for the original 12 figures and six supporting plots.",
+  "methods": "Plot archived TSV columns in their original units and orientation. Use log2(x+1) for TPM and CPM displays where applicable. Use original signed scale limits, flags and ranges. Link resident and donor libraries by SC label. S1 and S5 use arithmetic ticks on existing log values per group, with no SEM.",
+  "missingness_and_exclusions": "Keep the source detection and eligibility rules. Leave missing values absent or marked. No imputation.",
+  "multiplicity": "Display of existing results only. No new tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Use the source summaries. Omission ranges quantify sensitivity. No new inferential uncertainty.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "The original interpretation limits apply. This display creates no independent observations or new biological evidence.",
+  "stop_rule": "Stop on missing inputs or mismatched page inventory. Keep all legacy evidence intact.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase5_v1/retention.tsv",
+      "sha256": "3bacaa4029f6d2bc1bedfbc3365b49e05731d6bd79bf6529e60f95c1654d775e",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase5b_v1/sensitivity.tsv",
+      "sha256": "8fede453f2267e3313562c559f90ed78936d345c48e5679584973a50fc4c8f4a",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase6_v1/comparison.tsv",
+      "sha256": "cb8bc3f939c4855e23631954550cbb1c2d25672efc940ecebcefa97ef5539995",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase6_v1/libraries.tsv",
+      "sha256": "ddf2bfed59245f269a3a0f4d0b2f146fdea35f0cd35fb95d8158645b62cec7d9",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase7_v2/contrasts.tsv",
+      "sha256": "6069ae58f7a7ec6786b4134ca83c4455e4dcf81fba1546054604b76a8e0ae40a",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase8_v2/stage.tsv",
+      "sha256": "c63fc0cae7e6006619a6f72ee7ddc57d97f0f7a663d268975c7a17885c2b30a2",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase1_v1/contrasts.tsv",
+      "sha256": "4244a9537b5a150b764cb5673dfbb7a51bbf7b8fbb86482c078ff9f541bedeb8",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/recovered.tsv",
+      "sha256": "67f6546888a7d5aceb4d96379e2d1d10ef9f64237b2ffc292448c5c357a584da",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/origin_reference.tsv",
+      "sha256": "28df2435713c14c28b198124f47864da4d13814e4d72af29afd5f24dd793d988",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase3_v1/overlap.tsv",
+      "sha256": "654de1984f524464d4f6d04722bd7f8d276057efe882ff4f4ccdb872ba8ae3f8",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_verify_v2/joined.tsv",
+      "sha256": "4e70079e32864547ce4f441679334fbe2173c0f9b2c9a92555c997e54943de15",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_verify_v2/concordance.tsv",
+      "sha256": "413e7ed96493b21ff01bfb77d2aead36cc74600d80fe9ac39f9b3b68516d881a",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_detail_v1/markers.tsv",
+      "sha256": "88f3533cbaf2b727ce8cedc730e9f02a1955f0a5329c3586222d445ba627452d",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_detail_v1/locus_summary.tsv",
+      "sha256": "354845a82fa79413a4535950046f07399c0a843a47f1321b51ca56e581c8c9f7",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_gallery_counts_v1/plot_values.tsv",
+      "sha256": "abeb90b95dae39107f3d6b3f7806114309d50b06bb93cd6f6cb04582348604ae",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_gallery_counts_v1/libraries.tsv",
+      "sha256": "9010a454a5655c100ea0b9a1e09a4d4f260cc15fb3f14afc77fb16f768b44045",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_transfer_v1/markers.tsv",
+      "sha256": "5ca338e060223de7ba93cc603d1e038ae13e68ee9016baafaba5f848657fe024",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_transfer_v1/libraries.tsv",
+      "sha256": "6fb8dd38e4b0f8fadddcafe1c1425427d4d4832a2d32b7a53e02b51eb5ca680f",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_regulatory_v1/markers.tsv",
+      "sha256": "fc579e6baefbf16a3bf3e50c472181c7d54bd4d7722b5e6dd655437de9aa194a",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_regulatory_v1/libraries.tsv",
+      "sha256": "1d443ec256fb011136a4b599ac530144e1e98119231ad46dbfb5bc715e94335b",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/markers.tsv",
+      "sha256": "2ba73dbe49da9ad88a36a586ca506fa365a2b85467c796d18e93640236c8b836",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/libraries.tsv",
+      "sha256": "05cff8b0239fcfe72cb6102c67b18f45842b603d966ffa092dc0dc0c4ba74ffe",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "analysis/scripts/standard_gallery_v1.py",
+      "sha256": "1980bee9ab3c99e3b994cfee946679a1e9869d117fca0096696a394be64d9e33"
+    },
+    {
+      "path": "analysis/lib/figure_style_v1.py",
+      "sha256": "06c11cc3df678d958d5a7bca506718bb3df869b883d324ce795c6c20ffde6f87"
+    },
+    {
+      "path": "analysis/config/figure_style_v1.json",
+      "sha256": "24bc3ec8bfb96b287cf9be97f13614a84683e7927483b173f3acf8c2c0bb1618"
+    },
+    {
+      "path": "analysis/lib/figure_tables_v1.py",
+      "sha256": "c663a33ea4a22c9ea955ee2b0796db57827d0e090388de50fc66ac0d9ee6ccb7"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "analysis/scripts/standard_gallery_v1.py",
+  "arguments": [
+    "Research Article/gate3_2R_B2_pestal_2025/standard_d_v1.json",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "Pestal_gallery.pdf",
+    "Pe25_F01.pdf",
+    "Pe25_F01.svg",
+    "Pe25_F01.png",
+    "Pe25_F02.pdf",
+    "Pe25_F02.svg",
+    "Pe25_F02.png",
+    "Pe25_F03.pdf",
+    "Pe25_F03.svg",
+    "Pe25_F03.png",
+    "Pe25_F04.pdf",
+    "Pe25_F04.svg",
+    "Pe25_F04.png",
+    "Pe25_F05.pdf",
+    "Pe25_F05.svg",
+    "Pe25_F05.png",
+    "Pe25_F06.pdf",
+    "Pe25_F06.svg",
+    "Pe25_F06.png",
+    "Pe25_F07.pdf",
+    "Pe25_F07.svg",
+    "Pe25_F07.png",
+    "Pe25_F08.pdf",
+    "Pe25_F08.svg",
+    "Pe25_F08.png",
+    "Pe25_F09.pdf",
+    "Pe25_F09.svg",
+    "Pe25_F09.png",
+    "Pe25_F10.pdf",
+    "Pe25_F10.svg",
+    "Pe25_F10.png",
+    "Pe25_F11.pdf",
+    "Pe25_F11.svg",
+    "Pe25_F11.png",
+    "Pe25_F12.pdf",
+    "Pe25_F12.svg",
+    "Pe25_F12.png",
+    "Pe25_S01.pdf",
+    "Pe25_S01.svg",
+    "Pe25_S01.png",
+    "Pe25_S02.pdf",
+    "Pe25_S02.svg",
+    "Pe25_S02.png",
+    "Pe25_S03.pdf",
+    "Pe25_S03.svg",
+    "Pe25_S03.png",
+    "Pe25_S04.pdf",
+    "Pe25_S04.svg",
+    "Pe25_S04.png",
+    "Pe25_S05.pdf",
+    "Pe25_S05.svg",
+    "Pe25_S05.png",
+    "Pe25_S06.pdf",
+    "Pe25_S06.svg",
+    "Pe25_S06.png"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "New display-only gallery combining prior runs. All scientific contrasts and original evidence stay frozen."
+}
