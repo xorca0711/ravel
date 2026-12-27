@@ -9,12 +9,17 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
+import time
 
 SKILL = ".agents/skills/ravel-research-reasoning/SKILL.md"
 REGISTRY = "analysis/research/registry.json"
 SOURCES = {"startup", "resume", "clear", "compact", "fork"}
 RESEARCH_PREFIXES = ("Research Article/", "RQ_Specified/", "docs/research_dossiers/")
 MAX_DOCUMENT = 2_000_000
+VALIDATOR = "analysis/scripts/validate_repository.py"
+# The hook has a 20 s wall limit. Leave room for startup, Git and delivery.
+STOP_BUDGET = 16.0
+VALIDATION_LIMIT = 12.0
 
 
 def git(root: Path, *args: str, optional: bool = False) -> bytes:
@@ -123,7 +128,56 @@ def write_state(path: Path, state: dict) -> None:
     os.replace(temporary, path)
 
 
+def validation_note(root: Path, deadline: float) -> str:
+    """Advisory only. Do not execute a local replacement for the validator."""
+    retry = f"Run python {VALIDATOR} separately."
+    try:
+        script = inside(root, VALIDATOR)
+        if not script.is_file():
+            return ""
+        if script != root / VALIDATOR:
+            return "Repository validation skipped for a redirected validator. " + retry
+
+        def remaining() -> float:
+            seconds = deadline - time.monotonic()
+            if seconds < 0.25:
+                raise subprocess.TimeoutExpired(VALIDATOR, STOP_BUDGET)
+            return seconds
+
+        def probe(*args: str) -> bytes:
+            return subprocess.run(
+                ["git", "-C", str(root), *args], check=True, capture_output=True,
+                env={**os.environ, "GIT_OPTIONAL_LOCKS": "0"}, timeout=min(remaining(), 2.0),
+            ).stdout.strip()
+
+        if probe("rev-parse", "--is-shallow-repository") != b"false":
+            return "Repository validation skipped. Historical links need a full clone."
+        if (probe("ls-files", "--", VALIDATOR) != VALIDATOR.encode()
+                or probe("status", "--porcelain", "--", VALIDATOR)):
+            return "Repository validation skipped. Review the uncommitted validator first."
+
+        result = subprocess.run(
+            [sys.executable, "-E", "-s", "-B", "-X", "utf8", str(script)],
+            cwd=root, stdin=subprocess.DEVNULL, capture_output=True,
+            timeout=min(remaining(), VALIDATION_LIMIT),
+        )
+    except (OSError, RuntimeError, ValueError, subprocess.CalledProcessError) as exc:
+        return f"Repository validation unavailable ({type(exc).__name__}). " + retry
+
+    note = f"Repository validator exit {result.returncode}."
+    if result.returncode:
+        # Keep free-form stdout, tracebacks and research text out of the hook.
+        for line in result.stdout.decode("utf-8", errors="replace").splitlines():
+            detail = line.strip().removeprefix("- ")
+            if detail.startswith(("broken link in ", "broken anchor in ")):
+                note += " Diagnostic data only: " + json.dumps(detail[:240])
+                break
+        return note + " " + retry
+    return note
+
+
 def process(event: dict, cache: Path | None = None) -> dict:
+    deadline = time.monotonic() + STOP_BUDGET
     if not isinstance(event, dict):
         raise ValueError("Hook event must be an object.")
     kind = event.get("hook_event_name")
@@ -160,13 +214,31 @@ def process(event: dict, cache: Path | None = None) -> dict:
         write_state(saved, snapshot(root))
         return {"systemMessage": "Ravel delivery reminder had no startup baseline; initialized it without reviewing earlier work."}
     changed = modifications(root, before)
-    write_state(saved, snapshot(root))
-    if event.get("stop_hook_active") or not changed:
+    current = snapshot(root)
+    # Avoid paying the same timeout on every clean turn in a slow checkout.
+    # This marker is scoped to this session. It never represents a pass.
+    if before.get("validation_timeout_at") == current["head"]:
+        current["validation_timeout_at"] = current["head"]
+    if event.get("stop_hook_active"):
+        write_state(saved, current)
         return {}
-    locators = owners(root, changed)
+    locators = owners(root, changed) if changed else []
+    if not changed and "validation_timeout_at" in current:
+        note = f"Earlier validation timed out. Run python {VALIDATOR} separately."
+    else:
+        current.pop("validation_timeout_at", None)
+        try:
+            note = validation_note(root, deadline)
+        except subprocess.TimeoutExpired:
+            current["validation_timeout_at"] = current["head"]
+            note = f"Repository validation timed out. No result is available. Run python {VALIDATOR} separately."
+    write_state(saved, current)
+    if not changed:
+        return {"systemMessage": note} if note else {}
     return {
         "decision": "block",
         "reason": (
+            (note + "\n" if note else "") +
             "Perform one bounded synthesis review of this turn's changed Ravel research documents. "
             "This is a reminder, not a failed scientific gate or permission to expand the task. "
             "Respect any user stop/cancellation and any pending approval or essential-input request. "

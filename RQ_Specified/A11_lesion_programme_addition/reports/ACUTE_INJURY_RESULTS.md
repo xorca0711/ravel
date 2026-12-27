@@ -28,7 +28,7 @@ so a 95 per cent interval does not exist and R returns an infinite one. The A11 
 finite interval and blanks all four of its output columns when any condition fails, which is why the
 table shows nothing.
 
-| Test | n | Mean | Hodges-Lehmann | Exact p | Donors positive |
+| Test | n | Mean | Hodges-Lehmann | Nominal exact p | Donors positive |
 |---|--:|--:|--:|--:|---|
 | SARS-CoV-1, lesion_specific | 4 | +0.260 | +0.241 | 0.125 | 4 of 4 |
 | SARS-CoV-1, stress_excluded | 4 | +0.258 | +0.230 | 0.125 | 4 of 4 |
@@ -171,7 +171,7 @@ component, which needs either more donors or a component definition built to be 
 1. **Not established.** In GSE198864 lung explants, the frozen A11 lesion module in type 2 cells whose
    author label and reference transfer agree is higher in SARS-CoV-1 infected than in medium-matched
    mock explants by a mean of +0.225 log2 CPM across three paired donors, positive in all three, with
-   an exact p of 0.25 which is the floor at that unit count. The beyond-shared contrast is -0.039, so
+   a nominal exact p of 0.25 which is the floor at that unit count. The beyond-shared contrast is -0.039, so
    the rise is not separable from the shared remodelling component. These explants come from surgical
    cancer patients and are not a cancer-naive population.
 2. **Descriptive.** The module's displacement from an abundance-matched random background is +0.267

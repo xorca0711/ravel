@@ -12,7 +12,7 @@ table-based rendering and verifies the unchanged hashes.
 
 Three mice per genotype; fields are aggregated within mouse and region.
 Opposite regional responses yield a 24.55-point interaction; the exact
-two-sided permutation p-value is 0.10 with only 20 allocations. HOPX acquisition
+two-sided nominal permutation p-value is 0.10 with only 20 allocations. HOPX acquisition
 does not establish mature AT1 function. [Report](../reports/REGULATORY_FATE_REPORT.md),
 [SVG](regulatory_fate/ap1_region_outcome.svg).
 

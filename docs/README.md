@@ -11,12 +11,13 @@ original checkpoints.
 | Need | Start here |
 |---|---|
 | All public sources: used, screened/rejected, pending and reference-only | [Single source register](DATASETS.md) |
-| Questions and current evidence | [Question homes](../RQ_Specified/README.md), [dossiers](research_dossiers/README.md), [registry](../analysis/research/registry.json) |
+| Questions and current evidence | [Question homes](../RQ_Specified/README.md), [current findings](../RQ_Specified/README.md#current-questions), [dossiers](research_dossiers/README.md), [registry](../analysis/research/registry.json) |
 | Related biological topics | [Topic map](guides/RESEARCH_TOPICS.md) |
-| Papers, reading permissions and analyses | [Article index](../Research%20Article/README.md) |
+| Research articles, reading status and analyses | [Article index](../Research%20Article/README.md) |
 | Current work and handoff | [PROGRESS](../PROGRESS.md), [agent entry point](../AI_CONTEXT.md) |
 | Evidence grades and corrections | [Claim register](../CLAIMS.md), [generated claim summary](CLAIM_SUMMARY.md), [negative results](NEGATIVE_RESULTS.md) |
-| Reproducing recorded work | [Reproducibility](../REPRODUCIBILITY.md), [return checklist](audits/2026-10-07-repository-readiness/RETURN_CHECKLIST.md) |
+| Repository and source review | [December audit](audits/2026-12-26-repository-review/README.md), [numerical methods](methods/NUMERICAL_REVIEW.md), [reading checkout](../REPRODUCIBILITY.md#documentation-only-checkout) |
+| Reproducing recorded work | [Reproducibility](../REPRODUCIBILITY.md), [analysis layout](../analysis/LAYOUT.md), [archive restoration](../analysis/research/published_outputs/choi_figure1_v1.json), [October checklist](audits/2026-10-07-repository-readiness/RETURN_CHECKLIST.md) |
 
 ## Documentation by purpose
 

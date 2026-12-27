@@ -83,7 +83,7 @@ once.
 1,000 random gene sets of the same mapped size, drawn from the same gene universe
 and scored identically (seed 20261004):
 
-| Tissue | Score | Genes | Observed MS − IIH | Random-set 95 % interval | Empirical p |
+| Tissue | Score | Genes | Observed MS − IIH | Random-set 95 % interval | Nominal empirical p |
 |---|---|---|---|---|---|
 | Blood | Pro-inflammatory | 57 | +0.055 | +0.004 to +0.070 | 0.29 |
 | Blood | Pro-regulatory | 24 | +0.064 | −0.035 to +0.078 | 0.19 |
@@ -95,6 +95,9 @@ and scored identically (seed 20261004):
 | Blood | Proliferation | 10 | +0.057 | −0.030 to +0.095 | 0.40 |
 | CSF | Pro-inflammatory | 57 | +0.003 | −0.015 to +0.023 | 0.95 |
 | CSF | Programme P1 | 27 | −0.042 | −0.020 to +0.030 | **0.003** |
+
+These p values are not adjusted across scores or tissues. 0.000 means that none of
+the 1,000 draws was as extreme, not an exact zero.
 
 **A random 57-gene set separates the two blood cohorts about as well as the
 pro-inflammatory module does** — the null interval is centred above zero
@@ -114,7 +117,7 @@ support for the pathogenicity-module claim.**
 
 ## 4. Tissue, within donor (10 paired donors)
 
-| Score | Median CSF − blood | Donors positive | Wilcoxon p | MS vs IIH difference p |
+| Score | Median CSF − blood | Donors positive | Nominal Wilcoxon p | Nominal MS vs IIH difference p |
 |---|---|---|---|---|
 | Pro-inflammatory | +0.063 | 10/10 | 0.0020 | 0.095 |
 | Pathogenicity | +0.049 | 9/10 | 0.0039 | 1.00 |

@@ -12,7 +12,7 @@ The raw UMI pass read **29,634 genes across 208,506 cells**, retaining the
 **16,064 annotated tumour epithelial/myeloid cells** relevant to this comparison.
 Their original cached AREG detection and raw-count detection agree exactly.
 
-| Measurement | Paired donors | Epithelial median | Myeloid median | Median paired difference | Epithelial higher | Two-sided paired p |
+| Measurement | Paired donors | Epithelial median | Myeloid median | Median paired difference | Epithelial higher | Nominal two-sided paired p |
 |---|---:|---:|---:|---:|---:|---:|
 | Original, deposited major labels | 10 | 0.45908 | 0.27146 | 0.21029 | 10/10 | 0.001953 |
 | Expected detection at 500 UMIs | 10 | 0.07249 | 0.06252 | 0.01335 | 6/10 | 0.322266 |

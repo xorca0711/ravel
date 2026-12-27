@@ -45,7 +45,7 @@ information and no confidence statement is made.
 83 of the scored reaction directions had non-zero variance across pools.
 Spearman correlation with the pool mean pathogenicity score:
 
-| Reaction | Meaning | ρ | p | BH | Rank (most negative first) |
+| Reaction | Meaning | ρ | Nominal p | BH | Rank (most negative first) |
 |---|---|---|---|---|---|
 | **PGM_pos** | **3PG → 2PG, the PGAM step** | **−0.291** | 0.024 | 0.18 | **11 / 83** |
 | PGCD_pos | 3PG → 3-phosphohydroxypyruvate (PHGDH) | −0.258 | 0.046 | 0.18 | 17 |
@@ -128,7 +128,7 @@ wagnerlab-berkeley fork and Gurobi.
 
 **v2 reproduces v1 exactly.** All 83 reactions across all 16 numeric columns
 agree to 0.000 × 10⁰, and the 60 scored pool identifiers are the same set. PGAM
-(`PGM_pos`) is ρ −0.2912, p 0.0240, BH 0.1808, rank 11 of 83 in both.
+(`PGM_pos`) is ρ −0.2912, nominal p 0.0240, BH 0.1808, rank 11 of 83 in both.
 
 Two consequences, and the second matters more:
 

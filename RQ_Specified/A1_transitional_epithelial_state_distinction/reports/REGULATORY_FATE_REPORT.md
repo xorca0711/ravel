@@ -11,7 +11,7 @@ not establish a universal state taxonomy or same-cell chromatin mediation.
 ## What changed
 
 Interpretation clarification, 26 September 2026: the regional AP-1 contrast is
-descriptive (three mice per genotype; exact interaction p=0.10). Its observed
+descriptive (three mice per genotype; nominal exact interaction p=0.10). Its observed
 opposite directions challenge a universal beneficial reading, but do not establish
 a replicated regional mechanism. See the [cross-question logic review](../../../docs/history/reviews/LOGICAL_RATIONALE_REVIEW.md).
 
@@ -138,7 +138,7 @@ omissions remain positive, ranging from **19.07 to 27.62 points**. This supports
 a consistent direction in the observed animals, not precise population inference.
 
 An exploratory exhaustive permutation of the six mouse regional differences
-has only 20 possible 3-versus-3 allocations. The two-sided p-value is **0.10**,
+has only 20 possible 3-versus-3 allocations. The nominal two-sided p-value is **0.10**,
 the smallest possible here, assuming exchangeable mouse-level differences under
 the null. Genotype assignment is not claimed randomized. We do not transplant
 the paper's plotted p-values into a mouse-level conclusion or treat an

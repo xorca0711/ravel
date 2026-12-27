@@ -23,7 +23,7 @@ Tissue Table 3 reports the 50 leaders with the largest across-replicate variatio
 
 ## What changes after qualifying the clone comparison?
 
-| Reporter | Tissue difference (q) | Published deficit (q) | Line-qualified deficit (q) | Exclusive global deficit (q) | Exclusive within-line deficit (empirical lower-tail p) |
+| Reporter | Tissue difference (q) | Published deficit (q) | Line-qualified deficit (q) | Exclusive global deficit (q) | Exclusive within-line deficit (nominal empirical lower-tail p) |
 |---|---:|---:|---:|---:|---:|
 | Fos / AP-1 | +0.986 (.0013) | +0.294 (.0057) | +0.293 (.0032) | +0.219 (.300) | +0.081 (.188) |
 | Etv2 / ETS | +0.353 (.0124) | +0.018 (.891) | +0.015 (.910) | +0.021 (.982) | +0.001 (.473) |
@@ -31,7 +31,7 @@ Tissue Table 3 reports the 50 leaders with the largest across-replicate variatio
 | Hnf4g / HNF4–PPAR | −0.225 (.636) | +0.549 (<.001) | +0.548 (<.001) | +0.710 (<.001) | +0.146 (.022) |
 | Hmga2 | −0.050 (.698) | +0.113 (.0476) | +0.109 (.107) | +0.076 (.541) | +0.026 (.259) |
 
-S2's three assignment variants use the global shuffle. In the new within-line comparison, **none of 50** crossed the two-sided matched-panel BH threshold. Fos has observed variance 1.888 against a within-line null mean of 1.969 (MCSE .00285, central 95% null interval 1.809–2.146). S5's higher-precision single-Fos run gave a +.0846 deficit and empirical p = .172 using 5,000 shuffles. The complete-panel repeat uses 1,000. Hhex and Hnf4g showed some within-line resemblance (empirical lower-tail p = .004 and .022, matched-panel q = .142 and .543), with weak recovered-tissue evidence. Etv2 and Spi1 had small positive organoid deficits that approached zero within line. Sox9 had a small positive tissue difference (+.071, q = .698) alongside published clonal evidence. Such directionally compatible observations differ from a second dual-threshold family. Hmga2 also moved across the original significance boundary in S2’s independent permutation replay. [S2 original and assignment-sensitive estimates](../s2/RESULTS.md) · [S5 single-reporter result](../s5/RESULTS.md) · [All family effects and q-values](../../../analysis/research/runs/ng26_post_s5_v1/family_evidence.tsv)
+S2's three assignment variants use the global shuffle. In the new within-line comparison, **none of 50** crossed the two-sided matched-panel BH threshold. Fos has observed variance 1.888 against a within-line null mean of 1.969 (MCSE .00285, central 95% null interval 1.809–2.146). S5's higher-precision single-Fos run gave a +.0846 deficit and nominal empirical p = .172 using 5,000 shuffles. The complete-panel repeat uses 1,000. Hhex and Hnf4g showed some within-line resemblance (nominal empirical lower-tail p = .004 and .022, matched-panel q = .142 and .543), with weak recovered-tissue evidence. Etv2 and Spi1 had small positive organoid deficits that approached zero within line. Sox9 had a small positive tissue difference (+.071, q = .698) alongside published clonal evidence. Such directionally compatible observations differ from a second dual-threshold family. Hmga2 also moved across the original significance boundary in S2’s independent permutation replay. [S2 original and assignment-sensitive estimates](../s2/RESULTS.md) · [S5 single-reporter result](../s5/RESULTS.md) · [All family effects and q-values](../../../analysis/research/runs/ng26_post_s5_v1/family_evidence.tsv)
 
 ## How much did observed clone number matter?
 
