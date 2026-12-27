@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mu26-P01.dialogue_lung_v1",
+  "owner": "Mu26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Q8. Does the lineage pattern in endurance extend to relative alveolar size?",
+  "decision": "Assess whether lung and endurance patterns point in the same direction by lineage.",
+  "strongest_rival": "Smaller spaces could reflect less injury, tissue sampling or a different scaling convention.",
+  "discriminator": "Report both lineage-specific contrasts and sensitivity to one released value.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_FEASIBILITY.md",
+    "Research Article/gate3_2R_C1_mu_2026/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_C1_mu_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published outcomes, S1-S4 observations, file structure and source qualification were visible before this descriptive extension.",
+  "biological_unit": "Released recipient lung measurement. Animal, field and donor pool mapping unknown.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Tissue fields and donor sources may cluster. No link to exhaustion observations is assumed.",
+  "population_and_selection": "Fig. 7f. Young recipients after myeloid or T-cell transfer. Six values per group.",
+  "contrast": "Mean T3 minus Cre and T3/Cre by population. Without explicit common scaling use ratio of within-lineage ratios for 7f only.",
+  "endpoint": "Relative alveolar size in workbook units.",
+  "methods": "Verify cell values independently in worksheet XML and group means against stored summaries. Omit one value at a time for descriptive sensitivity.",
+  "missingness_and_exclusions": "Retain all numerical cells at frozen addresses, allow trailing blank cells only where observed counts agree with source.",
+  "multiplicity": "Descriptive endpoints and contrasts only. No significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Source clustering or biological replication unresolved. No population intervals or tests.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Endpoint morphology cannot resolve injury versus repair. Ratios assume multiplicative scaling within each population.",
+  "stop_rule": "Stop on disagreement with numeric source or cached means. Hold absolute interaction without shared normalization or nested inference without donor and field keys.",
+  "inputs": [
+    {
+      "path": "raw_data/mu26d/MOESM9.xlsx",
+      "sha256": "9cf9c4d1bb037a2feae40001ca681a68e1bbacbab8805183484fadcc4e530f5c",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_workbooks.py",
+      "sha256": "0564a8c4679a15dd749a0caf16b4e26c789eaf0138df2ea1203e33b86844b12c"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_C1_mu_2026/dialogue_workbooks.py",
+  "arguments": [
+    "lung",
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "contrasts.tsv",
+    "summaries.tsv",
+    "observations.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "New exploratory comparison extending the original descriptive replay. Prior outputs stay frozen."
+}

@@ -66,6 +66,8 @@ the full-resolution figure, with methods and source values linked below.
 | [![Whole-section spatial RNA maps for four genes in paired lung-lesion sections](Research%20Article/gate2_C3_yu_lee_choi_min_2026/figures/human_spatial_measured_maps.png)](Research%20Article/gate2_C3_yu_lee_choi_min_2026/figures/human_spatial_measured_maps.png) | [![Ranked correlations for 83 Compass-scored reaction directions, with PGAM highlighted](analysis/research/runs/wp_figures_v2/figure_5_compass_reactions.png)](analysis/research/runs/wp_figures_v2/figure_5_compass_reactions.png) |
 | Barcode–coordinate checks, spot QC and shared per-gene scales locate RNA in tissue. This illustration shows **two sections from one patient**; mixed-cell spots do not identify direct cell contact. [Methods and data](Research%20Article/gate2_C3_yu_lee_choi_min_2026/trials/u5_spatial_context/REPORT.md). | Spearman correlations between **83 Compass-scored reaction directions** and the pathogenicity score of Th17n micropools. PGAM is highlighted. The figure shows RNA-derived model scores from a bounded version-and-input sensitivity analysis. [Methods and data](Research%20Article/gate2_W2_wagner_Th17_PGAM/FIGURES.md#figure-5-pgam-keeps-the-published-negative-sign-but-is-not-the-most-distinctive-reaction). |
 
+[Ravel figure standard and four current galleries](docs/guides/FIGURE_STANDARD.md)
+
 These figures show measured data and analyses derived from them, with source
 reuse and interpretation limits retained. Complete galleries and current
 research status remain in the

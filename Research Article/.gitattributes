@@ -166,3 +166,36 @@
 
 # Preserve archived CRLF bytes while checking for trailing spaces and tabs.
 gate2_W2_wagner_Th17_PGAM/REPRODUCTION_SCOPE.md whitespace=cr-at-eol
+
+"gate3_2R_N2_divekar_2026/standard_d_v1.json" text eol=lf
+
+# Retain the LF bytes recorded by the later Divekar contracts and receipts.
+"gate3_2R_N2_divekar_2026/Di26.granular_v1.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.location_v1.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.location_v2.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.nineplates_v1.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.nineplates_v2.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.recall_v1.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.recallplates_v1.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.support_v1.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.tan_v1.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.tanplot_v1.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.tencontext_v1.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.tenplates_v1.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.tenskin_v1.json" text eol=lf
+"gate3_2R_N2_divekar_2026/Di26.tenskin_v2.json" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_granular.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_location.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_location_v2.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_nine_plates.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_nine_plates_v2.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_recall.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_recall_plates.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_skin_support.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_skin_traces.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_tan.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_tan_figure.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_ten_context.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_ten_plates.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_ten_skin.py" text eol=lf
+"gate3_2R_N2_divekar_2026/dialogue_ten_skin_v2.py" text eol=lf

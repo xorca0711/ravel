@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mu26-P01.dialogue_context_v1",
+  "owner": "Mu26-P01",
+  "contract": "Research Article/gate3_2R_C1_mu_2026/dialogue_context_contract_v1.json",
+  "contract_sha256": "50183470300af7d4dcbf2ba0db57a2c6fc3f84a025b920a2057ab769e831b773",
+  "git_commit": "e301ce989836aa0c32ce6b2e65dd0dfb9307c893",
+  "started_at": "2026-12-27T05:19:23.154060+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_C1_mu_2026/dialogue_workbooks.py",
+    "context",
+    "analysis/research/runs/mu26d_context_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "raw_data/mu26d/MOESM5.xlsx",
+      "sha256": "ad32eeccc317ce142fd377a889feb02c2c7ebdde491aa3d7fb1026f0f86f622a",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/MOESM8.xlsx",
+      "sha256": "e0660fbb0472d56bb79b76a8812f5d59a67fdfa5b73dc8d277fc019fd4b83602",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_workbooks.py",
+      "sha256": "0564a8c4679a15dd749a0caf16b4e26c789eaf0138df2ea1203e33b86844b12c"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/mu26d_context_v1/contrasts.tsv",
+      "sha256": "ef9326c94d213cade89013714f815176792c5699e50d94d2a1b83f33af84c52c"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_context_v1/summaries.tsv",
+      "sha256": "a309301677c5259aaa83c7010d61689d05408884c196f280b25eff138d4832f8"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_context_v1/observations.tsv",
+      "sha256": "48a29c9bb60b9ec5b5dca1c89271dc2036a14a5f38464c958820a06e0b737712"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-27T05:19:24.197989+00:00"
+}

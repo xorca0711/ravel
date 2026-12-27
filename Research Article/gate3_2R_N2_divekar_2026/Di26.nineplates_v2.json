@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.nineplates_v2",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "How do donor eligibility and region definition change the WTAP and FLG interpretations?",
+  "decision": "Show each paired difference, loss of depth support and dependence on spatial coordinates.",
+  "strongest_rival": "An average could hide donor discordance or the change of tissue coordinate.",
+  "discriminator": "Show both absolute and relative depth, separate the same four donors before reweighting and display the traced positions.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_NINE_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_TAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_NINE_SENSITIVITY.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_NINE_SPACE.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Numerical estimates, support checks and tissue images seen before rendering.",
+  "biological_unit": "Person in each of GSE204762 and GSE197023.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Display only. Reuse 9A, 9C and their sensitivity checks.",
+  "population_and_selection": "All eligible donor differences by published label and traced spatial region as in the numerical contracts.",
+  "contrast": "Lesional minus nonlesional. Contrast between granular states, and between adjacent and outer ring correlation differences.",
+  "endpoint": "Figures 17–19 in PNG, SVG and vector PDF plus a combined PDF.",
+  "methods": "Use repository palette, individual donors and annotated medians on endpoint-specific axes. Assert numerical agreement of paired quantities. Plot traced boundaries with aligned tissue centers.",
+  "missingness_and_exclusions": "Label retained donor subset explicitly, no substitution of data for unavailable relapse comparisons.",
+  "multiplicity": "Display descriptive estimates only without tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Visual checks and arithmetic. No additional biological evidence.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_granular_v1/paired.tsv",
+      "sha256": "837b0593c9565f2214f70f991be26d6761d089ef4041d251c13aa44519d3cc99",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_support_v1/fixed.tsv",
+      "sha256": "a9a7a6d5993894ecc5ecd5d3f6c060314c2dee814c66516e3217f67122c7c82a",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_location_v2/pairs.tsv",
+      "sha256": "b48017a5a88cdcbd363d5a5c21d7c43a2c67e5513443c46e7382fe971a316539",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_location_v2/geometry.tsv",
+      "sha256": "df14daafbba2d07fa1c4498ba9665e9853b02af4971ebae188968158eb653612",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_support_v1/ribbon_pairs.tsv",
+      "sha256": "02ee76ed6769f2d10df99f91132497b47cf17668d3252edc37b5294dbeec2ff9",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_nine_plates_v2.py",
+      "sha256": "b2db0b8af80f58336851bbc6d508676ea2dd8509658ba8fdb72052fd44b74e92"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_traces.py",
+      "sha256": "6073987792bcdd6bcceda47729673088bf38e2b40aa74ca527a6ed89c8126c08"
+    },
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_nine_plates_v2.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "Di26_F17.png",
+    "Di26_F17.svg",
+    "Di26_F17.pdf",
+    "Di26_F18.png",
+    "Di26_F18.svg",
+    "Di26_F18.pdf",
+    "Di26_F19.png",
+    "Di26_F19.svg",
+    "Di26_F19.pdf",
+    "Di26_Phase9.pdf"
+  ],
+  "amendment_of": "Research Article/gate3_2R_N2_divekar_2026/Di26.nineplates_v1.json",
+  "amendment_reason": "Initial bounds test stopped at the rightmost median in Fig. 17. Increase the right margin, retain all bounds tests and print per-cell UMI differences to three decimals for readability. No analysis changes."
+}

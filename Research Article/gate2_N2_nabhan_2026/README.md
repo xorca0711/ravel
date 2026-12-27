@@ -4,6 +4,8 @@
 
 <a id="how-epithelial-identity-shapes-the-fibroblast-niche"></a>
 
+[Figure gallery](FIGURES.md) · [Ravel D · 22-page PDF](../../analysis/research/runs/nb3_standard_d_v1/Nabhan_gallery.pdf)
+
 ## Published findings
 
 ```text
@@ -170,30 +172,30 @@ The [ID correction](reports/RQ_ID_CORRECTION_2026-10-01.json) records the earlie
 
 | Phase | Figures and comparisons | Download |
 |---|---|---|
-| 1–2 | [10–12](FIGURES.md#figure-10-interferon-and-transition-markers-in-human-at2-cells) · Human AT2 coexpression, influenza and day-14 perturbations | [PDF](../../analysis/research/runs/nb3_gallery_v4/Nb3_phase1_2.pdf) |
-| 3–4 | [13](FIGURES.md#figure-13-epithelial-transition-scores-and-fibroblast-rna) · Growth matching · [14](FIGURES.md#figure-14-at2-cells-near-cthrc1-positive-fibroblasts) · Human lesions · [15](FIGURES.md#figure-15-sensitivity-of-the-spatial-association) · Distance sensitivity | [PDF](../../analysis/research/runs/nb3_gallery34_v1/Nb3_phase3_4.pdf) |
-| 5–7 | [16](FIGURES.md#figure-16-chromatin-near-slc34a2-and-matched-gene-expression) · Chromatin · [17](FIGURES.md#figure-17-epithelial-and-fibroblast-programs-during-injury-recovery) · Recovery · [18](FIGURES.md#figure-18-neighboring-fibroblast-rna-and-epithelial-programs) · Mouse sections · [19](FIGURES.md#figure-19-gastric-rna-across-autophagy-and-stress-perturbations) · Autophagy and stress | [PDF](../../analysis/research/runs/nb3_gallery57_v1/Nb3_phase5_7.pdf) |
+| 1–2 | [10–12](FIGURES.md#figure-10-interferon-and-transition-markers-in-human-at2-cells) · Human AT2 coexpression, influenza and day-14 perturbations | [PDF · original](../../analysis/research/runs/nb3_gallery_v4/Nb3_phase1_2.pdf) |
+| 3–4 | [13](FIGURES.md#figure-13-epithelial-transition-scores-and-fibroblast-rna) · Growth matching · [14](FIGURES.md#figure-14-at2-cells-near-cthrc1-positive-fibroblasts) · Human lesions · [15](FIGURES.md#figure-15-sensitivity-of-the-spatial-association) · Distance sensitivity | [PDF · original](../../analysis/research/runs/nb3_gallery34_v1/Nb3_phase3_4.pdf) |
+| 5–7 | [16](FIGURES.md#figure-16-chromatin-near-slc34a2-and-matched-gene-expression) · Chromatin · [17](FIGURES.md#figure-17-epithelial-and-fibroblast-programs-during-injury-recovery) · Recovery · [18](FIGURES.md#figure-18-neighboring-fibroblast-rna-and-epithelial-programs) · Mouse sections · [19](FIGURES.md#figure-19-gastric-rna-across-autophagy-and-stress-perturbations) · Autophagy and stress | [PDF · original](../../analysis/research/runs/nb3_gallery57_v1/Nb3_phase5_7.pdf) |
 
 **Figure 12. Alveolar and gastric marker responses.** *Becn1* targeting increased gastric markers while the broader NKX2-1-linked expression difference was close to zero. *Slc34a2* targeting showed a larger decrease in linked genes with a small decrease in gastric markers.
 
-[![AT2-linked gene contrasts and separate marker profiles](../../analysis/research/runs/nb3_gallery_v4/Nb3_F12_binding.png)](FIGURES.md#figure-12-nkx2-1-linked-expression-and-epithelial-markers)
+[![AT2-linked gene contrasts and separate marker profiles](../../analysis/research/runs/nb3_standard_d_v1/Nb3_F12_binding.png)](FIGURES.md#figure-12-nkx2-1-linked-expression-and-epithelial-markers)
 
 **Figure 16. Chromatin and linked RNA.** Of 349 matched genes, 86 were linked to sites meeting the accessibility-loss criterion after *Nkx2-1* deletion. The additional RNA decrease in that subset was much smaller after *Slc34a2* targeting than after *Nkx2-1* targeting.
 
-[![AT2 chromatin at Slc34a2 and RNA contrasts for genes grouped by accessibility change](../../analysis/research/runs/nb3_gallery57_v1/Nb3_F16_chromatin.png)](FIGURES.md#figure-16-chromatin-near-slc34a2-and-matched-gene-expression)
+[![AT2 chromatin at Slc34a2 and RNA contrasts for genes grouped by accessibility change](../../analysis/research/runs/nb3_standard_d_v1/Nb3_F16_chromatin.png)](FIGURES.md#figure-16-chromatin-near-slc34a2-and-matched-gene-expression)
 
 **Figure 17. Recovery after lung injury.** The four panels follow separate epithelial and fibroblast programs. Each time point summarizes different samples, so the curves cannot trace a single cell through repair.
 
-[![AT2, transitional epithelial, remodeling fibroblast and resident fibroblast RNA across injury time points](../../analysis/research/runs/nb3_gallery57_v1/Nb3_F17_time.png)](FIGURES.md#figure-17-epithelial-and-fibroblast-programs-during-injury-recovery)
+[![AT2, transitional epithelial, remodeling fibroblast and resident fibroblast RNA across injury time points](../../analysis/research/runs/nb3_standard_d_v1/Nb3_F17_time.png)](FIGURES.md#figure-17-epithelial-and-fibroblast-programs-during-injury-recovery)
 
 **Figure 19. Gastric RNA across 11 perturbations.** All four gastric markers rose with *Becn1* targeting. The other selected autophagy perturbations showed much smaller changes. Editing efficiency and survival could contribute to the difference.
 
-[![Gastric markers, stress panels and chromatin-linked expression differences across eleven targets](../../analysis/research/runs/nb3_gallery57_v1/Nb3_F19_autophagy.png)](FIGURES.md#figure-19-gastric-rna-across-autophagy-and-stress-perturbations)
+[![Gastric markers, stress panels and chromatin-linked expression differences across eleven targets](../../analysis/research/runs/nb3_standard_d_v1/Nb3_F19_autophagy.png)](FIGURES.md#figure-19-gastric-rna-across-autophagy-and-stress-perturbations)
 
 <details>
 <summary>Original figures and external E5 pilot</summary>
 
-The [original 11-page atlas](figures/Nb3_complete_figure_atlas_v2.pdf) and [external E5 figure](figures/E5_external_v2/Nb3_F09_E5_external_pilot.pdf) remain available. The [full gallery](FIGURES.md) includes 300 dpi PNG, PDF and SVG formats.
+The [original 11-page atlas](figures/Nb3_complete_figure_atlas_v2.pdf) and [external E5 figure](../../analysis/research/runs/nb3_standard_d_v1/Nb3_F09_E5_external_pilot.pdf) remain available. The [full gallery](FIGURES.md) includes 300 dpi PNG, PDF and SVG formats.
 
 | Browse by biological question | Figures |
 |---|---|

@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.nineplates_v2",
+  "owner": "Di26-P01",
+  "contract": "Research Article/gate3_2R_N2_divekar_2026/Di26.nineplates_v2.json",
+  "contract_sha256": "d4273611dbf1072467448cc763320dbce6c0c7c5f2a2222122e8cb2ad5c3b69d",
+  "git_commit": "e1056556c0aed6c3b23598b179188ff97343da04",
+  "started_at": "2026-12-27T04:15:31.564142+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N2_divekar_2026/dialogue_nine_plates_v2.py",
+    "analysis/research/runs/dv26_nineplates_v2"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_granular_v1/paired.tsv",
+      "sha256": "837b0593c9565f2214f70f991be26d6761d089ef4041d251c13aa44519d3cc99",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_support_v1/fixed.tsv",
+      "sha256": "a9a7a6d5993894ecc5ecd5d3f6c060314c2dee814c66516e3217f67122c7c82a",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_location_v2/pairs.tsv",
+      "sha256": "b48017a5a88cdcbd363d5a5c21d7c43a2c67e5513443c46e7382fe971a316539",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_location_v2/geometry.tsv",
+      "sha256": "df14daafbba2d07fa1c4498ba9665e9853b02af4971ebae188968158eb653612",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_support_v1/ribbon_pairs.tsv",
+      "sha256": "02ee76ed6769f2d10df99f91132497b47cf17668d3252edc37b5294dbeec2ff9",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_nine_plates_v2.py",
+      "sha256": "b2db0b8af80f58336851bbc6d508676ea2dd8509658ba8fdb72052fd44b74e92"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_traces.py",
+      "sha256": "6073987792bcdd6bcceda47729673088bf38e2b40aa74ca527a6ed89c8126c08"
+    },
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/dv26_nineplates_v2/Di26_F17.png",
+      "sha256": "76b5166e6d420d31c8e4467cca4bed0cf8e52b78871acd0d019d8c6188cef8a2"
+    },
+    {
+      "path": "analysis/research/runs/dv26_nineplates_v2/Di26_F17.svg",
+      "sha256": "74686de6a3f72d221633787bdcc3a03647c44bb1c6737df51e47ee5883c64986"
+    },
+    {
+      "path": "analysis/research/runs/dv26_nineplates_v2/Di26_F17.pdf",
+      "sha256": "8dcfb0eeb21616448beda1feeef05d1be8cf59bfe324433a900ab8556421b14d"
+    },
+    {
+      "path": "analysis/research/runs/dv26_nineplates_v2/Di26_F18.png",
+      "sha256": "845fc3d2fc524071c67afd6fbca6d5a80d7df7d85095597b73f6507fa169236e"
+    },
+    {
+      "path": "analysis/research/runs/dv26_nineplates_v2/Di26_F18.svg",
+      "sha256": "2be518b6f5b15629c92f3c008e887799aec6099e4bc6ac57af26cf56fff6b47d"
+    },
+    {
+      "path": "analysis/research/runs/dv26_nineplates_v2/Di26_F18.pdf",
+      "sha256": "c68076c448f5521b31919660ca6e48469ca7bd0497c73cadd7f8008805ee40c3"
+    },
+    {
+      "path": "analysis/research/runs/dv26_nineplates_v2/Di26_F19.png",
+      "sha256": "36f2d955689cf7dfae315b3b61002b3853e48bc207ccc9cfa9a46224ddf8ee9f"
+    },
+    {
+      "path": "analysis/research/runs/dv26_nineplates_v2/Di26_F19.svg",
+      "sha256": "ceebfeec93d1b8721b90b74cfd6886f5d169d48c4894ebdae2dfce563d324767"
+    },
+    {
+      "path": "analysis/research/runs/dv26_nineplates_v2/Di26_F19.pdf",
+      "sha256": "aec50d46362686345faba30ae99cd31931f8ca89960d81dde1f9abb247e073cd"
+    },
+    {
+      "path": "analysis/research/runs/dv26_nineplates_v2/Di26_Phase9.pdf",
+      "sha256": "0933f54f35018b5c1ff11f789676955d6b7497b52c73399866090fa72d6bb53f"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-27T04:15:42.743792+00:00"
+}
