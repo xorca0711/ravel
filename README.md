@@ -36,34 +36,52 @@ ongoing stimulation, shifts in cell composition and clonal selection.
 
 ## How the project developed
 
-Ravel began in August 2026 with the reanalysis of public lung atlases. On
-9 September it became a reading sequence of eleven papers around one question:
-which epithelial and immune-state programmes distinguish productive lung repair
-from persistent dysplastic remodelling after inflammatory injury? The papers were grouped
+The question started in the lung. In a 2026 undergraduate project on repair after
+influenza, injury-associated epithelial states were still present well after the
+injury, which raised the question of why they remain and how they relate to
+recovery.
+
+Ravel began in August 2026 with the reanalysis of public lung atlases. On 9
+September it became a reading sequence of eleven papers around one question: which
+epithelial and immune-state programmes distinguish productive lung repair from
+persistent dysplastic remodelling after inflammatory injury? The papers were grouped
 into numbered gates. A gate says why a paper is being read. It is not a grade of
-evidence. The reading widened from the states lung cells enter after injury, to the
-immune and metabolic signals around them, to what a tissue keeps once inflammation
-ends.
+evidence.
+
+The reading followed the question's own order: which states alveolar cells enter,
+then what decides the outcome once they are in them, which brought in niche signals,
+immune and stromal crosstalk, and metabolism. Reading those papers moved the
+question. If a state can persist after the signal that produced it is gone, the
+thing to ask is not which state a cell is in, but what a tissue keeps once
+inflammation ends, and whether RNA returning to baseline means anything has
+returned.
 
 In the order they opened:
 
 - **Gate 1 · Lung injury and repair.** Which states alveolar cells enter after
   injury, which niche signals guide them, and how new data map to a reference atlas.
-- **Gate 2 · What shapes the outcome.** Split into three branches on
-  15 September: alveolar states in fibrosis and early tumours (2C), niche signals
-  with human lung and mouse ageing atlases (2N), and metabolism in T cells and
-  lung fibrosis (2W).
+- **Gate 2 · What shapes the outcome.** Split into three branches on 15 September:
+  alveolar states in fibrosis and early tumours (2C), niche signals with human lung
+  and mouse ageing atlases (2N), and metabolism in T cells and lung fibrosis (2W).
 - **Gate 3 · Immune regulation.** In the plan from the start. 3A asks whether a
   cytokine's protective and inflammatory effects can be separated. 3B asks what
   keeps regulatory T cells stable and what follows when they change. Paused in
-  September, its papers were analysed from late October. The two lung pilots
-  first meant to open these branches remain unrun.
-- **Gate 4 · One topic at a time.** Opened on 19 November with epigenetic and
-  inflammatory memory (4M): what skin, gut and lung retain after inflammation, and
-  how that changes the response to a later challenge.
+  September, its papers were analysed from late October. The two lung pilots first
+  meant to open these branches remain unrun.
+- **Gate 4 · One topic at a time.** Opened on 19 November on the question the
+  earlier reading had raised, with epigenetic and inflammatory memory (4M) read
+  across skin, gut and lung rather than in one organ: what a tissue retains after
+  inflammation, and how that changes the response to a later challenge.
 - **Gate 3, second round.** Nine papers added from 26 to 30 November, after Gate 4
-  had opened. They cover macrophage identity, blood stem-cell ageing, heritable gene
-  silencing, and how T and NK cells respond after prolonged stimulation.
+  had opened, and from the same turn: having asked what an epithelium retains, the
+  next question was where else a history is held. They cover macrophage identity,
+  blood stem-cell ageing, heritable gene silencing, and how T and NK cells respond
+  after prolonged stimulation.
+
+The repository was renamed from `scRNA_seq` to Ravel on 7 October 2026
+([migration record](docs/migrations/2026-10-07-ravel/README.md)), when the work was
+no longer one assay but paper-driven reanalysis across tissues and measurement
+types.
 
 **Where it stands.** The [article index](Research%20Article/README.md) covers
 38 papers, and the [question register](RESEARCH_QUESTIONS.md) holds 37 questions,
@@ -77,9 +95,8 @@ seven on gene silencing from
 [Divekar 2026](Research%20Article/gate3_2R_N2_divekar_2026/README.md), which was then
 extended to paired skin samples. Each package states what is still unmeasured.
 
-The repository was named `scRNA_seq` until 7 October 2026
-([migration record](docs/migrations/2026-10-07-ravel/README.md)). Dated work is in
-[PROGRESS.md](PROGRESS.md), and earlier decisions are in [DEVELOPMENT.md](DEVELOPMENT.md).
+Dated work is in [PROGRESS.md](PROGRESS.md), and earlier decisions are in
+[DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Start here
 

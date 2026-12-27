@@ -9,8 +9,11 @@ with the same gate order. [RQ_Specified](RQ_Specified/README.md) is marked as th
 earlier working area. The question register stays canonical, and new question work
 happens in the paper packages.
 
-The repository records when the second round of Gate 3 was added. It does not
-record why those nine papers were placed under Gate 3. The
+Dates and counts come from the repository record. The reasoning
+given for Gate 4, the second round of Gate 3 and the October rename is wording the
+owner agreed on 27 December. Earlier records did not state it. The "Where it stands" paragraph is due
+for revision once the owner decides which recent paper-package questions join the
+register. The
 [structure guide](docs/guides/REPOSITORY_STRUCTURE.md) still describes the question
 homes as the current entry point and needs the owner's review before it changes.
 No file moved. No analysis, claim, number or question ID changed.
