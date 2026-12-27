@@ -9,14 +9,25 @@ with the same gate order. [RQ_Specified](RQ_Specified/README.md) is marked as th
 earlier working area. The question register stays canonical, and new question work
 happens in the paper packages.
 
-Dates and counts come from the repository record. The reasoning
-given for Gate 4, the second round of Gate 3 and the October rename is wording the
-owner agreed on 27 December. Earlier records did not state it. The "Where it stands" paragraph is due
-for revision once the owner decides which recent paper-package questions join the
-register. The
-[structure guide](docs/guides/REPOSITORY_STRUCTURE.md) still describes the question
-homes as the current entry point and needs the owner's review before it changes.
+Dates and counts come from the repository record. The reasoning given for Gate 4,
+the second round of Gate 3 and the October rename is wording the owner agreed on
+27 December. Earlier records did not state it. The "Where it stands" paragraph is
+due for revision once the owner decides which recent paper-package questions join
+the register. The [structure guide](docs/guides/REPOSITORY_STRUCTURE.md) still
+describes the question homes as the current entry point and needs the owner's
+review before it changes.
 No file moved. No analysis, claim, number or question ID changed.
+
+## 2026-12-27 — Question index and working priorities
+
+The owner confirmed the 4 / 17 / 16 verdicts on 27 December 2026.
+The [index](RQ_Specified/README.md#working-priorities) separates four questions
+for study, 17 awaiting data and 16 retired from further
+analysis of the current material. The last group includes the missing
+experimental comparison. A17 and A25 already have results. A6 lacks verified
+donor support by state, and A11 requires patients independent of discovery.
+Review these editorial priorities separately from scientific status. No
+question, owner decision, grade or evidence path changed.
 
 ## 2026-12-27 — Independent review of the restructuring
 

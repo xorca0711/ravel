@@ -100,6 +100,8 @@ Dated work is in [PROGRESS.md](PROGRESS.md), and earlier decisions are in
 
 ## Start here
 
+The [confirmed study priorities](RQ_Specified/README.md#working-priorities) carry four of 37 questions forward, leave 17 awaiting data and retire 16 from further analysis of the current material.
+
 | What you need | Where to start |
 |---|---|
 | Browse related biological topics across questions and papers | [Topic map](docs/guides/RESEARCH_TOPICS.md) |
