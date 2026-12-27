@@ -1,5 +1,20 @@
 # Current project state
 
+## 2026-12-27 — Project history in the root README
+
+The [root README](README.md#how-the-project-developed) now explains how the reading
+gates developed, what each covers and where the work stands. It also states the
+revised research interests. The [article index](Research%20Article/README.md) opens
+with the same gate order. [RQ_Specified](RQ_Specified/README.md) is marked as the
+earlier working area. The question register stays canonical, and new question work
+happens in the paper packages.
+
+The repository records when the second round of Gate 3 was added. It does not
+record why those nine papers were placed under Gate 3. The
+[structure guide](docs/guides/REPOSITORY_STRUCTURE.md) still describes the question
+homes as the current entry point and needs the owner's review before it changes.
+No file moved. No analysis, claim, number or question ID changed.
+
 ## 2026-12-27 — Independent review of the restructuring
 
 The [question matrix and arithmetic checks](docs/audits/2026-12-26-repository-review/README.md#numerical-evidence)

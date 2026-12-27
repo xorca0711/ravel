@@ -1,5 +1,12 @@
 # Research question homes
 
+**Earlier working area.** The A-series questions were developed here from September
+to November 2026. The folders are kept as the record and still hold those results.
+New question work happens in the [paper packages](../Research%20Article/README.md),
+beside the analyses it comes from. The [question register](../RESEARCH_QUESTIONS.md)
+remains the current list of question identities, because the paper packages cite
+those IDs.
+
 All **37 canonical questions (A0–A36)** have a dedicated home here. Folder presence
 does not imply completed analysis, scientific acceptance or experimental readiness.
 The [canonical register](../RESEARCH_QUESTIONS.md) owns identity; the

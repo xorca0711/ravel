@@ -1,5 +1,7 @@
 # Research articles and reading roadmap
 
+The gate number says why a paper is being read. It is not a grade of evidence. Gate 1 covers lung injury and repair, Gate 2 what shapes the outcome, and Gate 3 cytokine and regulatory T-cell control. Gate 4 takes one topic at a time, starting with inflammatory memory (4M). The gates opened in that order, and the nine-paper second round of Gate 3 followed Gate 4M in late November 2026. [How the project developed](../README.md#how-the-project-developed)
+
 Use this index to find a paper, its measured results and the evidence behind each figure. The original lung-repair sequence and the Gate 4 topic series have separate identifiers. [Machine-readable roadmap](ROADMAP.json) · [Question index](../RQ_Specified/README.md) · [Current project state](../PROGRESS.md)
 
 | Looking for | Entry point |
