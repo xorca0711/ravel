@@ -2,6 +2,8 @@
 
 **Di26-P01 · Phase 8D and Phase 9B · 27 December 2026 · Exploratory analyses**
 
+[Phase 10 follow-up](DIALOGUE_TEN.md) evaluates how cell labels transfer across sites, examines treated skin compartments, benchmarks the mouse ATAC observation and bounds the overlap between clinical response and lack of documented barrier normalization.
+
 [Figures 20–21](../../analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf) · [Design and literature](DIALOGUE_RECALL_PLAN.md) · [Previous skin results](DIALOGUE_NINE.md) · [Clinical source review](DIALOGUE_RELAPSE.md) · [Evidence](#evidence)
 
 **Wounding raised Wtap RNA in both mouse groups. The evidence for a different response after prior inflammation was weak.** Relative accessibility near Wtap was higher at day 30, although that difference did not persist consistently at day 180. In humans, a clinically clear biopsy site could relapse soon afterwards. The available clinical table cannot say whether the people who relapsed had a different WTAP profile.

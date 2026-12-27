@@ -1,5 +1,7 @@
 # Divekar extension figures
 
+[Figures 22–23](../../analysis/research/runs/dv26_tenplates_v1/Di26_phase10.pdf) · [Phase 10 findings](DIALOGUE_TEN.md)
+
 [Figures 20–21](../../analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf) · [Inflammatory history and relapse](DIALOGUE_RECALL.md)
 
 [Combined figures 1–15](../../analysis/research/runs/dv26_adplates_v1/Divekar_figures.pdf) · [Integrated report](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf) · [Skin report](../../analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf) · [Phases 6–8](../../analysis/research/runs/dv26_publication_v1/Divekar_followup.pdf) · [Figures 8–11](#figure-8-track-agreement) · [Reproduction gallery](FIGURES.md)
@@ -179,3 +181,19 @@ A and B separate the change after wounding from the difference between inflammat
 A and B describe reported recurrence and group composition. C compares overall severity under different restrictions. The same participant may contribute to several comparisons. WTAP was unavailable for these participants.
 
 [Vector PDF, page 2](../../analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf#page=2) · [SVG](../../analysis/research/runs/dv26_recallplates_v1/Di26_F21.svg) · [PNG](../../analysis/research/runs/dv26_recallplates_v1/Di26_F21.png) · [Tables and interpretation](DIALOGUE_RECALL.md) · [Renderer](dialogue_recall_plates.py)
+
+## Figure 22. Marker identity and coverage in treated skin
+
+![State marker calibration and cell support](../../analysis/research/runs/dv26_tenplates_v1/Di26_F22.png)
+
+A shows individual atlas donors at lesional and nonlesional sites. B shows why marker comparisons were withheld in all nine treated samples. C and D show detection and compartment coverage.
+
+[Vector PDF, page 1](../../analysis/research/runs/dv26_tenplates_v1/Di26_phase10.pdf#page=1) · [SVG](../../analysis/research/runs/dv26_tenplates_v1/Di26_F22.svg) · [PNG](../../analysis/research/runs/dv26_tenplates_v1/Di26_F22.png) · [Tables](DIALOGUE_TEN.md) · [Renderer](dialogue_ten_plates.py)
+
+## Figure 23. Chromatin context and barrier recovery
+
+![Mouse accessibility reference frequencies and human water loss](../../analysis/research/runs/dv26_tenplates_v1/Di26_F23.png)
+
+A and B place the mouse Wtap rank shift in its assay distribution. C shows reported effects and confidence intervals. D gives bounds from clinical counts in a separate cohort.
+
+[Vector PDF, page 2](../../analysis/research/runs/dv26_tenplates_v1/Di26_phase10.pdf#page=2) · [SVG](../../analysis/research/runs/dv26_tenplates_v1/Di26_F23.svg) · [PNG](../../analysis/research/runs/dv26_tenplates_v1/Di26_F23.png) · [Tables](DIALOGUE_TEN.md) · [Renderer](dialogue_ten_plates.py)

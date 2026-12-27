@@ -61,6 +61,8 @@ Early proximity is consistent with m⁶A machinery acting during establishment. 
 
 **Does the WTAP difference survive recovery?** In a mouse wound model, Wtap rose in both groups. Changing the baseline libraries reversed the apparent history effect. The day 30 difference in relative accessibility near Wtap was more consistent, but both day 180 ranges included zero. In a separate human remission cohort, 15 of 22 evaluable people had an opposite-outcome counterpart of the same sex and treatment at the cubital fossa. The next test is whether the difference between two granular states persists at a healed site relative to matched uninvolved skin. [Phase 8D and 9B evidence](DIALOGUE_RECALL.md) · [Figures 20–21](../../analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf)
 
+**Do the markers identify the same cells through recovery?** The broader CNFN/KLK7 comparison recovered the same WTAP direction in six of six donors, yet the cells expressing both markers changed substantially in composition across sites. No treated specimen met the required coverage for that contrast. Clinical data also show why local barrier measurements and a healthy reference matter. [Phase 10 results and limitations](DIALOGUE_TEN.md) · [Figures 22–23](../../analysis/research/runs/dv26_tenplates_v1/Di26_phase10.pdf) · [Qualification](DIALOGUE_TEN_PLAN.md)
+
 ![WTAP across granular states with fixed donors and depth matching](../../analysis/research/runs/dv26_nineplates_v2/Di26_F17.png)
 
 ![Matched keratinocyte expression and captured cell fractions](../../analysis/research/runs/dv26_adplates_v1/Di26_F12.png)

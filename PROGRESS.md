@@ -1,5 +1,13 @@
 # Current project state
 
+## 2026-12-27 — Divekar Phase 10, skin state identity and barrier recovery
+
+[Results](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_TEN.md) · [Source decisions](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_TEN_PLAN.md) · [Figures 22–23](analysis/research/runs/dv26_tenplates_v1/Di26_phase10.pdf)
+
+Exploratory parts of 10A–D ran. The broader marker contrast retained the six-donor WTAP direction despite different mixtures of cells. None of nine treated specimens supported the state contrast. Immune RNA was detectable, stromal support was sensitive to marker requirements, and mouse ATAC reference frequencies depended on width. Clinical counts bound the disconnect between global improvement and documented barrier normalization. The initial skin run failed on float32 summation. Version 2 used exact counts and retained the checks.
+
+Next seek paired human biopsies through local clearance with independently validated granular states, local inflammation, barrier tests and follow-up. WTAP-dependent memory and recurrence remain unestimated. Git transport could not resolve github.com during publication. The connector verified that merged main 16ce49e7 has the same files as integrated 8d6df869. Retry the scoped Git push after connectivity returns. No scientific promotion.
+
 ## 2026-12-27 — Divekar 8D and 9B, response to injury and local relapse
 
 [Results and refined hypothesis](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RECALL.md) · [Design and sources](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RECALL_PLAN.md) · [Figures 20–21](analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf)
