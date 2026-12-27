@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 SPEC = importlib.util.spec_from_file_location("research_session", HERE / "research_session.py")
@@ -58,6 +59,65 @@ class SessionTests(unittest.TestCase):
 
     def call(self, kind="SessionStart", **extra):
         return hook.process(self.event(kind, **extra), self.cache)
+
+    def install_validator(self, body):
+        self.write(hook.VALIDATOR, body)
+        self.run_git("add", hook.VALIDATOR)
+        self.commit()
+        self.call()
+
+    def test_validation_success_does_not_create_continuation(self):
+        self.install_validator("print('untrusted free-form output')")
+        self.assertEqual(self.call("Stop"), {"systemMessage": "Repository validator exit 0."})
+
+    def test_broken_link_advisory_preserves_synthesis_review(self):
+        self.install_validator(
+            "print('unrelated output')\n"
+            "print('  - broken link in README.md: missing.md')\n"
+            "raise SystemExit(1)"
+        )
+        clean = self.call("Stop")
+        self.assertNotIn("decision", clean)
+        self.assertIn("exit 1", clean["systemMessage"])
+        self.assertIn("missing.md", clean["systemMessage"])
+        self.assertNotIn("unrelated output", clean["systemMessage"])
+        self.write(self.result, "# Changed result")
+        changed = self.call("Stop")
+        self.assertEqual(changed["decision"], "block")
+        self.assertIn("exit 1", changed["reason"])
+        self.assertIn("Q1", changed["reason"])
+        with mock.patch.object(hook, "validation_note") as note:
+            self.assertEqual(self.call("Stop", stop_hook_active=True), {})
+            note.assert_not_called()
+
+    def test_shallow_history_skips_validation(self):
+        self.install_validator("raise SystemExit(1)")
+        self.write(".git/shallow", self.run_git("rev-parse", "HEAD").stdout.decode())
+        self.assertIn("full clone", self.call("Stop")["systemMessage"])
+
+    def test_uncommitted_validator_is_skipped(self):
+        self.install_validator("print('original')")
+        self.write(hook.VALIDATOR, "raise SystemExit(1)")
+        self.assertIn("uncommitted", self.call("Stop")["systemMessage"])
+
+    def test_timeout_has_no_verdict_and_preserves_review(self):
+        self.install_validator("import time\ntime.sleep(5)")
+        with mock.patch.object(hook, "VALIDATION_LIMIT", 0.1):
+            clean = self.call("Stop")
+            self.assertNotIn("decision", clean)
+            self.assertIn("timed out", clean["systemMessage"])
+            with mock.patch.object(hook, "validation_note") as note:
+                self.assertIn("Earlier validation timed out", self.call("Stop")["systemMessage"])
+                note.assert_not_called()
+            self.write(self.result, "# New finding")
+            changed = self.call("Stop")
+            self.assertIn("timed out", changed["reason"])
+            self.assertEqual(changed["decision"], "block")
+            self.assertIn("Q1", changed["reason"])
+        self.write(hook.VALIDATOR, "print('fast')")
+        self.run_git("add", hook.VALIDATOR)
+        self.commit()
+        self.assertIn("exit 0", self.call("Stop")["systemMessage"])
 
     def test_startup_resume_compact_clear_fork_from_subdirectory(self):
         for source in sorted(hook.SOURCES):

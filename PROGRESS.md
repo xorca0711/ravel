@@ -20,6 +20,17 @@ session assistance remain separate review items. No source analysis, claim
 decision or GitHub setting changed. The outstanding private series and
 unavailable intervals remain unresolved.
 
+## 2026-12-27 — Numerical guidance and session checks
+
+The [session guide](docs/governance/CODEX_SESSION_ASSISTANCE.md#numerical-guidance-and-automatic-validation)
+documents the measurement guidance and bounded Stop check. Validation adds
+an advisory message. Only a changed research document can trigger the existing
+synthesis reminder. A slow checkout still requires the full validator outside
+the hook. On Windows the first Stop timed out after 14.2 seconds and the next
+unchanged turn took 1.9 seconds. Full validation passed separately, as did all
+30 session tests. Review the skill and hook before integration. No research
+contract, claim, validator or hook configuration changed.
+
 ## 2026-12-26 — Documentation and evidence review
 
 [Audit and scope](docs/audits/2026-12-26-repository-review/README.md) · [Source register](docs/DATASETS.md#article-source-updates) · [Numerical checks](docs/methods/NUMERICAL_REVIEW.md) · [Reading checkout](REPRODUCIBILITY.md#documentation-only-checkout)
