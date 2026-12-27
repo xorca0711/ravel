@@ -673,6 +673,9 @@ def check_registry(root: Path, *, base: str | None = None) -> list[str]:
                     errors.append(f'Prior raster preview missing or invalid: {exc}')
             # Explanatory drawings are versioned too; preserve prior artwork.
             for guide in previous.get('question_guides', []):
+                # A package-held guide registers no artwork, so there is none to preserve.
+                if guide.get('kind') == 'package_held':
+                    continue
                 try:
                     if content_hash(within(root, guide['schematic'])) != guide['schematic_sha256']:
                         errors.append(f'Prior illustration changed: {guide["schematic"]}; use a new version')
