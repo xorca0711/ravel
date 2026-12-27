@@ -1,7 +1,10 @@
 # Repository structure and label scope
 
-The [registry](../../analysis/research/registry.json) and
-[question homes](../../RQ_Specified/README.md) own the current inventory.
+The [question register](../../RESEARCH_QUESTIONS.md) owns the canonical question
+inventory, and the [registry](../../analysis/research/registry.json) binds each
+question to its evidence. New questions develop inside the paper packages.
+[RQ_Specified](../../RQ_Specified/README.md) holds the homes of A0–A36 as the
+earlier working area.
 The [article index](../../Research%20Article/README.md) records reading,
 execution and source eligibility by paper.
 
