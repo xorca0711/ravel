@@ -217,7 +217,7 @@ receptor/ligand +0.148310, transport -0.093947 and structure +0.024687.
 The 81 unreviewed members contribute +0.782240. Eya2 overlaps roles, so those
 rows are not additive. The report correctly limits inference to these fixed,
 partially annotated members rather than claiming a complete regulatory split,
-regulator activity or productive repair. [Report](../../../RQ_Specified/A5_developmental_programme_reuse/reports/COMPONENT_ATTRIBUTION_V1_RESULTS.md).
+regulator activity or productive repair. [Report](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/COMPONENT_ATTRIBUTION_V1_RESULTS.md).
 
 ### A12 numerical result review
 
@@ -285,7 +285,7 @@ The highlighted member directions were independently checked: opposing members
 and seed-sensitive late totals are retained, including the sole eligible external
 animal. The selected three/four-gene scope, pooled-library limitations and absent
 future AT1 outcome are explicit. Biological report review is also cleared.
-[Report](../../../RQ_Specified/A8_maturation_component_at1_contribution/reports/PANEL_ATTRIBUTION_V1_RESULTS.md).
+[Report](../../../RQ_Specified/Retired/A8_maturation_component_at1_contribution/reports/PANEL_ATTRIBUTION_V1_RESULTS.md).
 
 ### A14 intake disposition
 
@@ -312,7 +312,7 @@ success and source-label singletons from sequence-unique clones. Operational
 RNA labels are not validated naive/memory identities; no label or support
 threshold was relaxed. Numerical and biological reports are cleared for
 descriptive integration.
-[Report](../../../RQ_Specified/A27_cd8_repertoire_state_redistribution/reports/STATE_REPRESENTATION_V1_RESULTS.md).
+[Report](../../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/reports/STATE_REPRESENTATION_V1_RESULTS.md).
 
 All seven new numerical results are cleared for descriptive integration. No human
 scientific retain/reject decision or claim-grade promotion is implied. The

@@ -67,7 +67,7 @@ No scientific rerun is part of these checks.
 | `python analysis/scripts/claim_contract.py --check` | 18 numeric bindings PASS |
 | `python "Research Article/gate1_03_nabhan_2018/nb1/verify_outputs.py"` | PASS, 17 output hashes plus archived provenance/units |
 | `python "Research Article/gate2_N3_travaglini_nabhan_lung_atlas_2020/scripts/verify_archive.py"` | PASS, package and archive; 20 run records / 164 output hashes |
-| `python RQ_Specified/A16_cd177_state_attribution/scripts/verify_stage1_evidence.py` | PASS, 1,867 archive/table checks; verifier's raw-input/biological limitations retained |
+| `python analysis/scripts/verify_retired_a16.py` | PASS, 1,867 archive/table checks; verifier's raw-input/biological limitations retained |
 | `python RQ_Specified/A23_slc34a2_transition_homeostasis/scripts/08_verify_external_current.py` | PASS |
 | `python analysis/scripts/verify_a22_a23_extensions.py` | PASS, tracked inputs only |
 | `git diff --cached --check` | PASS for the scoped recovery changes |

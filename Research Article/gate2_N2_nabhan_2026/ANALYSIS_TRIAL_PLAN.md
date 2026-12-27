@@ -25,7 +25,7 @@ The machine-readable stage graph is [pipeline.json](config/pipeline.json).
 ### Nb3_00: finish design recovery first
 
 Reuse the [P1 crosswalk](../../docs/roadmap_runs/2026-09-27/P1_library_crosswalk.tsv)
-and [A10 audit](../../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_DESIGN_REPORT.md).
+and [A10 audit](../../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_DESIGN_REPORT.md).
 Keep all 886 library records; account for the 885 paired imaging wells, 203
 deposited target labels, 15 RNA plate-repeat groups, four plate layouts, and
 30 tdTomato libraries without guide rows. Do not turn any of these counts into
@@ -176,3 +176,5 @@ descriptive pass are complete. Exact cPCA/JADE settings, spatial design and
 external annotations remain separate gates. See the
 [current review](reports/REPRODUCTION_REVIEW.md). No A10 re-fit, clinical
 conclusion or experimental protocol is implied by these next steps.
+
+[Original text cited in the historical review](history/before_retirement/ANALYSIS_TRIAL_PLAN.md.txt)

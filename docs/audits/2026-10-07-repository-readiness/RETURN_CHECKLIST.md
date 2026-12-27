@@ -35,7 +35,7 @@ RQ, preferred paper or instruction to obtain a positive result.
 For continued Wang/Wagner 2025 work, read the
 [current correction report](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/CORRECTIONS_2026-10-07.md).
 Do not reuse old Compass negative-sign or subset-denominator human summaries.
-For A30, use its [extension baseline](../../../RQ_Specified/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md):
+For A30, use its [extension baseline](../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md):
 qualify barcode/QC sensitivity, a justified null universe and common-state support
 before stronger compartment claims. A29 needs an absolute metabolite/functional
 discriminator; A28 needs a protein-level endpoint for competence. Reading and

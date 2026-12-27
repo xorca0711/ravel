@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 ROOT=Path(__file__).resolve().parents[2]
-SCRIPTS=ROOT/'RQ_Specified/A1_transitional_epithelial_state_distinction/scripts'
+SCRIPTS=ROOT/'RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/scripts'
 sys.path.insert(0,str(SCRIPTS))
 from a1_contract import digest,readiness
 spec=importlib.util.spec_from_file_location('a1_runner',SCRIPTS/'03_run_paired_counts.py')

@@ -74,7 +74,7 @@ context, specified starting/intermediate/destination populations and a prospecti
 falsifier. Preserve the current stop; do not search tissues merely for a positive
 transfer or equate RNA enrichment with fate control.
 
-Evidence: [pilot result](../../../RQ_Specified/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md).
+Evidence: [pilot result](../../../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md).
 
 <a id="a1"></a>
 ### A1 — choose one decisive comparison within the umbrella
@@ -91,7 +91,7 @@ explain the supporting role of the remaining branches.
 later outcome, distinguishing prediction from causation. Without linkage, retain
 the existing evidence synthesis instead of adding another disconnected assay.
 
-Evidence: [regulatory/fate report](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md).
+Evidence: [regulatory/fate report](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md).
 
 <a id="a2"></a>
 ### A2 — separate mechanism from available proxies
@@ -158,7 +158,7 @@ library-to-animal discrepancy and raw-input alignment before freezing independen
 cohort scoring. Preserve the instrument. Replicated recruitment would still leave
 common ancestry and repair function unresolved.
 
-Evidence: [plan](../../../RQ_Specified/A5_developmental_programme_reuse/PLAN.md) and [recovery gate](../../../RQ_Specified/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md).
+Evidence: [plan](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/PLAN.md) and [recovery gate](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md).
 
 <a id="a6"></a>
 ### A6 — defer a generic disease-expression question
@@ -208,7 +208,7 @@ check rather than establishing a new maturation mechanism.
 predictor timing. Score-versus-score comparisons cannot meet this requirement.
 Organize A8 as enabling work until that endpoint makes its contribution distinct.
 
-Evidence: [A8 card](../../../RESEARCH_QUESTIONS.md#a8) and [lineage audit](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md).
+Evidence: [A8 card](../../../RESEARCH_QUESTIONS.md#a8) and [lineage audit](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md).
 
 <a id="a9"></a>
 ### A9 — connect receptor competence to A2
@@ -241,7 +241,7 @@ evidence. Future prediction requires earlier predictors, an appropriate baseline
 and specified absolute-performance evaluation. Do not expand models or promote
 repair prediction while unit and endpoint interpretation remain unresolved.
 
-Evidence: [rationale](../../../RQ_Specified/A10_organoid_growth_outcome/RATIONALE.md) and [follow-up](../../../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md).
+Evidence: [rationale](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/RATIONALE.md) and [follow-up](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md).
 
 <a id="a11"></a>
 ### A11 — choose which stronger claim is next
@@ -368,7 +368,7 @@ matching effects do not prove intrinsic biology, and attenuation is not an expla
 causal fraction. Corrected C1 retains substantial imbalance; another parameter
 sweep cannot supply biological attribution.
 
-Evidence: [integration review](../../../RQ_Specified/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md) and [corrected C1](../../../RQ_Specified/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md).
+Evidence: [integration review](../../../RQ_Specified/Retired/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md) and [corrected C1](../../../RQ_Specified/Retired/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md).
 
 <a id="a17"></a>
 ### A17 — specify the model question before refitting

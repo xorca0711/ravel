@@ -33,6 +33,8 @@ Extended Data Fig. 1 supplies cytokine readouts for four combinations of stem-ce
 
 ## Interpretation and open questions
 
+[A42 source correction](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a42) · Fig. 7 compares T3 and Cre donor conditions within each lineage. The T3 myeloid arm had smaller airspaces and longer mean treadmill endurance. A late difference in airspace size cannot identify impaired repair. [Inflammatory recall and clonal output](../../docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md#mu) remains an article-level question.
+
 The [five phases](DIALOGUE_RESULTS.md) link a second tissue phenotype to the lineage contrast. Relative alveolar size was 43% lower with T3-derived myeloid cells and 2% lower with T cells. The donor contribution advantage persisted into secondary transplantation (+10.92 percentage points). The two experiments address distinct outcomes. The first cannot separate damage from repair, and the second cannot establish reversal after decline.
 
 Both histone marks moved together at 14 of 16 inflammatory promoters, but only five retained both signs after each library omission. Three also retained the same direction in ATAC. In lineage-negative marrow, equalizing broad marker groups barely changed the promoter signal gap. Balancing sequencing depth as well reduced it substantially. One file per genotype and many ambiguous barcodes limit the comparison. The remaining biological question is whether the molecular state persists after SIRT3 returns to baseline and predicts later responses in identified descendants. [Plan and public accessions](DIALOGUE_FEASIBILITY.md) · [Measurements and uncertainty](DIALOGUE_RESULTS.md)

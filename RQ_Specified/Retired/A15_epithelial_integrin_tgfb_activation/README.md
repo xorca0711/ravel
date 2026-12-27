@@ -215,7 +215,7 @@ Four things make that one observation and not a result:
   arm is a bounded null rather than a measured absence. "Integrin rather than ligand"
   therefore compares one measured decrease against one unbounded null.
 - **Preparation independence is unresolved** in this screen
-  ([A10 stage 1](../../A10_organoid_growth_outcome/reports/STAGE1_IDENTITY_AUDIT.md)), so
+  ([A10 stage 1](../A10_organoid_growth_outcome/reports/STAGE1_IDENTITY_AUDIT.md)), so
   the observation is a within-screen association.
 - **The endpoint is a transcript score.** TGF-beta activation was never measured. The
   proposal names a protein event and the evidence behind it is RNA.

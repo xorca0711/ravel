@@ -97,7 +97,7 @@ modules or mutually exclusive mechanisms. Absence of a defensible nomination is
 an informative outcome. No contribution recalculation is cleared yet; all
 previous exposed effects and fixed 99/57/53 memberships remain preserved.
 
-The subsequent [candidate-process proposal](prerequisites/A5_CANDIDATE_PROCESS_COMPARISON_V1.md)
+The subsequent [candidate-process proposal](prerequisites/A5_CANDIDATE_PROCESS_COMPARISON_V1_LINKS.md)
 is biologically cleared in principle: assess junction/basement-membrane-associated
 RNA against signaling-context or heterogeneous recruitment, keeping specified
 transport features separate and allowing coexistence. The coordinator independently
@@ -145,7 +145,7 @@ competes; source searches remain bounded to the named linked records.
 ## A5 exact display review and execution clearance — 4 November 2026
 
 After the owner-authorized restart and merged guidance PR #164, reviewed
-[the exact specification](prerequisites/A5_FEATURE_CONTEXT_DISPLAY_SPEC_V1.md),
+[the exact specification](prerequisites/A5_FEATURE_CONTEXT_DISPLAY_SPEC_V1_LINKS.md),
 [99-gene map](prerequisites/A5_FEATURE_DISPLAY_MAP_V1.tsv) and
 [input manifest](prerequisites/A5_FEATURE_DISPLAY_INPUTS_V1.json) against the
 current attribution result and previously reviewed biological proposal.
@@ -268,7 +268,7 @@ A5 README/context/dossier with the narrowed question and remaining discriminator
 
 ## A5 final report and corrected-figure clearance — 4 November 2026
 
-The [technical report](../../../RQ_Specified/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md)
+The [technical report](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md)
 and rendering-only v2 passed coordinator review. The corrected candidate image
 has no caption/x-axis collision; all labels and the shared scale remain legible.
 The v2 receipt verifies. The full 99-member image is byte-identical to v1, and

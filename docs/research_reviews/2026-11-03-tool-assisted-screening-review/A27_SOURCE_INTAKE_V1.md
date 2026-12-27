@@ -1,6 +1,6 @@
 # A27 bounded paired RNA/receptor source intake v1
 
-3 November 2026. Metadata recovery only. The biological question is whether the aging repertoire observation reflects redistribution of T-cell states, within-state clone concentration, or both. The endpoint needs clone membership/abundance linked to RNA-defined state in the same compartment and biological unit. Cells, receptor libraries, hashtags and pooled mice are not interchangeable independent animals. The [current state-representation result](../../../RQ_Specified/A27_cd8_repertoire_state_redistribution/reports/STATE_REPRESENTATION_V1_RESULTS.md) remains unchanged; this intake does not fill absent original clone measurements with state labels.
+3 November 2026. Metadata recovery only. The biological question is whether the aging repertoire observation reflects redistribution of T-cell states, within-state clone concentration, or both. The endpoint needs clone membership/abundance linked to RNA-defined state in the same compartment and biological unit. Cells, receptor libraries, hashtags and pooled mice are not interchangeable independent animals. The [current state-representation result](../../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/reports/STATE_REPRESENTATION_V1_RESULTS.md) remains unchanged; this intake does not fill absent original clone measurements with state labels.
 
 ## Search and inspected source chain
 

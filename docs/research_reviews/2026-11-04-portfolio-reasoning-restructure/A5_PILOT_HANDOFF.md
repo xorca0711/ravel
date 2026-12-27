@@ -9,11 +9,11 @@ RQ, claim promotion or human acceptance.
 
 Only these owner documents and this handoff were changed by the pilot:
 
-- [A5 README](../../../RQ_Specified/A5_developmental_programme_reuse/README.md):
+- [A5 README](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/README.md):
   opens with Organizing Biological Q, then Literature context & visual hypothesis.
   Biological purpose, original comparison, changed interpretation and next
   discriminator precede the unchanged registered replication block.
-- [A5 literature context](../../../RQ_Specified/A5_developmental_programme_reuse/LITERATURE_CONTEXT.md):
+- [A5 literature context](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/LITERATURE_CONTEXT.md):
   reused primary premises, contrary endpoint precedents and access limits now
   explain why the descriptive question follows.
 - [A5 dossier](../../research_dossiers/A5.md):
@@ -41,11 +41,11 @@ repair is the question that follows, not an outcome already measured.
 
 | Finding or boundary | Owning evidence |
 |---|---|
-| Full99 +0.735 pp, 95% CI 0.579-0.892; 57/53 forms +0.557/+0.602 pp | [Revised result, A5 section](../../../RQ_Specified/A5_A11_shared_component_contract/reports/REVISED_TEST_RESULTS.md#a5-partial-developmental-signature-recruitment); [inference table](../../../RQ_Specified/A5_developmental_programme_reuse/tables/test_v1/inference.tsv), rows primary, identity_excluded, identity_controls_excluded |
-| Negative full99 original regulator/transport contributions | [Attribution report](../../../RQ_Specified/A5_developmental_programme_reuse/reports/COMPONENT_ATTRIBUTION_V1_RESULTS.md); [role contributions](../../../analysis/research/runs/A5_component_attribution_v1_20261103/role_contributions.tsv), gene_expression_regulation/transport × Guo_AT1_AT2_external |
-| Distributed junction/polarity RNA, mixed matrix/signaling and four negative transport means | [Feature-context result](../../../RQ_Specified/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md#findings-and-what-they-narrow); [99-gene summaries](../../../analysis/research/runs/A5_feature_context_display_v1_20261104/gene_summary.tsv); [all mouse/member values](../../../analysis/research/runs/A5_feature_context_display_v1_20261104/all_member_values.tsv) |
-| Complete annotation, proposed process comparison and primary-source limits | [Reviewed comparison](../2026-11-03-tool-assisted-screening-review/prerequisites/A5_CANDIDATE_PROCESS_COMPARISON_V1.md), including the 3 November search/access section; [original Guo/Strunz rationale](../../../RQ_Specified/A5_A11_shared_component_contract/BIOLOGICAL_LOGIC.md) |
-| Destination panel did not select a fate or explain the Guo component | [Destination result](../../../RQ_Specified/A5_developmental_programme_reuse/reports/DESTINATION_SCREEN_V1_RESULTS.md) |
+| Full99 +0.735 pp, 95% CI 0.579-0.892; 57/53 forms +0.557/+0.602 pp | [Revised result, A5 section](../../../RQ_Specified/A5_A11_shared_component_contract/reports/REVISED_TEST_RESULTS.md#a5-partial-developmental-signature-recruitment); [inference table](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/tables/test_v1/inference.tsv), rows primary, identity_excluded, identity_controls_excluded |
+| Negative full99 original regulator/transport contributions | [Attribution report](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/COMPONENT_ATTRIBUTION_V1_RESULTS.md); [role contributions](../../../analysis/research/runs/A5_component_attribution_v1_20261103/role_contributions.tsv), gene_expression_regulation/transport × Guo_AT1_AT2_external |
+| Distributed junction/polarity RNA, mixed matrix/signaling and four negative transport means | [Feature-context result](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md#findings-and-what-they-narrow); [99-gene summaries](../../../analysis/research/runs/A5_feature_context_display_v1_20261104/gene_summary.tsv); [all mouse/member values](../../../analysis/research/runs/A5_feature_context_display_v1_20261104/all_member_values.tsv) |
+| Complete annotation, proposed process comparison and primary-source limits | [Reviewed comparison](../2026-11-03-tool-assisted-screening-review/prerequisites/A5_CANDIDATE_PROCESS_COMPARISON_V1_LINKS.md), including the 3 November search/access section; [original Guo/Strunz rationale](../../../RQ_Specified/A5_A11_shared_component_contract/BIOLOGICAL_LOGIC.md) |
+| Destination panel did not select a fate or explain the Guo component | [Destination result](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/DESTINATION_SCREEN_V1_RESULTS.md) |
 | External mapping hold is not a negative replication | [Latest source qualification](../../audits/2026-11-03-rq-evidence-trajectory/A5_TECHNICAL_RESULT.md); [M02](../../research_dossiers/source_mapping_closeout_2026-10-03/README.md) |
 
 The [coordinator's numerical/visual/report review](../2026-11-03-tool-assisted-screening-review/COORDINATOR_REVIEW.md#a5-final-report-and-corrected-figure-clearance--4-november-2026)
@@ -70,7 +70,7 @@ downsampled by the display tool; the existing native-resolution coordinator revi
 is reused rather than claimed as repeated. The aggregate figure includes A11 and
 does not add to the current single-question presentation.
 
-The [registered matte schematic](../../../RQ_Specified/A5_developmental_programme_reuse/schematics/A5_gpt_matte_v1.png)
+The [registered matte schematic](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/schematics/A5_gpt_matte_v1.png)
 still illustrates fixed-component replication. Its entire README block was moved
 unchanged within that file and explicitly scoped; the context illustration block
 is unchanged. It remains the single registered qualitative illustration. The

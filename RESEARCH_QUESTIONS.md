@@ -1,22 +1,24 @@
 # Research questions
 
-[Working priorities](RQ_Specified/README.md) · [Waiting on data](RQ_Specified/WAITING_ON_DATA.md) · [Retired questions](RQ_Specified/Retired/README.md) · [Biological hypotheses and evidence](#biological-hypotheses-and-evidence) · [Hypothesis cards](#hypothesis-cards) · [A33](#a33)–[A36](#a36) · [A37](#a37)–[A44](#a44) · [Topic map](docs/guides/RESEARCH_TOPICS.md)
+[Working priorities](RQ_Specified/README.md) · [Waiting on data](RQ_Specified/WAITING_ON_DATA.md) · [Retired questions](RQ_Specified/Retired/README.md) · [Biological hypotheses and evidence](#biological-hypotheses-and-evidence) · [Hypothesis cards](#hypothesis-cards) · [A33](#a33)–[A36](#a36) · [A37](#a37)–[A46](#a46) · [Topic map](docs/guides/RESEARCH_TOPICS.md)
 
-The register contains **45 questions (A0–A44)**. Each card preserves the
+The register contains **47 questions (A0–A46)**. Each card preserves the
 question, its biological rationale and the comparison that could change its
 interpretation. The linked question folders and paper packages retain the current measurements and amendments.
 
+The [December review](docs/research_reviews/2026-12-27-waiting-literature/README.md) records the reasons for the latest changes in priority. [A45](#a45) and [A46](#a46) are waiting on data.
+
 <details>
-<summary>Registration history and original lung-repair rationale, September–November 2026</summary>
+<summary>Registration history and original lung-repair rationale, September–December 2026</summary>
 
-**Current registration — 27 December 2026:** owner-authorized [A37](#a37)–[A44](#a44) bring the register to **45 questions, A0–A44**. They are the first package-held entries: the evidence stays in the [Nabhan 2026](Research%20Article/gate2_N2_nabhan_2026/README.md), [Pestal 2025](Research%20Article/gate3_2R_B2_pestal_2025/README.md) and [Mu 2026](Research%20Article/gate3_2R_C1_mu_2026/README.md) packages, so each keeps a dossier and its hypothesis hash, its question home is a pointer page holding no evidence of its own, and it has no literature file or illustration. A37–A41 came from the Nabhan and Pestal rounds and A42–A44 from the Mu round. A0–A36 keep their existing links and status. Registration is not acceptance.
+**First December registrations.** On 27 December 2026 the owner authorized [A37](#a37)–[A44](#a44). Their evidence remains in the [Nabhan 2026](Research%20Article/gate2_N2_nabhan_2026/README.md), [Pestal 2025](Research%20Article/gate3_2R_B2_pestal_2025/README.md) and [Mu 2026](Research%20Article/gate3_2R_C1_mu_2026/README.md) packages. [A45](#a45) and [A46](#a46) followed the [review of the four paper discussions](docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md).
 
-**Current registration — 10 November 2026:** owner-authorized [A36](#a36) brings the register to **37 questions, A0–A36**. It owns transient D25K exposure and later surviving neuronal output; source reproduction stays with Nn26-P01. Registration is not acceptance.
+**Registration — 10 November 2026:** owner-authorized [A36](#a36) brings the register to **37 questions, A0–A36**. It owns transient D25K exposure and later surviving neuronal output; source reproduction stays with Nn26-P01. Registration is not acceptance.
 
 **Registration update — 7 November 2026:** the owner requested distinct homes for the three DuPage routes after overlap and literature review. Proposed **A33–A35** bring the register to **36 questions, A0–A35**. [Derivation, overlap and corrections](Research%20Article/gate3_09_dupage_2015/rq_derivation/README.md). Dp1-P01 keeps the frozen source evidence; A0–A32 and all scientific acceptance states are preserved. Earlier dated counts remain historical.
 
-The [dossier index](docs/research_dossiers/README.md) links all 45 questions to
-their evidence and the [27 December rationale review](docs/research_reviews/2026-12-27-question-rationale/README.md).
+The [dossier index](docs/research_dossiers/README.md) links all 47 questions to
+their evidence. The [27 December rationale review](docs/research_reviews/2026-12-27-question-rationale/README.md) covers A0–A44.
 The [rationale review](docs/research_reviews/2026-11-04-portfolio-reasoning-restructure/RATIONALE_ASSESSMENT.md)
 distinguishes supported observations, exploratory leads and unresolved interpretations.
 The registered cards and historical hypotheses below remain unchanged.
@@ -75,7 +77,7 @@ reproduction and independent biological-unit identification remain unresolved.
 
 **28 September gap-fill execution:** [current results and every-question ledger](docs/roadmap_runs/2026-09-28-gap-fill/RESULTS.md). A15's normalization sensitivity is corrected in a new version; A5/A12 metadata gates are resolved as far as recovered inputs permit. The newer A16/A17 computational follow-ups preserve their historical outputs and all claim grades.
 
-**A16 branch integration, 28 September 2026:** [executed Stage 1 and review](RQ_Specified/A16_cd177_state_attribution/README.md)
+**A16 branch integration, 28 September 2026:** [executed Stage 1 and review](RQ_Specified/Retired/A16_cd177_state_attribution/README.md)
 are now included. Sensitivity results are retained; contamination, complete
 depth control and intrinsic biology remain unresolved. No claim grade changed.
 
@@ -139,7 +141,7 @@ recovery endpoint, and population persistence does not trace the same cells.
 
 | ID | Development focus (full hypothesis below) | Motivation | Recorded evidence / next task |
 |---|---|---|---|
-| [A0](#a0) | Conservation aim; frozen cross-tissue transfer failed | Related transitional RNA states across repair and development; shared fate control remains a hypothesis | [Pilot complete](RQ_Specified/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md): 50-gene lung signature fails the mature intestinal endpoint; P4 pruned; universal/causal fate claims unresolved |
+| [A0](#a0) | Conservation aim; frozen cross-tissue transfer failed | Related transitional RNA states across repair and development; shared fate control remains a hypothesis | [Pilot complete](RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md): 50-gene lung signature fails the mature intestinal endpoint; P4 pruned; universal/causal fate claims unresolved |
 | [A1](#a1) | Regulatory competence beyond RNA; feature still missing | Direct marks, lineage, perturbation and paired CD44 context contrasts | Adaptive batch complete; matched replicated regulatory/fate linkage remains missing |
 | [A2](#a2) | AREG delivery through availability versus recipient competence | Seven register rows do not establish a depth-independent epithelial source hierarchy; delivery is a distinct hypothesis | [Interpretation correction](RQ_Specified/Retired/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md) · [Earlier synthesis](RQ_Specified/Retired/A2_areg_source_delivery/reports/STAGE5_SYNTHESIS.md). No Areg decrement is established. Epithelial Itgb6 is associated with −0.938 log2 CPM in three readable split wells. The depth-standardized correlation is positive and inconclusive (ρ = 0.293, nominal p = 0.186, 22 donors). |
 | [A3](#a3) | Macrophage injury history beyond origin, age and current context | Late population composition | Age-matched controls and comparable sampling needed |
@@ -155,7 +157,7 @@ recovery endpoint, and population persistence does not trace the same cells.
 | [A13](#a13) | Additional fibroblast recovery route; no mediator nominated | Niche heterogeneity motivates joint association | [Amended exploratory pilot complete](docs/roadmap_runs/2026-09-27-followthrough/A13_PILOT_AND_COVERAGE.md): 12 paired triads; no aggregate held-out gain. Older failed coverage gates preserved; no mediation claim |
 | [A14](#a14) | IL-1 exposure history and compartment effects on later mature AT1 recovery | Mechanistic follow-up to the repair/persistence question | Two decisions; withdrawal and recipient-specific data needed |
 | [A15](#a15) | ITGB6 activation route for the existing context; pathway already known | A2's exploratory association: Itgb6-targeted wells have a -0.938 log2 CPM median contrast in three readable split wells; no Areg decrement is established | **Proposed, pending the owner's retain or reject.** Blocked: no eligible deposit found in the recorded search. The authorized side-branch has run; epithelial-state mediation remains unresolved |
-| [A16](#a16) | CD177 as a prospective epithelial marker, not a fate mechanism | Original population mismatch and Stage 1 sensitivities leave specificity, contamination and composition unresolved | **Proposed, pending retain/reject.** [Stage 1 integrated with corrections](RQ_Specified/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md): partly measured and inconclusive; corrected attribution and functional evidence remain open |
+| [A16](#a16) | CD177 as a prospective epithelial marker, not a fate mechanism | Original population mismatch and Stage 1 sensitivities leave specificity, contamination and composition unresolved | **Proposed, pending retain/reject.** [Stage 1 integrated with corrections](RQ_Specified/Retired/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md): partly measured and inconclusive; corrected attribution and functional evidence remain open |
 | [A17](#a17) | Persistent founder effects versus switching and clone observation | Clone distributions and source lineage evidence motivate the model; a deposited simulator defect affects one implementation | **Proposed, pending retain/reject.** Computationally feasible after source-count, parameter and schedule amendments; held-out refit unexecuted |
 | [A18](#a18) | Neighboring WT lineage expansion versus alveolar identity loss | Source phenotype and reproduced pooled distance profiles; two causal channels remain a hypothesis | **Proposed, pending retain/reject.** Descriptive profiles complete; spatial inference needs mouse/clone identifiers |
 | [A19](#a19) | End Fzd input: mature AT1 output plus responsive AT2 reserve | Nb2 withdrawal lead, selective RNA output and receptor/target dissociation | **Exploratory RNA/context analysis completed.** Direct Fzd schedule, mature-output and reserve test remains unresolved; [results](RQ_Specified/Retired/A19_fzd_response_reversibility/RESULTS.md) |
@@ -261,13 +263,13 @@ before testing another epithelium. Challenge any transferable association with
 stress, proliferation and measurement controls. Only matched perturbation and
 fate endpoints could subsequently support modulation of fate.
 
-**Current measurement.** The [A0 workspace](RQ_Specified/A0_conserved_epithelial_transition_program/README.md)
+**Current measurement.** The [A0 workspace](RQ_Specified/Retired/A0_conserved_epithelial_transition_program/README.md)
 contains the original feasibility audit and the separately specified scientific
 pilot. D1 is Strunz mouse alveolar repair; D2 is Sountoulidis human early airway
 development; V1 is Haber mouse intestinal enterocyte commitment. These are
 biologically distinct axes, not a single pooled trajectory. Source spatial and
 developmental evidence supports the comparison but does not trace the future of
-each sequenced cell. Read the [executed result and stopping decision](RQ_Specified/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md)
+each sequenced cell. Read the [executed result and stopping decision](RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md)
 before proposing any further score or module. Of 134 qualifying genes, 50 were
 frozen. In three intestinal mice, the intermediate-minus-mature median is −0.0914
 score points with only one positive mouse; the primary transfer rule fails.
@@ -278,7 +280,7 @@ partial recruitment in adult repair, not a universal transition machinery.
 A5/A11's shared contract contains pairwise overlaps rather than one three-context
 core. A1 addresses regulatory and response distinctions; A10 measures organoid
 growth. Those results motivate A0 without supplying its cross-tissue transfer or
-causal fate test. The [source recovery report](RQ_Specified/A0_conserved_epithelial_transition_program/reports/SOURCE_RECOVERY.md)
+causal fate test. The [source recovery report](RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/SOURCE_RECOVERY.md)
 records the analysis precedents, cohort decisions and prior exposure.
 
 **Scope of the decision.** The pilot requires 20–50 qualifying one-to-one orthologs
@@ -302,34 +304,34 @@ states; their names predetermine neither equivalence nor separate cell types.
 **Our observation.** AT2 RNA loss survives the specified depth controls in two
 same-laboratory deposits (C118). Distal-accessibility comparisons do not establish
 closure or its timing (C131/C133). The completed
-[first batch](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/FIRST_BATCH_REPORT.md)
+[first batch](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/FIRST_BATCH_REPORT.md)
 adds measured PATS endpoints, a separate ten-mouse IRE1α RiboTag contrast and
 descriptive ATAC/CD44 profiles. Four of 14,811 genes pass whole-family FDR;
 none of the predefined markers or eligible pathways does. The verified
-[second batch](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/SECOND_BATCH_REPORT.md)
+[second batch](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/SECOND_BATCH_REPORT.md)
 adds directionally stable but significance-sensitive IRE1α effects, direct
 histone profiles at 23 loci in two induced-cell preparations, and one-donor
 methylation-domain context. Histone directions can depend on H3/window choice.
 Recovered HPCS trace-linked RNA composition covers 5,333 cells / 22 sources;
 the latest primary animal table resolves the mouse identities, while current
 mScarlet remains unavailable.
-The [robustness batch](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ROBUSTNESS_REPORT.md)
+The [robustness batch](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/ROBUSTNESS_REPORT.md)
 shows promoter-dependent CDKN1A acetylation, source-sensitive HPCS fractions and
 chase/library aliasing that prevents the proposed fixed-library-adjusted temporal
-contrast. The [closure batch](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md)
+contrast. The [closure batch](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md)
 recovers CD44's exact eight-mouse crosswalk and fits paired genotype contrasts
 plus their direct interaction. Seven transported markers change in both
 genotypes; four have detected effect-size interactions, although Sftpc's effect
 nearly vanishes when WT2 is omitted. HPCS's author biological
 map is now verified, and all stringent K12 changes are confidence abstentions.
-The [regulatory/outcome continuation](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md)
+The [regulatory/outcome continuation](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md)
 resolves HPCS harvest timing and Tsutsui perturbation-library identities, and
 reanalyzes AP-1 microscopy with fields nested within mice. HOPX responses have
 opposite directions by lung region; culture program suppression and
 differentiation capacity remain separate experiments. TP53 selected RNA lists
 include shared and opposing responses across AT1/AT2 origins. These results
 make origin and local context necessary parts of the proposed comparison.
-The [reference map](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md)
+The [reference map](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md)
 connects published precedents, dependent reanalyses and the next decision.
 These within-context measurements do not establish an epigenetic taxonomy.
 
@@ -345,13 +347,13 @@ histone marks, methylation or chromosome conformation.
 **Decision / readiness.** A precise independent exclusion of the predefined
 meaningful regulatory effect or added endpoint information retires that specified
 discriminator. Incompatible callers, pooled identities or low replication leave
-it inconclusive. The [plan](RQ_Specified/A1_transitional_epithelial_state_distinction/PLAN.md),
-[assay map](RQ_Specified/A1_transitional_epithelial_state_distinction/STUDY_MAP.md)
-and [lineage audit](RQ_Specified/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md)
+it inconclusive. The [plan](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/PLAN.md),
+[assay map](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/STUDY_MAP.md)
+and [lineage audit](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md)
 govern the input gate. PATS track scaling and TIGIT pool membership remain
 specific holds. HPCS animal identities and Hopx harvest are resolved; library/chase
 confounding and the missing current reporter remain. CD44 count identities are
-resolved. The [corrected comparison matrix](RQ_Specified/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
+resolved. The [corrected comparison matrix](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
 records that the regulatory primary test is not executable: the regulatory
 predictor is unspecified and no cohort links it, early RNA and later mature
 output in the same biological units. The IRE1 RNA-to-outcome candidate alone
@@ -359,7 +361,7 @@ would not satisfy this gate. The newer IRE1 cell-resolved cohort has one pooled 
 condition and cannot supply replicated treatment inference. Temporal closure or memory additionally needs actual
 time/fate evidence (A14).
 
-**Figures / contracts.** [Existing assay and endpoint panels](RQ_Specified/A1_transitional_epithelial_state_distinction/figures/README.md);
+**Figures / contracts.** [Existing assay and endpoint panels](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/figures/README.md);
 Descriptive direct-mark and descendant-source panels are available; independently
 replicated regulatory/endpoint tests remain future work. [Depth panels](analysis/figures/rq/README.md#a1) are
 supporting diagnostics. [MC1–MC2](docs/RQ_MEASUREMENT_CONTRACTS.md#mc1).
@@ -570,9 +572,9 @@ transitional versus activated AT2, mean +0.735 detection percentage points
 transcriptional recruitment, not a shared lineage or repair outcome. The original
 94/51-gene modules were filtered with Strunz test-cohort markers and are descriptive
 there. Strunz's published poor overall developmental correspondence remains relevant
-counterevidence to global equivalence. [Plan](RQ_Specified/A5_developmental_programme_reuse/PLAN.md);
+counterevidence to global equivalence. [Plan](RQ_Specified/Retired/A5_developmental_programme_reuse/PLAN.md);
 [results and biological interpretation](RQ_Specified/A5_A11_shared_component_contract/reports/REVISED_TEST_RESULTS.md).
-A [new independent-cohort recovery](RQ_Specified/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md)
+A [new independent-cohort recovery](RQ_Specified/Retired/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md)
 identifies GSE303646's author Krt8-ADI/activated-AT2 vocabulary and 56 library records.
 The barcode-to-state/mouse map and 55-mice/56-libraries discrepancy remain unresolved;
 no unchanged external score was computed.
@@ -663,14 +665,14 @@ and “mature” outcome with the same RNA panel.
 **Decision / readiness.** Added information that transports supports the nominated
 component; a precise absence of a meaningful increment weakens it. Missing
 independent endpoints or imprecision is inconclusive. The
-[A1 lineage audit](RQ_Specified/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md)
+[A1 lineage audit](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md)
 guides sourcing. [Overlap figures](analysis/figures/rq/README.md#a8) are diagnostics;
 desired panels compare component effects and held-out endpoint performance.
 [MC1](docs/RQ_MEASUREMENT_CONTRACTS.md#mc1), [MC5](docs/RQ_MEASUREMENT_CONTRACTS.md#mc5).
 
 <a id="a8-candidates-20261001"></a>
 
-**Conditional candidates, related to maturation competence (reviewed 1 October 2026).** Nb3 E2 nominates IFN/hypoxia-associated responses as possible modifiers of maturation; E3 nominates ELOVL1-linked lipid and ATP6V0E-linked acidification processes. Lower AT1-marker RNA does not establish reduced mature contribution, and Wnt independence is unmeasured. England E-N5 asks whether early AT1 features can occur without late maturation in mutant mixed-identity cells; gate dependence and in-sample calibration leave classification as a rival. These distinct contexts require independently defined predictors and late protein, morphology or traced output, with timing, mixture and survival assessed. They do not supply the missing A8 predictor–outcome linkage. [Question-specific candidate addendum](RQ_Specified/A8_maturation_component_at1_contribution/RELATED_CANDIDATES_2026-10-01.md).
+**Conditional candidates, related to maturation competence (reviewed 1 October 2026).** Nb3 E2 nominates IFN/hypoxia-associated responses as possible modifiers of maturation; E3 nominates ELOVL1-linked lipid and ATP6V0E-linked acidification processes. Lower AT1-marker RNA does not establish reduced mature contribution, and Wnt independence is unmeasured. England E-N5 asks whether early AT1 features can occur without late maturation in mutant mixed-identity cells; gate dependence and in-sample calibration leave classification as a rival. These distinct contexts require independently defined predictors and late protein, morphology or traced output, with timing, mixture and survival assessed. They do not supply the missing A8 predictor–outcome linkage. [Question-specific candidate addendum](RQ_Specified/Retired/A8_maturation_component_at1_contribution/RELATED_CANDIDATES_2026-10-01.md).
 
 <a id="a9-does-apparent-egfr-ligand-specificity-reflect-receiver-biology-or-receptor-representation-and-coverage"></a>
 <a id="a9"></a>
@@ -717,7 +719,7 @@ beyond baseline imaging and plate effects; fibroblast response programmes may
 provide a separate increment.
 
 **Observation.** GSE307112 provides species-separated epithelial/fibroblast RNA
-and well-linked imaging. The [revised analysis](RQ_Specified/A10_organoid_growth_outcome/reports/STAGE4_REVISED_REPORT.md)
+and well-linked imaging. The [revised analysis](RQ_Specified/Retired/A10_organoid_growth_outcome/reports/STAGE4_REVISED_REPORT.md)
 uses 885 wells in 15 deposited plate-replicate groups. Epithelial growth programmes
 add 0.0426 under the within-unit metric, above the declared 0.02 margin in all
 four sensitivity settings. The fibroblast increment is -0.0154. Only 8/15 groups
@@ -725,7 +727,7 @@ have a positive epithelial increment, with the pooled result concentrated in
 plates 1 and 3. The [dataset gate](docs/history/planning/NEXT_DATASET_GATE.md) preserves the initial
 selection rationale; it is no longer the next unexecuted task.
 
-The [completed follow-up](RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
+The [completed follow-up](RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
 finds only four targets shared between plates; 886 GEO sample records still lack
 preparation IDs. The six growth scores add beyond E2F/G2M: 4.84% less reference
 squared error within groups and 36.96% less under joint plate/target shift.
@@ -1043,6 +1045,11 @@ primary and historical algorithmic label are preserved, with mediation unresolve
 
 ### A16. Does CD177 identify a priming phenotype within comparable mutant cells?
 
+**Literature update, 27 December 2026.** [England et al. (2025), Fig. 4A–D and Fig. S5A–M](https://doi.org/10.1016/j.stem.2025.01.011)
+already localized the protein and compared plasticity across sorted populations.
+The [unresolved comparison](docs/research_reviews/2026-12-27-waiting-literature/README.md#a16) concerns a defined
+subsequent response among otherwise comparable starting cells.
+
 **Current development scope, 3 October 2026 (proposed).** Epithelial CD177 protein may identify a priming phenotype within comparable mutant transitional cells that differs in a later response. It is a candidate marker, not a proposed causal fate regulator. Source/protein attribution and one specific later response still need qualification; the corrected RNA comparison attenuated after improved starting-state matching. [A16 evidence dossier](docs/research_dossiers/A16.md) · [Novelty boundary](docs/history/reviews/NOVELTY_SPECIFICITY_APPLICATION_2026-10-03.md#a16). Historical tests below retain their original scope; scientific acceptance is not inferred.
 
 **Proposed 28 September 2026; pending the owner's retain or reject.** Current
@@ -1081,17 +1088,17 @@ encoded by the clustering. Depth, ambient RNA and RNA/protein mismatch remain
 rivals. Independent surface-marker and outcome linkage is needed for the
 stable/functionally distinct phenotype; snapshot cell-cycle RNA is insufficient.
 
-**Stage 1 now integrated.** The subsequently reviewed [A16 workspace](RQ_Specified/A16_cd177_state_attribution/README.md)
+**Stage 1 now integrated.** The subsequently reviewed [A16 workspace](RQ_Specified/Retired/A16_cd177_state_attribution/README.md)
 contains executed C1–C5 sensitivities and their two-arm population amendment.
 Specificity remains inconclusive; seven of nine entries have fewer than 40
 matched controls. The panel adjustment does not exclude contamination, and all
 four thinned-depth rows in the two primary libraries fail the cell floor. UMAP
 matching is a declared substitute for the frozen space; the two arms do not
-make the original population comparison nested. The [integration review](RQ_Specified/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md)
+make the original population comparison nested. The [integration review](RQ_Specified/Retired/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md)
 supersedes the old report's stronger exclusions without changing its numbers.
 
 **Readiness.** Partly measured and inconclusive. A separately frozen
-[corrected C1 comparison](RQ_Specified/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
+[corrected C1 comparison](RQ_Specified/Retired/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
 now retains each library's original transition population and excludes grouping,
 gate and outcome genes before constructing its local PCA neighbourhoods. Priming
 raw differences attenuate from 1.2558 to 0.4098 and from 1.3318 to 0.3151 at k=10.
@@ -1534,7 +1541,7 @@ unfinished numerical design.
 
 **Scope and readiness.** Registered as a proposed question with a held source-design gate. A tissue-context focus warrants separate tracking under the owner's heterogeneity instruction; its registration does not make the existing subtype data eligible or certify a novel mechanism. Nb4-P04 tests shared lung-versus-blood RNA programmes across immune lineages. A26 tests receptor-defined CD8 concentration across spleen/marrow with age. A27 instead asks whether within-spleen age changes reflect state redistribution or within-state concentration. Related targets can share evidence without universally covering one another.
 
-[Dossier](docs/research_dossiers/A26.md) · [Workspace](RQ_Specified/A26_tissue_context_cd8_ageing/README.md) · [Development plan](RQ_Specified/A26_tissue_context_cd8_ageing/PLAN.md) · [Primary precedents and access](Research%20Article/gate2_N4_nabhan_aging_atlas_2020/rq_review/LITERATURE.md).
+[Dossier](docs/research_dossiers/A26.md) · [Workspace](RQ_Specified/Retired/A26_tissue_context_cd8_ageing/README.md) · [Development plan](RQ_Specified/Retired/A26_tissue_context_cd8_ageing/PLAN.md) · [Primary precedents and access](Research%20Article/gate2_N4_nabhan_aging_atlas_2020/rq_review/LITERATURE.md).
 
 <a id="a27"></a>
 
@@ -1555,7 +1562,7 @@ unfinished numerical design.
 
 **Scope and readiness.** Registered as a proposed descriptive attribution/replication question with source and state-definition work remaining. Scientific value can include reproducible measurement without mechanistic novelty. Human acceptance, precision and functional claims remain pending. A6 concerns IPF macrophage expression; A17 concerns persistent founder effects on mutant epithelial clone growth. A27 concerns TCR-defined spleen CD8 repertoires during ageing. Common mixture reasoning or the word clone cannot collapse distinct cells, clone identities and biological endpoints.
 
-[Dossier](docs/research_dossiers/A27.md) · [Workspace](RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md) · [Development plan](RQ_Specified/A27_cd8_repertoire_state_redistribution/PLAN.md) · [Primary precedents and access](Research%20Article/gate2_N4_nabhan_aging_atlas_2020/rq_review/LITERATURE.md).
+[Dossier](docs/research_dossiers/A27.md) · [Workspace](RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/README.md) · [Development plan](RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/PLAN.md) · [Primary precedents and access](Research%20Article/gate2_N4_nabhan_aging_atlas_2020/rq_review/LITERATURE.md).
 
 <a id="a28"></a>
 
@@ -1631,8 +1638,8 @@ Protein/TCR and intervention stages are conditional; no assay feasibility, effec
 margin or sample size is invented. A26/A27 remain distinct questions in their
 own population, tissue, endpoint and unit.
 
-[Dossier](docs/research_dossiers/A30.md) · [Illustrated workspace](RQ_Specified/A30_csf_compartment_effector_state/README.md)
-· [Revised extension baseline](RQ_Specified/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md)
+[Dossier](docs/research_dossiers/A30.md) · [Illustrated workspace](RQ_Specified/Retired/A30_csf_compartment_effector_state/README.md)
+· [Revised extension baseline](RQ_Specified/Retired/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md)
 · [Original derivation](Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/README.md).
 
 <a id="a31"></a>
@@ -1755,7 +1762,7 @@ predictions. [Strict extension review](RQ_Specified/Retired/A23_slc34a2_transiti
 
 ### A33. Does Ezh2 loss alter the AREG response to TIGIT engagement in activated Tregs?
 
-**Proposed registration, 7 November 2026.** [Home](RQ_Specified/Retired/A33_ezh2_tigit_areg_output/README.md) · [Dossier](docs/research_dossiers/A33.md) · [Literature](RQ_Specified/Retired/A33_ezh2_tigit_areg_output/LITERATURE_CONTEXT.md).
+**November 2026 registration.** [Home](RQ_Specified/Retired/A33_ezh2_tigit_areg_output/README.md) · [Dossier](docs/research_dossiers/A33.md) · [Literature](RQ_Specified/Retired/A33_ezh2_tigit_areg_output/LITERATURE_CONTEXT.md).
 
 **Hypothesis and biology.** Under a common, demonstrably responsive activation context, Ezh2-deficient murine Tregs have a smaller TIGIT-engagement-minus-control AREG release response than matched genetic controls. This is an output-response hypothesis; it does not assert PRDM1 mediation or tissue repair.
 
@@ -1773,7 +1780,7 @@ predictions. [Strict extension review](RQ_Specified/Retired/A23_slc34a2_transiti
 
 ### A34. Which movement and fitness responses accompany Ezh2-associated CCR2 reduction in Tregs?
 
-**Proposed registration, 7 November 2026.** [Home](RQ_Specified/A34_ezh2_ccr2_movement_fitness/README.md) · [Dossier](docs/research_dossiers/A34.md) · [Literature](RQ_Specified/A34_ezh2_ccr2_movement_fitness/LITERATURE_CONTEXT.md).
+**November 2026 registration.** [Home](RQ_Specified/A34_ezh2_ccr2_movement_fitness/README.md) · [Dossier](docs/research_dossiers/A34.md) · [Literature](RQ_Specified/A34_ezh2_ccr2_movement_fitness/LITERATURE_CONTEXT.md).
 
 **Hypothesis and biology.** After common activation, Ezh2-deficient murine Tregs may show a CCR2-related directed-movement deficit, an inflammatory-context fitness deficit, both, or neither. The first comparison estimates those separate genotype-associated responses; attribution to CCR2 requires a target-restricted test and qualified genetic background.
 
@@ -1791,7 +1798,7 @@ predictions. [Strict extension review](RQ_Specified/Retired/A23_slc34a2_transiti
 
 ### A35. Does the Ezh2-associated Igfbp4 RNA difference yield intact Treg-derived protein that modulates native-IGF response?
 
-**Proposed registration, 7 November 2026.** [Home](RQ_Specified/Retired/A35_treg_igfbp4_source_igf_response/README.md) · [Dossier](docs/research_dossiers/A35.md) · [Literature](RQ_Specified/Retired/A35_treg_igfbp4_source_igf_response/LITERATURE_CONTEXT.md).
+**November 2026 registration.** [Home](RQ_Specified/Retired/A35_treg_igfbp4_source_igf_response/README.md) · [Dossier](docs/research_dossiers/A35.md) · [Literature](RQ_Specified/Retired/A35_treg_igfbp4_source_igf_response/LITERATURE_CONTEXT.md).
 
 **Hypothesis and biology.** The Igfbp4 RNA excess in Ezh2-deficient Tregs may produce intact Treg-derived IGFBP4 that changes native-IGF receptor response. Source and intact-protein validation precede that perturbation question; neither the direction of the signaling effect nor benefit from IGFBP4 reduction is established by RNA.
 
@@ -1821,19 +1828,21 @@ predictions. [Strict extension review](RQ_Specified/Retired/A23_slc34a2_transiti
 
 **Boundary.** Similar ligand benefits, early-only changes, direct neural effects, capture and within-bin mixture remain alternatives. Later interval, exposure specification, meaningful effect and sample-size rationale are unresolved. Young vehicle cannot identify age modification; physiological aging is not a lesion. Registration and execution do not establish scientific acceptance.
 
-## Package-held research questions, A37–A44
+<a id="package-held-research-questions-a37a44"></a>
+
+## Package-held research questions, A37–A46
 
 [Question index](RQ_Specified/README.md#current-questions) · [Biological topics](docs/guides/RESEARCH_TOPICS.md)
 
-**Format change, 27 December 2026.** From this registration a new question's evidence stays in the paper package that produced it. The entry keeps its dossier, and the dossier keeps the hypothesis hash that the governance check pins. Its question home in RQ_Specified is a pointer page: it carries the question, where the evidence lives and a link to the dossier, and no numbers, tables or figures, so there is only ever one copy of the evidence. There is no literature file or illustration. The links below go to the home, the dossier and the package where the work lives. A0–A36 keep the links and the illustration requirement they already have, and this change does not alter their status.
+The [scientific dossiers](docs/research_dossiers/README.md) record each working hypothesis. Results, figures and literature remain with the papers. The short question pages link the two records.
 
-A37–A41 were drawn from the Nabhan 2026 and Pestal 2025 packages and A42–A44 from the Mu 2026 package. Each names a measurement that does not exist yet.
+A37–A41 were drawn from the Nabhan 2026 and Pestal 2025 packages and A42–A44 from the Mu 2026 package. A45 and A46 extend the Pestal and Divekar discussions. The [working list](RQ_Specified/README.md) and [retirement record](RQ_Specified/Retired/README.md) distinguish current priorities from earlier hypotheses.
 
 <a id="a37"></a>
 
 ### A37. Does the resident fibroblast compartment stay altered after AT2 identity RNA has returned?
 
-**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A37_resident_fibroblast_recovery_timetable/README.md) · [Dossier](docs/research_dossiers/A37.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
+**Registered 27 December 2026.** [Home](RQ_Specified/A37_resident_fibroblast_recovery_timetable/README.md) · [Dossier](docs/research_dossiers/A37.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
 
 **Hypothesis and biology.** After a fibrosing injury resolves by epithelial criteria, the
 resident alveolar fibroblast compartment may remain in an altered state, and that lag may
@@ -1881,7 +1890,7 @@ scientific acceptance or experimental readiness.
 
 ### A38. Is the AT2 surfactant deficit near CTHRC1-positive fibroblasts about the neighbour or about position in the lesion?
 
-**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A38_cthrc1_proximity_surfactant_deficit/README.md) · [Dossier](docs/research_dossiers/A38.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
+**Registered 27 December 2026.** [Home](RQ_Specified/A38_cthrc1_proximity_surfactant_deficit/README.md) · [Dossier](docs/research_dossiers/A38.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
 
 **Hypothesis and biology.** In fibrotic human lung, AT2 nuclei nearer a CTHRC1-positive
 fibroblast carry lower surfactant RNA. That association may reflect something about the
@@ -1929,7 +1938,7 @@ effect. Registration does not supply scientific acceptance or experimental readi
 
 ### A39. Does Becn1 targeting shift the same alveolar cells toward a gastric programme, or does the well hold two populations?
 
-**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A39_becn1_gastric_programme_population/README.md) · [Dossier](docs/research_dossiers/A39.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
+**Registered 27 December 2026.** [Home](RQ_Specified/A39_becn1_gastric_programme_population/README.md) · [Dossier](docs/research_dossiers/A39.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
 
 **Hypothesis and biology.** *Becn1* targeting in the alveolosphere screen produces the
 largest gastric-marker response outside the *Nkx2-1* comparison. Either edited alveolar cells
@@ -1977,7 +1986,7 @@ not supply scientific acceptance or experimental readiness.
 
 ### A40. Does MARCO report cargo handling separately from the TIM-4 identity programme in a cavity macrophage?
 
-**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A40_marco_tim4_cargo_handling/README.md) · [Dossier](docs/research_dossiers/A40.md) · [Paper package](Research%20Article/gate3_2R_B2_pestal_2025/README.md).
+**Registered 27 December 2026.** [Home](RQ_Specified/A40_marco_tim4_cargo_handling/README.md) · [Dossier](docs/research_dossiers/A40.md) · [Paper package](Research%20Article/gate3_2R_B2_pestal_2025/README.md).
 
 **Hypothesis and biology.** MARCO and TIM-4 are read together as a clearance-receptor
 signature of the large cavity macrophage. They may instead report different things: TIM-4
@@ -2026,7 +2035,7 @@ Registration does not supply scientific acceptance or experimental readiness.
 
 ### A41. Do KLF4 and C/EBPβ act at common elements near Perp and Cpne5 while Car4 changes by another route?
 
-**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A41_klf4_cebpb_shared_elements/README.md) · [Dossier](docs/research_dossiers/A41.md) · [Paper package](Research%20Article/gate3_2R_B2_pestal_2025/README.md).
+**Registered 27 December 2026.** [Home](RQ_Specified/A41_klf4_cebpb_shared_elements/README.md) · [Dossier](docs/research_dossiers/A41.md) · [Paper package](Research%20Article/gate3_2R_B2_pestal_2025/README.md).
 
 **Hypothesis and biology.** Pestal proposed that KLF4 might act upstream of C/EBPβ in
 alveolar macrophage identity. A weak genome-wide correspondence with a handful of strongly
@@ -2072,23 +2081,29 @@ regulation. Registration does not supply scientific acceptance or experimental r
 
 ### A42. Does the lung difference after myeloid transfer come from less injury or from more complete repair?
 
-**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A42_myeloid_transfer_lung_repair/README.md) · [Dossier](docs/research_dossiers/A42.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
+**[Retired](RQ_Specified/Retired/README.md).** The [source correction](docs/research_reviews/2026-12-27-waiting-literature/README.md#a42) removes the basis for assuming an injury deficit. The original question is retained for comparison.
 
-**Hypothesis and biology.** Aged myeloid cells transferred into a young host leave that
-host's lung with a smaller alveolar area and the host with lower endurance, while T cells from
-the same preparation do neither. A smaller alveolar area at one late time fits two different
-histories: the lung was damaged more, or it was damaged comparably and rebuilt less. The rival
-accounts are greater initial injury with intact repair, a measurement difference in fixation,
-inflation or section plane, and a composition difference between the transferred preparations
-rather than the lineage itself. This is a question about which step of the sequence the
-architecture reports, not a claim that repair is where the lineage acts.
+**Registered 27 December 2026.** [Home](RQ_Specified/Retired/A42_myeloid_transfer_lung_repair/README.md) · [Dossier](docs/research_dossiers/A42.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
 
-**Current evidence.** In the Mu Phase 1 lung comparison, relative alveolar size after myeloid
-transfer is 0.567 of control (single-value omission 0.543–0.585) against 0.982 after T-cell
+**Source correction, 27 December 2026.** [Mu et al., Fig. 7a–f](https://doi.org/10.1038/s43587-026-01175-2)
+compared SIRT3-overexpressing (T3) and control (Cre) sources within each lineage. Recipients
+of T3-derived myeloid cells had smaller mean airspaces and **longer** mean
+treadmill endurance than the corresponding Cre group. The old-versus-young
+source comparison belongs to Fig. 4. The [evidence review](docs/research_reviews/2026-12-27-waiting-literature/README.md#a42)
+supersedes the earlier pairing of smaller airspaces with lower endurance.
+
+**Hypothesis and biology.** The original [working hypothesis](docs/research_dossiers/A42.md#working-hypothesis)
+concerns impaired rebuilding after injury. Its premise requires review.
+An endpoint difference in alveolar size cannot establish that injury occurred
+or identify how much tissue was rebuilt. Fixation, inflation, section plane
+and the composition of the transferred cells remain alternative explanations.
+
+**Current evidence.** In the Mu Phase 1 lung comparison, the T3/Cre ratio of mean
+alveolar size within the myeloid transfer arm is 0.567 (single-value omission 0.543–0.585) against 0.982 after T-cell
 transfer (0.929–1.022, crossing one). The ratio of the two within-lineage ratios is 0.578
-(0.553–0.610), assuming multiplicative normalisation within each lineage. The matched endurance
-differences are +26.58 and +1.32 minutes, a +25.26-minute interaction, and distance also favours
-the myeloid contrast (+361.53 against +33.96 m). Inverted-screen latency rose in *both* arms
+(0.553–0.610), assuming multiplicative normalisation within each lineage. The group differences in
+treadmill time are +26.58 and +1.32 minutes. The difference between those contrasts
+is +25.26 minutes. Distance also favours the myeloid contrast (+361.53 against +33.96 m). Inverted-screen latency rose in *both* arms
 (+39.81 against +23.71 s), so the pattern is specific to these two endpoints rather than a
 general difference in recipient condition. Two separate lung comparisons give 0.683 after
 marrow transplantation and ageing (Fig. 3j) and 0.466 after mixed splenocyte transfer (Fig. 6j),
@@ -2103,11 +2118,11 @@ reports. A37 asks a recovery-timetable question about the resident fibroblast co
 different injury model. No question in A0–A41 concerns transfer of aged immune cells into a
 young host.
 
-**Next comparison.** Myeloid and T-cell preparations transferred into matched young hosts, with
-lung injury measured at an early time point and again across a recovery course under one
-fixation and inflation protocol, lineage-traced mature alveolar epithelial output counted, and
-endurance recorded in the same animals so the two endpoints can be paired within a recipient.
-Independent recipients are the units, with each preparation characterised for composition.
+**Conditional comparison.** Evidence of an initial injury would justify comparing
+subsequent recovery between T3 and Cre sources within each lineage. Interpretation
+would depend on comparable fixation and inflation, the composition of the donor
+preparations and mature epithelial output from traced progenitors. Relating lung
+architecture to endurance would require both observations in each recipient.
 
 **Boundary.** Every value is group-level, from an endpoint measurement at a single late time,
 and the lung and endurance readouts are never joined within an animal. The workbook does not
@@ -2124,7 +2139,7 @@ readiness.
 
 ### A43. Does the promoter state at *Ccl2*, *Rela* and *Stat3* outlast SIRT3 expression?
 
-**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A43_promoter_state_sirt3_withdrawal/README.md) · [Dossier](docs/research_dossiers/A43.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
+**Registered 27 December 2026.** [Home](RQ_Specified/A43_promoter_state_sirt3_withdrawal/README.md) · [Dossier](docs/research_dossiers/A43.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
 
 **Hypothesis and biology.** Restoring SIRT3 in aged blood stem cells moves the chromatin state
 at inflammatory promoters. A moved state while the enzyme is present is a response to the
@@ -2181,7 +2196,7 @@ both marks. Registration does not supply scientific acceptance or experimental r
 
 ### A44. Does a transferred exposure leave a trace in the recipient's own marrow?
 
-**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A44_transferred_exposure_recipient_marrow/README.md) · [Dossier](docs/research_dossiers/A44.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
+**Registered 27 December 2026.** [Home](RQ_Specified/A44_transferred_exposure_recipient_marrow/README.md) · [Dossier](docs/research_dossiers/A44.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
 
 **Hypothesis and biology.** Aged cells transferred into a young host change that host's
 inflammatory readouts and its endurance, and blocking IL-1β reduces both. Those measurements
@@ -2228,3 +2243,27 @@ upstream and have no individual linkage to recipient physiology. Nothing here me
 persistence, host stem cells, or any descendant of one, so even attributing a week-6 readout to
 a host response rather than to surviving donor cells is open. Registration does not supply
 scientific acceptance or experimental readiness.
+
+<a id="a45"></a>
+
+### A45. Is retinoid signalling required for the first endogenous rise in *Gata6* in an incoming macrophage, or does it sustain a response that KLF2 initiates?
+
+**Registered 27 December 2026.** Pestal Q5, read alongside Q2 and Q8 · [Home](RQ_Specified/A45_klf2_retinoid_gata6_initiation/README.md) · [Dossier](docs/research_dossiers/A45.md) · [Pestal package](Research%20Article/gate3_2R_B2_pestal_2025/README.md) · [Literature review](docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md#pestal) · [Search record](docs/research_reviews/2026-12-27-waiting-literature/SEARCH.md)
+
+**Biological rationale.** Additional retinoic acid enhanced the programme in KLF2-expressing cells. Cells without added ligand may still have basal receptor activity. The earliest response therefore matters more than the difference between two late averages.
+
+**Evidence.** In the [KLF2 comparison](Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md), *Rarg* and *Rxra* RNA increased. In [phase 7](Research%20Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md), neither *Gata6* probe cleared the detection criterion in eight 24-hour arrays. The onset of endogenous expression remains unknown.
+
+**Comparison.** Within independent precursor preparations of comparable origin, relate the first and sustained endogenous *Gata6* responses to verified receptor activity at comparable KLF2 and survival. An early response followed by loss of maintenance would support reinforcement. Loss from the outset would favour an early requirement. Selective survival of a different maturation route could mimic either pattern.
+
+<a id="a46"></a>
+
+### A46. At a previously inflamed skin site, does altered keratinocyte differentiation persist after local immune activity subsides, and does it track WTAP within keratinocytes?
+
+**Registered 27 December 2026.** Divekar Q7, phases 8–10 · [Home](RQ_Specified/A46_wtap_epidermal_recovery/README.md) · [Dossier](docs/research_dossiers/A46.md) · [Divekar package](Research%20Article/gate3_2R_N2_divekar_2026/README.md) · [Literature review](docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md#divekar) · [Search record](docs/research_reviews/2026-12-27-waiting-literature/SEARCH.md)
+
+**Biological rationale.** The reporter study separated establishment of silencing from its maintenance. Q7 asks a related question in dermatitis, where continuing immune signals could account for a persistent epithelial phenotype.
+
+**Evidence.** Whole-skin WTAP RNA was higher in lesions in [22 of 27 people](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_TAN.md). Keratinocyte WTAP RNA was lower in lesions in [eight of ten people](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN.md) from a separate cohort. A [state comparison](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_NINE.md) depended on distinctions that [marker checks](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_TEN.md) weakened.
+
+**Comparison.** Follow previously affected and unaffected sites within the same person through recovery. A differentiation difference that tracks keratinocyte WTAP at comparable local immune activity and barrier function would support a residual epithelial component. Resolution with local immune activity would favour continued signalling. Both may contribute. Transcript abundance alone cannot establish methylation activity or inflammatory memory.

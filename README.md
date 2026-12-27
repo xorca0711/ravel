@@ -41,13 +41,9 @@ become paper-driven reanalysis across tissues and measurement types. The
 gates in the order they opened.
 
 **Where it stands.** The [article index](Research%20Article/README.md) covers
-38 papers, and the [question register](RESEARCH_QUESTIONS.md) holds 45 questions,
-A0–A44. A0–A36 were developed in [RQ_Specified](RQ_Specified/README.md), which lists
-all 45; the homes of A37–A44 are pointer pages, because their evidence stays in the
-packages.
-[A37–A44](RESEARCH_QUESTIONS.md#package-held-research-questions-a37a44) came from the
-Nabhan 2026, Pestal 2025 and Mu 2026 rounds. Their evidence stays in those paper
-packages, where new questions are now developed.
+38 papers. The [question register](RESEARCH_QUESTIONS.md) covers 47 questions,
+A0–A46. The [ten most recent entries](RESEARCH_QUESTIONS.md#package-held-research-questions-a37a46)
+link to their analyses in the Nabhan, Pestal, Mu and Divekar paper packages.
 
 **Recent work.** December's rounds covered alveolar repair
 ([Nabhan 2026](Research%20Article/gate2_N2_nabhan_2026/README.md)), macrophage
@@ -59,7 +55,7 @@ results and what is still unmeasured.
 
 ## Start here
 
-The [confirmed study priorities](RQ_Specified/README.md#working-priorities) carry four of 45 questions forward, leave 25 awaiting data and retire 16 from further analysis of the current material.
+The [working agenda](RQ_Specified/README.md#working-priorities) covers four questions. Another [16 await data](RQ_Specified/WAITING_ON_DATA.md), and [27 are retired](RQ_Specified/Retired/README.md) with criteria for reconsideration.
 
 | What you need | Where to start |
 |---|---|
@@ -85,8 +81,8 @@ the full-resolution figure, with methods and source values linked below.
 
 | CUT&Tag · Histone signal tracks | Gene-set enrichment · Dot heatmaps |
 |---|---|
-| [![Three loci with histone-mark and H3-control tracks across induced alveolar states](RQ_Specified/A1_transitional_epithelial_state_distinction/figures/second_batch_verified/a1_histone_loci.png)](RQ_Specified/A1_transitional_epithelial_state_distinction/figures/second_batch_verified/a1_histone_loci.png) | [![Mouse and human Hallmark enrichment with intergene-correlation sensitivity](Research%20Article/gate2_N2_nabhan_2026/figures/followup_v1/Nb3_F08_hallmark_context.png)](Research%20Article/gate2_N2_nabhan_2026/figures/followup_v1/Nb3_F08_hallmark_context.png) |
-| Native-assembly locus profiles retain H3 controls and both preparations per state. **One iPSC line**; CPM-scaled signal is descriptive and does not measure absolute occupancy. Linked results include promoter-window and alternate-TSS sensitivity. [Methods and data](RQ_Specified/A1_transitional_epithelial_state_distinction/figures/README.md#direct-histone-profiles-and-controls). | Rank-based testing and multiple-testing correction compare programmes across targets and species. **Intergene-correlation sensitivity** is displayed alongside enrichment; these exploratory RNA results do not measure pathway activity. [Methods and data](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md#figure-8-hallmark-context-and-correlation-sensitivity). |
+| [![Three loci with histone-mark and H3-control tracks across induced alveolar states](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/figures/second_batch_verified/a1_histone_loci.png)](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/figures/second_batch_verified/a1_histone_loci.png) | [![Mouse and human Hallmark enrichment with intergene-correlation sensitivity](Research%20Article/gate2_N2_nabhan_2026/figures/followup_v1/Nb3_F08_hallmark_context.png)](Research%20Article/gate2_N2_nabhan_2026/figures/followup_v1/Nb3_F08_hallmark_context.png) |
+| Native-assembly locus profiles retain H3 controls and both preparations per state. **One iPSC line**; CPM-scaled signal is descriptive and does not measure absolute occupancy. Linked results include promoter-window and alternate-TSS sensitivity. [Methods and data](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/figures/README.md#direct-histone-profiles-and-controls). | Rank-based testing and multiple-testing correction compare programmes across targets and species. **Intergene-correlation sensitivity** is displayed alongside enrichment; these exploratory RNA results do not measure pathway activity. [Methods and data](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md#figure-8-hallmark-context-and-correlation-sensitivity). |
 
 | Spatial transcriptomics · Tissue maps | Compass · Ranked metabolic-reaction scores |
 |---|---|

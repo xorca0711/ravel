@@ -32,7 +32,7 @@ CELLxGENE aggregation can contain duplicate cells; preserve source accessions/do
 
 ## 1. A5 — what biological process accounts for the fixed component?
 
-**Existing evidence:** [script](../../../RQ_Specified/A5_developmental_programme_reuse/scripts/component_attribution_v1.py), especially role loading and contribution aggregation; [report](../../../RQ_Specified/A5_developmental_programme_reuse/reports/COMPONENT_ATTRIBUTION_V1_RESULTS.md). The fixed 99/57/53 memberships and 24 paired mice are already reconstructed. The six annotated regulatory members have a negative net contribution to the full component; the remaining 81 are unreviewed, not nonfunctional. This does not warrant replacing the component with favorable genes.
+**Existing evidence:** [script](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/scripts/component_attribution_v1.py), especially role loading and contribution aggregation; [report](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/COMPONENT_ATTRIBUTION_V1_RESULTS.md). The fixed 99/57/53 memberships and 24 paired mice are already reconstructed. The six annotated regulatory members have a negative net contribution to the full component; the remaining 81 are unreviewed, not nonfunctional. This does not warrant replacing the component with favorable genes.
 
 **Biological question:** is the retained developmental-associated signal distributed across a coherent signaling/structural/regulatory process, or mostly a mixture of unrelated state markers? The leading threat is uneven annotation plus selecting a coherent-looking subset after seeing outcomes.
 
@@ -58,7 +58,7 @@ CELLxGENE aggregation can contain duplicate cells; preserve source accessions/do
 
 ## 3. A8 — separate sampling instability from mixed biology
 
-**Existing evidence:** [script](../../../RQ_Specified/A8_maturation_component_at1_contribution/scripts/panel_attribution_v1.py), lines 21–39; [report](../../../RQ_Specified/A8_maturation_component_at1_contribution/reports/PANEL_ATTRIBUTION_V1_RESULTS.md). The joint 2,000-count draw assigns Cldn4/Krt8 and Sftpc groups and scores the selected three/four-gene panels. Only 34/140 original contrasts qualify. Opposing members and seed-sensitive totals are already documented.
+**Existing evidence:** [script](../../../RQ_Specified/Retired/A8_maturation_component_at1_contribution/scripts/panel_attribution_v1.py), lines 21–39; [report](../../../RQ_Specified/Retired/A8_maturation_component_at1_contribution/reports/PANEL_ATTRIBUTION_V1_RESULTS.md). The joint 2,000-count draw assigns Cldn4/Krt8 and Sftpc groups and scores the selected three/four-gene panels. Only 34/140 original contrasts qualify. Opposing members and seed-sensitive totals are already documented.
 
 **Question:** how much of the unstable late-panel total comes from stochastic group assignment/detection rather than stable opposing member contributions?
 

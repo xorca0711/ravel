@@ -248,7 +248,7 @@ because a package is listed here.
 
 **Decision:** can the same developmental component be measured reproducibly in
 an independently qualified repair cohort? This is observational replication,
-not a causal-function test. [Existing gate](../../../RQ_Specified/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md).
+not a causal-function test. [Existing gate](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md).
 
 1. Resolve the existing GSE303646 candidate's barcode → library → mouse → author
    state mapping and the 56-library/55-mouse discrepancy. Check cohort overlap,
@@ -356,7 +356,7 @@ completed serialized-model validation.
 
 **Decision:** how much of the remaining RNA association is defensible under
 traceable cell identity and a suitable signature-specificity reference? This
-uses the unfinished parts of the [existing v2 baseline](../../../RQ_Specified/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md).
+uses the unfinished parts of the [existing v2 baseline](../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md).
 
 1. Reuse the existing full-library denominator correction and barcode/QC export.
    Recover a verified barcode/library/donor join for the saved state assignments;

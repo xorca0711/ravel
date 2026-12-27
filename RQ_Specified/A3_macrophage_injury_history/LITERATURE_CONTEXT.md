@@ -8,6 +8,8 @@ Reviewed 3 October 2026. This note connects published findings to the current pr
 
 ## Published starting point
 
+**27 December 2026.** [Daniel et al., Figs. 1–4](https://doi.org/10.1073/pnas.2600693123) report chromatin features after cytokine withdrawal. Ravel’s GSE247943 RNA series belongs to their GSE247946 study. The [updated comparison](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a3) distinguishes those marrow-derived cells from [Damani-Yokota et al., Figs. 3–4](https://doi.org/10.1038/s41586-026-11060-y) on resident nerve-associated lung macrophages, with the [publisher correction](https://doi.org/10.1038/s41586-026-11319-4).
+
 Origin and past tissue history already help explain macrophage behaviour. Normal ageing also supplies a reference alternative to an injury-specific interpretation.
 
 | Primary source | Inspected locator and access record |

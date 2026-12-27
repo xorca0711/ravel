@@ -42,7 +42,7 @@ stromal-response RNA nor in vivo treated single-cell RNA is represented by these
 | Repository injury extension | GSE262927, Niethamer; GSE141259, Strunz | Existing [Nb1](../gate1_03_nabhan_2018/nb1/README.md), A4/A5 context | Reuse audited per-animal artifacts; receptor/state screens only, no claim that untreated viral/bleomycin time courses measure agonist efficacy |
 | Additional human context | GSE136831, Adams; GSE178360, Murthy | Existing Cardoso/HLCA branches | Both are already exposed in the repo; define new contrasts and disease/state eligibility before use |
 | Vascular extension | Gillich 2020 capillary specialization | P1 ref.97; [publication](https://doi.org/10.1038/s41586-020-2822-7) | Recover relevant endothelial states and outcomes; bulk AT2 data cannot answer Fzd4 function |
-| Regulatory extension | A1-accessible RNA/ATAC/histone datasets | Existing [A1 workspace](../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md) | Compatible state, unit and measured regulatory layer; motif enrichment is not TF binding or linked future fate |
+| Regulatory extension | A1-accessible RNA/ATAC/histone datasets | Existing [A1 workspace](../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/README.md) | Compatible state, unit and measured regulatory layer; motif enrichment is not TF binding or linked future fate |
 
 ## Initial intake requirements and execution update
 

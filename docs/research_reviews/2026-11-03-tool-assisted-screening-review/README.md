@@ -5,11 +5,11 @@
 both CI workflows passed. The owner-authorized restart supersedes the execution
 halt; the [halt handoff](HALT_HANDOFF_2026-11-04.md) remains the preserved checkpoint.
 A5's exact-map review, numerical display, corrected figures and owner-context
-synthesis are complete and coordinator-reviewed. [Result](../../../RQ_Specified/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md).
+synthesis are complete and coordinator-reviewed. [Result](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md).
 Both A3 (`43f633f`) and A27 (`0b67a80`) pass independent numerical, visual and
 biological report review, with owner-context synthesis now complete and reviewed.
 [A3 result](../../../RQ_Specified/A3_macrophage_injury_history/reports/RNA_CONTEXT_DISPLAY_V1_RESULTS.md)
-· [A27 result](../../../RQ_Specified/A27_cd8_repertoire_state_redistribution/reports/SOURCE_CODE_CONCENTRATION_V1_RESULTS.md)
+· [A27 result](../../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/reports/SOURCE_CODE_CONCENTRATION_V1_RESULTS.md)
 · [Coordinator review](COORDINATOR_REVIEW.md). Reuse reviewed
 A31 results. A8/A9 numerical work still requires a meaningful biological decision;
 A12 remains coordinator-owned. Execution and biological resolution remain distinct.

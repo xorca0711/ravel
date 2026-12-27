@@ -106,6 +106,8 @@ The first mouse time-course selection retained too few epithelial cells. The [re
 
 ## Interpretation and open questions
 
+[A37 literature update](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a37) · Jones et al. report an AT2 proliferation response in a fibroblast perturbation model. The late functional consequence of the RNA lag in the injury time course remains open. [Partial loss of epithelial identity](../../docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md#nabhan) connects Q5 and Q8.
+
 The clearest distinction is between **what an AT2 cell expresses and what it can do**. After low-dose bleomycin, AT2 marker expression approached the untreated level by day 42 while resident fibroblast markers remained lower. The data leave open whether cells expressing those AT2 markers had recovered the capacity to renew or generate AT1 cells.
 
 ### Eight questions from the paper

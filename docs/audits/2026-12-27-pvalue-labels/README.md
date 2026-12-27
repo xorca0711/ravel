@@ -37,7 +37,7 @@ single prespecified test it does not imply that one was missing.
 | [Trial E2](../../../Research%20Article/gate2_05_cardoso_2026/trials/e2_human_fibrosis_ligand_sources/e2_paired_comparisons.csv): C44 | 1 | The only planned comparison that met the donor floor |
 | [Trial D7](../../../Research%20Article/gate1_02_choi_2020/trials/d7_attack_claims/d7_a4_codetection.csv): C103 | 1 | One permutation test. 0.005 is the smallest value that 200 permutations can give |
 | [Trial G1, matched null](../../../Research%20Article/gate1_01_niethamer_2025/trials/g1_gsea_by_phase/g1_gobp_cleared.csv): C158 | 2 | One matched test for each set that first passed the gene-set FDR. 0.000 is 0 of 500 draws, not an exact zero |
-| [A1, regional HOPX response](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md) in the figure page | 1 | One exploratory permutation test over 20 allocations |
+| [A1, regional HOPX response](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md) in the figure page | 1 | One exploratory permutation test over 20 allocations |
 
 ## Already labelled or adjusted
 
@@ -87,7 +87,7 @@ values only.
 | A11, [question home](../../../RQ_Specified/A11_lesion_programme_addition/README.md) and [acute injury](../../../RQ_Specified/A11_lesion_programme_addition/reports/ACUTE_INJURY_RESULTS.md) | 9 | The primary test, and six exact paired tests across two viruses |
 | [Fos follow-up](../../../Research%20Article/gate4M_02_nagaraja_2026/post_s5/RESULTS.md) | 8 | Lower-tail values in a 50-reporter panel. The panel's BH decision uses the two-sided test |
 | AREG source, [ligand corrections](../../../analysis/corrections/ligand/RESULTS.md) and [article page](../../../Research%20Article/gate2_05_cardoso_2026/README.md) | 5 | The unstandardized comparison and three molecule budgets, correlated and unadjusted |
-| A1, [question home](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md), [dossier](../../research_dossiers/A1.md) and [regulatory report](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md) | 4 | One exploratory permutation test over 20 allocations |
+| A1, [question home](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/README.md), [dossier](../../research_dossiers/A1.md) and [regulatory report](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md) | 4 | One exploratory permutation test over 20 allocations |
 | [A29 dossier](../../research_dossiers/A29.md) | 3 | 14 gene sets in each of four contrasts. The [contract](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/config/e3_global_shift_v1.json) applies no adjustment across sets |
 | Navarro, [cognition tests](../../../Research%20Article/gate3_12_navarro_negredo_2026/README.md) | 2 | Two published rank-sum tests that the local calculation reproduces without adjustment |
 
@@ -112,7 +112,7 @@ and the [run table](../../../analysis/research/runs/wp_e3_isr_sensitivity_v1/mem
 
 - The [proposed C37 claim](../../../analysis/corrections/ligand/RESULTS.md) is
   quoted text and repeats two values labelled in the table above it.
-- The [A1 comparison matrix](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
+- The [A1 comparison matrix](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
   gives 0.10 as the resolution of the design, not as a result.
 
 ### Not labelled because the file is hash-bound
@@ -162,7 +162,7 @@ separates the primary exact test from the three BH-adjusted secondary tests.
 The four-donor [diagnostic](../../../RQ_Specified/A11_lesion_programme_addition/tables/acute_injury_gse198864/diagnostics/gene_level_diagnostic.json)
 records the exact p of 0.125 even though the planned interval was unavailable.
 The [identity restriction](../../../RQ_Specified/A11_lesion_programme_addition/tables/acute_injury_gse198864/concordant_identity/inference_concordant.tsv)
-leaves three donors (0.25). In A1 the [regional interaction](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_region_interaction.tsv)
+leaves three donors (0.25). In A1 the [regional interaction](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_region_interaction.tsv)
 has two extreme allocations out of 20. The A2, E2, [E6](../../../Research%20Article/gate2_05_cardoso_2026/trials/e6_donor_level_axis_coupling/e6_correlations.csv),
 D7 and G1 values agree with the tables cited here and above. A29 uses the
 expression-matched null column in the [programme table](../../../analysis/research/runs/wp_e3_global_shift_v1/programme_shift.csv).

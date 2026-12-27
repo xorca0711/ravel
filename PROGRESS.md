@@ -1,5 +1,60 @@
 # Current project state
 
+## 2026-12-27 — Question registration and retirement review
+
+[Pestal Q5](docs/research_dossiers/A45.md) and [Divekar Q7](docs/research_dossiers/A46.md)
+are registered as A45 and A46. Both [await data](RQ_Specified/WAITING_ON_DATA.md).
+The [four working priorities](RQ_Specified/README.md) remain unchanged.
+The [retirement record](RQ_Specified/Retired/README.md) separates the 16 earlier
+owner decisions from ten measurement, replication or attribution questions
+and A42, whose injury premise rests on a misread comparison. The register
+now contains 47 questions, with 4 working, 16 waiting and 27 retired.
+
+The [review](docs/research_reviews/2026-12-27-waiting-literature/README.md) covers the
+original 25 waiting questions. Figures and results remain in their source
+packages. The [migration record](analysis/research/path_migrations.json) preserves
+the historical references. A0 checks the original report and A16 verifies its
+evidence in a temporary copy of the recorded layout.
+
+Initial checks identified a stale claim manifest, two A0 report references,
+broken links and eight missing contract documents. The corrected references
+preserve the original hashes. Local checkout checks covered 789 migrations
+and six historical snapshots with both line-ending settings. All 45 prior
+hypotheses and 342 claim records retain their content. The numerical audit
+still reproduces its 45 arithmetic checks. The storage check initially failed
+because the dated inventory lacked the Mu promoter table and three later
+Divekar references. The [inventory update](docs/audits/2026-12-26-repository-review/README.md#storage-and-access)
+distinguishes the 56 current files from the original 55. No biological analyses
+were rerun.
+
+Independent review should start with the [eleven retirement decisions](RQ_Specified/Retired/README.md#literature-review-of-27-december-2026)
+and the [two paper discussions](docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md).
+Check the A42 correction against Fig. 7 and the distinction between receptor
+activity and receptor RNA in A45. In A46 the two cohorts remain separate.
+The [historical links](RQ_Specified/Retired/README.md#historical-records) give
+direct routes for eight original links in six frozen paper documents.
+The Windows symlink test remains unavailable. No claim grade or external
+setting changed.
+
+## 2026-12-27 — Literature review of the waiting questions
+
+The [literature review](docs/research_reviews/2026-12-27-waiting-literature/README.md) covers all 25 waiting questions.
+[Four paper discussions](docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md) trace additional possibilities.
+This review preceded registration of A45 and A46 and the subsequent priority changes.
+
+[Mu Fig. 7](docs/research_reviews/2026-12-27-waiting-literature/README.md#a42) compares T3 and Cre sources within
+each lineage. The earlier A42 summary reversed the endurance direction.
+The later retirement decision preserves the original hypothesis. A3 uses
+a subseries of Daniel et al.’s study. The A37 timing question remains open.
+[A16](docs/research_reviews/2026-12-27-waiting-literature/README.md#a16)
+already has published protein localization and plasticity results. A separate
+prospective response would need a biological rationale of its own.
+
+At the review checkpoint five comparisons warranted discussion. The waiting
+list was unchanged and all 45 hypotheses matched their recorded hashes.
+The repository and governance checks passed. The Windows host skipped the
+symlink privilege test. No analyses were rerun or external settings changed.
+
 ## 2026-12-27 — Question folders and biological rationale
 
 [Working priorities](RQ_Specified/README.md) now lists the four carried questions.
@@ -2154,7 +2209,7 @@ links and preserved framing-marker contents passed final synthesis checks.
 The result narrows toward junction/polarity-associated RNA with selected matrix
 context, retaining heterogeneous signaling/matrix members and negative original
 transport means. No assembly, maturation, repair-function or independent-replication
-claim follows. [Result and figures](RQ_Specified/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md)
+claim follows. [Result and figures](RQ_Specified/Retired/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md)
 · [Coordinator review](docs/research_reviews/2026-11-03-tool-assisted-screening-review/COORDINATOR_REVIEW.md).
 
 A3's recovered source/methods passed bounded review and report biological
@@ -2400,7 +2455,7 @@ Numerical outputs and scientific validation rules were not changed.
 ## Literature-informed biological screening — 3 November 2026
 
 Two actual numerical comparisons completed under freeze `94f6efb`:
-[A5 named features](RQ_Specified/A5_developmental_programme_reuse/reports/DESTINATION_SCREEN_V1_RESULTS.md)
+[A5 named features](RQ_Specified/Retired/A5_developmental_programme_reuse/reports/DESTINATION_SCREEN_V1_RESULTS.md)
 show mixed transitional identity RNA, with Klf4/5 above activated AT2 but no
 single destination assignment (24 primary mice; ten common reference mice).
 Basal support remains below floor; this panel does not explain the fixed Guo result.

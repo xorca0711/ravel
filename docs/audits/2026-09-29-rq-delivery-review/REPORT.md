@@ -40,7 +40,7 @@ not against completion of its later analyses.
 
 ### R1 — P1: A1 nominates an RNA-to-outcome linkage as its regulatory primary test
 
-[COMPARISON_MATRIX.md](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md),
+[COMPARISON_MATRIX.md](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md),
 lines 59–81 and 134–135, specifies eight day-7 RiboTag RNA features, with a regulatory
 feature entering only if subsequently measured. It nevertheless says that only
 co-measurement is missing and changes the gate to early regulatory **or** RNA measurement.
@@ -62,7 +62,7 @@ is missing." Do not run a replacement RNA-only analysis.
 
 ### R2 — P2: A16 still turns attenuation into positional attribution
 
-The amendment in [RATIONALE.md](../../../RQ_Specified/A16_cd177_state_attribution/RATIONALE.md),
+The amendment in [RATIONALE.md](../../../RQ_Specified/Retired/A16_cd177_state_attribution/RATIONALE.md),
 line 201, concludes that "position as measured explains much, not all." Its own
 boundary at lines 239–242 says attenuation is not an explained causal fraction and
 substantial imbalance remains. At k = 10, the priming raw contrast changes from
@@ -82,11 +82,11 @@ No new parameter sweep is required.
 
 ### R3 — P2: The shared inventory is not synchronized with evidence already recovered
 
-[A1_A8_A14_OUTCOME_INVENTORY.md](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md)
+[A1_A8_A14_OUTCOME_INVENTORY.md](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md)
 contains three consequential inconsistencies:
 
 - **O12, line 44 and lines 110–115:** says the 22 HPCS source labels are not verified
-  animals. [REGULATORY_FATE_REPORT.md](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md),
+  animals. [REGULATORY_FATE_REPORT.md](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md),
   lines 31–58, already resolves 22 distinct animals through Supplementary Table 4.
   Library/chase confounding and the missing current reporter remain; the identity
   hold does not.
@@ -112,7 +112,7 @@ erase the genetic lineage-labelled endpoints explicitly present in O2/O3.
 
 ### R4 — P2: A8 silently narrows association-or-prediction to prospective prediction
 
-[PLAN.md](../../../RQ_Specified/A8_maturation_component_at1_contribution/PLAN.md),
+[PLAN.md](../../../RQ_Specified/Retired/A8_maturation_component_at1_contribution/PLAN.md),
 lines 46–65, requires the predictor to precede the endpoint and excludes every
 concurrent design. However, the [A8 register card](../../../RESEARCH_QUESTIONS.md#a8),
 lines 487–495, permits incremental **association or prediction**; the proposal

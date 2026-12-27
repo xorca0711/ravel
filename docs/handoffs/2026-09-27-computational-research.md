@@ -74,7 +74,7 @@ Useful existing code and immutable instruments:
 - [A11 scoring](../../RQ_Specified/A11_lesion_programme_addition/scripts/04_score_kim.R): edgeR TMM, logCPM prior.count=1, exact paired inference.
 - [A11 human module map](../../RQ_Specified/A11_lesion_programme_addition/tables/test_v2/human_module_genes.tsv): 73 human lesion genes mapped from 91 mouse genes, 56 stress-excluded genes; verify against the source contract rather than deriving new genes from this cohort.
 - [Paired inference helper](../../RQ_Specified/A5_A11_shared_component_contract/scripts/paired_inference.R): handles unattainable exact confidence intervals explicitly. With very few pairs, nominal p/interval granularity matters; do not report false precision.
-- [A5 frozen contract](../../RQ_Specified/A5_developmental_programme_reuse/config/strunz_test_contract.json): a later independent annotation-transport branch must preserve or explicitly amend it.
+- [A5 frozen contract](../../RQ_Specified/Retired/A5_developmental_programme_reuse/config/strunz_test_contract.json): a later independent annotation-transport branch must preserve or explicitly amend it.
 
 ### Recovery and validation discipline
 

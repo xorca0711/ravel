@@ -85,7 +85,7 @@ experiment or a validation of the authors' clustering.
 Activated AT2 is the primary reference because both arms experience injury. A
 resting-AT2 comparison asks a broader question and is a declared sensitivity.
 Raw-count depth matching and one predeclared day window prevent technical depth
-or a selected peak day from defining the answer. See [A5 plan](../A5_developmental_programme_reuse/PLAN.md).
+or a selected peak day from defining the answer. See [A5 plan](../Retired/A5_developmental_programme_reuse/PLAN.md).
 
 ## A11: preserve the distinction between association and addition
 
@@ -110,7 +110,7 @@ origins. These results oppose a universal interpretation that a shared marker
 means the same state, or that reducing a transitional programme always improves
 repair. New RNA results should nominate a context-dependent programme for a later
 mechanistic test, not stand in for lineage, regulatory mediation or function.
-See [A1 regulatory/fate report](../A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md).
+See [A1 regulatory/fate report](../Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md).
 
 ## Evidence and correction record
 
@@ -123,3 +123,5 @@ See [A1 regulatory/fate report](../A1_transitional_epithelial_state_distinction/
 - The current A5 provenance wording supersedes the original audit's claim of no
   circularity; the current A11 plan supersedes overlapping outcome categories.
   Original outputs remain unchanged and the revisions precede new scores.
+
+[Original text cited in the historical review](history/before_retirement/BIOLOGICAL_LOGIC.md.txt)

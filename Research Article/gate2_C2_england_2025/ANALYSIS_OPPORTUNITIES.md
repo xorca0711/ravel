@@ -2,7 +2,7 @@
 
 **Interpretation amendment, 28 September 2026:** the [source/code audit](../../docs/audits/2026-09-28-england-paper-rqs/REPORT.md)
 supersedes the earlier A16 population, A17 readiness and Figure-7 reproduction
-interpretations. The later [corrected A16 C1](../../RQ_Specified/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
+interpretations. The later [corrected A16 C1](../../RQ_Specified/Retired/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
 and [A17 source accounting](../../docs/roadmap_runs/2026-09-28-gap-fill/a17_source_accounting/REPORT.md)
 complete bounded follow-through on that review. Original numerical reports and
 contracts remain unchanged.

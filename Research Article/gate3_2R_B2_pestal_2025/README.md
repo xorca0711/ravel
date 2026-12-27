@@ -188,6 +188,10 @@ Pestal Fig. 3 and the [transfer libraries](../../analysis/research/runs/pestal_t
 
 ## What would distinguish the models now?
 
+**[A45 · Retinoid dependence during acquisition of cavity macrophage identity](../../RQ_Specified/A45_klf2_retinoid_gata6_initiation/README.md)** · [Dossier](../../docs/research_dossiers/A45.md) · Waiting on data
+
+[Comparison with the registered questions](../../docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md#pestal) · The timing of the first endogenous Gata6 response in Q5 is a distinct problem from cargo handling in mature cells (A40) and local regulatory overlap in lung macrophages (A41).
+
 | Model | Most informative remaining comparison |
 | --- | --- |
 | Q1 and Q5 · Separate clearance and maintenance | Compare uptake per mature cell with receptor expression after a change in KLF2, keeping the retinoid environment comparable. |

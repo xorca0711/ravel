@@ -21,7 +21,7 @@ prior abstract-only limit. Read Fig. 1E, 5-7 legends and associated Results;
 Fig. 6 nominates KLF4/KLF5 and Fig. 1/7 provide basal/secretory/AT2 markers.
 Strunz full XML (PMC7366678), Fig. 7e and8b/g and associated Results, supplies
 Ager/Hopx context. The exact twelve mouse symbols, comparison and noncausal
-limits are in the [A5 specification](../../../RQ_Specified/A5_developmental_programme_reuse/DESTINATION_SCREEN_SPEC_V1.md).
+limits are in the [A5 specification](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/DESTINATION_SCREEN_SPEC_V1.md).
 No entire regulon or human-to-mouse mechanism was inferred. Liu remains contextual,
 not a newly reproduced source or source of a computed feature set.
 

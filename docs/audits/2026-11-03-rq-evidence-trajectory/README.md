@@ -82,7 +82,7 @@ and construct validity. This is a useful failed operational generalization,
 not a new conserved mechanism and not a refutation of all shared repair biology.
 The next decision is whether independent biological evidence justifies the
 source/target mapping; retuning genes on the failed target would answer a new,
-exposed question. [Result](../../../RQ_Specified/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md)
+exposed question. [Result](../../../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md)
 · [current dossier](../../research_dossiers/A0.md).
 
 ### A1 — regulatory competence of transitional epithelium — Q
@@ -96,7 +96,7 @@ observations largely come from different preparations. The original silenced-
 versus-closed reading was already retracted in the historical card; later work
 has not reinstated it. This is the clearest case where extensive supporting work
 can be mistaken for convergence. Specify one feature and a feasible linked
-comparison before adding another branch. [Comparison matrix](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
+comparison before adding another branch. [Comparison matrix](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
 · [dossier](../../research_dossiers/A1.md).
 
 ### A2 — AREG source and delivery — L
@@ -151,8 +151,8 @@ paper's poor overall developmental-signature correspondence: subset recruitment
 and global identity are different claims. External injury replication remains
 held on the library–mouse–author-state map. Resolve that map and preserve the
 component before making a functional claim. [Measured results](../../../RQ_Specified/A5_A11_shared_component_contract/reports/REVISED_TEST_RESULTS.md)
-· [inference table](../../../RQ_Specified/A5_developmental_programme_reuse/tables/test_v1/inference.tsv)
-· [replication gate](../../../RQ_Specified/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md).
+· [inference table](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/tables/test_v1/inference.tsv)
+· [replication gate](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md).
 
 ### A6 — IPF macrophage state versus mixture — Q
 
@@ -191,7 +191,7 @@ unit linkage; Arozamena does not provide the missing lung join. This is an
 outcome-definition advance, not selection of a maturation driver. Qualify a
 linked independent endpoint before another RNA score comparison.
 [Dossier](../../research_dossiers/A8.md)
-· [shared outcome inventory](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md).
+· [shared outcome inventory](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md).
 
 ### A9 — AREG recipient competence — L
 
@@ -216,8 +216,8 @@ plates are entangled, and biological preparation IDs are unresolved. This
 supports some within-screen information and a useful transport limit, not
 reliable early growth prediction. The next advance requires earlier features,
 later growth and qualified preparation units. Another split of these same wells
-does not supply them. [Follow-up](../../../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
-· [design audit](../../../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_DESIGN_REPORT.md).
+does not supply them. [Follow-up](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
+· [design audit](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_DESIGN_REPORT.md).
 
 ### A11 — lesion information beyond shared plasticity — L
 
@@ -299,7 +299,7 @@ exclusion support a priming claim. The screen has limited the marker's
 interpretation; it has not discovered a cell-intrinsic programme. A prospective
 marker claim needs source/protein attribution and a specified later response;
 it does not require pretending CD177 is causal.
-[Corrected C1 result](../../../RQ_Specified/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
+[Corrected C1 result](../../../RQ_Specified/Retired/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
 · [dossier](../../research_dossiers/A16.md).
 
 ### A17 — founder classes and clone growth — L

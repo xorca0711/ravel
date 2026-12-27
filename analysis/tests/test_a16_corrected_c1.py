@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 
 
-SCRIPT_DIR = (Path(__file__).resolve().parents[2] / "RQ_Specified" /
+SCRIPT_DIR = (Path(__file__).resolve().parents[2] / "RQ_Specified" / "Retired" /
               "A16_cd177_state_attribution/correction_20260928/scripts")
 
 

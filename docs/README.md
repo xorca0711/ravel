@@ -11,7 +11,7 @@ original checkpoints.
 | Need | Start here |
 |---|---|
 | All public sources: used, screened/rejected, pending and reference-only | [Single source register](DATASETS.md) |
-| Questions and current evidence | [Question homes](../RQ_Specified/README.md), [waiting on data](../RQ_Specified/WAITING_ON_DATA.md), [retired questions](../RQ_Specified/Retired/README.md), [dossiers](research_dossiers/README.md), [registry](../analysis/research/registry.json) |
+| Questions and current evidence | [Working priorities](../RQ_Specified/README.md), [waiting on data](../RQ_Specified/WAITING_ON_DATA.md), [retired questions](../RQ_Specified/Retired/README.md), [dossiers](research_dossiers/README.md), [registry](../analysis/research/registry.json) |
 | Related biological topics | [Topic map](guides/RESEARCH_TOPICS.md) |
 | Research articles, reading status and analyses | [Article index](../Research%20Article/README.md) |
 | Current work and handoff | [PROGRESS](../PROGRESS.md), [agent entry point](../AI_CONTEXT.md) |
@@ -28,7 +28,7 @@ original checkpoints.
 | Methods, tools and teaching material | [methods](methods/README.md) | Reference methods separated from actual execution records |
 | Earlier plans, reviews, source supplements and handoffs | [history by purpose](history/README.md) | Historical; superseded plans are not active work queues |
 | Dated audits and validation | [audits](audits/) | Evidence and preservation records; original snapshots remain unchanged |
-| Literature and question/source reviews | [research reviews](research_reviews/), [dossiers](research_dossiers/README.md) | Keep current owner evidence and dated review scope distinct |
+| Literature and question/source reviews | [waiting-list review](research_reviews/2026-12-27-waiting-literature/README.md), [research reviews](research_reviews/), [dossiers](research_dossiers/README.md) | Keep current owner evidence and dated review scope distinct |
 | Recorded historical executions | [roadmap runs](roadmap_runs/), [portfolio extensions](portfolio_extensions/) | Preserve scripts, tables, results and unfavorable outcomes |
 | Migration and task handoffs | [migrations](migrations/), [handoffs](handoffs/) | Dated transitions and ownership records |
 | Measurement definitions and reusable templates | [measurement contracts](RQ_MEASUREMENT_CONTRACTS.md), [templates](templates/), [research pipeline](research_pipeline/) | Follow each document's scope; no automatic analysis authorization |

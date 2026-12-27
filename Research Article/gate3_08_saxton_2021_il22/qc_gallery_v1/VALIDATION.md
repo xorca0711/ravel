@@ -62,7 +62,7 @@ Checks use freshly fetched `origin/main` at `41dc12716e1c09d288fd38847ce899ad381
 | `python analysis/scripts/claim_contract.py --check` | 18 numeric bindings verified |
 | `python "Research Article/gate1_03_nabhan_2018/nb1/verify_outputs.py"` | 17 output hashes and provenance checks passed |
 | `python "Research Article/gate2_N3_travaglini_nabhan_lung_atlas_2020/scripts/verify_archive.py"` | 20 run records and 164 output hashes passed |
-| `python RQ_Specified/A16_cd177_state_attribution/scripts/verify_stage1_evidence.py` | Passed |
+| `python analysis/scripts/verify_retired_a16.py` | Passed |
 | `python RQ_Specified/A23_slc34a2_transition_homeostasis/scripts/08_verify_external_current.py` | Passed |
 | `python analysis/scripts/verify_a22_a23_extensions.py` | Passed |
 

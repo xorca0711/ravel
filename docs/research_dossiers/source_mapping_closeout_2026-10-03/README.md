@@ -56,8 +56,8 @@ contract limits remain authoritative; this table adds no new analysis permission
 
 Evidence: [GEO qualification](../qualification_2026-10-03/RESULTS.md),
 [BioSample mapping and exact exports](../followup_2026-10-03/METADATA.md),
-[A5 recovery scope and source ledger](../../../RQ_Specified/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md),
-[A10 amended follow-up](../../../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md),
+[A5 recovery scope and source ledger](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md),
+[A10 amended follow-up](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md),
 [A22 current result](../../../RQ_Specified/A22_epithelial_identity_niche_response/reports/identity_amount_v2/RESULTS.md).
 
 ## Outcome-linkage dispositions

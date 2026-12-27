@@ -42,7 +42,7 @@ All seven regression tests passed (the initial six, then one added gate test). T
 
 Both original cache hashes matched before execution and remain recorded in the output:
 
-- Counts: `X:/GitHub/scRNA_seq/RQ_Specified/A1_transitional_epithelial_state_distinction/cache/inputs/GSE190821/GSE190821_counts.csv.gz`, SHA-256 `2c8a21fd68c355330bfee2e5e63ca3d415d7f4677a3b783669d9acb0a595d1f7`.
+- Counts: `X:/GitHub/scRNA_seq/RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/cache/inputs/GSE190821/GSE190821_counts.csv.gz`, SHA-256 `2c8a21fd68c355330bfee2e5e63ca3d415d7f4677a3b783669d9acb0a595d1f7`.
 - Symbol map: `X:/GitHub/scRNA_seq/.claude/worktrees/sharp-margulis-5e858e/RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/cache/ensembl_symbol_lookup.json`, SHA-256 `0a8da7c1ad99c3f7cd1cde806d49b853c03c91a0b60c7eee08ac3b892133fe7b`.
 
 The symbol map was found in the preserved source worktree because the current main A15 cache directory is absent. It was accepted only because its bytes match the original run; no genes were remapped and no raw source was written. The original join, freeze, run and execution script hashes are also pinned and checked.

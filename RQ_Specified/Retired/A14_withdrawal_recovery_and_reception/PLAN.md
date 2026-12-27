@@ -89,7 +89,7 @@ unit identities and controlled direct epithelial reception.
 **State on 29 September 2026.** No eligible dataset has been identified for either hypothesis in
 the reviewed repository evidence. The
 shared
-[outcome inventory](../../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md)
+[outcome inventory](../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md)
 records the unresolved design requirement as O28. O2/O3 already document mature and genetically
 lineage-labelled endpoints, but do not establish the required A14 linkage and contrasts. O29's
 assay-documentation limit concerns EdU/BrdU/label retention; it does not negate genetic lineage

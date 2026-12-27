@@ -41,7 +41,7 @@ contract, receipt or result existed in the current registry before this package.
 The owner has already read the outcomes; future reconstruction is exposed.
 
 The original Niethamer/D1 lung Treg feasibility gate remains unmet. Current
-[A30 evidence](../../RQ_Specified/A30_csf_compartment_effector_state/README.md)
+[A30 evidence](../../RQ_Specified/Retired/A30_csf_compartment_effector_state/README.md)
 concerns paired human compartment-associated RNA and does not demonstrate Treg
 stability, EZH2 function or a missing mediator in this murine study.
 

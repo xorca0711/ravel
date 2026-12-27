@@ -16,7 +16,7 @@ review, not a new raw-data analysis or an independent replication. Historical
 claim grades, scripts, frozen specifications and numerical outputs are unchanged.
 
 **Subsequent execution:** the owner authorized the follow-up, now completed in the
-[A10 follow-up report](../../../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md).
+[A10 follow-up report](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md).
 The proposed order below is retained as the review's decision record. The new
 analysis has its own prospective amendment, results and adaptive stopping rules;
 it does not overwrite the evidence reviewed here.
@@ -55,8 +55,8 @@ guaranteeing an extra fibroblast RNA signal conditional on epithelial RNA.
 
 | Question | Evidence checked | Defensible inference | Remaining logical boundary |
 |---|---|---|---|
-| A1 | [Regulatory/fate report](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md), mouse-level regional results and source crosswalks | RNA similarity does not by itself identify lineage, regulatory mediation or successful differentiation | The AP-1 regional interaction is descriptive with three mice/genotype and exact p=0.10. HOPX is not mature AT1 function. Resolved HPCS mice do not remove library/chase confounding. |
-| A5 | [Revised results](../../../RQ_Specified/A5_A11_shared_component_contract/reports/REVISED_TEST_RESULTS.md), external module provenance and [plan](../../../RQ_Specified/A5_developmental_programme_reuse/PLAN.md) | Positive average external-signature detection contrast in 24 mice, surviving specific identity/control exclusions | This is aggregate gene recruitment, not coordinated activation in every cell or developmental identity. Annotation, unlisted stress and single-study generality remain open. |
+| A1 | [Regulatory/fate report](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md), mouse-level regional results and source crosswalks | RNA similarity does not by itself identify lineage, regulatory mediation or successful differentiation | The AP-1 regional interaction is descriptive with three mice/genotype and exact p=0.10. HOPX is not mature AT1 function. Resolved HPCS mice do not remove library/chase confounding. |
+| A5 | [Revised results](../../../RQ_Specified/A5_A11_shared_component_contract/reports/REVISED_TEST_RESULTS.md), external module provenance and [plan](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/PLAN.md) | Positive average external-signature detection contrast in 24 mice, surviving specific identity/control exclusions | This is aggregate gene recruitment, not coordinated activation in every cell or developmental identity. Annotation, unlisted stress and single-study generality remain open. |
 | A11 | [Revised results](../../../RQ_Specified/A5_A11_shared_component_contract/reports/REVISED_TEST_RESULTS.md), discovery reproduction and [plan](../../../RQ_Specified/A11_lesion_programme_addition/PLAN.md) | Lesion association replicates in eight pairs; the stronger criterion remains unmet at beyond-shared BH q=0.0547 | The difference between two score changes is not a nested predictive increment. Tumour epithelium versus normal AT2 changes composition/identity; no non-neoplastic injury arm tests specificity. |
 | Shared contract | [Biological logic](../../../RQ_Specified/A5_A11_shared_component_contract/BIOLOGICAL_LOGIC.md), frozen partition and revised external modules | Common provenance makes definitions comparable | The 12-gene union consists of disjoint 5- and 7-gene overlaps. It is not one demonstrated programme shared by development, injury and lesion. Old 94/51-gene Strunz-filtered modules cannot be treated as independent A5 tests. |
 
@@ -69,11 +69,11 @@ or absence. There is no reason to change its threshold, comparator or module now
 
 ## A10 corrections
 
-The [revised specification](../../../RQ_Specified/A10_organoid_growth_outcome/config/a10_revised_specification.json),
-[fit implementation](../../../RQ_Specified/A10_organoid_growth_outcome/scripts/06_fit_revised_grid.py),
-[grid](../../../RQ_Specified/A10_organoid_growth_outcome/tables/revised_grid.tsv),
-[per-group table](../../../RQ_Specified/A10_organoid_growth_outcome/tables/revised_per_unit.tsv)
-and [run record](../../../RQ_Specified/A10_organoid_growth_outcome/tables/revised_run.json)
+The [revised specification](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/config/a10_revised_specification.json),
+[fit implementation](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/scripts/06_fit_revised_grid.py),
+[grid](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/tables/revised_grid.tsv),
+[per-group table](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/tables/revised_per_unit.tsv)
+and [run record](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/tables/revised_run.json)
 were checked together. The following corrections qualify the interpretation;
 they do not replace the recorded 0.0426 epithelial or -0.0154 fibroblast increment.
 
@@ -109,7 +109,7 @@ they do not replace the recorded 0.0426 epithelial or -0.0154 fibroblast increme
    pooled result alone cannot establish transport. Plate, target allocation and
    preparation may be confounded; the plate pattern does not identify the cause.
 6. **Target-transcript reduction is a limited diagnostic.** The
-   [original implementation](../../../RQ_Specified/A10_organoid_growth_outcome/scripts/03_fit_outcome_models.py)
+   [original implementation](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/scripts/03_fit_outcome_models.py)
    compares each targeted transcript with its expression across all other targets,
    without a matched plate/guide contrast. The recorded 58/76 reductions support
    consistency, not editing efficiency in every well, all joins, or a prespecified
@@ -126,7 +126,7 @@ they do not replace the recorded 0.0426 epithelial or -0.0154 fibroblast increme
    epithelial comparison, but secondary inference and complete protocol compliance
    must not be claimed. Do not invent an after-the-fact BH procedure.
 8. **A limited metadata search is not proof that metadata cannot exist.** The
-   [stage 1 report](../../../RQ_Specified/A10_organoid_growth_outcome/reports/STAGE1_IDENTITY_AUDIT.md)
+   [stage 1 report](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/STAGE1_IDENTITY_AUDIT.md)
    inspected three tables and one sample record. This establishes what those
    inspected resources did not resolve; one record cannot establish the absence
    of preparation information from every sample or supplementary source. Keep

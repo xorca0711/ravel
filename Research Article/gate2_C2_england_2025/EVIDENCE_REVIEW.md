@@ -41,7 +41,7 @@ The source audit's fixed-population diagnostic retains two eligible strata
 with different priming effects. A16 Stage 1 adds exploratory sensitivities,
 but specificity remains inconclusive and the available panel cannot exclude
 ambient RNA. Its four primary-library thinning comparisons fail the cell floor.
-The later [corrected C1](../../RQ_Specified/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
+The later [corrected C1](../../RQ_Specified/Retired/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
 uses fixed per-library populations and excludes grouping/gate/outcome genes
 before local matching. Primary priming raw differences attenuate from 1.2558
 to 0.4098 and 1.3318 to 0.3151; appreciable PC imbalance remains. These are
@@ -49,7 +49,7 @@ exposed-data sensitivities, not independent biological confirmation.
 
 **Conclusion and limit:** CD177-associated RNA is a lead, not established
 cell-intrinsic function or a resolved composition/depth effect. Read the
-[A16 current review](../../RQ_Specified/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md)
+[A16 current review](../../RQ_Specified/Retired/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md)
 before its historical report. [Relevant figures](FIGURES.md#cd177-attribution).
 
 <a id="il1r1-and-nf-kb"></a>
@@ -127,7 +127,7 @@ that the marker cannot occur in repair or that the same cells reverse state.
 | [Root claim register](../../CLAIMS.md) | Graded historical C claims; no grade is assigned by this page |
 | [England claim crosswalk](../../docs/audits/2026-09-28-england-paper-rqs/REPORT.md#historical-claim-register-crosswalk) | C19, C31–C35, C105, C136–C137, C141 and C148–C150, with source-specific limits |
 | [Batch 1](RESULTS_BATCH1.md), [continuation](RESULTS_CONTINUATION.md), [follow-up](RESULTS_FOLLOWUP.md) | Original executed outputs and numerical reports; stronger interpretations are bounded by the current reviews |
-| [Source audit](../../docs/audits/2026-09-28-england-paper-rqs/REPORT.md), [A16 review](../../RQ_Specified/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md) | Evidence for the current corrections |
+| [Source audit](../../docs/audits/2026-09-28-england-paper-rqs/REPORT.md), [A16 review](../../RQ_Specified/Retired/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md) | Evidence for the current corrections |
 | [A16–A18](../../RESEARCH_QUESTIONS.md#a16), [eight candidates](CANDIDATE_HYPOTHESES.md) | Proposed biological explanations, predictions and missing evidence |
 
 Reading a table or rerunning a verifier establishes neither a new biological

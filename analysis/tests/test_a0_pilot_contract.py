@@ -10,7 +10,7 @@ import zipfile
 from pathlib import Path
 from collections import defaultdict
 
-BASE = Path(__file__).resolve().parents[2] / 'RQ_Specified/A0_conserved_epithelial_transition_program'
+BASE = Path(__file__).resolve().parents[2] / 'RQ_Specified/Retired/A0_conserved_epithelial_transition_program'
 OUT = BASE / 'tables/pilot_v1'
 
 
@@ -113,7 +113,14 @@ class A0PilotContract(unittest.TestCase):
         migrated = read_json(BASE / 'history/documentation_migration.json')['files']
         with zipfile.ZipFile(BASE / 'history/feasibility_documentation.zip') as archive:
             for name, record in old['artifacts'].items():
-                data = archive.read(name) if name in migrated else (BASE / name).read_bytes()
+                if name in migrated:
+                    data = archive.read(name)
+                elif name == 'reports/P0_ELIGIBILITY_REPORT.md':
+                    # The receipt binds the text before relative links were updated.
+                    original = BASE / 'reports/history/before_retirement/P0_ELIGIBILITY_REPORT.md.txt'
+                    data = original.read_bytes()
+                else:
+                    data = (BASE / name).read_bytes()
                 self.assertEqual(hashlib.sha256(data).hexdigest(), record['sha256'], name)
 
     def test_frozen_transfer_requires_both_endpoints(self):

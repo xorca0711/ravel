@@ -1,20 +1,20 @@
 # Research-question figure gallery
 
-A0–A36 have qualitative biological illustrations. The package-held entries A37–A44 carry none; their figures stay in the paper package that produced them. Each owning page displays its selected image. Measured results appear in the [result figure index](FIGURES.md).
+A0–A36 have qualitative biological illustrations. Figures for A37–A46 remain in their paper packages. Each owning page displays its selected image. Measured results appear in the [result figure index](FIGURES.md).
 
 [Question index](README.md) · [Publication and review record](../docs/audits/2026-11-02-rq-schematic-review/MATTE_PUBLICATION_2026-11-03.md) · [Searchable HTML](SCHEMATIC_GALLERY.html)
 
 ## A0 — Do epithelial transitions correspond across organs?
 
-![A0: qualitative question illustration](A0_conserved_epithelial_transition_program/schematics/A0_gpt_matte_v1.png)
+![A0: qualitative question illustration](Retired/A0_conserved_epithelial_transition_program/schematics/A0_gpt_matte_v1.png)
 
-[Full resolution](A0_conserved_epithelial_transition_program/schematics/A0_gpt_matte_v1.png) · [Question](A0_conserved_epithelial_transition_program/README.md) · [Context](A0_conserved_epithelial_transition_program/LITERATURE_CONTEXT.md) · [Selected prompt](A0_conserved_epithelial_transition_program/schematics/A0_gpt_matte_v1.prompt.txt)
+[Full resolution](Retired/A0_conserved_epithelial_transition_program/schematics/A0_gpt_matte_v1.png) · [Question](Retired/A0_conserved_epithelial_transition_program/README.md) · [Context](Retired/A0_conserved_epithelial_transition_program/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A0_conserved_epithelial_transition_program/schematics/A0_gpt_matte_v1.prompt.txt)
 
 ## A1 — Can early regulation add information about later output?
 
-![A1: qualitative question illustration](A1_transitional_epithelial_state_distinction/schematics/A1_gpt_matte_v1.png)
+![A1: qualitative question illustration](Retired/A1_transitional_epithelial_state_distinction/schematics/A1_gpt_matte_v1.png)
 
-[Full resolution](A1_transitional_epithelial_state_distinction/schematics/A1_gpt_matte_v1.png) · [Question](A1_transitional_epithelial_state_distinction/README.md) · [Context](A1_transitional_epithelial_state_distinction/LITERATURE_CONTEXT.md) · [Selected prompt](A1_transitional_epithelial_state_distinction/schematics/A1_gpt_matte_v1.prompt.txt)
+[Full resolution](Retired/A1_transitional_epithelial_state_distinction/schematics/A1_gpt_matte_v1.png) · [Question](Retired/A1_transitional_epithelial_state_distinction/README.md) · [Context](Retired/A1_transitional_epithelial_state_distinction/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A1_transitional_epithelial_state_distinction/schematics/A1_gpt_matte_v1.prompt.txt)
 
 ## A2 — Does epithelial AREG delivery change effective input?
 
@@ -36,9 +36,9 @@ A0–A36 have qualitative biological illustrations. The package-held entries A37
 
 ## A5 — Does the fixed developmental component replicate?
 
-![A5: qualitative question illustration](A5_developmental_programme_reuse/schematics/A5_gpt_matte_v1.png)
+![A5: qualitative question illustration](Retired/A5_developmental_programme_reuse/schematics/A5_gpt_matte_v1.png)
 
-[Full resolution](A5_developmental_programme_reuse/schematics/A5_gpt_matte_v1.png) · [Question](A5_developmental_programme_reuse/README.md) · [Context](A5_developmental_programme_reuse/LITERATURE_CONTEXT.md) · [Selected prompt](A5_developmental_programme_reuse/schematics/A5_gpt_matte_v1.prompt.txt)
+[Full resolution](Retired/A5_developmental_programme_reuse/schematics/A5_gpt_matte_v1.png) · [Question](Retired/A5_developmental_programme_reuse/README.md) · [Context](Retired/A5_developmental_programme_reuse/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A5_developmental_programme_reuse/schematics/A5_gpt_matte_v1.prompt.txt)
 
 ## A6 — Within-state macrophage RNA or a changed mixture?
 
@@ -54,9 +54,9 @@ A0–A36 have qualitative biological illustrations. The package-held entries A37
 
 ## A8 — Can early RNA predict later mature AT1 contribution?
 
-![A8: qualitative question illustration](A8_maturation_component_at1_contribution/schematics/A8_gpt_matte_v1.png)
+![A8: qualitative question illustration](Retired/A8_maturation_component_at1_contribution/schematics/A8_gpt_matte_v1.png)
 
-[Full resolution](A8_maturation_component_at1_contribution/schematics/A8_gpt_matte_v1.png) · [Question](A8_maturation_component_at1_contribution/README.md) · [Context](A8_maturation_component_at1_contribution/LITERATURE_CONTEXT.md) · [Selected prompt](A8_maturation_component_at1_contribution/schematics/A8_gpt_matte_v1.prompt.txt)
+[Full resolution](Retired/A8_maturation_component_at1_contribution/schematics/A8_gpt_matte_v1.png) · [Question](Retired/A8_maturation_component_at1_contribution/README.md) · [Context](Retired/A8_maturation_component_at1_contribution/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A8_maturation_component_at1_contribution/schematics/A8_gpt_matte_v1.prompt.txt)
 
 ## A9 — Can recipient competence alter the AREG response?
 
@@ -66,9 +66,9 @@ A0–A36 have qualitative biological illustrations. The package-held entries A37
 
 ## A10 — Can early information forecast later organoid area?
 
-![A10: qualitative question illustration](A10_organoid_growth_outcome/schematics/A10_gpt_matte_v1.png)
+![A10: qualitative question illustration](Retired/A10_organoid_growth_outcome/schematics/A10_gpt_matte_v1.png)
 
-[Full resolution](A10_organoid_growth_outcome/schematics/A10_gpt_matte_v1.png) · [Question](A10_organoid_growth_outcome/README.md) · [Context](A10_organoid_growth_outcome/LITERATURE_CONTEXT.md) · [Selected prompt](A10_organoid_growth_outcome/schematics/A10_gpt_matte_v1.prompt.txt)
+[Full resolution](Retired/A10_organoid_growth_outcome/schematics/A10_gpt_matte_v1.png) · [Question](Retired/A10_organoid_growth_outcome/README.md) · [Context](Retired/A10_organoid_growth_outcome/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A10_organoid_growth_outcome/schematics/A10_gpt_matte_v1.prompt.txt)
 
 ## A11 — Does the frozen residual add lesion-context information?
 
@@ -102,9 +102,9 @@ A0–A36 have qualitative biological illustrations. The package-held entries A37
 
 ## A16 — Can epithelial CD177 add information about later output?
 
-![A16: qualitative question illustration](A16_cd177_state_attribution/schematics/A16_gpt_matte_v1.png)
+![A16: qualitative question illustration](Retired/A16_cd177_state_attribution/schematics/A16_gpt_matte_v1.png)
 
-[Full resolution](A16_cd177_state_attribution/schematics/A16_gpt_matte_v1.png) · [Question](A16_cd177_state_attribution/README.md) · [Context](A16_cd177_state_attribution/LITERATURE_CONTEXT.md) · [Selected prompt](A16_cd177_state_attribution/schematics/A16_gpt_matte_v1.prompt.txt)
+[Full resolution](Retired/A16_cd177_state_attribution/schematics/A16_gpt_matte_v1.png) · [Question](Retired/A16_cd177_state_attribution/README.md) · [Context](Retired/A16_cd177_state_attribution/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A16_cd177_state_attribution/schematics/A16_gpt_matte_v1.prompt.txt)
 
 ## A17 — Do founder differences explain unequal clone growth?
 
@@ -114,9 +114,9 @@ A0–A36 have qualitative biological illustrations. The package-held entries A37
 
 ## A18 — Does mutant context change the neighbouring WT lineage?
 
-![A18: qualitative question illustration](A18_neighbor_wt_expansion_identity/schematics/A18_gpt_matte_v1.png)
+![A18: qualitative question illustration](Retired/A18_neighbor_wt_expansion_identity/schematics/A18_gpt_matte_v1.png)
 
-[Full resolution](A18_neighbor_wt_expansion_identity/schematics/A18_gpt_matte_v1.png) · [Question](A18_neighbor_wt_expansion_identity/README.md) · [Context](A18_neighbor_wt_expansion_identity/LITERATURE_CONTEXT.md) · [Selected prompt](A18_neighbor_wt_expansion_identity/schematics/A18_gpt_matte_v1.prompt.txt)
+[Full resolution](Retired/A18_neighbor_wt_expansion_identity/schematics/A18_gpt_matte_v1.png) · [Question](Retired/A18_neighbor_wt_expansion_identity/README.md) · [Context](Retired/A18_neighbor_wt_expansion_identity/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A18_neighbor_wt_expansion_identity/schematics/A18_gpt_matte_v1.prompt.txt)
 
 ## A19 — Does ending input separate maturation from AT2 reserve?
 
@@ -162,15 +162,15 @@ A0–A36 have qualitative biological illustrations. The package-held entries A37
 
 ## A26 — Does paired tissue context alter the age–clone association?
 
-![A26: qualitative question illustration](A26_tissue_context_cd8_ageing/schematics/A26_gpt_matte_v1.png)
+![A26: qualitative question illustration](Retired/A26_tissue_context_cd8_ageing/schematics/A26_gpt_matte_v1.png)
 
-[Full resolution](A26_tissue_context_cd8_ageing/schematics/A26_gpt_matte_v1.png) · [Question](A26_tissue_context_cd8_ageing/README.md) · [Context](A26_tissue_context_cd8_ageing/LITERATURE_CONTEXT.md) · [Selected prompt](A26_tissue_context_cd8_ageing/schematics/A26_gpt_matte_v1.prompt.txt)
+[Full resolution](Retired/A26_tissue_context_cd8_ageing/schematics/A26_gpt_matte_v1.png) · [Question](Retired/A26_tissue_context_cd8_ageing/README.md) · [Context](Retired/A26_tissue_context_cd8_ageing/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A26_tissue_context_cd8_ageing/schematics/A26_gpt_matte_v1.prompt.txt)
 
 ## A27 — How does state composition relate to CD8 clonal ageing?
 
-![A27: qualitative question illustration](A27_cd8_repertoire_state_redistribution/schematics/A27_gpt_matte_v1.png)
+![A27: qualitative question illustration](Retired/A27_cd8_repertoire_state_redistribution/schematics/A27_gpt_matte_v1.png)
 
-[Full resolution](A27_cd8_repertoire_state_redistribution/schematics/A27_gpt_matte_v1.png) · [Question](A27_cd8_repertoire_state_redistribution/README.md) · [Context](A27_cd8_repertoire_state_redistribution/LITERATURE_CONTEXT.md) · [Selected prompt](A27_cd8_repertoire_state_redistribution/schematics/A27_gpt_matte_v1.prompt.txt)
+[Full resolution](Retired/A27_cd8_repertoire_state_redistribution/schematics/A27_gpt_matte_v1.png) · [Question](Retired/A27_cd8_repertoire_state_redistribution/README.md) · [Context](Retired/A27_cd8_repertoire_state_redistribution/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A27_cd8_repertoire_state_redistribution/schematics/A27_gpt_matte_v1.prompt.txt)
 
 ## A28 — Can marker outputs dissociate within the same Th17 cell?
 
@@ -186,9 +186,9 @@ A0–A36 have qualitative biological illustrations. The package-held entries A37
 
 ## A30 — Do matched CD4 RNA associations differ in CSF and blood?
 
-![A30: qualitative question illustration](A30_csf_compartment_effector_state/schematics/A30_gpt_matte_v1.png)
+![A30: qualitative question illustration](Retired/A30_csf_compartment_effector_state/schematics/A30_gpt_matte_v1.png)
 
-[Full resolution](A30_csf_compartment_effector_state/schematics/A30_gpt_matte_v1.png) · [Question](A30_csf_compartment_effector_state/README.md) · [Context](A30_csf_compartment_effector_state/LITERATURE_CONTEXT.md) · [Selected prompt](A30_csf_compartment_effector_state/schematics/A30_gpt_matte_v1.prompt.txt)
+[Full resolution](Retired/A30_csf_compartment_effector_state/schematics/A30_gpt_matte_v1.png) · [Question](Retired/A30_csf_compartment_effector_state/README.md) · [Context](Retired/A30_csf_compartment_effector_state/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A30_csf_compartment_effector_state/schematics/A30_gpt_matte_v1.prompt.txt)
 
 ## A31 — Can GRIA1 contribute to an acute fibroblast response?
 

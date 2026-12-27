@@ -2,21 +2,21 @@
 
 [Working priorities](README.md) · [Waiting on data](WAITING_ON_DATA.md) · [Retired questions](Retired/README.md) · [Full register](../RESEARCH_QUESTIONS.md)
 
-The 45 question folders share one numbering system. A0–A36 developed here
-from September to November 2026. The 16 retired folders now sit under
+The 47 question folders share one numbering system. A0–A36 developed here
+from September to November 2026. The 27 retired folders now sit under
 [Retired](Retired/README.md). Each retains its original name and evidence.
 
-A37–A44 each have a short question page. Their results and figures remain
+A37–A46 each have a short question page. Their results and figures remain
 in the [paper packages](../Research%20Article/README.md), where new questions
 develop. The [register](../RESEARCH_QUESTIONS.md) records question identity.
 The [registry](../analysis/research/registry.json) binds the evidence and
-identifies the package as the entry point for each of these eight questions.
+identifies the package as the entry point for each of these ten questions.
 
-[Biological rationale review, A0–A44](../docs/research_reviews/2026-12-27-question-rationale/README.md)
+[Biological rationale review, A0–A44](../docs/research_reviews/2026-12-27-question-rationale/README.md) · [Waiting-list review](../docs/research_reviews/2026-12-27-waiting-literature/README.md) · [Origins of A45 and A46](../docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md)
 
 ## Reading order
 
-The A0–A36 pages open with **Organizing Biological Q → Literature context &
+The A0–A36 pages retain **Organizing Biological Q → Literature context &
 visual hypothesis**, followed by current evidence, analysis records and next steps.
 Read a current result or amendment before an older plan. The central scientific
 dossier retains the full argument; paper-owned work and frozen runs stay at their
@@ -105,8 +105,10 @@ comparisons. The [follow-up plan](../docs/audits/2026-11-03-rq-evidence-trajecto
 [technical ledger](../docs/audits/2026-11-03-rq-evidence-trajectory/TECHNICAL_STATUS.md)
 and [source review](../docs/audits/2026-11-03-article-rq-screening/README.md)
 record the evidence available at that checkpoint. A33–A36 were registered
-later. A37–A44 were registered on 27 December 2026 as package-held entries.
-All 45 questions retain their identities and decisions.
+later. On 27 December 2026, A37–A44 were registered from the Nabhan, Pestal
+and Mu discussions. A45 and A46 followed from Pestal Q5 and Divekar Q7.
+The [retirement record](Retired/README.md) distinguishes the original 16 owner
+decisions from the eleven subsequent changes after literature review.
 
 ## Literature-informed screens — 3 November 2026
 

@@ -33,6 +33,10 @@ Ravel extracted author-reported enrichment scores and proximity-labeling hit lis
 
 ## Interpretation and open questions
 
+**[A46 · Keratinocyte differentiation and local immune activity after dermatitis](../../RQ_Specified/A46_wtap_epidermal_recovery/README.md)** · [Dossier](../../docs/research_dossiers/A46.md) · Waiting on data
+
+[Cellular source of a persistent skin phenotype](../../docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md#divekar) · [Tan et al. (2026)](https://doi.org/10.1016/j.lfs.2025.124110) found that WTAP-dependent regulation of ALOX15 in dendritic cells can change keratinocyte differentiation in coculture. This provides a competing explanation for a residual epithelial phenotype. Persistence of that signal in healed skin is unmeasured.
+
 **What might an epidermal cell remember after a flare?** The [three-part literature review](DIALOGUE_MECHANISM.md) separates a change in RNA methylation during inflammation, a regulatory state retained after recovery and a different response to later injury. Mouse skin studies support the last step. A role for WTAP in establishing that state in atopic dermatitis remains a hypothesis. [Primary sources and limits](DIALOGUE_MECHANISM_SOURCES.md)
 
 Early proximity is consistent with m⁶A machinery acting during establishment. The order of protein recruitment remains open. The eight-day CLTA assay reports median fluorescence. Culture-level gated counts or source fractions would show how many cells reopened the reporter. Results for endogenous repeats remain published observations, with related HERV-H evidence pointing to a different role in an open chromatin state. [Results](RESULTS.md) · [Literature and HERV-H comparison](LITERATURE.md)

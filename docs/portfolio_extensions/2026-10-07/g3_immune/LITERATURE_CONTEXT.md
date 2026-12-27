@@ -10,7 +10,7 @@
 
 ## Repository observation
 
-The [current correction report](../../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/CORRECTIONS_2026-10-07.md) and [A30 extension baseline](../../../../RQ_Specified/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md) own current values and limits. A30 v3 scores use full-gene normalization. Its state decomposition fills an absent compartment's mean from pooled cells, assigning that state's signal to composition by convention. PTC41540's saved CSF unsupported-state fraction is 82.3%. That exposes a concrete support uncertainty. It does not invalidate the original pooled contrast.
+The [current correction report](../../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/CORRECTIONS_2026-10-07.md) and [A30 extension baseline](../../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md) own current values and limits. A30 v3 scores use full-gene normalization. Its state decomposition fills an absent compartment's mean from pooled cells, assigning that state's signal to composition by convention. PTC41540's saved CSF unsupported-state fraction is 82.3%. That exposes a concrete support uncertainty. It does not invalidate the original pooled contrast.
 
 ## What this question could add
 
@@ -32,7 +32,7 @@ Additional discovered primary lead: [2025 migration arrest/transendothelial traf
 
 ## Hypothesis schematic
 
-The current [A30 qualitative schematic](../../../../RQ_Specified/A30_csf_compartment_effector_state/schematics/hypothesis_v2.svg) remains applicable. The new measured figure is governed by the extension contract and run; it is not reclassified as an editorial illustration.
+The current [A30 qualitative schematic](../../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/schematics/hypothesis_v2.svg) remains applicable. The new measured figure is governed by the extension contract and run; it is not reclassified as an editorial illustration.
 
 ## Next literature check
 

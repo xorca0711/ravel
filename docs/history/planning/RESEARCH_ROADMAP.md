@@ -127,13 +127,13 @@ For an alveolar maturation study, select a primary mature-cell contribution endp
 
 **Biological rationale.** Recruitment of a perinatal gene set may represent reusable differentiation machinery, alveolar identity, birth-associated stress or generic injury. The current result supports partial RNA recruitment, leaving these explanations incompletely separated.
 
-**Starting evidence.** The [completed A5 test](../../../RQ_Specified/A5_developmental_programme_reuse/README.md) found positive within-mouse contrasts in 24 Strunz mice. Its primary external module has 99 genes, with fixed 57-gene identity and 53-gene identity/control exclusion sensitivities. These definitions remain frozen.
+**Starting evidence.** The [completed A5 test](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/README.md) found positive within-mouse contrasts in 24 Strunz mice. Its primary external module has 99 genes, with fixed 57-gene identity and 53-gene identity/control exclusion sensitivities. These definitions remain frozen.
 
 **Next test.**
 
 1. Inspect metadata for an independent adult-injury cohort, preferably mouse first to avoid adding ortholog/species differences to the initial replication. Require raw integer counts, verified animal IDs, supported transitional and activated-AT2 comparators, compatible sampling times and adequate gene/cell coverage.
 2. Establish state correspondence without using the module being tested. If the author labels do not map credibly, report a transport limitation; do not select labels that maximize the score. Track previous exposure to the candidate data.
-3. Preserve the [existing instrument and contrast](../../../RQ_Specified/A5_developmental_programme_reuse/PLAN.md): expected detection at 500 UMI and a transitional-minus-activated-AT2 contrast within each animal, with equal-animal aggregation. Retain existing gene coverage, cell eligibility and secondary-family rules. A necessary assay adaptation becomes a separately named amended transport test, not an unchanged replication.
+3. Preserve the [existing instrument and contrast](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/PLAN.md): expected detection at 500 UMI and a transitional-minus-activated-AT2 contrast within each animal, with equal-animal aggregation. Retain existing gene coverage, cell eligibility and secondary-family rules. A necessary assay adaptation becomes a separately named amended transport test, not an unchanged replication.
 4. Before scores are inspected, justify the target population/time window and evaluate anticipated precision using independent information. The historical three-mouse floor is not a sample-size justification. Do not use the original positive estimate as the only planning assumption.
 5. Report every eligible animal, uncertainty, time heterogeneity and fixed secondary results. Keep the original and replication estimates separate before considering any cross-study synthesis; two studies give little information about between-study heterogeneity.
 

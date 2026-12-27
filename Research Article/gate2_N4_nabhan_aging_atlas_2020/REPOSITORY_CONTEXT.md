@@ -33,7 +33,7 @@ in [the source note](NOTE_RECONCILIATION.md).
 | [Nb4 sequential results](../gate2_N3_travaglini_nabhan_lung_atlas_2020/reports/RQ_SEQUENCE_RESULTS.md) | Separate captured mixture from within-state expression. C3, chemokine output and a whole-complement score remain different endpoints. |
 | [A22 current result](../../RQ_Specified/A22_epithelial_identity_niche_response/reports/identity_amount_v2/RESULTS.md) | Weak transport is not repaired by an ageing association. Normal reference RNA cannot test an epithelial perturbation or secretion endpoint. |
 | [Nb4 myeloid identity/state proposal](../gate2_N3_travaglini_nabhan_lung_atlas_2020/reports/proposals/P05_immune_identity_state.md) | Useful measurement precedent; microglia are not interchangeable with lung myeloid populations or independent evidence for that proposal. |
-| [A0 current pilot result](../../RQ_Specified/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md) and [dossier](../../docs/research_dossiers/A0.md) | The failed operational transfer remains stopped; Nb5 is not a substitute cohort for post hoc signature rescue. |
+| [A0 current pilot result](../../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md) and [dossier](../../docs/research_dossiers/A0.md) | The failed operational transfer remains stopped; Nb5 is not a substitute cohort for post hoc signature rescue. |
 
 The owner's CNS question is retained as an article-local candidate even though
 the repository's main organizing question is lung repair. It does not receive
