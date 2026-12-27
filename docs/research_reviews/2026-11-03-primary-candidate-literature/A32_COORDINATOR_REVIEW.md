@@ -143,8 +143,8 @@ interval excluding zero. No post-outcome cell/gene threshold was changed.
 Accept the deposit for integration at this descriptive scope. The source cannot
 answer joint myeloid/matrix/epithelial resolution, and it does not remove A32's
 functional hold or Speth's access hold. No claim grade or human scientific
-acceptance is promoted. The [results report](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_CONTEXT_RESULTS_V1.md)
-and [execution ledger](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_EXECUTION_LEDGER_V1.md)
+acceptance is promoted. The [results report](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_CONTEXT_RESULTS_V1.md)
+and [execution ledger](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_EXECUTION_LEDGER_V1.md)
 own the complete outputs and required-check results.
 
 ## Integration checks

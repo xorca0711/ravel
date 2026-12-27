@@ -34,10 +34,10 @@ main `acefbced7fd073f4f29ea265468aca640e1ded4c`. Existing work is preserved.
 
 ## 1. A9 still delegates the missing biological decision to future work
 
-**Most consequential unresolved item.** The [current README](../../../RQ_Specified/A9_areg_recipient_competence/README.md#current-interpretation-and-next-decision)
+**Most consequential unresolved item.** The [current README](../../../RQ_Specified/Retired/A9_areg_recipient_competence/README.md#current-interpretation-and-next-decision)
 and [dossier next investigation](../../research_dossiers/A9.md#next-investigation)
 end by asking the next worker to choose a recipient contrast and consequence.
-The [completed result](../../../RQ_Specified/A9_areg_recipient_competence/reports/RECEPTOR_CONTEXT_V1_RESULTS.md)
+The [completed result](../../../RQ_Specified/Retired/A9_areg_recipient_competence/reports/RECEPTOR_CONTEXT_V1_RESULTS.md)
 is now visible: EGFR and ERRFI1 are lower in all 19 supported recipient-label
 pairs, with mixed directions among the four other targets. However, the new
 argument does not explain how that combination changes the receptor-availability,

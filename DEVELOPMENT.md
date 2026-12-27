@@ -1277,12 +1277,12 @@ no grade changed, and the register still ends at C168.
 | 2026-09-27 | Asserting cross-species conservation of the activating motif from equal sequence lengths | Human and mouse TGF-beta1 proproteins are both 390 residues and integrin beta-6 is 788 and 787, but no alignment was performed; equal length is not conservation | Assistant narrowed its own wording; recorded as a carried assumption and as an open, small, feasible layer item |
 | 2026-09-27 | A multi-agent workflow for this task | The reading, the repository searches and the drafting were deterministic, and the judgement calls were few enough to make in the open | Assistant, under the owner's cost rule |
 
-The [registration argument](RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/REGISTER_DECISION.md)
+The [registration argument](RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/REGISTER_DECISION.md)
 states the case against the identifier as well as the case for it, including that nothing
 can be run, that the mechanism is old, that the founding observation rests on three
 readable units at one fixed well position, and that the headline contrast sets one
 measured decrease against one unbounded null. The
-[search report](RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/PUBLIC_DATA_SEARCH.md)
+[search report](RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/PUBLIC_DATA_SEARCH.md)
 records every query with its hit count and states that keyword search over indexed
 metadata cannot prove absence. The owner is being asked for three decisions: the
 registration itself, the scope wording, and whether to spend a run on the side-branch.
@@ -1317,7 +1317,7 @@ still ends at C168.
 | 2026-09-27 | Calling a positive result "rival 2 stays live" | Both the A15 mechanism and rival 2 predict an epithelial change, so a positive discriminates neither. The branch is renamed so the name cannot overclaim | Coherence lens; adopted |
 | 2026-09-27 | A multi-agent workflow for the deterministic work | The download, join, audit, scoring, exact tests and verification are all scripted. Agents were spent on two things a script cannot judge: the adversarial review of each freeze before any value was read, three lenses each | Assistant, under the owner's cost rule, with the owner's later instruction to parallelise |
 
-The [result](RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_RESULTS.md)
+The [result](RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_RESULTS.md)
 records every number, its independent verification at 39 of 39 checks, and the sentence the
 artefacts would support if the owner wants a claim row. The two withdrawn freezes stay
 unedited so their bytes keep verifying, and both withdrawals are written up with the
@@ -1910,7 +1910,7 @@ normalization and contrast arithmetic, coverage, and all 12 export hashes.
 All four PDF figure sets were visually inspected after rendering. Local required
 CI passed: 67 tests (one skip), claim contract, Nb1/A16 provenance and 5,233
 repository checks. This validates deposited implementation/provenance, not the
-parent biological mechanism. [Verification record](RQ_Specified/A19_fzd_response_reversibility/reports/repository_checks.json).
+parent biological mechanism. [Verification record](RQ_Specified/Retired/A19_fzd_response_reversibility/reports/repository_checks.json).
 
 
 ## 30 September 2026: integrate the A19 extension and external evidence

@@ -15,7 +15,7 @@ no new A-number or claim grade.
 > fibroblasts, beyond changes in fibroblast subtype composition?
 
 This extends [A22](../../../RQ_Specified/A22_epithelial_identity_niche_response/README.md)
-in the context of [A13](../../../RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/README.md).
+in the context of [A13](../../../RQ_Specified/Retired/A13_fibroblast_beyond_macrophage_il1b/README.md).
 [Nb3](../../gate2_N2_nabhan_2026/reports/FOLLOWUP_RESULTS.md) owns the epithelial
 perturbation motivation; Nb4 adds normal human subtype context. These datasets
 do not jointly measure the proposed interaction.

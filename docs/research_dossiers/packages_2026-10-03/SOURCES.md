@@ -45,7 +45,7 @@ search hits were only leads. No repeated bulk GEO/BioSample audit was performed.
   This is a recheck of an existing source, not a newly discovered study.
 - The Fzd2 search returned [Zhou 2025](https://doi.org/10.1186/s12964-025-02501-8).
   Repository search showed it was already audited in
-  [A20 SOURCES](../../../RQ_Specified/A20_fibroblast_fzd_context/SOURCES.md).
+  [A20 SOURCES](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/SOURCES.md).
   Its inconsistent transition-direction wording is retained; no novelty claim
   is made for rediscovering the Fzd2 repair result.
 - [Rochelle 2026](https://www.jci.org/articles/view/188701), Figs. 6–8 and

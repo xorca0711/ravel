@@ -144,6 +144,6 @@ repository experiments. The four X references are source-only comparisons.
 ## Subsequent proposed registration
 
 The baseline scan covers A0-A30. After the Nb4-P09 result and overlap review,
-[A31](../../../RQ_Specified/A31_gria1_fibroblast_response/README.md) adds a proposed
+[A31](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/README.md) adds a proposed
 GRIA1 acute-response experiment. Current coverage is 32 questions; this does not
 retroactively count the new question as one of the 31 baseline audit subjects.

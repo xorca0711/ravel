@@ -79,7 +79,7 @@ selected values to explicit artifacts, filters and aggregation rules. Its
 coverage is stated per row; CI does not reproduce all biological claims.
 The archived A16 verifier checks the original Stage 1 artifacts. Later
 [A16 corrections](RQ_Specified/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
-and [A15 normalization corrections](RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md)
+and [A15 normalization corrections](RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md)
 have separate verification records; passing an archive check does not endorse
 superseded interpretations.
 

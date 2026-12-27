@@ -61,6 +61,35 @@ class PathMigrationTests(unittest.TestCase):
         self.assertEqual(within(self.root, 'analysis/run.py', exists=False), self.root/'analysis/run.py')
         self.assertIsNone(resolve_historical(self.root, 'analysis/other.py'))
 
+    def test_retired_question_preserves_legacy_files_and_old_illustrations(self):
+        folder = 'RQ_Specified/A2_example/'
+        retired = 'RQ_Specified/Retired/A2_example/'
+        data, svg = 'tables/result.tsv', 'schematics/hypothesis_v1.svg'
+        self.fixture.write(folder + data, 'value\n3\n')
+        self.fixture.write(folder + svg, self.fixture.guide_xml)
+        # The legacy baseline uses LF while migration hashes are byte-exact.
+        digest = hashlib.sha256(b'value\n3\n').hexdigest()
+        self.fixture.write('analysis/research/legacy_artifacts.json', json.dumps({
+            'artifacts': [{'path': folder + data, 'sha256': digest}]}))
+        self.freeze()
+        for name in (data, svg):
+            self.move(folder + name, retired + name)
+        self.assertEqual(check_registry(self.root, base=self.base), [])
+        self.fixture.write(retired + 'tables/extra.tsv', 'value\n4\n')
+        self.assertTrue(any('Unregistered scientific asset' in err and 'extra.tsv' in err
+                            for err in check_registry(self.root, base=self.base)))
+        self.fixture.write(retired + data, 'value\n5\n')
+        self.assertTrue(any('Migrated file missing or changed' in err
+                            for err in check_registry(self.root, base=self.base)))
+
+    def test_retirement_does_not_authorize_an_unregistered_asset(self):
+        old = 'RQ_Specified/A2_example/extra.tsv'
+        self.fixture.write(old, 'value\n3\n')
+        self.freeze()
+        self.move(old, 'RQ_Specified/Retired/A2_example/extra.tsv')
+        self.assertTrue(any('Unregistered scientific asset change' in err
+                            for err in check_registry(self.root, base=self.base)))
+
     def test_historical_checkout_requires_original_crlf_attributes(self):
         self.freeze()
         self.move('analysis/run.py', 'analysis/canonical/run.py')

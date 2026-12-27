@@ -16,7 +16,7 @@ identifiers the canonical research questions.
 | Nb4-P09 fixed-gene expression transport | Descriptive only | [Donor/assay results](../../../docs/portfolio_extensions/2026-10-07/g2_niche/RESULTS.md) | Separate genes and assay-sensitive joint detection; no sensory function |
 | A11 unique lesion information from improved held-out loss | Not established | [Capacity qualification](../../../docs/portfolio_extensions/2026-10-07/g1_epithelial/RESULTS.md) | Duplicating existing p53 information can match or exceed the gain |
 | A25 regional occupancy and A30 observed-support contrasts | Descriptive only | [Portfolio synthesis](../../../docs/portfolio_extensions/2026-10-07/SYNTHESIS.md) | Region/sex coverage and restricted target populations remain material |
-| A31 GRIA1-dependent acute fibroblast response | Not established | [Proposed experiment](../../../RQ_Specified/A31_gria1_fibroblast_response/README.md) | Registered question and schematic; no functional experiment yet |
+| A31 GRIA1-dependent acute fibroblast response | Not established | [Proposed experiment](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/README.md) | Registered question and schematic; no functional experiment yet |
 
 Read the [portfolio synthesis](SYNTHESIS.md) for the six executed extensions and
 [coverage manifest](COVERAGE.md) for the full paper/RQ audit. The preceding

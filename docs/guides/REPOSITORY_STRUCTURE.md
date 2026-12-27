@@ -3,8 +3,10 @@
 The [question register](../../RESEARCH_QUESTIONS.md) owns the canonical question
 inventory, and the [registry](../../analysis/research/registry.json) binds each
 question to its evidence. New questions develop inside the paper packages.
-[RQ_Specified](../../RQ_Specified/README.md) holds the homes of A0–A36 as the
-earlier working area.
+[RQ_Specified](../../RQ_Specified/README.md) opens with the four carried questions.
+[Waiting on data](../../RQ_Specified/WAITING_ON_DATA.md) lists 17 questions with
+local evidence and eight whose pages point to paper packages. The 16 [retired questions](../../RQ_Specified/Retired/README.md)
+retain their evidence and reopening criteria in a separate directory.
 The [article index](../../Research%20Article/README.md) records reading,
 execution and source eligibility by paper.
 
@@ -16,7 +18,7 @@ protocols, original trial names and immutable run records remain historical evid
 |---|---|---|
 | Repository-wide scientific questions | [RESEARCH_QUESTIONS.md](../../RESEARCH_QUESTIONS.md) | One current register; proposed refinements link to evidence dossiers and source studies |
 | Topic-based navigation | [Biological topic map](RESEARCH_TOPICS.md), with matching RQ/article index tags | Overlapping biological scope; one stable home per owner. Tags are separate from current findings, reading status and execution status. |
-| Question homes | `RQ_Specified/A<id>_<topic>/` | README starts with Organizing Biological Q, then Literature context & visual hypothesis; local context, plan and schematics. Add analysis subdirectories only where work exists; link paper-owned and frozen evidence. |
+| Question homes | `RQ_Specified/A<id>_<topic>/` or `RQ_Specified/Retired/A<id>_<topic>/` | README starts with Organizing Biological Q, then Literature context & visual hypothesis; local context, plan and schematics. Add analysis subdirectories only where work exists; link paper-owned and frozen evidence. |
 | Full scientific argument | `docs/research_dossiers/A<id>.md` | Dossiers retain hypotheses, alternatives and experimental bridges; each links its question home. |
 | Qualitative RQ illustrations | [RQ schematic gallery](../../RQ_Specified/SCHEMATIC_GALLERY.md) and each home’s `schematics/` | Registered qualitative SVG or current matte PNG with provenance; separate from measured-result figures. |
 | Shared question figures | [analysis/figures/rq/README.md](../../analysis/figures/rq/README.md) | Curated gallery/captions; assets, tables and provenance alongside; fresh script-16 runs under `renders/` |
@@ -170,9 +172,9 @@ The move preserves measured results, source records and existing A-series scope.
 
 The subsequent [synthesis](../../Research%20Article/gate2_N1_nabhan_2023/RQ_DERIVATION.md)
 proposes A19–A21 after the paper analyses. Their new plans live under
-`RQ_Specified/A19_fzd_response_reversibility/`,
-`RQ_Specified/A20_fibroblast_fzd_context/` and
-`RQ_Specified/A21_fzd4_capillary_function/`. Earlier analyses stay paper-local.
+`RQ_Specified/Retired/A19_fzd_response_reversibility/`,
+`RQ_Specified/Retired/A20_fibroblast_fzd_context/` and
+`RQ_Specified/Retired/A21_fzd4_capillary_function/`. Earlier analyses stay paper-local.
 N1/N2/N3/N5 combine in A19; N6 and N7 inform A20/A21; N4/N8 remain deferred.
 The older Nb2-RQ1–RQ8 identities remain retired. No A0–A18 scope or C-grade changes.
 
@@ -181,7 +183,7 @@ The older Nb2-RQ1–RQ8 identities remain retired. No A0–A18 scope or C-grade 
 
 The owner subsequently authorized A19 analysis. Its new cross-source context
 results, methods, figure set, scripts and verification live under
-`RQ_Specified/A19_fzd_response_reversibility/`. Prior Nb2 paper analyses remain
+`RQ_Specified/Retired/A19_fzd_response_reversibility/`. Prior Nb2 paper analyses remain
 unchanged in `Research Article/`. The root README retains universal navigation;
 A19 discovery belongs in the question register and question/figure indexes.
 Supporting RNA execution does not imply a completed direct Fzd/fate/reserve test
@@ -196,7 +198,7 @@ the reused cohort comparison is explicitly labelled. Functional Fzd4-dependent
 lineage and maintenance hypotheses remain untested.
 
 The A21 priorities extension is versioned under
-`RQ_Specified/A21_fzd4_capillary_function/extensions/extension_v1/`, with its own
+`RQ_Specified/Retired/A21_fzd4_capillary_function/extensions/extension_v1/`, with its own
 contracts, source provenance, tables, scripts, figures, results and functional
 design. Parent scientific evidence is preserved; revised parent navigation and
 contracts have pre-extension snapshots under the extension metadata/history.

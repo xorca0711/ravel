@@ -11,7 +11,7 @@
 <!-- full-priority-screening-20261103:end -->
 
 **Registration crosswalk — 2 November 2026:** Yd1-P02 now develops as proposed
-[A32](../A32_myeloid_arg1_matrix_epithelial_recovery/README.md). This package retains its historical source plans,
+[A32](../Retired/A32_myeloid_arg1_matrix_epithelial_recovery/README.md). This package retains its historical source plans,
 contracts, runs and outcomes; none is relabelled as an A32 effect. Earlier
 article-local wording below records the pre-registration scope. Wg-P06 substrate
 and routing work remains separately owned.

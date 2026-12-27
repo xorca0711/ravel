@@ -13,7 +13,7 @@ is a reference control. The equal-panel requirement in the earlier revision
 request below is **superseded**, while age/origin/state/current-context matching
 remains a scientific requirement. Matching does not require equal canvas areas.
 
-The registered [A32 SVG](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/schematics/hypothesis_v2.svg)
+The registered [A32 SVG](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/schematics/hypothesis_v2.svg)
 and its local render were inspected. Focal biological compartments and distinct
 outcomes dominate there; the control contrast is compact. Transfer only that
 composition hierarchy into A3, never the ARG1/metabolite pathway or any other

@@ -11,7 +11,7 @@ original checkpoints.
 | Need | Start here |
 |---|---|
 | All public sources: used, screened/rejected, pending and reference-only | [Single source register](DATASETS.md) |
-| Questions and current evidence | [Question homes](../RQ_Specified/README.md), [current findings](../RQ_Specified/README.md#current-questions), [dossiers](research_dossiers/README.md), [registry](../analysis/research/registry.json) |
+| Questions and current evidence | [Question homes](../RQ_Specified/README.md), [waiting on data](../RQ_Specified/WAITING_ON_DATA.md), [retired questions](../RQ_Specified/Retired/README.md), [dossiers](research_dossiers/README.md), [registry](../analysis/research/registry.json) |
 | Related biological topics | [Topic map](guides/RESEARCH_TOPICS.md) |
 | Research articles, reading status and analyses | [Article index](../Research%20Article/README.md) |
 | Current work and handoff | [PROGRESS](../PROGRESS.md), [agent entry point](../AI_CONTEXT.md) |

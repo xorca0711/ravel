@@ -14,7 +14,7 @@ intervals can describe coverage without increasing the number of donors.
   The keratinocyte comparison contains ten donor pairs. WTAP RNA was lower in
   eight. The direction count describes these pairs. An observation during
   active disease leaves persistence after healing unresolved.
-- [A32, myeloid and epithelial recovery](../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/README.md).
+- [A32, myeloid and epithelial recovery](../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/README.md).
   The primary data support 66 of 180 myeloid contrasts, four of 24 fibroblast
   contrasts and none of 84 epithelial contrasts. The last group contains no
   estimate of an epithelial effect.
@@ -45,7 +45,7 @@ claim, identify the family, number of tests, selection history and adjustment
 actually applied. Label a nominal probability as such. For a descriptive
 comparison without a test, give the distribution and denominator.
 
-In [A2](../../RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md),
+In [A2](../../RQ_Specified/Retired/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md),
 the depth-standardized rank correlation was 0.293 across 22 donors
 (nominal p = 0.186). The direction is positive. These data leave the
 strength of coupling uncertain. An equivalence claim would require a

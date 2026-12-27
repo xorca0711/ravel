@@ -118,8 +118,8 @@ exact contrast is already answered remains a targeted novelty-review question.
 ## Worked repair 2: A19 — separate expansion from productive maturation
 
 The [original card](../../../RESEARCH_QUESTIONS.md#a19),
-[current interpretation](../../../RQ_Specified/A19_fzd_response_reversibility/RESULTS.md)
-and [plan](../../../RQ_Specified/A19_fzd_response_reversibility/PLAN.md) already have
+[current interpretation](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/RESULTS.md)
+and [plan](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/PLAN.md) already have
 more biological content than the atlas. Restore it before adding new terms.
 
 **Proposed narrow hypothesis:** in primary AT2-derived organoids retaining an
@@ -156,7 +156,7 @@ the already known general association between Wnt input and cell identity.
 ## Worked repair 3: A20 — retain the actual receptor comparison
 
 This RQ already has a relatively specific
-[narrowed hypothesis](../../../RQ_Specified/A20_fibroblast_fzd_context/NARROWED_HYPOTHESIS.md).
+[narrowed hypothesis](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/NARROWED_HYPOTHESIS.md).
 The repair is to foreground its full biology rather than rewrite it as generic
 "fibroblast support."
 

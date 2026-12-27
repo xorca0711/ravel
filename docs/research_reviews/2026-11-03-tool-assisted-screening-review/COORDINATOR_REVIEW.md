@@ -18,7 +18,7 @@ The technical chat owns versioned code, contracts, source-intake evidence, run o
 
 ## A31 prospective review
 
-The [conditional specification](prerequisites/A31_CONDITIONING_SPEC_V1.md) is cleared before execution. Primary log2-depth width 0.5 and fixed coarse sensitivity width 1.0 use common bins with at least five cells per label; original and retained label counts must each meet the existing 20-cell support floor. The metadata table retains 29 attempted strata, with 14 primary and 15 coarse eligible. A coarse-only result cannot rescue primary failure.
+The [conditional specification](prerequisites/A31_CONDITIONING_SPEC_V1_LINKS.md) is cleared before execution. Primary log2-depth width 0.5 and fixed coarse sensitivity width 1.0 use common bins with at least five cells per label; original and retained label counts must each meet the existing 20-cell support floor. The metadata table retains 29 attempted strata, with 14 primary and 15 coarse eligible. A coarse-only result cannot rescue primary failure.
 
 Observed joint detection minus the product of within-label marginals is a descriptive fixed-margin association. Shared minimum-count overlap weights provide the same depth distribution for both labels. Equal-stratum donor/assay summaries preserve repeated donor identities; no cell-level significance or cross-assay independence follows. All eight partners and unsupported strata remain.
 
@@ -33,7 +33,7 @@ from the original cell primitives: 81,500 checks passed, maximum arithmetic
 difference 1.3877787807814457e-17. This is numerical verification of the same
 data, not biological replication.
 
-The [biological report](../../../RQ_Specified/A31_gria1_fibroblast_response/reports/DEPTH_CONDITIONED_PARTNER_V1_RESULTS.md)
+The [biological report](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/reports/DEPTH_CONDITIONED_PARTNER_V1_RESULTS.md)
 and both PNGs were reviewed. All eight partners, sparse/zero results, opposing
 contexts and the selected common-depth population remain explicit. No uniform
 partner configuration follows. CNIH3 is an exposed exploratory context lead,

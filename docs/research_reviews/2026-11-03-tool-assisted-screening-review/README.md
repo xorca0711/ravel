@@ -32,7 +32,7 @@ A5 source review/display is now complete; bounded A3/A27 source intake continues
 A31's new conditional RNA-context run has passed arithmetic, biological-report
 and figure review. It finds source-dependent partner context, with CNIH3 only
 an exploratory lead; it does not establish a uniform functional receptor
-configuration. [Result](../../../RQ_Specified/A31_gria1_fibroblast_response/reports/DEPTH_CONDITIONED_PARTNER_V1_RESULTS.md).
+configuration. [Result](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/reports/DEPTH_CONDITIONED_PARTNER_V1_RESULTS.md).
 [A12 source intake](A12_SOURCE_INTAKE.md) recovered existing cell-level stores;
 the unresolved issue is the intended biological comparison and label evidence,
 not absence of all cell-level data.

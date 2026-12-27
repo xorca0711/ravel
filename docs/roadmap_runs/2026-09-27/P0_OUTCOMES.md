@@ -14,7 +14,7 @@ The [machine-readable index](rq_outcomes.json) covers every RQ plus the enabling
 |---|---|---|---|
 | A0 | [Frozen 50-gene pilot failed the mature intestinal endpoint; P4 pruned.](../../../RQ_Specified/A0_conserved_epithelial_transition_program/README.md) | Distinct independent branch and independently supported state identities | P2 |
 | A1 | [Direct marks and outcome descriptions exist; no replicated regulatory-to-future-fate link.](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md) | Compatible early feature and later outcome linkage | P3 |
-| A2 | [ITGB6 median -0.938 log2 CPM in 3 readable groups; AREG decrement not established; standardized rho 0.2931, p 0.185637.](../../../RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md) | Independent preparations and source/receiver engagement, protein and controlled presentation | P1/P4 |
+| A2 | [ITGB6 median -0.938 log2 CPM in 3 readable groups; AREG decrement not established; standardized rho 0.2931, p 0.185637.](../../../RQ_Specified/Retired/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md) | Independent preparations and source/receiver engagement, protein and controlled presentation | P1/P4 |
 | A3 | [No standalone test separating prior injury from aging.](../../../RESEARCH_QUESTIONS.md#a3) | Matched injury/sham ages and harvests; tracing for same-cell persistence | P5 |
 | A4 | [Co-detection and Wnt source measurements do not establish sequence.](../../../RESEARCH_QUESTIONS.md#a4) | Reporter history, current activity, washout and ordered response | P5 |
 | A5 | [External 99-gene mean difference +0.735 detection percentage points; 95% CI 0.579 to 0.892.](../../../RQ_Specified/A5_developmental_programme_reuse/README.md) | Independent eligible injury cohort; lineage/function are separate tests | P2 |
@@ -26,9 +26,9 @@ The [machine-readable index](rq_outcomes.json) covers every RQ plus the enabling
 | A11 | [Lesion association positive; relative beyond-shared criterion unresolved at BH q=0.0547.](../../../RQ_Specified/A11_lesion_programme_addition/README.md) | Comparable epithelial states and non-neoplastic injury comparator | P2 |
 | A12 | [Recipient compatibility observations do not demonstrate IL-1 activation.](../../../RESEARCH_QUESTIONS.md#a12) | Matched units, disjoint predictors/endpoints and selective activation evidence | P4 |
 | A12-S1 | [Unassigned cells carry much recovered IL1B RNA; identity and secreted source unresolved.](../../../RESEARCH_QUESTIONS.md#a12) | Independent annotation, ambient/doublet and assignment-confidence evidence | P4 |
-| A13 | [Coverage counted; no joint model fitted.](../../../RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/README.md) | Comparable complete triads and model-specific precision | P4 |
+| A13 | [Coverage counted; no joint model fitted.](../../../RQ_Specified/Retired/A13_fibroblast_beyond_macrophage_il1b/README.md) | Comparable complete triads and model-specific precision | P4 |
 | A14 | [No executed withdrawal/recipient test of either biological hypothesis.](../../../RESEARCH_QUESTIONS.md#a14) | Measured exposure and withdrawal, traced yield, survival and function | P5 |
-| A15 | [Side-branch downstream shift with wide epithelial intervals leaves mediation unresolved.](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/INTERPRETATION_AUDIT_2026-09-27.md) | Eligible selective source/recipient design with active ligand and independent units | P4 |
+| A15 | [Side-branch downstream shift with wide epithelial intervals leaves mediation unresolved.](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/INTERPRETATION_AUDIT_2026-09-27.md) | Eligible selective source/recipient design with active ligand and independent units | P4 |
 
 ## Decision and next package
 

@@ -16,12 +16,12 @@ grades, frozen evidence and the interpretation of unresolved experiments intact.
 | Paper and question indexes | The [nine topics](../../guides/RESEARCH_TOPICS.md) now cover every study. The [roadmap](../../../Research%20Article/ROADMAP.json) retains the original second-round selection alongside all nine entries. Dossiers link to the owning results. |
 | Sources | The [source register](../../DATASETS.md#article-source-updates) gained 107 GEO series and 21 other identifiers from the article folders. All 274 article series returned matching GEO summaries. Fifty appeared in several studies. A shared series needs a sample-level check before a claim of independent replication. |
 | Older sources | Of 302 additional series, 298 returned matching summaries. Four direct GEO records reported private access. The register retains earlier source observations, including a conflicting public listing. |
-| Numerical evidence | Of the 37 questions, 36 were checked at varying depth and [A14](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/README.md) was not checkable, because it lacks eligible source measurements. Selected statistics were recomputed from saved values for 20 questions, eleven more received contrast checks and five received coverage checks. No checked current direction reversed. This leaves untested calculations and source assignments open. [Question coverage and arithmetic](#numerical-evidence). |
+| Numerical evidence | Of the 37 questions, 36 were checked at varying depth and [A14](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/README.md) was not checkable, because it lacks eligible source measurements. Selected statistics were recomputed from saved values for 20 questions, eleven more received contrast checks and five received coverage checks. No checked current direction reversed. This leaves untested calculations and source assignments open. [Question coverage and arithmetic](#numerical-evidence). |
 | Historical links | Ten references in nine frozen documents predate the Gate 4M migration. The [cross-reference table](../../../Research%20Article/README.md#historical-cross-references) maps their five destinations. The original links remain in those documents. |
 
 ## Interpretation corrections and sensitivities
 
-- [A2](../../../RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md).
+- [A2](../../../RQ_Specified/Retired/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md).
   The current register links the correction beside the earlier synthesis.
   A positive, imprecise estimate across 22 donors leaves coupling unresolved.
 - [A22](../../../RQ_Specified/A22_epithelial_identity_niche_response/README.md).

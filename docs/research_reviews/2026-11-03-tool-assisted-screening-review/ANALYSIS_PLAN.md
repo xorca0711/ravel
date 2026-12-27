@@ -45,7 +45,7 @@ CELLxGENE aggregation can contain duplicate cells; preserve source accessions/do
 
 ## 2. A31 — coordinated partner context or marginal detection?
 
-**Existing evidence:** [script](../../../RQ_Specified/A31_gria1_fibroblast_response/scripts/partner_context_v1.py), lines 49–62 and 76–84; [report](../../../RQ_Specified/A31_gria1_fibroblast_response/reports/PARTNER_CONTEXT_V1_RESULTS.md). GRIA1 enrichment persists, partner directions differ, and ten donor/assay rows include repeated people. The script already retains all-cell denominators and matched region/protocol comparisons; those do not need rebuilding.
+**Existing evidence:** [script](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/scripts/partner_context_v1.py), lines 49–62 and 76–84; [report](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/reports/PARTNER_CONTEXT_V1_RESULTS.md). GRIA1 enrichment persists, partner directions differ, and ten donor/assay rows include repeated people. The script already retains all-cell denominators and matched region/protocol comparisons; those do not need rebuilding.
 
 **Biological question:** does any fixed partner share a GRIA1-associated cellular context beyond what marginal abundance and RNA depth predict? Leading threats are detection depth, correlated cell state and source/assay composition, not just missing p-values.
 
@@ -71,7 +71,7 @@ CELLxGENE aggregation can contain duplicate cells; preserve source accessions/do
 
 ## 4. A9 — receptor and negative-regulator RNA in the same recipient cells
 
-**Existing evidence:** [script](../../../RQ_Specified/A9_areg_recipient_competence/scripts/receptor_context_v1.py), lines 37–65; [report](../../../RQ_Specified/A9_areg_recipient_competence/reports/RECEPTOR_CONTEXT_V1_RESULTS.md). The cell primitives retain donor, disease, label, depth and six targets. EGFR and ERRFI1 are lower in all 19 supported myofibroblast-minus-fibroblast comparisons. The existing co-detection endpoint covers only EGFR/ERBB2.
+**Existing evidence:** [script](../../../RQ_Specified/Retired/A9_areg_recipient_competence/scripts/receptor_context_v1.py), lines 37–65; [report](../../../RQ_Specified/Retired/A9_areg_recipient_competence/reports/RECEPTOR_CONTEXT_V1_RESULTS.md). The cell primitives retain donor, disease, label, depth and six targets. EGFR and ERRFI1 are lower in all 19 supported myofibroblast-minus-fibroblast comparisons. The existing co-detection endpoint covers only EGFR/ERBB2.
 
 1. Retain all six genes and existing donors; fix the receptor/feedback pair questions from literature, including EGFR–ERRFI1 and EGFR–LRIG1, before the new pair results. Keep ERBB3/4 as family context, not direct AREG receptors.
 2. Describe whether the marginal receptor/negative-regulator patterns coexist within cells, using depth-conditioned joint versus marginal expectations and donor-level summaries. Avoid a new receptor-minus-feedback score or arbitrary ratio.

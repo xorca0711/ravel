@@ -1,5 +1,27 @@
 # Current project state
 
+## 2026-12-27 — Question folders and biological rationale
+
+[Working priorities](RQ_Specified/README.md) now lists the four carried questions.
+[Waiting on data](RQ_Specified/WAITING_ON_DATA.md) covers 25, including the eight
+pages for A37–A44. The 16 [retired folders](RQ_Specified/Retired/README.md) retain
+their identifiers, evidence and reopening criteria. The [rationale review](docs/research_reviews/2026-12-27-question-rationale/README.md)
+covers all 45 and compares five with the literature. No priority, hypothesis
+or claim grade changed.
+
+The first migration check exposed missing A31/A32 source references and
+different line-ending conventions in the legacy and migration hashes.
+The [file map](analysis/research/path_migrations.json) preserves the original
+references and exact bytes. The first Windows checkout also changed one
+archived A31 specification. After pinning its line endings, 612 files matched
+their expected hashes with automatic conversion both on and off. The check
+against main `db2ee82c` passed. The [A23 check](analysis/scripts/verify_retired_a23.py)
+runs the unchanged verifier in a temporary copy of its recorded layout.
+Review the relocation checks and CI entry point before integration.
+The *Trp53* scoring difference in [A39](docs/research_reviews/2026-12-27-question-rationale/README.md#a39)
+remains unresolved. No external settings changed.
+
+
 ## 2026-12-27 — Question homes for the package-held entries A37–A44
 
 Each package-held question now has a home in
@@ -2312,7 +2334,7 @@ unestimated. Sparse epithelial/later fibroblast support required narrowing to
 myeloid comparisons and young D14 fibroblasts. Source-labelled AM2/AM3 in early
 injury carry the useful Arg1 RNA population lead; their PBS comparisons remain
 unsupported. Late AM1 Arg1 is only 2-5 UMIs per injured mouse, not a maintained
-programme. [Results and three measured figures](RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_CONTEXT_RESULTS_V1.md).
+programme. [Results and three measured figures](RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_CONTEXT_RESULTS_V1.md).
 
 The [coordinator review](docs/research_reviews/2026-11-03-primary-candidate-literature/A32_COORDINATOR_REVIEW.md)
 records independent metadata/arithmetic checks, native-R original-matrix

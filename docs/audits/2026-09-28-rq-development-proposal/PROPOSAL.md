@@ -108,7 +108,7 @@ the nominated supply/presentation explanations. Another RNA correlation cannot
 count as a delivery test. Retain descriptive findings if that distinction remains
 unmeasured.
 
-Evidence: [current interpretation](../../../RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md).
+Evidence: [current interpretation](../../../RQ_Specified/Retired/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md).
 
 <a id="a3"></a>
 ### A3 — distinguish injury history from age and memory
@@ -349,7 +349,7 @@ A nonseparating epithelial RNA panel does not exclude mediation. Do not expand
 that side-branch as a substitute for the parent mechanism; retain proposed/blocked
 status when its inputs are absent.
 
-Evidence: [rationale](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/RATIONALE.md) and [erratum](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md).
+Evidence: [rationale](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/RATIONALE.md) and [erratum](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md).
 
 <a id="a16"></a>
 ### A16 — repair the explanatory argument first

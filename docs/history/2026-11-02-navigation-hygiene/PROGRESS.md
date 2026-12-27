@@ -2143,7 +2143,7 @@ preserved. The agent did not perform the merge.
 - [All-paper/RQ/candidate coverage and pipeline](../../portfolio_extensions/2026-10-07/README.md)
 - [Return checklist](../../portfolio_extensions/2026-10-07/RETURN_CHECKLIST.md)
 - [Validation](../../portfolio_extensions/2026-10-07/VALIDATION.md)
-- [Proposed A31 and schematic](../../../RQ_Specified/A31_gria1_fibroblast_response/README.md)
+- [Proposed A31 and schematic](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/README.md)
 
 ## Completed
 

@@ -19,7 +19,7 @@ retention decision or a claim that uncertain evidence is random noise.
 | A0 | The frozen cross-tissue transfer failed its intended ordering; an independent mapping rationale would be needed for a new question. Retuning the failed target cannot rescue that result. | [Transfer result](../../../RQ_Specified/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md) |
 | A11 | Lesion association survives as its own observation; duplicate-feature improvement undermines the distinct-information interpretation without selecting p53 as the mechanism. | [Association/capacity distinction](../../portfolio_extensions/2026-10-07/g1_epithelial/RESULTS.md#a11-lower-log-loss-does-not-establish-distinct-residual-information) |
 | A22 | A focal published NKX2-1 result does not rescue failed broad identity-predictor transfer. Concurrent measurements, whole-screen normalization and source/recipient uncertainty bound the interpretation. | [Current predictor report](../../../RQ_Specified/A22_epithelial_identity_niche_response/reports/identity_amount_v2/RESULTS.md) |
-| A23 | The single-case external marker pattern is unfavorable and transporter compensation unsupported. Entry versus residence remains an unmeasured timing distinction. | [External result](../../../RQ_Specified/A23_slc34a2_transition_homeostasis/reports/external_pilot_v2/RESULTS.md) |
+| A23 | The single-case external marker pattern is unfavorable and transporter compensation unsupported. Entry versus residence remains an unmeasured timing distinction. | [External result](../../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/reports/external_pilot_v2/RESULTS.md) |
 
 ## Figures and preservation
 

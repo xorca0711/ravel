@@ -13,7 +13,7 @@ It can help select a recipient origin/state for the published NRG1 identity-
 stability comparison. Lin's perturbation source values remain unavailable;
 this branch cannot reproduce that effect or explain the closed IL-1 pilot.
 
-The technical assignment reuses [A19's existing intake](../../../RQ_Specified/A19_fzd_response_reversibility/EXTERNAL_EVIDENCE.md)
+The technical assignment reuses [A19's existing intake](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/EXTERNAL_EVIDENCE.md)
 for GSE150068/GSE150247. Original counts, source annotations and actual sample/
 donor relationships must support the reported comparison. A source-library
 description may be useful without donor inference. Receptor RNA must not define

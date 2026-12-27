@@ -5,7 +5,7 @@ import pathlib
 import tempfile
 import unittest
 ROOT=pathlib.Path(__file__).resolve().parents[2]
-PATH=ROOT/'RQ_Specified/A23_slc34a2_transition_homeostasis/scripts/02_external_pilot.py'
+PATH=ROOT/'RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/scripts/02_external_pilot.py'
 SPEC=importlib.util.spec_from_file_location('a23_external',PATH)
 MOD=importlib.util.module_from_spec(SPEC);SPEC.loader.exec_module(MOD)
 class A23ExternalTests(unittest.TestCase):

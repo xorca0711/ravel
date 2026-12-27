@@ -74,9 +74,9 @@ not an additional generated plot. S1/F1 provide source audits, S5 integrates
 published functional evidence, and F3 specifies measurements; those stages
 did not generate further measured figures.
 
-The existing [A33 illustration](../../RQ_Specified/A33_ezh2_tigit_areg_output/README.md),
+The existing [A33 illustration](../../RQ_Specified/Retired/A33_ezh2_tigit_areg_output/README.md),
 [A34 illustration](../../RQ_Specified/A34_ezh2_ccr2_movement_fitness/README.md) and
-[A35 illustration](../../RQ_Specified/A35_treg_igfbp4_source_igf_response/README.md)
+[A35 illustration](../../RQ_Specified/Retired/A35_treg_igfbp4_source_igf_response/README.md)
 show proposed comparisons. They are retained in their RQ homes and are not
 Wang experimental results. The [Bockman review](BOCKMAN_FULL_READ_20261112.md)
 is a literature review; locally rendered publisher figure pages are reading

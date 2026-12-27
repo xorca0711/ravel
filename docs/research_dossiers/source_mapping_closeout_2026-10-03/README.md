@@ -80,7 +80,7 @@ The detailed authority is the [seven-question outcome audit](../followup_2026-10
 with [current Rochelle qualification](../continuation_2026-10-03/SOURCE_LINKAGE.md),
 [support-workbook locators](../packages_2026-10-03/SOURCES.md#rochelle-supporting-data-inspection),
 [proposed A4 denominator refinement](../continuation_2026-10-03/PACKAGE_REVIEW.md)
-and [A21 recovered-source audit](../../../RQ_Specified/A21_fzd4_capillary_function/extensions/extension_v1/SOURCES.md).
+and [A21 recovered-source audit](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/extensions/extension_v1/SOURCES.md).
 Older availability failures superseded by these reports are not reopened.
 
 ## Completion boundary and future intake

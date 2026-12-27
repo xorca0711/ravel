@@ -253,7 +253,7 @@ other sentinels are often zero or assay-dependent. These are shared-donor
 contexts, not ten independent people. The report correctly avoids absence,
 assembly or functional-response claims. A uniform partner programme is not
 supported; the focused GRIA1-associated context remains a candidate.
-[Report](../../../RQ_Specified/A31_gria1_fibroblast_response/reports/PARTNER_CONTEXT_V1_RESULTS.md).
+[Report](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/reports/PARTNER_CONTEXT_V1_RESULTS.md).
 
 ### A9 numerical verification
 
@@ -268,7 +268,7 @@ donor pairs: EGFR and ERRFI1 are lower in Myofibroblast in all 19; other targets
 have mixed directions. The report correctly retains the old 7/22 complex
 failure and avoids competence, AREG-dependence or feedback-function inference.
 The biological report is also cleared for integration.
-[Report](../../../RQ_Specified/A9_areg_recipient_competence/reports/RECEPTOR_CONTEXT_V1_RESULTS.md).
+[Report](../../../RQ_Specified/Retired/A9_areg_recipient_competence/reports/RECEPTOR_CONTEXT_V1_RESULTS.md).
 
 ### A8 numerical verification
 

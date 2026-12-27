@@ -112,16 +112,16 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A2_areg_source_delivery/LITERATURE_CONTEXT.md](../../../RQ_Specified/A2_areg_source_delivery/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A2_areg_source_delivery/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A2_areg_source_delivery/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A2.md](../../research_dossiers/A2.md)
-- [Entrypoint: RQ_Specified/A2_areg_source_delivery/README.md](../../../RQ_Specified/A2_areg_source_delivery/README.md)
-- [Schematic: RQ_Specified/A2_areg_source_delivery/schematics/hypothesis_v2.svg](../../../RQ_Specified/A2_areg_source_delivery/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A2_areg_source_delivery/README.md](../../../RQ_Specified/Retired/A2_areg_source_delivery/README.md)
+- [Schematic: RQ_Specified/A2_areg_source_delivery/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A2_areg_source_delivery/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a2](../../../RESEARCH_QUESTIONS.md#a2)
-- [Current evidence: RQ_Specified/A2_areg_source_delivery/README.md](../../../RQ_Specified/A2_areg_source_delivery/README.md)
-- [Current evidence: RQ_Specified/A2_areg_source_delivery/reports/LEG2_DEPTH_STANDARDISED_RESULTS.md](../../../RQ_Specified/A2_areg_source_delivery/reports/LEG2_DEPTH_STANDARDISED_RESULTS.md)
-- [Current evidence: RQ_Specified/A2_areg_source_delivery/reports/STAGE3_LEG1_RESULTS.md](../../../RQ_Specified/A2_areg_source_delivery/reports/STAGE3_LEG1_RESULTS.md)
-- [Current evidence: RQ_Specified/A2_areg_source_delivery/reports/STAGE4_LEG2_RESULTS.md](../../../RQ_Specified/A2_areg_source_delivery/reports/STAGE4_LEG2_RESULTS.md)
-- [Current evidence: RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md](../../../RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md)
+- [Current evidence: RQ_Specified/A2_areg_source_delivery/README.md](../../../RQ_Specified/Retired/A2_areg_source_delivery/README.md)
+- [Current evidence: RQ_Specified/A2_areg_source_delivery/reports/LEG2_DEPTH_STANDARDISED_RESULTS.md](../../../RQ_Specified/Retired/A2_areg_source_delivery/reports/LEG2_DEPTH_STANDARDISED_RESULTS.md)
+- [Current evidence: RQ_Specified/A2_areg_source_delivery/reports/STAGE3_LEG1_RESULTS.md](../../../RQ_Specified/Retired/A2_areg_source_delivery/reports/STAGE3_LEG1_RESULTS.md)
+- [Current evidence: RQ_Specified/A2_areg_source_delivery/reports/STAGE4_LEG2_RESULTS.md](../../../RQ_Specified/Retired/A2_areg_source_delivery/reports/STAGE4_LEG2_RESULTS.md)
+- [Current evidence: RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md](../../../RQ_Specified/Retired/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md)
 - [Current evidence: docs/research_dossiers/qualification_2026-10-03/RESULTS.md](../../research_dossiers/qualification_2026-10-03/RESULTS.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/NOVELTY.md](../../research_dossiers/followup_2026-10-03/NOVELTY.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/METADATA.md](../../research_dossiers/followup_2026-10-03/METADATA.md)
@@ -543,13 +543,13 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/LITERATURE_CONTEXT.md](../../../RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A13_fibroblast_beyond_macrophage_il1b/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A13.md](../../research_dossiers/A13.md)
-- [Entrypoint: RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/README.md](../../../RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/README.md)
-- [Schematic: RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/schematics/hypothesis_v2.svg](../../../RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/README.md](../../../RQ_Specified/Retired/A13_fibroblast_beyond_macrophage_il1b/README.md)
+- [Schematic: RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A13_fibroblast_beyond_macrophage_il1b/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a13](../../../RESEARCH_QUESTIONS.md#a13)
-- [Current evidence: RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/README.md](../../../RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/README.md)
-- [Current evidence: RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/reports/COVERAGE_RESULTS.md](../../../RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/reports/COVERAGE_RESULTS.md)
+- [Current evidence: RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/README.md](../../../RQ_Specified/Retired/A13_fibroblast_beyond_macrophage_il1b/README.md)
+- [Current evidence: RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/reports/COVERAGE_RESULTS.md](../../../RQ_Specified/Retired/A13_fibroblast_beyond_macrophage_il1b/reports/COVERAGE_RESULTS.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/NOVELTY.md](../../research_dossiers/followup_2026-10-03/NOVELTY.md)
 - [Current evidence: docs/research_dossiers/capabilities_2026-10-03/README.md](../../research_dossiers/capabilities_2026-10-03/README.md)
 - [Current evidence: docs/portfolio_extensions/2026-10-07/g1_epithelial/AUDIT.md](../../portfolio_extensions/2026-10-07/g1_epithelial/AUDIT.md)
@@ -580,12 +580,12 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A14_withdrawal_recovery_and_reception/LITERATURE_CONTEXT.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A14_withdrawal_recovery_and_reception/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A14.md](../../research_dossiers/A14.md)
-- [Entrypoint: RQ_Specified/A14_withdrawal_recovery_and_reception/README.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/README.md)
-- [Schematic: RQ_Specified/A14_withdrawal_recovery_and_reception/schematics/hypothesis_v2.svg](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A14_withdrawal_recovery_and_reception/README.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/README.md)
+- [Schematic: RQ_Specified/A14_withdrawal_recovery_and_reception/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a14](../../../RESEARCH_QUESTIONS.md#a14)
-- [Current evidence: RQ_Specified/A14_withdrawal_recovery_and_reception/README.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/README.md)
+- [Current evidence: RQ_Specified/A14_withdrawal_recovery_and_reception/README.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/README.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/NOVELTY.md](../../research_dossiers/followup_2026-10-03/NOVELTY.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/OUTCOMES.md](../../research_dossiers/followup_2026-10-03/OUTCOMES.md)
 - [Current evidence: docs/research_dossiers/capabilities_2026-10-03/README.md](../../research_dossiers/capabilities_2026-10-03/README.md)
@@ -619,13 +619,13 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A15_epithelial_integrin_tgfb_activation/LITERATURE_CONTEXT.md](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A15_epithelial_integrin_tgfb_activation/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A15.md](../../research_dossiers/A15.md)
-- [Entrypoint: RQ_Specified/A15_epithelial_integrin_tgfb_activation/README.md](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/README.md)
-- [Schematic: RQ_Specified/A15_epithelial_integrin_tgfb_activation/schematics/hypothesis_v2.svg](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A15_epithelial_integrin_tgfb_activation/README.md](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/README.md)
+- [Schematic: RQ_Specified/A15_epithelial_integrin_tgfb_activation/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a15](../../../RESEARCH_QUESTIONS.md#a15)
-- [Current evidence: RQ_Specified/A15_epithelial_integrin_tgfb_activation/README.md](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/README.md)
-- [Current evidence: RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_RESULTS.md](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_RESULTS.md)
+- [Current evidence: RQ_Specified/A15_epithelial_integrin_tgfb_activation/README.md](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/README.md)
+- [Current evidence: RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_RESULTS.md](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_RESULTS.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/NOVELTY.md](../../research_dossiers/followup_2026-10-03/NOVELTY.md)
 - [Current evidence: docs/research_dossiers/capabilities_2026-10-03/README.md](../../research_dossiers/capabilities_2026-10-03/README.md)
 - [Current evidence: docs/portfolio_extensions/2026-10-07/g2_niche/AUDIT.md](../../portfolio_extensions/2026-10-07/g2_niche/AUDIT.md)
@@ -767,13 +767,13 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A19_fzd_response_reversibility/LITERATURE_CONTEXT.md](../../../RQ_Specified/A19_fzd_response_reversibility/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A19_fzd_response_reversibility/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A19.md](../../research_dossiers/A19.md)
-- [Entrypoint: RQ_Specified/A19_fzd_response_reversibility/README.md](../../../RQ_Specified/A19_fzd_response_reversibility/README.md)
-- [Schematic: RQ_Specified/A19_fzd_response_reversibility/schematics/hypothesis_v2.svg](../../../RQ_Specified/A19_fzd_response_reversibility/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A19_fzd_response_reversibility/README.md](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/README.md)
+- [Schematic: RQ_Specified/A19_fzd_response_reversibility/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a19](../../../RESEARCH_QUESTIONS.md#a19)
-- [Current evidence: RQ_Specified/A19_fzd_response_reversibility/README.md](../../../RQ_Specified/A19_fzd_response_reversibility/README.md)
-- [Current evidence: RQ_Specified/A19_fzd_response_reversibility/RESULTS.md](../../../RQ_Specified/A19_fzd_response_reversibility/RESULTS.md)
+- [Current evidence: RQ_Specified/A19_fzd_response_reversibility/README.md](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/README.md)
+- [Current evidence: RQ_Specified/A19_fzd_response_reversibility/RESULTS.md](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/RESULTS.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/NOVELTY.md](../../research_dossiers/followup_2026-10-03/NOVELTY.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/OUTCOMES.md](../../research_dossiers/followup_2026-10-03/OUTCOMES.md)
 - [Current evidence: docs/research_dossiers/capabilities_2026-10-03/README.md](../../research_dossiers/capabilities_2026-10-03/README.md)
@@ -807,14 +807,14 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A20_fibroblast_fzd_context/LITERATURE_CONTEXT.md](../../../RQ_Specified/A20_fibroblast_fzd_context/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A20_fibroblast_fzd_context/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A20.md](../../research_dossiers/A20.md)
-- [Entrypoint: RQ_Specified/A20_fibroblast_fzd_context/README.md](../../../RQ_Specified/A20_fibroblast_fzd_context/README.md)
-- [Schematic: RQ_Specified/A20_fibroblast_fzd_context/schematics/hypothesis_v2.svg](../../../RQ_Specified/A20_fibroblast_fzd_context/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A20_fibroblast_fzd_context/README.md](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/README.md)
+- [Schematic: RQ_Specified/A20_fibroblast_fzd_context/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a20](../../../RESEARCH_QUESTIONS.md#a20)
-- [Current evidence: RQ_Specified/A20_fibroblast_fzd_context/README.md](../../../RQ_Specified/A20_fibroblast_fzd_context/README.md)
-- [Current evidence: RQ_Specified/A20_fibroblast_fzd_context/RESULTS.md](../../../RQ_Specified/A20_fibroblast_fzd_context/RESULTS.md)
-- [Current evidence: RQ_Specified/A20_fibroblast_fzd_context/NARROWED_HYPOTHESIS.md](../../../RQ_Specified/A20_fibroblast_fzd_context/NARROWED_HYPOTHESIS.md)
+- [Current evidence: RQ_Specified/A20_fibroblast_fzd_context/README.md](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/README.md)
+- [Current evidence: RQ_Specified/A20_fibroblast_fzd_context/RESULTS.md](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/RESULTS.md)
+- [Current evidence: RQ_Specified/A20_fibroblast_fzd_context/NARROWED_HYPOTHESIS.md](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/NARROWED_HYPOTHESIS.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/NOVELTY.md](../../research_dossiers/followup_2026-10-03/NOVELTY.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/OUTCOMES.md](../../research_dossiers/followup_2026-10-03/OUTCOMES.md)
 - [Current evidence: docs/research_dossiers/capabilities_2026-10-03/README.md](../../research_dossiers/capabilities_2026-10-03/README.md)
@@ -847,13 +847,13 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A21_fzd4_capillary_function/LITERATURE_CONTEXT.md](../../../RQ_Specified/A21_fzd4_capillary_function/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A21_fzd4_capillary_function/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A21.md](../../research_dossiers/A21.md)
-- [Entrypoint: RQ_Specified/A21_fzd4_capillary_function/README.md](../../../RQ_Specified/A21_fzd4_capillary_function/README.md)
-- [Schematic: RQ_Specified/A21_fzd4_capillary_function/schematics/hypothesis_v2.svg](../../../RQ_Specified/A21_fzd4_capillary_function/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A21_fzd4_capillary_function/README.md](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/README.md)
+- [Schematic: RQ_Specified/A21_fzd4_capillary_function/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a21](../../../RESEARCH_QUESTIONS.md#a21)
-- [Current evidence: RQ_Specified/A21_fzd4_capillary_function/README.md](../../../RQ_Specified/A21_fzd4_capillary_function/README.md)
-- [Current evidence: RQ_Specified/A21_fzd4_capillary_function/RESULTS.md](../../../RQ_Specified/A21_fzd4_capillary_function/RESULTS.md)
+- [Current evidence: RQ_Specified/A21_fzd4_capillary_function/README.md](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/README.md)
+- [Current evidence: RQ_Specified/A21_fzd4_capillary_function/RESULTS.md](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/RESULTS.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/NOVELTY.md](../../research_dossiers/followup_2026-10-03/NOVELTY.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/OUTCOMES.md](../../research_dossiers/followup_2026-10-03/OUTCOMES.md)
 - [Current evidence: docs/research_dossiers/capabilities_2026-10-03/README.md](../../research_dossiers/capabilities_2026-10-03/README.md)
@@ -926,14 +926,14 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A23_slc34a2_transition_homeostasis/LITERATURE_CONTEXT.md](../../../RQ_Specified/A23_slc34a2_transition_homeostasis/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A23_slc34a2_transition_homeostasis/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A23.md](../../research_dossiers/A23.md)
-- [Entrypoint: RQ_Specified/A23_slc34a2_transition_homeostasis/README.md](../../../RQ_Specified/A23_slc34a2_transition_homeostasis/README.md)
-- [Schematic: RQ_Specified/A23_slc34a2_transition_homeostasis/schematics/hypothesis_v2.svg](../../../RQ_Specified/A23_slc34a2_transition_homeostasis/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A23_slc34a2_transition_homeostasis/README.md](../../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/README.md)
+- [Schematic: RQ_Specified/A23_slc34a2_transition_homeostasis/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a23](../../../RESEARCH_QUESTIONS.md#a23)
-- [Current evidence: RQ_Specified/A23_slc34a2_transition_homeostasis/README.md](../../../RQ_Specified/A23_slc34a2_transition_homeostasis/README.md)
-- [Current evidence: RQ_Specified/A23_slc34a2_transition_homeostasis/reports/external_pilot_v2/RESULTS.md](../../../RQ_Specified/A23_slc34a2_transition_homeostasis/reports/external_pilot_v2/RESULTS.md)
-- [Current evidence: RQ_Specified/A23_slc34a2_transition_homeostasis/reports/transporter_context_v1/RESULTS.md](../../../RQ_Specified/A23_slc34a2_transition_homeostasis/reports/transporter_context_v1/RESULTS.md)
+- [Current evidence: RQ_Specified/A23_slc34a2_transition_homeostasis/README.md](../../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/README.md)
+- [Current evidence: RQ_Specified/A23_slc34a2_transition_homeostasis/reports/external_pilot_v2/RESULTS.md](../../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/reports/external_pilot_v2/RESULTS.md)
+- [Current evidence: RQ_Specified/A23_slc34a2_transition_homeostasis/reports/transporter_context_v1/RESULTS.md](../../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/reports/transporter_context_v1/RESULTS.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/NOVELTY.md](../../research_dossiers/followup_2026-10-03/NOVELTY.md)
 - [Current evidence: docs/research_dossiers/capabilities_2026-10-03/README.md](../../research_dossiers/capabilities_2026-10-03/README.md)
 - [Current evidence: docs/portfolio_extensions/2026-10-07/g1_epithelial/AUDIT.md](../../portfolio_extensions/2026-10-07/g1_epithelial/AUDIT.md)
@@ -1131,10 +1131,10 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A28_th17_arm_asymmetry/LITERATURE_CONTEXT.md](../../../RQ_Specified/A28_th17_arm_asymmetry/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A28_th17_arm_asymmetry/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A28_th17_arm_asymmetry/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A28.md](../../research_dossiers/A28.md)
-- [Entrypoint: RQ_Specified/A28_th17_arm_asymmetry/README.md](../../../RQ_Specified/A28_th17_arm_asymmetry/README.md)
-- [Schematic: RQ_Specified/A28_th17_arm_asymmetry/schematics/hypothesis_v2.svg](../../../RQ_Specified/A28_th17_arm_asymmetry/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A28_th17_arm_asymmetry/README.md](../../../RQ_Specified/Retired/A28_th17_arm_asymmetry/README.md)
+- [Schematic: RQ_Specified/A28_th17_arm_asymmetry/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A28_th17_arm_asymmetry/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a28](../../../RESEARCH_QUESTIONS.md#a28)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/Q1_arm_asymmetry.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/Q1_arm_asymmetry.md)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/R1_RESULTS.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/R1_RESULTS.md)
@@ -1143,8 +1143,8 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/METADATA_PHENOTYPES_RESULTS.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/METADATA_PHENOTYPES_RESULTS.md)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/OVERLAP_MATRIX.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/OVERLAP_MATRIX.md)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/SOURCES_AND_GROUNDING.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/SOURCES_AND_GROUNDING.md)
-- [Current evidence: RQ_Specified/A28_th17_arm_asymmetry/README.md](../../../RQ_Specified/A28_th17_arm_asymmetry/README.md)
-- [Current evidence: RQ_Specified/A28_th17_arm_asymmetry/PLAN.md](../../../RQ_Specified/A28_th17_arm_asymmetry/PLAN.md)
+- [Current evidence: RQ_Specified/A28_th17_arm_asymmetry/README.md](../../../RQ_Specified/Retired/A28_th17_arm_asymmetry/README.md)
+- [Current evidence: RQ_Specified/A28_th17_arm_asymmetry/PLAN.md](../../../RQ_Specified/Retired/A28_th17_arm_asymmetry/PLAN.md)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/CORRECTIONS_2026-10-07.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/CORRECTIONS_2026-10-07.md)
 - [Current evidence: docs/portfolio_extensions/2026-10-07/g3_immune/STATUS_LEDGER.md](../../portfolio_extensions/2026-10-07/g3_immune/STATUS_LEDGER.md)
 
@@ -1180,10 +1180,10 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A29_pgam_effector_mechanism/LITERATURE_CONTEXT.md](../../../RQ_Specified/A29_pgam_effector_mechanism/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A29_pgam_effector_mechanism/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A29_pgam_effector_mechanism/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A29.md](../../research_dossiers/A29.md)
-- [Entrypoint: RQ_Specified/A29_pgam_effector_mechanism/README.md](../../../RQ_Specified/A29_pgam_effector_mechanism/README.md)
-- [Schematic: RQ_Specified/A29_pgam_effector_mechanism/schematics/hypothesis_v2.svg](../../../RQ_Specified/A29_pgam_effector_mechanism/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A29_pgam_effector_mechanism/README.md](../../../RQ_Specified/Retired/A29_pgam_effector_mechanism/README.md)
+- [Schematic: RQ_Specified/A29_pgam_effector_mechanism/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A29_pgam_effector_mechanism/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a29](../../../RESEARCH_QUESTIONS.md#a29)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/Q2_biosynthetic_demand.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/Q2_biosynthetic_demand.md)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/E3_RESULTS.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/E3_RESULTS.md)
@@ -1192,8 +1192,8 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/branches/P02_serine_one_carbon_direction.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/branches/P02_serine_one_carbon_direction.md)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/LITERATURE_UPDATE.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/LITERATURE_UPDATE.md)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/OVERLAP_MATRIX.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/OVERLAP_MATRIX.md)
-- [Current evidence: RQ_Specified/A29_pgam_effector_mechanism/README.md](../../../RQ_Specified/A29_pgam_effector_mechanism/README.md)
-- [Current evidence: RQ_Specified/A29_pgam_effector_mechanism/PLAN.md](../../../RQ_Specified/A29_pgam_effector_mechanism/PLAN.md)
+- [Current evidence: RQ_Specified/A29_pgam_effector_mechanism/README.md](../../../RQ_Specified/Retired/A29_pgam_effector_mechanism/README.md)
+- [Current evidence: RQ_Specified/A29_pgam_effector_mechanism/PLAN.md](../../../RQ_Specified/Retired/A29_pgam_effector_mechanism/PLAN.md)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/CORRECTIONS_2026-10-07.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/CORRECTIONS_2026-10-07.md)
 - [Current evidence: docs/portfolio_extensions/2026-10-07/g3_immune/STATUS_LEDGER.md](../../portfolio_extensions/2026-10-07/g3_immune/STATUS_LEDGER.md)
 
@@ -1273,13 +1273,13 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A31_gria1_fibroblast_response/LITERATURE_CONTEXT.md](../../../RQ_Specified/A31_gria1_fibroblast_response/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A31_gria1_fibroblast_response/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A31.md](../../research_dossiers/A31.md)
-- [Entrypoint: RQ_Specified/A31_gria1_fibroblast_response/README.md](../../../RQ_Specified/A31_gria1_fibroblast_response/README.md)
-- [Schematic: RQ_Specified/A31_gria1_fibroblast_response/schematics/hypothesis_v1.svg](../../../RQ_Specified/A31_gria1_fibroblast_response/schematics/hypothesis_v1.svg)
+- [Entrypoint: RQ_Specified/A31_gria1_fibroblast_response/README.md](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/README.md)
+- [Schematic: RQ_Specified/A31_gria1_fibroblast_response/schematics/hypothesis_v1.svg](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/schematics/hypothesis_v1.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a31](../../../RESEARCH_QUESTIONS.md#a31)
-- [Current evidence: RQ_Specified/A31_gria1_fibroblast_response/README.md](../../../RQ_Specified/A31_gria1_fibroblast_response/README.md)
-- [Current evidence: RQ_Specified/A31_gria1_fibroblast_response/PLAN.md](../../../RQ_Specified/A31_gria1_fibroblast_response/PLAN.md)
+- [Current evidence: RQ_Specified/A31_gria1_fibroblast_response/README.md](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/README.md)
+- [Current evidence: RQ_Specified/A31_gria1_fibroblast_response/PLAN.md](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/PLAN.md)
 - [Current evidence: docs/portfolio_extensions/2026-10-07/g2_niche/RESULTS.md](../../portfolio_extensions/2026-10-07/g2_niche/RESULTS.md)
 - [Current evidence: docs/portfolio_extensions/2026-10-07/g2_niche/NEW_QUESTION_CANDIDATE.md](../../portfolio_extensions/2026-10-07/g2_niche/NEW_QUESTION_CANDIDATE.md)
 - [Current evidence: docs/portfolio_extensions/2026-10-07/g2_niche/AUDIT.md](../../portfolio_extensions/2026-10-07/g2_niche/AUDIT.md)
@@ -1314,14 +1314,14 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/LITERATURE_CONTEXT.md](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A32.md](../../research_dossiers/A32.md)
-- [Entrypoint: RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/README.md](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/README.md)
-- [Schematic: RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/schematics/hypothesis_v2.svg](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/README.md](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/README.md)
+- [Schematic: RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a32](../../../RESEARCH_QUESTIONS.md#a32)
-- [Current evidence: RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/README.md](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/README.md)
-- [Current evidence: RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/PLAN.md](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/PLAN.md)
-- [Current evidence: RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/LITERATURE_CONTEXT.md](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/LITERATURE_CONTEXT.md)
+- [Current evidence: RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/README.md](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/README.md)
+- [Current evidence: RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/PLAN.md](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/PLAN.md)
+- [Current evidence: RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/LITERATURE_CONTEXT.md)
 - [Current evidence: docs/audits/2026-11-02-navigation-hygiene/RQ_ASSESSMENT.md](../2026-11-02-navigation-hygiene/RQ_ASSESSMENT.md)
 - [Current evidence: RQ_Specified/Yadav_followups_20261031/RQ3_MATRIX_AND_REPAIR.md](../../../RQ_Specified/Yadav_followups_20261031/RQ3_MATRIX_AND_REPAIR.md)
 - [Current evidence: RQ_Specified/Yadav_followups_20261031/T0_RESULTS.md](../../../RQ_Specified/Yadav_followups_20261031/T0_RESULTS.md)

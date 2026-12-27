@@ -132,11 +132,11 @@ independent biological units in either branch.
 
 ### R5 — P2: A14's H1 decision accepts the opposite of its directional hypothesis
 
-[RATIONALE.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/RATIONALE.md),
+[RATIONALE.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/RATIONALE.md),
 lines 25–26, hypothesizes that longer exposure **reduces** mature recovery.
 Lines 52–54 accept "a recovery difference" as support. The same rule is encoded in
-[PLAN.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/PLAN.md), line 42,
-and [a14_question_contract.json](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/config/a14_question_contract.json),
+[PLAN.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/PLAN.md), line 42,
+and [a14_question_contract.json](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/config/a14_question_contract.json),
 line 42.
 
 As written, greater recovery after longer exposure would also be counted as
@@ -150,7 +150,7 @@ interpretation checks.
 
 ### R6 — P2: Separate A14 decisions do not require a blanket ban on joint designs
 
-[RATIONALE.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/RATIONALE.md),
+[RATIONALE.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/RATIONALE.md),
 lines 90–98, says a single factorial would confound the two questions.
 The JSON contract, line 66, prohibits combining them into one experiment.
 
@@ -166,9 +166,9 @@ assess any proposed joint design for its actual identifiability and replication.
 
 ### R7 — P2: A14 rules out existing data without establishing their absence
 
-[README.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/README.md),
+[README.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/README.md),
 lines 78–79, says the gap is not a dataset that might exist somewhere, and
-[PLAN.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/PLAN.md),
+[PLAN.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/PLAN.md),
 lines 112–114, makes the next step a capability question rather than a data-search
 question. The same plan explicitly states that no public-archive search under the
 eligibility conditions has been performed.

@@ -1,6 +1,6 @@
 # TIGIT–PRDM1: genotype-dependent inducible output
 
-**Current development owner (7 November): [A33](../../../RQ_Specified/A33_ezh2_tigit_areg_output/README.md).**
+**Current development owner (7 November): [A33](../../../RQ_Specified/Retired/A33_ezh2_tigit_areg_output/README.md).**
 This article-local card retains its earlier design checkpoint. The new home integrates
 the executed RNA result and [reframing/literature correction](../rq_derivation/README.md).
 The older proposal below is not the current instruction to execute.

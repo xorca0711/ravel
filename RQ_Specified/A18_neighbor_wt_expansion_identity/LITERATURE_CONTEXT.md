@@ -18,6 +18,12 @@ Mutant epithelial context can affect neighbouring wild-type cells. That motivate
 
 Sources above reuse the named review unless the update ledger explicitly records a fresh inspection. Published-source evidence and reanalysis of the same material are not independent replication.
 
+**27 December 2026.** [England et al. (2025)](https://doi.org/10.1016/j.stem.2025.01.011) already
+reported larger nearby wild-type clones (Fig. 5G–J) and no corresponding
+distance pattern in pro-Sftpc loss at their resolution (Fig. 6E–F). Ravel
+reuses those observations. The unstable marker slopes limit the case for
+separate mechanisms. [Comparison with the published result](../../docs/research_reviews/2026-12-27-question-rationale/README.md#a18).
+
 ## Repository observation
 
 The exposed pooled-pair analysis measures WT-neighbor size and the pro-Sftpc-negative fraction, an identity-loss proxy. Size-gradient separation from homeostatic references holds at one and two weeks under both original and dense-bin estimators; four-week separation depends on the estimator. Identity-loss distance slopes have inconsistent signs, which does not demonstrate distance independence. Log-size/logit-fraction sensitivity and declining distal occupancy remain relevant, but the two transformed slopes are not biologically interchangeable. Spatial rows lack verified mouse/clone/pair linkage and may repeat neighbors; separate mouse-indexed arrays cannot be joined to these rows by assumption.

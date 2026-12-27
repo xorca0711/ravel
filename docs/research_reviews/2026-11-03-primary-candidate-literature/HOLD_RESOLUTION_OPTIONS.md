@@ -5,7 +5,7 @@ This is source recovery and proposed follow-through, not a new numerical run,
 canonical hypothesis amendment or scientific acceptance. Existing frozen results
 and the [six-job ledger](EXECUTION_LEDGER.md) remain unchanged.
 
-**Subsequent approved execution:** the [A32 public-cohort screen](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_CONTEXT_RESULTS_V1.md)
+**Subsequent approved execution:** the [A32 public-cohort screen](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_CONTEXT_RESULTS_V1.md)
 has now run. Sparse epithelial and later fibroblast capture required narrowing
 to supported myeloid contrasts and young D14 fibroblasts; the original joint
 question remains held. [Coordinator review](A32_COORDINATOR_REVIEW.md).
@@ -81,14 +81,14 @@ No outreach message has been sent; that requires explicit user instruction.
 ## Source and search record
 
 Reused current reports: [Lin](../../../RQ_Specified/A12_recipient_context/reports/LIN_REFERENCE_READ_V1.md),
-[Speth](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_SCREEN_HOLD_V1.md),
-[A31](../../../RQ_Specified/A31_gria1_fibroblast_response/LITERATURE_CONTEXT.md),
+[Speth](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_SCREEN_HOLD_V1.md),
+[A31](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/LITERATURE_CONTEXT.md),
 [Wg-P06 disposition](../../../RQ_Specified/Yadav_followups_20261031/FOLLOWUP_DISPOSITION_T1B.md).
 Lin's current [data statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC13334660/)
 identifies the controlled accession, reused public studies and on-request data.
 The public [GSE150247 record](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150247)
 describes healthy adult lung and three samples; that is not a perturbation cohort.
-The [existing A19 intake](../../../RQ_Specified/A19_fzd_response_reversibility/EXTERNAL_EVIDENCE.md)
+The [existing A19 intake](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/EXTERNAL_EVIDENCE.md)
 already describes GSE150068's organoid reference and unresolved donor continuity.
 
 Web searches on 3 November used quoted HRA009633/GSE328925; lung fibroblast

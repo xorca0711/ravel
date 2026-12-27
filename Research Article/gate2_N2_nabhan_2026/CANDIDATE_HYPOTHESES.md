@@ -124,7 +124,7 @@ alternative explanations. Krt8 positivity does not establish a fibrotic fate.
 response preceding secondary injury, with restoration of homeostasis tracking
 state recovery, would support the hypothesis. A signal restricted to changed
 cell proportions or following secondary injury would weaken it.
-**Disposition: proposed [A23](../../RQ_Specified/A23_slc34a2_transition_homeostasis/README.md).**
+**Disposition: proposed [A23](../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/README.md).**
 
 ## E5 — ERBB2/ERBB3 dependence in normal AT2 cells and cancer
 

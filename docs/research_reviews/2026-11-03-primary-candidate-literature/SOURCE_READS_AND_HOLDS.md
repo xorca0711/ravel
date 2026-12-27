@@ -10,7 +10,7 @@ a fresh confirmation of Speth's private GEO status and a public alternative
 resolution-cohort candidate. The original retrieval record below is historical;
 no numerical hold was silently lifted.
 
-The subsequently authorized [A32 alternative-source run](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_CONTEXT_RESULTS_V1.md)
+The subsequently authorized [A32 alternative-source run](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_CONTEXT_RESULTS_V1.md)
 completed at a narrower myeloid/early-fibroblast RNA scope. This leaves the
 original Speth reproduction and joint functional-question holds unchanged.
 
@@ -63,7 +63,7 @@ co-increased RNA does not reproduce or refute the latter mechanism.
 
 ## PS4: no new functional source for A31
 
-The unchanged [A31 context](../../../RQ_Specified/A31_gria1_fibroblast_response/LITERATURE_CONTEXT.md)
+The unchanged [A31 context](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/LITERATURE_CONTEXT.md)
 and prior donor-qualified GRIA1 RNA evidence are reused. The bounded3 November
 search already inspected the closest Wang cardiac comparison. Cardiac receptor-
 family results do not supply an adult alveolar GRIA1 acute response. No newly

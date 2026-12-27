@@ -178,7 +178,7 @@ fibroblast asymmetry is biological or a residual-variance artefact.
 - **A13** shares this cohort, this normalization and this fit, and asks a different question: it
   adds a fibroblast TGF-beta programme rather than a recipient index, against an epithelial
   transitional-proxy outcome rather than an inflammatory one. Its
-  [rationale](../A13_fibroblast_beyond_macrophage_il1b/RATIONALE.md) records why its negative
+  [rationale](../Retired/A13_fibroblast_beyond_macrophage_il1b/RATIONALE.md) records why its negative
   result does not bear on A12's positive one.
 - **A12-S1** owns the identity of the unlabelled IL1B-carrying cells and is a prerequisite for
   any unconditional statement about the source, in A12 or A13.

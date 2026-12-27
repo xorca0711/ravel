@@ -617,10 +617,13 @@ def check_registry(root: Path, *, base: str | None = None) -> list[str]:
     table_errors, source_tables = frozen_source_table_errors(root, index, contracts)
     errors.extend(table_errors)
     legacy=read_json(root/'analysis/research/legacy_artifacts.json')
+    verified_legacy = set()
     for item in legacy['artifacts']:
         try:
             if content_hash(within(root,item['path'])) != item['sha256']:
                 errors.append(f'Historical artifact changed: {item["path"]}; use a versioned correction')
+            else:
+                verified_legacy.add(item['path'])
         except ResearchError as exc:
             errors.append(str(exc))
     if base:
@@ -635,6 +638,26 @@ def check_registry(root: Path, *, base: str | None = None) -> list[str]:
             for item in records:
                 if item['from'] in previous_approved:
                     approved.update((item['to'], destinations[item['from']]['to']))
+                # A retired home must preserve the entire relative path. The
+                # baseline and frozen receipts still identify the original file.
+                old, new = item['from'], item['to']
+                if (not re.fullmatch(r'RQ_Specified/A\d+_[^/]+/.+', old)
+                        or new != old.replace('RQ_Specified/', 'RQ_Specified/Retired/', 1)):
+                    continue
+                if old in verified_legacy or new in illustrations:
+                    approved.update((old, new))
+                elif (re.fullmatch(r'schematics/hypothesis_v[12]\.svg', old.split('/', 2)[2])
+                      and (old in paths or new in paths)):
+                    # Superseded drawings have no current guide. Require the
+                    # exact base blob as well as the verified historical move.
+                    try:
+                        prior_svg = git(root, 'show', f'{base}:{old}')
+                        if hashlib.sha256(prior_svg).hexdigest() != item['sha256']:
+                            raise ResearchError('the drawing differs from its base revision')
+                        _inert_svg(within(root, new))
+                        approved.update((old, new))
+                    except (subprocess.CalledProcessError, ResearchError) as exc:
+                        errors.append(f'Invalid archived illustration {old}: {exc}')
         for path in set(paths):
             if path.startswith(SCIENTIFIC_ROOTS) and Path(path).suffix.lower() in ASSET_SUFFIXES and path not in approved:
                 errors.append(f'Unregistered scientific asset change: {path}')

@@ -18,10 +18,10 @@ All 33 central dossiers retain the full scientific argument and link their home.
 | RQ | Current home | Previous entrypoint retained as dossier |
 |---|---|---|
 | A3 | [README](../../../RQ_Specified/A3_macrophage_injury_history/README.md) | [Dossier](../../research_dossiers/A3.md) |
-| A4 | [README](../../../RQ_Specified/A4_wnt_history_il1_response/README.md) | [Dossier](../../research_dossiers/A4.md) |
+| A4 | [README](../../../RQ_Specified/Retired/A4_wnt_history_il1_response/README.md) | [Dossier](../../research_dossiers/A4.md) |
 | A6 | [README](../../../RQ_Specified/A6_ipf_macrophage_state_composition/README.md) | [Dossier](../../research_dossiers/A6.md) |
 | A7 | [README](../../../RQ_Specified/A7_cebpa_baseline_state_dependence/README.md) | [Dossier](../../research_dossiers/A7.md) |
-| A9 | [README](../../../RQ_Specified/A9_areg_recipient_competence/README.md) | [Dossier](../../research_dossiers/A9.md) |
+| A9 | [README](../../../RQ_Specified/Retired/A9_areg_recipient_competence/README.md) | [Dossier](../../research_dossiers/A9.md) |
 | A17 | [README](../../../RQ_Specified/A17_clonal_growth_persistence/README.md) | [Dossier](../../research_dossiers/A17.md) |
 | A18 | [README](../../../RQ_Specified/A18_neighbor_wt_expansion_identity/README.md) | [Dossier](../../research_dossiers/A18.md) |
 

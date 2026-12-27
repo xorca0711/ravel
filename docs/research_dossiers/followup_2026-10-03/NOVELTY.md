@@ -49,6 +49,6 @@ A useful next source must provide independent patients, a defined non-neoplastic
 
 [Frank et al. 2016](https://pubmed.ncbi.nlm.nih.gov/27880906/), Results on developmental Wnt-responsive cells and Fig. S2G–H, already report gaining/losing Wnt responsiveness over lineage history. This is developmental evidence, not the complete adult inflammatory sequence. It changes A4's novelty boundary without closing the narrower question.
 
-[Jacob et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5755620/), Fig. 6 and indexed primary text, links reduced Wnt input to AT2 maturation in a pluripotent-cell-derived system. This is not a mature AT1-output endpoint. The [A19 external review](../../../RQ_Specified/A19_fzd_response_reversibility/EXTERNAL_EVIDENCE.md) already recognizes differentiation environment, competing fates and preserved reserve as separate requirements. No broad withdrawal claim is restored.
+[Jacob et al. 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5755620/), Fig. 6 and indexed primary text, links reduced Wnt input to AT2 maturation in a pluripotent-cell-derived system. This is not a mature AT1-output endpoint. The [A19 external review](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/EXTERNAL_EVIDENCE.md) already recognizes differentiation environment, competing fates and preserved reserve as separate requirements. No broad withdrawal claim is restored.
 
 The queries, access levels and reused records are in [SOURCES.md](SOURCES.md). No systematic-review completeness, first discovery or author scientific acceptance is claimed.

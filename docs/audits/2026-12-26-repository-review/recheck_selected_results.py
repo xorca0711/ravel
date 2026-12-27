@@ -28,8 +28,8 @@ def check_matrix():
     questions = {q["id"]: q["evidence"] for q in registry["questions"]}
     rows = read(MATRIX, ",")
     ids = {r["ID"] for r in rows}
-    if len(rows) != len(ids) or ids != set(questions):
-        raise ValueError("Nonunique or incomplete question coverage")
+    if len(rows) != len(ids) or ids != {f"A{i}" for i in range(37)} or not ids <= questions.keys():
+        raise ValueError("Nonunique or incomplete coverage of the A0–A36 audit cohort")
     paths = set()
     for row in rows:
         qid = row["ID"]
@@ -152,7 +152,7 @@ def arithmetic():
         checks.append(dict(check=label, observed=value, expected=expected,
                            max_abs_difference=atol, passed=True))
 
-    path = ROOT / "RQ_Specified/A2_areg_source_delivery"
+    path = ROOT / "RQ_Specified/Retired/A2_areg_source_delivery"
     budget = json.loads((path / "config/a2_leg2_depth_spec.json").read_bytes())["budgets"]["primary"]
     rows = [r for r in read(path / "tables/leg2_depth_donor_values.tsv") if int(r["budget"]) == budget]
     check("A2 distinct donors", len({r["donor"] for r in rows}), 22)
