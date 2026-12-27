@@ -20,6 +20,16 @@ files matched the SHA-256 values in the [phase 3 contract](dialogue_phase3_v1.js
 and [execution record](../../analysis/research/runs/pestal_dialogue_phase3_v1/receipt.json).
 The sample records establish the assembly. The hashes identify the files used.
 
+**Second source, 27 December 2026.** The [source paper](https://doi.org/10.1016/j.cell.2014.11.023)
+(Gosselin et al. 2014, Data Analysis) maps ChIP-seq reads to the genome of each
+mouse strain and builds its two non-reference strain genomes from the mm10
+sequence. This agrees with mm10. The three samples used here are C57BL/6, the
+reference strain, so no strain conversion is expected, although the paper does
+not state the build of each deposited file. The GEO sample pages could not be
+reopened on this date, and the [GSE62826](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62826)
+series page names no build. The per-file statement therefore rests on the
+26 December reading above.
+
 ## Reproducing the comparisons
 
 The [plan](ANALYSIS_PLAN.md) defines contrasts and library sensitivities. All logged RNA contrasts use log₂(value + 1) before group averaging. Compute within-study differences and compare directions or ranks. The studies share neither an absolute expression scale nor interchangeable experimental conditions. No new significance tests were performed.
