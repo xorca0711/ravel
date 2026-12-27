@@ -36,12 +36,11 @@ and preservation of historical evidence.
 | What you need | Where to start |
 |---|---|
 | Browse related biological topics across questions and papers | [Topic map](docs/guides/RESEARCH_TOPICS.md) |
-| Questions, biological rationale and proposed comparisons | [Question homes](RQ_Specified/README.md) · [Scientific dossiers](docs/research_dossiers/README.md) · [Question register](RESEARCH_QUESTIONS.md) |
+| Questions, biological rationale and proposed comparisons | [Question homes](RQ_Specified/README.md) · [Question register](RESEARCH_QUESTIONS.md) |
 | Source papers, reading status and article analyses | [Research article roadmap](Research%20Article/README.md) |
-| NK-cell stimulation history, signaling and chromatin | [NK-cell figure gallery](Research%20Article/gate3_2R_R1_jo_2026/FIGURES.md) |
 | Public-data use, local deposits and eligibility | [Single source register](docs/DATASETS.md) |
-| Current results and remaining work | [Project state](PROGRESS.md) · [Current question findings](RQ_Specified/README.md#current-questions) |
-| Evidence grades, corrections and negative results | [Claim summary](docs/CLAIM_SUMMARY.md) · [Full register](CLAIMS.md) · [Negative results](docs/NEGATIVE_RESULTS.md) |
+| Current results and remaining work | [Project state](PROGRESS.md) |
+| Evidence grades, corrections and negative results | [Claim summary](docs/CLAIM_SUMMARY.md) · [Negative results](docs/NEGATIVE_RESULTS.md) |
 | Reproduction and research development | [Reproducibility](REPRODUCIBILITY.md) · [Research governance](docs/RESEARCH_GOVERNANCE.md) · [Documentation index](docs/README.md) |
 
 ## Bioinformatics methods in practice
@@ -126,10 +125,14 @@ and files present on one machine are distinct records.
 
 ## Try it yourself
 
-From a clean clone, Python 3.12 can check the tracked evidence and local links
-without downloading raw datasets or installing the scientific stack:
+Use a clone with full Git history and Python 3.12. The first command restores
+the archived Choi outputs and verifies their hashes. The checks do not require
+the original raw datasets. See the [verification guide](REPRODUCIBILITY.md)
+for a [reading-only checkout](REPRODUCIBILITY.md#documentation-only-checkout)
+or verification with a local archive.
 
 ```bash
+python analysis/scripts/restore_published_outputs.py
 python analysis/scripts/validate_repository.py
 python -m unittest discover -s analysis/tests -q
 ```

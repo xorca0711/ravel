@@ -54,6 +54,31 @@ New numerical work uses the existing contract/preflight/runner. This skill
 does not loosen eligibility or change historical outputs. Metadata recovery and
 exploration retain their own permitted scope.
 
+## Numerical evidence and interpretation
+
+Apply docs/methods/NUMERICAL_REVIEW.md to the comparison at hand. Record
+unavailable checks and limit the conclusion accordingly.
+
+- State the independent unit, counts per arm or paired contrast, exclusions
+  and repeated measurements. For very small groups, put n beside the effect.
+  Do not infer independent donors from a count of libraries, cells or sites.
+- Give the direction, scale and reference. For a shared feature distribution,
+  inspect the overall shift and its library sensitivity when relevant. If
+  centering is informative, show both contrasts and identify what changes.
+  A reference-relative difference may coexist with zero observed change.
+- Report the available interval or exact test and its assumptions. Identify
+  missing uncertainty estimates. Omission ranges describe sensitivity. When
+  matching changes the sample, show both denominators and consider selection
+  and precision. A claim that the effect changed needs a direct comparison
+  accounting for overlap between estimates.
+- Name the test family, selection rule and adjustment, or label unadjusted
+  values as nominal. Keep finite null counts visible. Report model baselines,
+  held-out units and any reused training or discovery data for prediction.
+- Record assembly or annotation version and input hashes separately for
+  coordinate comparisons. Identify a measured alternative that could produce
+  the pattern. Check it where the authorized evidence permits, or name the
+  missing discriminator. New estimates still require the applicable contract.
+
 ## Interpret and deliver
 
 After a substantive step, state what narrowed, weakened, stayed mixed or remained

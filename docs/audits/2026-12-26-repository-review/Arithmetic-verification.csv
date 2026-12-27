@@ -1,0 +1,46 @@
+check,observed,expected,max_abs_difference,passed
+A2 distinct donors,22,22,0,True
+A2 donor rows,22,22,0,True
+A2 primary Spearman correlation,0.2930547713156409,0.29305,5e-06,True
+A11 patients,8,8,0,True
+A11 baseline_log_loss,0.2269800951470586,0.22698,5e-07,True
+A11 lesion_log_loss,0.1919869686400002,0.191987,5e-07,True
+A11 duplicate_p53,0.19088184448289677,0.190882,5e-07,True
+A22 primary target_holdout wells,672,672,0,True
+A22 primary target_holdout targets,201,201,0,True
+A22 primary target_holdout MSE change (%),-0.6376400231528412,-0.638,0.0005,True
+A22 primary target_holdout vs pooled error (%),-0.6376400231528412,-0.637640023152819,1e-10,True
+A22 primary plate_shift wells,672,672,0,True
+A22 primary plate_shift targets,201,201,0,True
+A22 primary plate_shift MSE change (%),34.99593293778649,34.996,0.0005,True
+A22 primary plate_shift vs pooled error (%),34.99593293778649,34.99593293778651,1e-10,True
+A22 without_NKX21 target_holdout wells,668,668,0,True
+A22 without_NKX21 target_holdout targets,200,200,0,True
+A22 without_NKX21 target_holdout MSE change (%),0.9705925714197816,0.971,0.0005,True
+A22 without_NKX21 target_holdout vs pooled error (%),0.9705925714197816,0.9705925714197816,1e-10,True
+Wang S4 genes,5,5,0,True
+Wang Ccr2 minimum,-0.17989819248448924,-0.1799,5e-05,True
+Wang Ccr2 maximum,0.34813730907518725,0.3481,5e-05,True
+Divekar keratinocyte count,85785,85785,0,True
+Divekar WTAP paired donors,10,10,0,True
+Divekar WTAP increases,2,2,0,True
+Divekar WTAP median,-0.5783983784999998,-0.5783983786,1e-08,True
+Divekar WTAP omit_low,-0.7722408639999996,-0.7722408636,1e-08,True
+Divekar WTAP omit_high,-0.3845558929999999,-0.3845558935,1e-08,True
+Divekar S100A9 paired donors,10,10,0,True
+Divekar S100A9 increases,9,9,0,True
+Divekar S100A9 median,7.077786829999999,7.077786833,1e-08,True
+Divekar S100A9 omit_low,6.693437788,6.693437793,1e-08,True
+Divekar S100A9 omit_high,7.462135871999999,7.462135873,1e-08,True
+Divekar SERPINB3 paired donors,10,10,0,True
+Divekar SERPINB3 increases,10,10,0,True
+Divekar SERPINB3 median,5.58789126975,5.58789127,1e-08,True
+Divekar SERPINB3 omit_low,5.4671821462,5.467182146,1e-08,True
+Divekar SERPINB3 omit_high,5.7086003933,5.708600393,1e-08,True
+Pestal complete contrasts,10358,10358,0,True
+Pestal maximum reconstruction error,8.881784197001252e-16,0,1e-14,True
+Pestal median across joined genes,0.1189550656575109,0.118955,5e-07,True
+Pestal MoAM genes,66,66,0,True
+Pestal MoAM median,0.14057427590425056,0.14057427590425056,1e-14,True
+Pestal TRAM genes,46,46,0,True
+Pestal TRAM median,0.0,0.0,1e-14,True

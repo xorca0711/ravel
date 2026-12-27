@@ -109,7 +109,7 @@ all-gene forms of the two modules, kept out for legibility because each
 all-gene form duplicates the HVG form shown beside it. None of the five changes
 the reading: in blood the all-gene pro-inflammatory and pro-regulatory sets
 behave like their HVG counterparts, and programme P2 is the third blood
-programme at BH 0.039. The full fifteen rows are in
+programme at BH 0.039 (adjusted across the 17 blood Mann–Whitney tests). The full fifteen rows are in
 `random_set_null.csv` of the
 [Wp-R4 run](../../analysis/research/runs/wp_human_signature_transfer_v2/random_set_null.csv),
 and the fourteen paired-tissue rows are tabulated in

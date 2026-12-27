@@ -135,8 +135,8 @@ qualification and bounded RNA description are complete, with explicit source hol
 [original data audit](DATA_USAGE.md), [metadata follow-up](METADATA_FOLLOWUP.md),
 and [seven-stage plan](ANALYSIS_PLAN.md).
 
-The recovered S4 direct cognition tests are nonsignificant (Y-maze P=0.1299;
-NOR P=0.649), separately from reproduced tests against chance. Neurogenesis
+The recovered S4 direct cognition tests are nonsignificant (nominal Y-maze P=0.1299;
+nominal NOR P=0.649), separately from reproduced tests against chance. Neurogenesis
 comparisons reproduce, including nonsignificant D25K-versus-WT results.
 Combined nesting mixes doses/cohorts. [Exact source discrepancies](RESULTS.md#unresolved-source-discrepancies-and-interpretation-limits)
 and [cloud readiness](CLOUD_READINESS.md) remain explicit.

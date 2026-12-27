@@ -14,7 +14,7 @@ Publication versions, source identity and detailed read/access history are recor
 
 ## Repository observation
 
-Wang adds lower Tigit and Prdm1 but higher Areg RNA after four days of culture. All three directions persist in the recorded strict-control and library-omission checks. This strengthens the reason to separate basal abundance from the TIGIT-evoked AREG response; it neither confirms nor falsifies the registered smaller-response prediction. [Wang table](../../analysis/research/runs/wang18_s4_context_v1/context_directions.tsv) · [Interpretation](../../Research%20Article/gate3_10_wang_2018_ezh2/BIOLOGICAL_INTERPRETATION_V1.md).
+Wang adds lower Tigit and Prdm1 but higher Areg RNA after four days of culture. All three directions persist in the recorded strict-control and library-omission checks. Each omission retained the normalization factors from the full set of libraries. This strengthens the reason to separate basal abundance from the TIGIT-evoked AREG response; it neither confirms nor falsifies the registered smaller-response prediction. [Wang table](../../analysis/research/runs/wang18_s4_context_v1/context_directions.tsv) · [Interpretation](../../Research%20Article/gate3_10_wang_2018_ezh2/BIOLOGICAL_INTERPRETATION_V1.md).
 
 Wang uses four deficient and five deposited-control libraries, with a four-library +/+ sensitivity. Mouse/pool and processing assignments remain unresolved, and the supplement disagrees with deposited control labels. The five-gene panel was outcome-exposed. Its different source scales permit descriptive direction checks, not a pooled effect, population inference or independent biological replication.
 

@@ -32,7 +32,7 @@ Read the [28 September normalization erratum](../../RQ_Specified/A15_epithelial_
 
 Whole-lung collagen/myofibroblast RNA falls under the antibody contrast: the original standardized score difference is -1.2424, with complete observed separation. This is downstream pharmacodynamic RNA evidence, not integrin occupancy or isolated fibroblast function. The epithelial transitional and identity panels do not separate groups. The original normalization sensitivity double-counted a depth component and is withdrawn; the versioned correction uses unchanged panels and remains non-separating.
 
-| Corrected epithelial panel | Mean difference in log2 normalized-count score | Exact rank-sum p |
+| Corrected epithelial panel | Mean difference in log2 normalized-count score | Nominal exact rank-sum p |
 |---|---:|---:|
 | Transitional | -0.085856 | 0.685714 |
 | Identity | +0.021399 | 0.885714 |
@@ -141,8 +141,8 @@ parent mechanism; A2 owns the source observation that motivated it.
 sensitivity divided out depth twice and is withdrawn. The [versioned correction and
 erratum](reports/NORMALIZATION_ERRATUM_2026-09-28.md), specified and committed before
 corrected outcomes, uses 15,174 reference genes outside the scored panels and count/factor normalization.
-Both original panels remain non-separating (transitional -0.0859, p 0.6857; identity
-+0.0214, p 0.8857, in log2 normalized-count units), so the historical algorithmic gate
+Both original panels remain non-separating (transitional -0.0859, nominal p 0.6857; identity
++0.0214, nominal p 0.8857, in log2 normalized-count units), so the historical algorithmic gate
 label is unchanged. Original frozen files and CPM primary results are preserved;
 62 independent checks pass. This repairs the sensitivity only: epithelial mediation
 remains unresolved, the parent test remains blocked, and no claim or grade changes.

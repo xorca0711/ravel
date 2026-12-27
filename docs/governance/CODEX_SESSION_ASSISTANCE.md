@@ -23,6 +23,29 @@ The Git root is resolved at execution, including when launched in a subdirectory
 or worktree with spaces. Startup reports the actual checkout and revision. It
 does not choose a question for the user or treat registry order as recency.
 
+## Numerical guidance and automatic validation
+
+The [reasoning skill](../../.agents/skills/ravel-research-reasoning/SKILL.md)
+links the [numerical review](../methods/NUMERICAL_REVIEW.md). It distinguishes
+sample counts from biological replication, uncentered and reference-relative
+contrasts, and sensitivity to exclusions from sampling uncertainty.
+
+On Stop with a session baseline, the hook attempts the
+[repository validator](../../analysis/scripts/validate_repository.py), including
+on a clean turn. The project and its Python dependencies must be trusted.
+The hook skips shallow clones and uncommitted or redirected validator scripts.
+A missing validator produces no additional message. The check reports the
+exit code and at most one broken link or anchor as diagnostic data.
+
+The validator gets up to 12 seconds within a 16-second budget measured from
+hook processing. The configured hook timeout is 20 seconds. Large Windows
+checkouts can exceed this budget. After a timeout, the hook reports the
+missing result without retrying on every turn. It retries when a research
+document changes, HEAD changes or a new session starts. A timeout or failed
+check adds a message without requesting a continuation. Run
+`python analysis/scripts/validate_repository.py` separately for a complete result. The hook never replaces the required
+delivery checks or the review of scientific interpretation.
+
 ## Delivery behavior and limits
 
 The reminder detects content changes to Markdown under Research Article,

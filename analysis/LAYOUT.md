@@ -1,9 +1,9 @@
-# What lives where in `analysis/`
+# Analysis directory structure
 
 `analysis/` holds what is shared across deposits: the pipeline, its
-configuration, the repository-level figures and the raw-data inventory.
-Paper-specific data and inference live under `Research Article/`, beside the study that
-motivated them (paper layout established 2026-09-21; directory renamed 2026-09-25).
+configuration, shared figures, research records, verification tests and the raw-data inventory.
+Paper reports and local analyses appear under `Research Article/`. Later studies
+also link their versioned outputs in `analysis/research/runs/`.
 Question-specific plans and future analyses live in `RQ_Specified/`.
 Cross-study corrections remain in
 `analysis/corrections/`. Shared RQ figures and their compact plotted tables
@@ -20,6 +20,13 @@ analysis/
 ├── figures/          repository-level claims and question figures
 │   └── rq/           shared RQ PNG/SVGs; il1b_context/ holds tables and provenance
 ├── lib/              reusable provenance and validation helpers
+├── research/         question registry, contract schema, runs and release records
+│   ├── runs/         versioned results, receipts and recorded failures
+│   └── published_outputs/  restoration records for archived outputs
+├── tests/            evidence, arithmetic and repository checks
+├── claims/           generated claim bindings
+├── cut_fill_20261103/    dated question review
+├── portfolio_extensions/  earlier extension analyses
 ├── corrections/      explicitly separated corrective analyses and records
 ├── requirements.txt  the native environment
 ├── raw_data_inventory.txt / .csv / .json   the Stage 0 scan of raw_data/ (51 files)
@@ -95,6 +102,12 @@ their own [methods and reproduction commands](figures/rq/il1b_context/REPORT.md)
 | the human report | [`GSE178360/README.md`](../Research%20Article/ungated_murthy_2022/GSE178360/README.md) |
 
 ## Re-running
+
+The commands below document the historical pipeline. Several scripts write to
+existing output paths. Run them only in an isolated copy. For verification, use the [reproducibility guide](../REPRODUCIBILITY.md)
+and the [current workflows](../.github/workflows/) instead. New numerical work
+follows [research governance](../docs/RESEARCH_GOVERNANCE.md) in a separate,
+versioned output directory.
 
 ```bash
 python analysis/scripts/01_scan_raw_data.py

@@ -1,5 +1,66 @@
 # Current project state
 
+## 2026-12-27 — Independent review of the restructuring
+
+The [question matrix and arithmetic checks](docs/audits/2026-12-26-repository-review/README.md#numerical-evidence)
+now accompany the audit. All 45 calculations matched. Five scripts read large
+files, including one that also writes its own input. The 26 files with no
+downstream use found remain available. A script writing a similarly named
+PDF elsewhere had been counted as a consumer.
+
+[Pestal](Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md)
+now gives both RNA direction counts by reference and the changing pair counts
+in the PU.1 comparison. The [p-value review](docs/audits/2026-12-27-pvalue-labels/README.md#independent-comparison-with-the-retained-results)
+distinguishes checked sources from text comparisons. All 342 claim records
+retain their prior status. The 26 whitespace warnings came from stored CRLF
+in three files. Local attributes preserve their bytes.
+
+Next, review the corrections against main before integration. Questions and
+session assistance remain separate review items. No source analysis, claim
+decision or GitHub setting changed. The outstanding private series and
+unavailable intervals remain unresolved.
+
+## 2026-12-27 — Numerical guidance and session checks
+
+The [session guide](docs/governance/CODEX_SESSION_ASSISTANCE.md#numerical-guidance-and-automatic-validation)
+documents the measurement guidance and bounded Stop check. Validation adds
+an advisory message. Only a changed research document can trigger the existing
+synthesis reminder. A slow checkout still requires the full validator outside
+the hook. On Windows the first Stop timed out after 14.2 seconds and the next
+unchanged turn took 1.9 seconds. Full validation passed separately, as did all
+30 session tests. Review the skill and hook before integration. No research
+contract, claim, validator or hook configuration changed.
+
+## 2026-12-26 — Documentation and evidence review
+
+[Audit and scope](docs/audits/2026-12-26-repository-review/README.md) · [Source register](docs/DATASETS.md#article-source-updates) · [Numerical checks](docs/methods/NUMERICAL_REVIEW.md) · [Reading checkout](REPRODUCIBILITY.md#documentation-only-checkout)
+
+The article inventory and topic map cover 38 studies alongside the 37 question homes.
+A2 now links the interpretation correction directly. A22 identifies the excluded
+wells. A33–A35 identify the normalization used in the Wang omission checks.
+Restoration and file checks preserved the original evidence. A Windows path
+comparison caused five session test failures. The test now compares the resolved
+path and all 25 session tests pass. Windows line-ending conversion also
+caused archive verification failures. Explicit LF rules cover 180 paths whose
+stored bytes match their hashes. The rules leave the scientific files unchanged.
+
+Next, independently review the source dispositions, numerical qualifications and
+historical cross-references against main before integration. Ten links in frozen
+records retain their old paths. Four older GEO series returned private access
+notices. No research execution, claim grade or remote setting changed.
+
+**Corrections, 27 December 2026.** The [audit](docs/audits/2026-12-26-repository-review/README.md)
+now separates files that another run needs from files bound only to their own
+record, and includes a script for its reference and storage figures. The Pestal
+pages point from the original distal difference to the Phase 5 follow-up.
+
+Decided by the owner: question folders and large outputs stay where they are.
+Still open: the question labels, the reasoning-skill section and the Stop hook.
+P-values on results pages linked from the README, and in the study reports those
+pages link to, now say whether they are nominal or adjusted. The
+[record](docs/audits/2026-12-27-pvalue-labels/README.md) lists the hash-bound reports
+that could not be edited. Intervals for effects that lack them remain open. The numerical review tables were missing at this checkpoint.
+
 ## 2026-12-26 — WTAP across skin cohorts
 
 [Phase 8A–C and earlier work merged in PR #203](https://github.com/xorca0711/ravel/pull/203) · [Follow-up comparison and execution records](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_TAN.md) · [Figure 16](analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf)
@@ -15,6 +76,15 @@ Next compare KC4 and KC5 in donors eligible for both, checking depth and donor s
 All three comparisons ran. WTAP RNA fell in lesional keratinocytes in 8/10 donors, even as S100A9 and SERPINB3 generally rose. Shared states retained most cells but lost much of the FLG signal. Six spatial pairs and 12 repeat-visit participants offered weak support for WTAP tracking regional inflammation or clinical changes. Two contradictory visits and one missing severity score were excluded. Tan et al. used the same longitudinal source.
 
 The next source requirement for 8D is documented healing, matched rechallenge and barrier function with evidence of local WTAP activity. None of the qualified cohorts supports that estimate. No remote settings or claim grades changed.
+
+## Earlier project records
+
+The entries below retain the original findings, decisions and open work at each
+checkpoint. For later amendments, see the [question findings](RQ_Specified/README.md#current-questions)
+and [article inventory](Research%20Article/README.md#studies-with-ravel-analyses).
+
+<details>
+<summary>December 2026 · Divekar, Pestal, Nabhan and NK-cell studies</summary>
 
 ## 2026-12-26 — Divekar chromatin and skin follow-up
 
@@ -33,6 +103,12 @@ Direct H9 reanalysis still needs a public release and key for PRJNA1477060. Phas
 ## 2026-12-26 — Pestal Phases 5–8
 
 [Eight questions and twelve figures](Research%20Article/gate3_2R_B2_pestal_2025/README.md) · [Estimates, amendments and receipts](Research%20Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md). Accessibility matching attenuated distal PU.1 overlap, with a reversal in 35 Tang pairs and +2.94 points in 136 Lavin pairs. Injury references gave mixed origin differences. *Marco* diverged between genetic and pharmacological comparisons. Three selected adult decreases were present at E18 after Cebpb loss. Five receipts verified, including the post hoc ATAC check. Phase 7 v1 stopped on missing probe IDs and Phase 8 v1 on scaffold annotations. Both v2 runs retain the failures. The first CI checkout lacked two derived tables because their names matched raw-data ignore rules. Both tables are now explicitly tracked at their recorded hashes.
+
+**Wording correction, 27 December 2026.** "Attenuated" is too strong for these
+pairs. The distal PU.1 excess has not been shown to survive accessibility
+matching, and these two strictest sets are too small to show how much of it
+accessibility explains. The [wider matched set](Research%20Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md)
+of 1,072 Lavin pairs gave +4.29 points. The entry above is kept as written.
 
 Next obtain stage-matched Klf4 loss before ordering lung factors and direct mature-cell uptake before inferring clearance. Recipient pairing and cell fate remain unverified. No claim grade or external settings changed.
 
@@ -99,6 +175,11 @@ The [15-library source audit](analysis/research/runs/jo26_public_source_labels_v
 The integrated cloud revision is `dcd8b608`. The three measured figures are inline in the owning paper READMEs. All five NK contracts passed input preflight and all five receipts verified in the Windows worktree after pinning LF line endings on their scripts and contracts. The cloud EPIC B4 annotation and the public GEO annotation independently gave the same complete-target-probe summaries.
 
 The local Windows checkout reported historical archive-link and Git lookup failures. Forty migration destinations differed only in working-tree line endings. The NK file-format rules live under the paper and run directories to preserve the original root attributes referenced by historical Weft receipts. [Integration and clean-checkout CI](https://github.com/xorca0711/ravel/pull/197/checks)
+
+</details>
+
+<details>
+<summary>13–29 November · Second-round papers and inflammatory memory</summary>
 
 ## 2026-11-29 — Four second-round paper packages integrated
 
@@ -305,6 +386,11 @@ note retains the acquisition filenames, sizes and hashes as local provenance.
 
 Archived 31 approved public-data displays (70 image/vector/support assets) across 12 article galleries for the Nabhan, Saxton, DuPage and Wagner preparation. Nine frozen metadata imports preserve exact bytes; no biological analyses were rerun. G-SURF microscopy and personal outreach documents remain private. Peeters supporting values and portable local-run records are included with their not-yet-integrated status explicit. See [archive overview](docs/PORTFOLIO_FIGURE_ARCHIVE_20261113.md). All nine receipts, 178 analysis tests (one skipped), 25 session tests, compilation, claim/evidence checks, repository validation and the full research gate passed. Windows checkout-only byte/path issues were resolved without scientific edits; locked public outputs were restored from a verified local copy. Uploaded in [PR #182](https://github.com/xorca0711/ravel/pull/182); review and merge remain pending.
 
+
+</details>
+
+<details>
+<summary>11–12 November · Wang, Treg questions and documentation</summary>
 
 ## A33–A35 public gaps reviewed; tumor extension revised — 12 November 2026
 
@@ -601,6 +687,11 @@ available. This documentation review starts no biological rerun.
 Repository validation (19,274 checks), topic and gallery coverage checks, and
 the base-aware provenance gate against `e7e6823` passed. The cleanup is local
 on `codex/current-docs-hygiene-20261112`.
+
+</details>
+
+<details>
+<summary>8–10 November · Navarro, IL-10 and later neuronal output</summary>
 
 ## Zhang paper README made explicit — 10 November 2026
 
@@ -980,6 +1071,11 @@ crosswalk only if obtained; WT50/Mut50 contrasts and population inference remain
 held. No further cloud setting or optional acquisition is needed for this run.
 No scientific acceptance, push, publication, author contact, environment-policy
 change or mounted Weft modification occurred.
+
+</details>
+
+<details>
+<summary>8–10 November · Peng, Saxton, paper organization and research sessions</summary>
 
 ## Historical checkpoint: Ravel hooks before main integration - 10 November 2026
 
@@ -1530,6 +1626,11 @@ against the release manifest hashes, without a scientific rerun or validator cha
 External settings unchanged;
 NCBI direct-page challenges were supplemented by indexed primary records/local PDFs.
 
+</details>
+
+<details>
+<summary>3–7 November · DuPage, source inventory and research guidance</summary>
+
 ## DuPage RQ placement and rationale audit — 7 November 2026
 
 Owner requested review against the earlier reframing chat, published-target
@@ -2065,6 +2166,11 @@ Next: PR review and those external source/measurement requirements. No merge,
 author contact or controlled-access application occurred; request drafts remain
 private and unsent.
 
+</details>
+
+<details>
+<summary>3 November · Question screening and supporting evidence</summary>
+
 ## A32 public resolution follow-through reviewed — 3 November 2026
 
 The approved GSE234197 screen recovered 45,311 cells and 36 mouse identities,
@@ -2426,6 +2532,11 @@ gate against refreshed `origin/main` (`5eb710d`), and whitespace checks. No
 biological analysis was rerun. Tracked publication of these raster drafts remains
 a separate integration step.
 
+</details>
+
+<details>
+<summary>2 November · Illustrations, navigation and delivery</summary>
+
 ## Schematic publication — 2 November 2026
 
 [PR #159](https://github.com/xorca0711/ravel/pull/159) is open against `main`.
@@ -2689,6 +2800,8 @@ Use the [paper index](Research%20Article/README.md), [question workspaces](RQ_Sp
 Arozamena/Saxton work is merged through PR #157; its exact source/state/function
 holds remain in the owning reports. Reopen a held analysis only for its named
 new source/design evidence; registration does not supply missing measurements.
+
+</details>
 
 ## Preserved handoff history
 

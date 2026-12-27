@@ -91,7 +91,7 @@ Glucose-by-cell-type interaction on library pseudobulk with animal as a
 covariate (3 residual df), 10,732 genes at 1 CPM in at least half the libraries.
 All ten genes the paper names are present and every stated direction reproduces:
 
-| Cell type | Paper's claim | Gene | 25 mM − 1 mM | p (interaction) | Median library CPM |
+| Cell type | Paper's claim | Gene | 25 mM − 1 mM | Nominal p (interaction) | Median library CPM |
 |---|---|---|---|---|---|
 | Th17p | up with glucose | TBX21 | +1.21 | 0.034 | 5.9 |
 | Th17p | up with glucose | CCL5 | +3.74 | 0.048 | 5.5 |

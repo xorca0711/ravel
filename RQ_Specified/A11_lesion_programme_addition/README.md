@@ -127,7 +127,7 @@ hypothesis stays in the register.
 [results](../A5_A11_shared_component_contract/reports/REVISED_TEST_RESULTS.md).
 
 Lesion-associated expression replicates in all eight paired patients: HL +0.681
-log2 CPM (exact 95% CI 0.386–0.976; p=0.0078125). The stress-excluded sensitivity
+log2 CPM (exact 95% CI 0.386–0.976; nominal exact p=0.0078125). The stress-excluded sensitivity
 is positive (BH q=0.0234). The beyond-shared comparison is unresolved (BH q=0.0547),
 so the stronger relative-activation criterion is not met. Cancer specificity,
 malignant identity and a separate mechanism remain unestablished.
@@ -140,7 +140,7 @@ its own verdict, and it does not revise the Kim test above.
 
 **Verdict: unresolved.** In lung explants the module is higher in SARS-CoV-1 infected than in
 medium-matched mock type 2 cells by +0.225 log2 CPM across three identity-concordant paired donors,
-positive in all three, at an exact p of 0.25 which is the floor at that unit count. The
+positive in all three, at a nominal exact p of 0.25 which is the floor at that unit count. The
 beyond-shared contrast is -0.039, so the rise is not separable from the shared remodelling component
 rising with it. The type 2 cells scored carry a viral read in 5 of 1,039, so this is a bystander
 response. These explants come from surgical cancer patients and are not a cancer-naive population.
