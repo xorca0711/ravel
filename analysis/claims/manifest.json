@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "CLAIMS.md",
-  "source_sha256": "6663f7312e2bc05b9cfb0c9f7af311e6b0e48433954ec33a29bc15d28819c22b",
+  "source_sha256": "15e222a1409149642c83c01f748d4b923a11674c8206c4e088c7d050bbf056e3",
   "interpretation": "Generated index, not a certificate of biological validity. Numeric checks have explicitly bounded coverage.",
   "claims": [
     {
@@ -1078,7 +1078,7 @@
       "family": "Cardoso and ligand extensions",
       "register_section": "Stage 3. Cardoso 2026, the Gate 2 paper (2026-09-12)",
       "estimand_or_proposition": "HBEGF detection in myeloid cells exceeds that of the aberrant basaloid transitional state in IPF",
-      "design_and_observation": "trial E2 on GSE136831 (Adams et al. 2020): 0.366 against 0.390 over 7 donors, paired Wilcoxon p = 0.297, and myeloid higher in 5 of 7 donors while the median is lower",
+      "design_and_observation": "trial E2 on GSE136831 (Adams et al. 2020): 0.366 against 0.390 over 7 donors, paired Wilcoxon nominal p = 0.297, and myeloid higher in 5 of 7 donors while the median is lower",
       "datasets_explicit_in_row": [
         "GSE136831"
       ],
@@ -1201,7 +1201,7 @@
       "family": "Cardoso and ligand extensions",
       "register_section": "Stage 3. Cardoso 2026, the Gate 2 paper (2026-09-12)",
       "estimand_or_proposition": "Epithelial AREG and fibroblast EGFR are correlated across donors in human fibrotic lung",
-      "design_and_observation": "trial E6 on GSE136831: 22 donors, Spearman rho 0.348, p = 0.112; within the 18 fibrosis donors rho 0.276, p = 0.268",
+      "design_and_observation": "trial E6 on GSE136831: 22 donors, Spearman rho 0.348, nominal p = 0.112; within the 18 fibrosis donors rho 0.276, nominal p = 0.268",
       "datasets_explicit_in_row": [
         "GSE136831"
       ],
@@ -2470,7 +2470,7 @@
       "family": "Choi: epithelial states",
       "register_section": "Stage 4. Choi 2020, roadmap paper 2, re-entered at the owner's direction (2026-09-15)",
       "estimand_or_proposition": "Krt8 and Cldn4 mark a discrete co-expressing population in day-14 alveolar cells",
-      "design_and_observation": "trial D7 A4: 578 double-positive of 3,661 against 551 expected, ratio 1.05, permutation p 0.005 within depth deciles; Krt8 is detected in 90 percent of the cells",
+      "design_and_observation": "trial D7 A4: 578 double-positive of 3,661 against 551 expected, ratio 1.05, nominal permutation p 0.005 (the floor at 200 permutations) within depth deciles; Krt8 is detected in 90 percent of the cells",
       "datasets_explicit_in_row": [],
       "artifacts": [
         "Research Article/gate1_02_choi_2020/trials/d7_attack_claims/d7_a4_codetection.csv"
@@ -3828,7 +3828,7 @@
       "family": "Niethamer: follow-ups",
       "register_section": "Stage 1. Follow-ups (2026-09-10): the source paper's phase and myeloid claims",
       "estimand_or_proposition": "DNA-replication programmes in the myeloid compartment are higher at 42 and 90 dpi than at a year",
-      "design_and_observation": "trial G1 TEST contrast, injury resolution (12 animals) against long-term (3): 8 GO biological process sets at gseapy FDR < 0.05, of which 2 also clear the expression-matched null (GOBP_MITOTIC_DNA_REPLICATION NES 2.98, FDR 0.000, matched p 0.000; GOBP_CELL_CYCLE_DNA_REPLICATION NES 2.67, FDR 0.000, matched p 0.004); no hallmark set clears Post-audit reference CAMERA: neither DNA-replication set passes confound-aware sensitivities under estimated correlation or fixed 0.01; fixed 0.01 supports the unadjusted contrast only.",
+      "design_and_observation": "trial G1 TEST contrast, injury resolution (12 animals) against long-term (3): 8 GO biological process sets at gseapy FDR < 0.05, of which 2 also clear the expression-matched null (GOBP_MITOTIC_DNA_REPLICATION NES 2.98, FDR 0.000, nominal matched p 0.000 (0 of 500 draws); GOBP_CELL_CYCLE_DNA_REPLICATION NES 2.67, FDR 0.000, nominal matched p 0.004); no hallmark set clears Post-audit reference CAMERA: neither DNA-replication set passes confound-aware sensitivities under estimated correlation or fixed 0.01; fixed 0.01 supports the unadjusted contrast only.",
       "datasets_explicit_in_row": [],
       "artifacts": [
         "Research Article/gate1_01_niethamer_2025/trials/g1_gsea_by_phase/g1_gobp_cleared.csv",
@@ -5204,7 +5204,7 @@
       "family": "Question-level: programmes and outcomes (A0, A5, A10, A11)",
       "register_section": "Question-level results: programmes and outcomes (A0, A5, A5/A11, A10, A11), registered 2026-09-29",
       "estimand_or_proposition": "The lesion module's rise in lung adenocarcinoma exceeds the rise of the nominated shared remodelling component",
-      "design_and_observation": "Kim 2020, 8 patients: lesion minus shared HL +0.549 log2 CPM (exact 95% CI -0.034 to 1.063; exact p 0.0547; BH q 0.0547). The shared union itself changes by mean +0.171 (6/8 patients positive). The predefined narrow criterion (positive primary plus BH-significant beyond-shared and stress-excluded tests) is not met Run record: `RQ_Specified/A5_A11_shared_component_contract/reports/REVISED_TEST_RESULTS.md`.",
+      "design_and_observation": "Kim 2020, 8 patients: lesion minus shared HL +0.549 log2 CPM (exact 95% CI -0.034 to 1.063; nominal exact p 0.0547; BH q 0.0547 across the three secondary tests). The shared union itself changes by mean +0.171 (6/8 patients positive). The predefined narrow criterion (positive primary plus BH-significant beyond-shared and stress-excluded tests) is not met Run record: `RQ_Specified/A5_A11_shared_component_contract/reports/REVISED_TEST_RESULTS.md`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
         "RQ_Specified/A11_lesion_programme_addition/tables/test_v2/inference.tsv",
@@ -5257,7 +5257,7 @@
       "family": "Question-level: programmes and outcomes (A0, A5, A10, A11)",
       "register_section": "Question-level results: programmes and outcomes (A0, A5, A5/A11, A10, A11), registered 2026-09-29",
       "estimand_or_proposition": "The frozen A11 lesion module is acutely induced in type 2 cells by virus infection of lung explants, above the 0.10 margin and separable from the shared remodelling component",
-      "design_and_observation": "GSE198864 explants, frozen contract, medium-matched mock controls. Author-labelled type 2 pseudobulk: SARS-CoV-1 4 donors mean +0.260, HL +0.241, exact p 0.125, 4/4 positive; 87.5% exact interval +0.057 to +0.529 contains the margin. Per-donor effect rank-identical (Spearman +1.000) to the share of counts from cells the reference transfer does not call type 2. Identity-concordant restriction (3,827 of 4,732 cells) drops pat3: SARS-CoV-1 3 donors mean +0.225 (3/3 positive, exact p 0.25, the floor); beyond-shared -0.039 (2/3 positive); SARS-CoV-2 +0.159 (3/3), beyond-shared +0.003 Run record: `RQ_Specified/A11_lesion_programme_addition/reports/ACUTE_INJURY_RESULTS.md`.",
+      "design_and_observation": "GSE198864 explants, frozen contract, medium-matched mock controls. Author-labelled type 2 pseudobulk: SARS-CoV-1 4 donors mean +0.260, HL +0.241, nominal exact p 0.125, 4/4 positive; 87.5% exact interval +0.057 to +0.529 contains the margin. Per-donor effect rank-identical (Spearman +1.000) to the share of counts from cells the reference transfer does not call type 2. Identity-concordant restriction (3,827 of 4,732 cells) drops pat3: SARS-CoV-1 3 donors mean +0.225 (3/3 positive, nominal exact p 0.25, the floor); beyond-shared -0.039 (2/3 positive); SARS-CoV-2 +0.159 (3/3), beyond-shared +0.003 Run record: `RQ_Specified/A11_lesion_programme_addition/reports/ACUTE_INJURY_RESULTS.md`.",
       "datasets_explicit_in_row": [
         "GSE198864"
       ],
@@ -8726,7 +8726,7 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "A six-gene fibroblast integrin and latent-complex composite tracks the frozen fibroblast activation score across donors in fibrotic lung",
-      "design_and_observation": "Same 22 donors, measure changed to expected detection at a common 1,000-molecule budget declared before any standardised value existed. Pooled rho 0.2931 at nominal p 0.185637; IPF stratum 0.3932 (p 0.106485); mural stratum, the population the cited mechanism used, 0.0286 in six donors with a median of 18 mural cells each. The detection-matched oxidative-phosphorylation control gives 0.0232 and the housekeeping control 0.1361, so neither co-regulation nor shared detection is what remains; matching was close (ITGAV 0.5488 against SLC25A3 0.5473, ITGB1 0.5516 against NDUFA1 0.5536, ITGB8 0.224 against ATP6V1D 0.224, LTBP1 0.7177 against COX4I1 0.7158, TGFB1 0.2894 against BAX 0.2868, THBS1 0.5155 against CYB5R3 0.5129). The abundance comparator reproduces the register: epithelial AREG against activation -0.1835 standardised against -0.1496 raw Run record: `RQ_Specified/A2_areg_source_delivery/tables/leg2_depth_run.json`.",
+      "design_and_observation": "Same 22 donors, measure changed to expected detection at a common 1,000-molecule budget declared before any standardised value existed. Pooled rho 0.2931 at nominal p 0.185637; IPF stratum 0.3932 (nominal p 0.106485); mural stratum, the population the cited mechanism used, 0.0286 in six donors with a median of 18 mural cells each. The detection-matched oxidative-phosphorylation control gives 0.0232 and the housekeeping control 0.1361, so neither co-regulation nor shared detection is what remains; matching was close (ITGAV 0.5488 against SLC25A3 0.5473, ITGB1 0.5516 against NDUFA1 0.5536, ITGB8 0.224 against ATP6V1D 0.224, LTBP1 0.7177 against COX4I1 0.7158, TGFB1 0.2894 against BAX 0.2868, THBS1 0.5155 against CYB5R3 0.5129). The abundance comparator reproduces the register: epithelial AREG against activation -0.1835 standardised against -0.1496 raw Run record: `RQ_Specified/A2_areg_source_delivery/tables/leg2_depth_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
         "RQ_Specified/A2_areg_source_delivery/tables/leg2_depth_correlations.tsv",
@@ -8832,7 +8832,7 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "Blocking integrin beta6 changes the epithelial compartment's own transitional or identity programme",
-      "design_and_observation": "Same eight mice, epithelial anti-HA immunoprecipitation libraries, two-sided by declaration. Frozen transitional panel (Krt8, Krt19, Cldn4, Cdkn1a, Krt7; 5 of 5 measurable) mean difference -0.3599, exact two-sided p 0.885714, shift -0.4181 [-1.9112, +1.4275]; frozen identity panel (Sftpc, Ager) -0.2107, p 0.685714, shift -0.4366 [-2.4426, +1.5693]; 15,062-gene omnibus centroid statistic 79.667358, p 0.657143, with a within-arm distance ratio of 1.0661 against a declared 1.5 threshold so the omnibus is readable as a location statistic. Declared sensitivities agree: unstandardised composites -0.1563 and -0.0497; the corrected broad-reference normalisation gives -0.085856 (p 0.685714) and +0.021399 (p 0.885714). The demoted A0 handling covariate gives -0.1632 (p 0.4857). For scale, the transitional composite separates bleomycin from saline at +1.5637 (p 0.057143, the 4-versus-3 floor). Descriptive depth diagnostics: the transitional composite correlates with log library total at +0.6165 and the identity composite at -0.7958 across the eight mice Run record: `RQ_Specified/A15_epithelial_integrin_tgfb_activation/tables/rival2/stage3_execute_run.json`.",
+      "design_and_observation": "Same eight mice, epithelial anti-HA immunoprecipitation libraries, two-sided by declaration. Frozen transitional panel (Krt8, Krt19, Cldn4, Cdkn1a, Krt7; 5 of 5 measurable) mean difference -0.3599, exact two-sided nominal p 0.885714, shift -0.4181 [-1.9112, +1.4275]; frozen identity panel (Sftpc, Ager) -0.2107, nominal p 0.685714, shift -0.4366 [-2.4426, +1.5693]; 15,062-gene omnibus centroid statistic 79.667358, nominal p 0.657143, with a within-arm distance ratio of 1.0661 against a declared 1.5 threshold so the omnibus is readable as a location statistic. Declared sensitivities agree: unstandardised composites -0.1563 and -0.0497; the corrected broad-reference normalisation gives -0.085856 (nominal p 0.685714) and +0.021399 (nominal p 0.885714). The demoted A0 handling covariate gives -0.1632 (nominal p 0.4857). For scale, the transitional composite separates bleomycin from saline at +1.5637 (nominal p 0.057143, the 4-versus-3 floor). Descriptive depth diagnostics: the transitional composite correlates with log library total at +0.6165 and the identity composite at -0.7958 across the eight mice Run record: `RQ_Specified/A15_epithelial_integrin_tgfb_activation/tables/rival2/stage3_execute_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
         "RQ_Specified/A15_epithelial_integrin_tgfb_activation/tables/rival2/stage3_execute_run.json",
@@ -8887,7 +8887,7 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "Both declared alternative-normalisation sensitivities agreed with the standardised CPM primary in the rival-2 side branch",
-      "design_and_observation": "The original median-of-ratios sensitivity divided each count by both its size factor and its library total, double-removing depth; a regression test demonstrates the failure of that denominator on identical compositions where library B is exactly twice A. Its reported values (-0.1491 transitional, -0.0425 identity) are withdrawn as evidence. The replacement, specified and committed at f3950253ae229f062dbae94551b04a908a8e5ade before corrected outcomes were computed, estimates size factors from 15,174 reference genes positive in all eight epithelial libraries out of 42,548 matrix rows, excluding the seven scored panel genes and Itgb6, with no treatment-label or effect-based selection; factors range 0.7488 to 1.3262 and are centred to geometric mean 1. Corrected panels: transitional -0.085856 (p 0.685714, shift -0.048786 [-0.523072, +0.456674]) and identity +0.021399 (p 0.885714, shift +0.102947 [-1.005967, +0.683664]), both non-separating, so no sensitivity downgrade applies. Seven regression tests pass and an independent NumPy/SciPy verifier passes 62 of 62 checks Run record: `RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md`.",
+      "design_and_observation": "The original median-of-ratios sensitivity divided each count by both its size factor and its library total, double-removing depth; a regression test demonstrates the failure of that denominator on identical compositions where library B is exactly twice A. Its reported values (-0.1491 transitional, -0.0425 identity) are withdrawn as evidence. The replacement, specified and committed at f3950253ae229f062dbae94551b04a908a8e5ade before corrected outcomes were computed, estimates size factors from 15,174 reference genes positive in all eight epithelial libraries out of 42,548 matrix rows, excluding the seven scored panel genes and Itgb6, with no treatment-label or effect-based selection; factors range 0.7488 to 1.3262 and are centred to geometric mean 1. Corrected panels: transitional -0.085856 (nominal p 0.685714, shift -0.048786 [-0.523072, +0.456674]) and identity +0.021399 (nominal p 0.885714, shift +0.102947 [-1.005967, +0.683664]), both non-separating, so no sensitivity downgrade applies. Seven regression tests pass and an independent NumPy/SciPy verifier passes 62 of 62 checks Run record: `RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
         "RQ_Specified/A15_epithelial_integrin_tgfb_activation/tables/rival2_normalization_correction_v1/correction_run.json",
@@ -8949,7 +8949,7 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "The A5/A11 injury residual module corroborates the epithelial null as a second, larger endpoint",
-      "design_and_observation": "Declared secondary on the same eight mice: 373 of 386 symbols measurable, mean difference -0.1412 at exact two-sided p 0.685714, non-separating. The Pearson correlation between its per-mouse score vector and that of the demoted A0 handling covariate is 0.8112, above the 0.7 at which the freeze required corroboration language to be dropped. Two sets containing the perturbed gene were barred from primary use: the A5/A11 shared remodelling module (11 of 12 members, contains Itgb6) was excluded outright and A1's eight-marker panel retained for per-gene reporting only Run record: `RQ_Specified/A15_epithelial_integrin_tgfb_activation/tables/rival2/stage3_execute_run.json`.",
+      "design_and_observation": "Declared secondary on the same eight mice: 373 of 386 symbols measurable, mean difference -0.1412 at exact two-sided nominal p 0.685714, non-separating. The Pearson correlation between its per-mouse score vector and that of the demoted A0 handling covariate is 0.8112, above the 0.7 at which the freeze required corroboration language to be dropped. Two sets containing the perturbed gene were barred from primary use: the A5/A11 shared remodelling module (11 of 12 members, contains Itgb6) was excluded outright and A1's eight-marker panel retained for per-gene reporting only Run record: `RQ_Specified/A15_epithelial_integrin_tgfb_activation/tables/rival2/stage3_execute_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
         "RQ_Specified/A15_epithelial_integrin_tgfb_activation/tables/rival2/stage1_endpoint_coverage.tsv",
@@ -9064,7 +9064,7 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "A between-arm-minus-within-arm mean distance statistic can be read as a change in the epithelium's overall profile",
-      "design_and_observation": "Simulation run in this repository before accepting a reviewer's claim, over 200 draws with eight mice and 200 genes. Under a pure between-mouse dispersion difference with no gene's mean moving, the between-minus-within statistic rejects in 1.000 of draws while the centroid-distance statistic rejects in 0.635, with a median within-arm distance ratio of 2.77; under the true null with equal dispersion both reject in 0.035; under a true location shift both reject in 1.000. Freeze v3 therefore makes the centroid distance primary and gates it on a within-arm distance ratio, which in the executed analysis is 1.0661 against the declared 1.5 threshold; the demoted statistic is reported as -0.038365 at p 0.6286 and carries no decision Run record: `RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_FREEZE_V2_WITHDRAWN.md`.",
+      "design_and_observation": "Simulation run in this repository before accepting a reviewer's claim, over 200 draws with eight mice and 200 genes. Under a pure between-mouse dispersion difference with no gene's mean moving, the between-minus-within statistic rejects in 1.000 of draws while the centroid-distance statistic rejects in 0.635, with a median within-arm distance ratio of 2.77; under the true null with equal dispersion both reject in 0.035; under a true location shift both reject in 1.000. Freeze v3 therefore makes the centroid distance primary and gates it on a within-arm distance ratio, which in the executed analysis is 1.0661 against the declared 1.5 threshold; the demoted statistic is reported as -0.038365 at nominal p 0.6286 and carries no decision Run record: `RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_FREEZE_V2_WITHDRAWN.md`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
         "RQ_Specified/A15_epithelial_integrin_tgfb_activation/config/a15_rival2_freeze_v3.json",

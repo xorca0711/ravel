@@ -436,7 +436,7 @@ median of -0.938 in three of three readable split wells, with small observed org
 own design; it does not choose that route over ligand supply. The donor-level leg was refused by the frozen
 C51 depth rule at a composite depth coupling of 0.770, and has since been read: on a common
 molecule budget the coupling falls to 0.232 and the correlation falls from 0.433 at nominal
-p 0.044 to 0.293 at p 0.186. This is measurement sensitivity, not a proof of
+p 0.044 to 0.293 at nominal p 0.186. This is measurement sensitivity, not a proof of
 absence or of how much was caused by technical depth. The
 [interpretation correction](RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md)
 also withdraws the automatic recommendation to rerun at 100 molecules. The first freeze, which
@@ -792,7 +792,7 @@ histology groups are not longitudinal progression stages.
 
 **Decision / readiness.** The amended Kim test is complete after reproducing all
 46 broad/narrow discovery contrasts. All eight patient differences are positive:
-HL +0.681 log2 CPM (exact 95% CI 0.386–0.976; p=0.0078125), with the interval above
+HL +0.681 log2 CPM (exact 95% CI 0.386–0.976; nominal exact p=0.0078125), with the interval above
 the pragmatic 0.10 margin. Stress exclusion remains positive (BH q=0.0234), but
 beyond-shared does not meet its declared threshold (HL +0.549; CI −0.034–1.063;
 BH q=0.0547). Thus lesion association replicates and the stronger relative-activation
@@ -808,7 +808,7 @@ A [second assay under A11](RQ_Specified/A11_lesion_programme_addition/reports/AC
 asks whether the same frozen module rises in acute injury, which would challenge a tumour-associated
 reading. In GSE198864 lung explants it is higher in SARS-CoV-1 infected than in medium-matched mock
 type 2 cells by +0.225 log2 CPM across three identity-concordant paired donors, positive in all
-three, at an exact p of 0.25 which is the floor at that unit count; the beyond-shared contrast is
+three, at a nominal exact p of 0.25 which is the floor at that unit count; the beyond-shared contrast is
 -0.039, so the rise is not separable from the shared component, and the cells scored are bystanders
 at 5 viral reads in 1,039 cells. Unresolved, and tumour specificity is untouched in either
 direction. This paragraph was moved from A13 on 28 September 2026; its results are unchanged.
@@ -1016,8 +1016,8 @@ recipient and the activation readout, and it has no ligand arm. One bounded side
 whole-lung collagen and myofibroblast programme by 1.2424 standardised units with complete
 separation of four treated from four control mice, reproducing the published direction for
 this antibody, while in the same mice the epithelial immunoprecipitation showed no detectable
-difference in a frozen transitional panel (-0.3599, p 0.8857), a frozen identity panel
-(-0.2107, p 0.6857) or a 15,062-gene omnibus statistic (p 0.6571), with epithelial enrichment
+difference in a frozen transitional panel (-0.3599, nominal p 0.8857), a frozen identity panel
+(-0.2107, nominal p 0.6857) or a 15,062-gene omnibus statistic (nominal p 0.6571), with epithelial enrichment
 differing between arms by at most 0.294 log2 units. Its historical frozen label is **weak bound on rival 2**. Current interpretation
 is that the epithelial-state rival remains unresolved: enrichment does not establish
 purity or fixed subtype composition, and the intervals permit large shifts. Read the
