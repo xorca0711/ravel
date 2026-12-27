@@ -4,6 +4,17 @@
 
 The [five-phase plan](Research%20Article/gate3_2R_C1_mu_2026/DIALOGUE_FEASIBILITY.md#execution-order) orders the eight questions by data readiness. Next verify Fig. 7f normalization and donor grouping for a descriptive contract. Serial transplantation can proceed independently. The bulk and single-nucleus studies use separate samples, and the latter still lacks a mouse key. Close with the existing transfer and blockade evidence. No new estimates, claims or external settings changed.
 
+## 2026-12-27 — Question index and working priorities
+
+The owner confirmed the 4 / 17 / 16 verdicts on 27 December 2026.
+The [index](RQ_Specified/README.md#working-priorities) separates four questions
+for study, 17 awaiting data and 16 retired from further
+analysis of the current material. The last group includes the missing
+experimental comparison. A17 and A25 already have results. A6 lacks verified
+donor support by state, and A11 requires patients independent of discovery.
+Review these editorial priorities separately from scientific status. No
+question, owner decision, grade or evidence path changed.
+
 ## 2026-12-27 — Independent review of the restructuring
 
 The [question matrix and arithmetic checks](docs/audits/2026-12-26-repository-review/README.md#numerical-evidence)
