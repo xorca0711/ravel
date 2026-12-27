@@ -23,7 +23,15 @@ def check_research_layout(root: Path, result) -> None:
     # A32 is the proposed myeloid ARG1 joint matrix/epithelial effect question.
     # A33-A35 are the owner-requested proposed DuPage Treg questions.
     # A36 is the owner-authorized transient IL-10/later neuronal-output question.
-    result.equal(ids, [f'A{i}' for i in range(37)], 'canonical question sequence')
+    # A37-A41 are the first package-held entries: their evidence stays in the
+    # Nabhan 2026 and Pestal 2025 packages, so they carry a dossier and the
+    # hypothesis hash pin but no illustration of their own.
+    # The register states its own size in prose. The check holds that sentence and
+    # the headings to each other, so adding a question edits the register, not this
+    # file. A document stating no count keeps the historical A0-A36 sequence.
+    declared = re.search(r'\*\*(\d+) questions \(A0.A(\d+)\)\*\*', questions)
+    expected = int(declared.group(1)) if declared else 37
+    result.equal(ids, [f'A{i}' for i in range(expected)], 'canonical question sequence')
     result.require(not (paper / 'DERIVED_RESEARCH_QUESTIONS.md').exists(),
                    'duplicate current paper-local RQ register')
     roadmap = json.loads((root / 'Research Article/ROADMAP.json').read_text(encoding='utf-8'))

@@ -33,7 +33,7 @@ and preservation of historical evidence.
 
 ## Start here
 
-The [confirmed study priorities](RQ_Specified/README.md#working-priorities) carry four of 37 questions forward, leave 17 awaiting data and retire 16 from further analysis of the current material.
+The [confirmed study priorities](RQ_Specified/README.md#working-priorities) carry four of 42 questions forward, leave 22 awaiting data and retire 16 from further analysis of the current material. The five registered on 27 December 2026 each await a measurement that does not exist yet.
 
 | What you need | Where to start |
 |---|---|
