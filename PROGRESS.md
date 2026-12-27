@@ -49,6 +49,19 @@ Next obtain authorized ExL-linked counts and cell annotations for a descriptive 
 
 The GitHub connector verified merged PR #204 at 2435aa29. CLI DNS failure left origin/main at 93c4bce7. Incorporated the verified PR head 0e92d653 into this local branch and used it as the integration base. No remote settings or claim grades changed.
 
+## 2026-12-27 — Package-held questions A37–A41
+
+Five questions from the December Nabhan 2026 and Pestal 2025 rounds are
+[registered](RESEARCH_QUESTIONS.md#package-held-research-questions-a37a41) as the first
+package-held entries: A37 resident fibroblast recovery, A38 proximity against lesion
+position, A39 the Becn1 gastric response, A40 MARCO against TIM-4, A41 KLF4 and C/EBPβ at
+shared elements. Their evidence stays in the paper package that produced it, so each keeps a
+dossier and its hypothesis hash but carries no question home, literature file or
+illustration. A0–A36 are unchanged, illustration requirement included. Fifteen further
+candidates from the same rounds were screened out; the nearest miss was the Roberts 60 h
+withdrawal question, which has no replication. Registration is not acceptance, and all five
+await a measurement that does not exist yet.
+
 ## 2026-12-27 — Question index and working priorities
 
 The owner confirmed the 4 / 17 / 16 verdicts on 27 December 2026.
