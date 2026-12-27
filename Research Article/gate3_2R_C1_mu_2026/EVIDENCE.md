@@ -2,6 +2,8 @@
 
 ## Five-phase extension
 
+[SEM edition](FIGURES_SEM.md) · [Workbook checks](../../analysis/research/runs/mu26d_sem_v1/sem_audit.tsv) · [Renderer](dialogue_uncertainty.py) · [Contract](dialogue_sem_contract_v1.json) · [Receipt](../../analysis/research/runs/mu26d_sem_v1/receipt.json). The alternate display reproduces each plotted workbook SEM across the available observations and reuses the archived sensitivity ranges. Source clustering remains unresolved.
+
 [Results and limits](DIALOGUE_RESULTS.md) · [Gallery](FIGURES.md) · [Shared sample and reference checks](dialogue_sources.py)
 
 | Study material | Outputs | Code and record |

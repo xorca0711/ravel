@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-12-27 — Mu figure comparison
+
+[Alternate gallery](Research%20Article/gate3_2R_C1_mu_2026/FIGURES_SEM.md) preserves the original Ravel edition. All 90 displayed group means and SEMs matched the publisher summaries. S1 and S2 show existing omission ranges separately. The navy and rose choice applies only here. Before interpreting SEM as between-animal precision, obtain preparation and donor identifiers. No external settings changed.
+
 ## 2026-12-27 — Mu transfer and promoter comparisons
 
 [Five-phase results](Research%20Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md) · [Nine publication figures](Research%20Article/gate3_2R_C1_mu_2026/FIGURES.md). The lineage difference extends to relative alveolar size. Donor contribution remained higher after secondary transfer. Only three panel promoters retained directional agreement in all three assays on library omission. Marrow comparisons depended on depth. Compressed reads exceeded local storage, so raw alignment and calibrated occupancy remain open. Next seek mouse-linked barcode annotations and post-withdrawal descendant recall before testing persistence. Source estimates and gallery receipts remain descriptive. No external settings changed.

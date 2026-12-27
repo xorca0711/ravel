@@ -39,6 +39,8 @@ Both histone marks moved together at 14 of 16 inflammatory promoters, but only f
 
 ## Figures and supporting documentation
 
+[Alternate gallery with source SEMs and omission ranges](FIGURES_SEM.md) · [11-page PDF](../../analysis/research/runs/mu26d_sem_v1/Mu_2026_gallery.pdf)
+
 [Nine-figure PDF](../../analysis/research/runs/mu26d_publication_v1/Mu_2026_gallery.pdf) · [Figure gallery](FIGURES.md) · [Original source tables, scripts and run receipts](EVIDENCE.md)
 
 ![Lung structure and treadmill endurance after myeloid or T-cell transfer](../../analysis/research/runs/mu26d_publication_v1/Mu26_F05.png)

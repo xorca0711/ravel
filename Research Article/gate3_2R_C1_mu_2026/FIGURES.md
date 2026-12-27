@@ -1,5 +1,7 @@
 # Mu · Research figure gallery
 
+[Mean ± SEM edition with two sensitivity figures](FIGURES_SEM.md) · [View the palette comparison](../../analysis/research/runs/mu26d_sem_v1/palette_comparison.pdf)
+
 [All nine figures](../../analysis/research/runs/mu26d_publication_v1/Mu_2026_gallery.pdf) · [Five-phase results](DIALOGUE_RESULTS.md) · [Original analyses](RESULTS.md) · [Source and run index](EVIDENCE.md)
 
 Figures 1–4 show selected measurements from the initial replay. [Figures 5–9](#figure-5-lung-structure-and-endurance-by-transferred-lineage) follow the five extension phases. Figure numbers refer to this gallery. Each caption identifies the original paper panels or data accession.
