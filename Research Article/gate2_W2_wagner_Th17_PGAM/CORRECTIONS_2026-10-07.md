@@ -117,7 +117,7 @@ size-only null. This correction does not silently redesign that null.
   not rerun or replaced here. Its corrected pooled inflammatory difference agrees
   with R4 v3. Activation stratification does not exclude activation-related biology;
   size-only null calibration and unsupported cross-compartment states still limit
-  interpretation. Use the [A30 extension baseline](../../RQ_Specified/Retired/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md).
+  interpretation. Use the [A30 extension baseline](../../RQ_Specified/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md).
 
 ## Verification and next work
 

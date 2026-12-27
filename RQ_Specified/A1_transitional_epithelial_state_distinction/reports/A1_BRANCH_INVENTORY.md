@@ -18,8 +18,8 @@ Companion document: [A1_A8_A14_OUTCOME_INVENTORY.md](A1_A8_A14_OUTCOME_INVENTORY
 Governing documents: [PLAN.md](../PLAN.md), [STUDY_MAP.md](../STUDY_MAP.md),
 [LINEAGE_AUDIT.md](../LINEAGE_AUDIT.md), [JOBS.md](../JOBS.md),
 [NEXT_SESSION.md](../NEXT_SESSION.md),
-[canonical A1 card](../../../../RESEARCH_QUESTIONS.md#a1),
-[MC1-MC2](../../../../docs/RQ_MEASUREMENT_CONTRACTS.md#mc1).
+[canonical A1 card](../../../RESEARCH_QUESTIONS.md#a1),
+[MC1-MC2](../../../docs/RQ_MEASUREMENT_CONTRACTS.md#mc1).
 
 ## Branch table
 
@@ -563,7 +563,7 @@ markdown emphasis removed.
 | Complete-archive IMC download and re-segmentation | "Complete-archive IMC download/re-segmentation is removed from the initial execution scope." | [PLAN.md](../PLAN.md) |
 | Biological peak-overlap figure for GSE141635 | "No biological peak-overlap plot was made for GSE141635: the deposited histone calls use incompatible region settings." | [figures/README.md](../figures/README.md) |
 | Packages 1-2 of the earlier remaining-options queue | "The table below is historical rationale, not a remaining execution queue." and "Do not repeat packages 1-2 merely to obtain the same evidence." | [REMAINING_ANALYSIS_OPTIONS.md](REMAINING_ANALYSIS_OPTIONS.md) |
-| A1 linked regulatory/fate comparison, at repository level | "Hold the linked regulatory/fate comparison" with the evidence needed being "Early regulatory and RNA measurements linked to independent later fate at clone/animal/preparation level; RNA-only replacement does not qualify" | [docs/roadmap_runs/2026-09-28-gap-fill/RESULTS.md](../../../../docs/roadmap_runs/2026-09-28-gap-fill/RESULTS.md) |
+| A1 linked regulatory/fate comparison, at repository level | "Hold the linked regulatory/fate comparison" with the evidence needed being "Early regulatory and RNA measurements linked to independent later fate at clone/animal/preparation level; RNA-only replacement does not qualify" | [docs/roadmap_runs/2026-09-28-gap-fill/RESULTS.md](../../../docs/roadmap_runs/2026-09-28-gap-fill/RESULTS.md) |
 
 ## Remaining external requirements
 

@@ -2,7 +2,11 @@
 
 27 December 2026 · [Waiting list](../../../RQ_Specified/WAITING_ON_DATA.md) · [Four paper packages](PAPERS.md) · [Search record](SEARCH.md)
 
-This review describes the list before reclassification. Fourteen of these questions remain [waiting on data](../../../RQ_Specified/WAITING_ON_DATA.md). The [retirement record](../../../RQ_Specified/Retired/README.md) covers the other eleven. [A45 and A46](PAPERS.md) were registered subsequently.
+**Decision following review.** Eighteen of the original 25 questions remain [waiting on data](../../../RQ_Specified/WAITING_ON_DATA.md). The owner restored [A1](#a1), [A18](#a18), [A27](#a27) and [A30](#a30) because each missing comparison could change a biological interpretation. [Seven questions](../../../RQ_Specified/Retired/README.md#literature-review-of-27-december-2026) remain retired from this review. [A45 and A46](PAPERS.md) bring the waiting list to 20.
+
+## Original assessment
+
+The table groups the original 25 by the kind of evidence they would need. The [retirement criteria](../../../RQ_Specified/Retired/README.md#retirement-criteria) address a separate decision about further work.
 
 **Five questions warrant further biological discussion.** A12 and A22 predate the December paper discussions. A39, A40 and A43 arose in the newer packages. I would begin with A40. Two macrophage markers that often move together separate in an informative comparison. Whether this changes cargo handling in surviving cells is genuinely unresolved.
 
@@ -15,7 +19,7 @@ Among the older entries, A22 has a clearer biological rationale than its predict
 | Transfer, prediction, marker qualification, replication or attribution as currently defined | [A0](#a0), [A1](#a1), [A5](#a5), [A8](#a8), [A10](#a10), [A16](#a16), [A18](#a18), [A26](#a26), [A27](#a27), [A30](#a30) |
 | Incorrect comparison in the registered rationale | [A42](#a42) |
 
-**Literature overlap.** The closest cases of an earlier question already being answered are A16 for protein localization and plasticity, A18 for the two distance patterns and A26 for age, tissue and subset differences in repertoire diversity. A3, A5, A7, A27, A30, A37 and A39 also contain published observations that cannot serve as new hypotheses. I found no verified publication settling the full remaining comparison in any of the five above. That conclusion is limited by [search and access coverage](SEARCH.md). None of these judgments changes a registration, owner decision or evidence grade.
+**Literature overlap.** The closest cases of an earlier question already being answered are A16 for protein localization and plasticity, A18 for the two distance patterns and A26 for age, tissue and subset differences in repertoire diversity. A3, A5, A7, A27, A30, A37 and A39 also contain published observations that cannot serve as new hypotheses. I found no verified publication settling the full remaining comparison in any of the five above. That conclusion is limited by [search and access coverage](SEARCH.md). The subsequent decisions changed study priorities. All original registrations and evidence grades remain in place.
 
 I read the article-local discussions before deciding what each entry added. The useful sequence was a finding in the paper, a comparison that could have challenged its interpretation, a result that changed the question, and an observation that would separate the remaining explanations. I asked what would still be uncertain if every barcode, sample key and numerical issue were resolved tomorrow. Recent work and earlier AI-assisted questions faced the same test.
 
@@ -171,9 +175,9 @@ The [frozen lung-to-intestine test](../../../RQ_Specified/Retired/A0_conserved_e
 
 ### A1 · Regulatory prediction
 
-[Dossier](../../research_dossiers/A1.md) · [Current evidence](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/README.md)
+[Dossier](../../research_dossiers/A1.md) · [Current evidence](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md)
 
-[Lynch et al. (2026), published abstract](https://doi.org/10.1093/ajrcmb/aanag157) link AP-1, transitional chromatin and region-dependent AT1 differentiation. The [regional analysis](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md) measures HOPX acquisition and includes preparation-sensitive histone comparisons. The unresolved comparison asks whether an early regulatory feature adds information beyond similar RNA for the same lineage's subsequent output. This is a prediction question until a specific regulatory alternative is distinguished.
+[Lynch et al. (2026), published abstract](https://doi.org/10.1093/ajrcmb/aanag157) link AP-1, transitional chromatin and region-dependent AT1 differentiation. The [regional analysis](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md) measures HOPX acquisition and includes preparation-sensitive histone comparisons. The unresolved comparison asks whether an early regulatory feature adds information beyond similar RNA for the same lineage's subsequent output. This is a prediction question until a specific regulatory alternative is distinguished.
 
 <a id="a5"></a>
 
@@ -213,7 +217,7 @@ The [frozen lung-to-intestine test](../../../RQ_Specified/Retired/A0_conserved_e
 
 ### A18 · Neighboring wild-type clones
 
-[Dossier](../../research_dossiers/A18.md) · [Current evidence](../../../RQ_Specified/Retired/A18_neighbor_wt_expansion_identity/README.md)
+[Dossier](../../research_dossiers/A18.md) · [Current evidence](../../../RQ_Specified/A18_neighbor_wt_expansion_identity/README.md)
 
 [England et al., Figs. 5G–J and 6E–F](https://doi.org/10.1016/j.stem.2025.01.011) already reported larger nearby wild-type clones without a corresponding distance gradient in loss of pro-Sftpc. The [pooled spatial comparison](../../audits/2026-09-28-england-paper-rqs/REPORT.md#a18-retain-as-a-conditional-mechanism-question) revisits the distinction. Restoring mouse and clone identities would improve the analysis of dependence. It would not establish two separate causal pathways. The descriptive finding belongs to the paper.
 
@@ -223,21 +227,21 @@ The [frozen lung-to-intestine test](../../../RQ_Specified/Retired/A0_conserved_e
 
 [Dossier](../../research_dossiers/A26.md) · [Current evidence](../../../RQ_Specified/Retired/A26_tissue_context_cd8_ageing/README.md)
 
-[Shifrut et al.](https://doi.org/10.3389/fimmu.2013.00379) studied CD4 cells. The closer precedent is [Mark et al. (2022), Fig. 1A–E](https://doi.org/10.3389/fimmu.2022.939394), which already includes CD8 subsets, spleen and marrow, 12- and 52-week-old mice and diversity estimates at common depth. [Ravel's comparison](../../../Research%20Article/gate2_N4_nabhan_aging_atlas_2020/EXTENSION_RESULTS.md) lacks sufficient paired marrow CD8 coverage. An older age range and a different concentration statistic could extend that measurement. They do not explain why the repertoires would differ.
+[Shifrut et al.](https://doi.org/10.3389/fimmu.2013.00379) studied CD4 cells. The closer precedent is [Mark et al. (2022), Fig. 1A–E](https://doi.org/10.3389/fimmu.2022.939394), which already includes CD8 subsets, spleen and marrow, 12- and 52-week-old mice and diversity estimates at common depth. [Ravel's comparison](../../../Research%20Article/gate2_N4_nabhan_aging_atlas_2020/EXTENSION_RESULTS.md) lacks sufficient paired marrow CD8 coverage. Mark et al. also reported insufficient naïve marrow cells for TCR libraries, which limits comparisons across subsets. An older age range and a different concentration statistic could extend that measurement. They do not explain why the repertoires would differ.
 
 <a id="a27"></a>
 
 ### A27 · Within-state clone concentration
 
-[Dossier](../../research_dossiers/A27.md) · [Current evidence](../../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/README.md)
+[Dossier](../../research_dossiers/A27.md) · [Current evidence](../../../RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md)
 
-[Ahmed et al.](https://doi.org/10.4049/jimmunol.182.2.784) reported age-associated clonal shifts within naïve CD8 cells. [Mogilenko et al.](https://doi.org/10.1016/j.immuni.2020.11.005) described expanded GZMK-positive populations. [He et al. (2025), Fig. 3](https://doi.org/10.1073/pnas.2425992122) add age-stratified clonality. [Ravel's estimate](../../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/reports/SOURCE_CODE_CONCENTRATION_V1_RESULTS.md) varies with receptor eligibility and the construction of cell labels. The unresolved task is quantitative attribution of a known pattern. Neither clone survival nor selective expansion follows from repeated receptor keys alone.
+[Ahmed et al.](https://doi.org/10.4049/jimmunol.182.2.784) reported age-associated clonal shifts within naïve CD8 cells. [Mogilenko et al.](https://doi.org/10.1016/j.immuni.2020.11.005) described expanded GZMK-positive populations. [He et al. (2025), Fig. 3](https://doi.org/10.1073/pnas.2425992122) add age-stratified clonality. [Ravel's estimate](../../../RQ_Specified/A27_cd8_repertoire_state_redistribution/reports/SOURCE_CODE_CONCENTRATION_V1_RESULTS.md) varies with receptor eligibility and the construction of cell labels. The unresolved task is quantitative attribution of a known pattern. Neither clone survival nor selective expansion follows from repeated receptor keys alone.
 
 <a id="a30"></a>
 
 ### A30 · Compartment-associated inflammatory RNA
 
-[Dossier](../../research_dossiers/A30.md) · [Current evidence](../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/README.md)
+[Dossier](../../research_dossiers/A30.md) · [Current evidence](../../../RQ_Specified/A30_csf_compartment_effector_state/README.md)
 
 The [paper-local question](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/Q3_csf_compartment.md) departs from [Wang, Wagner and colleagues, Fig. S4](https://doi.org/10.1016/j.celrep.2025.115799) by pairing compartments in the same [Schafflick dataset](https://doi.org/10.1038/s41467-019-14118-w). The [restricted comparison](../../portfolio_extensions/2026-10-07/g3_immune/A30_RESULTS.md) remained positive in six of seven donors, with as little as 3.9% CSF coverage in one. [Van Puijfelik et al. (2026), Figs. 2–3](https://doi.org/10.1016/j.ebiom.2026.106324) supply a specific candidate population already enriched in CSF. A stronger statistical adjustment cannot distinguish selective entry from acquisition of the state in CSF. The registered RNA comparison addresses association.
 
@@ -258,4 +262,4 @@ The [paper-local question](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM
 
 [Phase 1 and Phase 5](../../../Research%20Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md) · [Lung summaries](../../../analysis/research/runs/mu26d_lung_v1/summaries.tsv) · [Transfer contrasts](../../../analysis/research/runs/mu2026_s3_v1/contrasts.tsv)
 
-The paper places smaller airspaces alongside less age-associated enlargement. The data describe group differences at two weeks. Lung fields and treadmill results cannot be paired by recipient from these files. No common early injury, regeneration trajectory or production of mature epithelium was measured. The proposed repair deficit therefore lacks its stated premise. I would take the original hypothesis back to the owner before considering further work. The registered hypothesis is retained for traceability.
+The paper places smaller airspaces alongside less age-associated enlargement. The data describe group differences at two weeks. Lung fields and treadmill results cannot be paired by recipient from these files. No common early injury, regeneration trajectory or production of mature epithelium was measured. The proposed repair deficit therefore lacks its stated premise. The [retirement record](../../../RQ_Specified/Retired/README.md#literature-review-of-27-december-2026) retains the original hypothesis and specifies the evidence needed to reopen it.

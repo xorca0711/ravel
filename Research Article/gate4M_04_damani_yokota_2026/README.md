@@ -185,7 +185,7 @@ The canonical directory is `Research Article/`. Article numerical outputs remain
 here and in registered run folders. Existing A1/A2/A8/A14/A19/A22 retain their
 hypotheses, negative results and output authorities; relevant contextual notes
 live in their own folders:
-[A1](../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/DY1_CONTEXT_2026-10-29.md),
+[A1](../../RQ_Specified/A1_transitional_epithelial_state_distinction/DY1_CONTEXT_2026-10-29.md),
 [A2](../../RQ_Specified/Retired/A2_areg_source_delivery/DY1_CONTEXT_2026-10-29.md),
 [A8](../../RQ_Specified/Retired/A8_maturation_component_at1_contribution/DY1_CONTEXT_2026-10-29.md),
 [A14](../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/DY1_CONTEXT_2026-10-29.md),

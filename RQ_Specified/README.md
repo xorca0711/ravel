@@ -10,7 +10,7 @@
 A6 depends on donor coverage. A11 needs an independent cohort. A17 and A25
 illustrate how the choice of comparison changes what the results can support.
 
-[Waiting on data (16)](WAITING_ON_DATA.md) · [Retired questions (27)](Retired/README.md) · [Full register (47)](../RESEARCH_QUESTIONS.md)
+[Waiting on data (20)](WAITING_ON_DATA.md) · [Retired questions (23)](Retired/README.md) · [Full register (47)](../RESEARCH_QUESTIONS.md)
 
 | Question | Current evidence | Outstanding comparison |
 |---|---|---|
@@ -18,6 +18,8 @@ illustrate how the choice of comparison changes what the results can support.
 | [A11 · Prediction from lesion-associated RNA](A11_lesion_programme_addition/README.md) · [Dossier](../docs/research_dossiers/A11.md) | In eight patient pairs, a duplicate baseline p53 feature gave slightly lower prediction error than the lesion feature. | Does lesion RNA improve prediction in models of equal capacity in an independent cohort? The 23 discovery patients cannot serve as validation. |
 | [A17 · Persistence of clonal growth](A17_clonal_growth_persistence/README.md) · [Dossier](../docs/research_dossiers/A17.md) | In simulations of the 11-mouse sampling schedule, variable detection could make persistent growth differences and reversible switching yield identical terminal size distributions. | Would observations of the same clones over time separate the two growth models? Terminal size alone leaves both explanations open. |
 | [A25 · Microglial ageing](A25_microglial_midlife_configuration/README.md) · [Dossier](../docs/research_dossiers/A25.md) | Only two of nine male mice were middle-aged. An extra component improved on a mixture of young and old profiles in both holdouts. | Does the component add information beyond a flexible age model? Prediction improved for one middle-aged mouse and worsened for the other. |
+
+The [retirement criteria](Retired/README.md#retirement-criteria) explain which comparisons would justify further work.
 
 ## Research records
 

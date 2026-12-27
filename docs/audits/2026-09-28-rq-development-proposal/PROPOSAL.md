@@ -91,7 +91,7 @@ explain the supporting role of the remaining branches.
 later outcome, distinguishing prediction from causation. Without linkage, retain
 the existing evidence synthesis instead of adding another disconnected assay.
 
-Evidence: [regulatory/fate report](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md).
+Evidence: [regulatory/fate report](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md).
 
 <a id="a2"></a>
 ### A2 — separate mechanism from available proxies
@@ -208,7 +208,7 @@ check rather than establishing a new maturation mechanism.
 predictor timing. Score-versus-score comparisons cannot meet this requirement.
 Organize A8 as enabling work until that endpoint makes its contribution distinct.
 
-Evidence: [A8 card](../../../RESEARCH_QUESTIONS.md#a8) and [lineage audit](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md).
+Evidence: [A8 card](../../../RESEARCH_QUESTIONS.md#a8) and [lineage audit](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md).
 
 <a id="a9"></a>
 ### A9 — connect receptor competence to A2

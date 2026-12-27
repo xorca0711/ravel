@@ -222,8 +222,8 @@ under Nb2, and existing A1/A4/A8 etc. retain ownership of their cross-paper endp
 
 Gaona's paper lists GSE326359 (human) and GSE327686 (mouse) genomic data. The
 repository already records GSE327686 alongside the separate GSE327565 organoid
-bulk series. Its [A1 study map](../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/STUDY_MAP.md)
-and [metadata audit](../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/README.md)
+bulk series. Its [A1 study map](../../RQ_Specified/A1_transitional_epithelial_state_distinction/STUDY_MAP.md)
+and [metadata audit](../../RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/README.md)
 flag conflicting series-level assay descriptions and pooled/single-library limits.
 Eight RNA/ATAC GSM do not mean eight independent animals. Reuse those audits;
 do not relabel these resources as newly discovered independent validation.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "CLAIMS.md",
-  "source_sha256": "48b55504dd78c3cc42bd2554d70577f120a61992471d39eb75814011b95c1d3d",
+  "source_sha256": "2f4a63ad71c365c91e6bdee1f75f481413c47ca41e36cb8c5526dbf528313c6a",
   "interpretation": "Generated index, not a certificate of biological validity. Numeric checks have explicitly bounded coverage.",
   "claims": [
     {
@@ -7769,16 +7769,16 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "Seven days of KIRA8 IRE1alpha inhibition after bleomycin does not detectably change any of eight predefined transitional or identity markers in epithelial ribosome-associated RNA",
-      "design_and_observation": "GSE190821 epithelial RiboTag counts, 10 mice (5 vehicle, 5 KIRA8), each arm 3 S061 plus 2 S135, Axum8 antibody and whole-lung libraries excluded; frozen contract preceded fitting. edgeR TMM robust quasi-likelihood ~ batch + sex + group; 42,548 input features, 14,811 tested, design rank 4, 6 residual df. All eight markers fail all-gene BH FDR 0.05: Itgb6 -0.811 (0.143), Krt8 -0.566 (0.171), Krt19 -0.604 (0.206), Cldn4 -0.981 (0.116), Ager +0.255 (0.707), Sftpc +0.659 (0.387), Cdkn1a -0.903 (0.104), Krt7 -0.526 (0.128). PC1 of unadjusted samples explains 89.5% and separates the two batches Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/ire1_run.json`.",
+      "design_and_observation": "GSE190821 epithelial RiboTag counts, 10 mice (5 vehicle, 5 KIRA8), each arm 3 S061 plus 2 S135, Axum8 antibody and whole-lung libraries excluded; frozen contract preceded fitting. edgeR TMM robust quasi-likelihood ~ batch + sex + group; 42,548 input features, 14,811 tested, design rank 4, 6 residual df. All eight markers fail all-gene BH FDR 0.05: Itgb6 -0.811 (0.143), Krt8 -0.566 (0.171), Krt19 -0.604 (0.206), Cldn4 -0.981 (0.116), Ager +0.255 (0.707), Sftpc +0.659 (0.387), Cdkn1a -0.903 (0.104), Krt7 -0.526 (0.128). PC1 of unadjusted samples explains 89.5% and separates the two batches Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ire1_run.json`.",
       "datasets_explicit_in_row": [
         "GSE190821"
       ],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1/fit_summary.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1/predefined_marker_effects.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1/sample_manifest.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1/fit_summary.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1/predefined_marker_effects.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1/sample_manifest.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1/predefined_marker_effects.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1/fit_summary.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1/sample_manifest.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1/predefined_marker_effects.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1/fit_summary.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1/sample_manifest.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Not established (inconclusive at 10 mice, not evidence of equivalence; delegated reassessment 2026-09-29)",
       "status_group": "Not established",
@@ -7798,14 +7798,14 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "The whole-transcriptome KIRA8 discovery set in this design is unstable to removal of single mice, while marker directions are not",
-      "design_and_observation": "Ten leave-one-mouse-out fits (nine mice each) plus a within-batch S061 fit, each retaining exactly the primary 14,811 genes. Primary model yields 4 genes at all-gene BH FDR 0.05, all lower with KIRA8; omission fits yield 1 to 264 (omit_45 = 1, omit_149 = 264), S061 yields 112. Omission Pearson correlations to the primary all-gene effects are 0.928497 to 0.973165. Seven of eight frozen markers keep their primary direction in all ten omissions and Ager in nine. The four primary FDR hits keep direction in all omissions but pass FDR in 9, 10, 4 and 6 of them Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/ire1_stability_run.json`.",
+      "design_and_observation": "Ten leave-one-mouse-out fits (nine mice each) plus a within-batch S061 fit, each retaining exactly the primary 14,811 genes. Primary model yields 4 genes at all-gene BH FDR 0.05, all lower with KIRA8; omission fits yield 1 to 264 (omit_45 = 1, omit_149 = 264), S061 yields 112. Omission Pearson correlations to the primary all-gene effects are 0.928497 to 0.973165. Seven of eight frozen markers keep their primary direction in all ten omissions and Ager in nine. The four primary FDR hits keep direction in all omissions but pass FDR in 9, 10, 4 and 6 of them Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ire1_stability_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1_stability_2026-09-25/all_gene_sensitivity.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1_stability_2026-09-25/fit_diagnostics.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/second_batch_verified/ire1_focus_stability.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1_stability_2026-09-25/all_gene_sensitivity.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1_stability_2026-09-25/fit_diagnostics.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/second_batch_verified/ire1_focus_stability.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1_stability_2026-09-25/fit_diagnostics.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/second_batch_verified/ire1_focus_stability.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1_stability_2026-09-25/all_gene_sensitivity.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1_stability_2026-09-25/fit_diagnostics.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/second_batch_verified/ire1_focus_stability.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1_stability_2026-09-25/all_gene_sensitivity.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (sensitivity ranges, not confidence intervals; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -7825,14 +7825,14 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "A frozen published TGF-beta signature is lower in the epithelial compartment under KIRA8",
-      "design_and_observation": "CAMERA with estimated inter-gene correlation on the same primary design; 47 of 49 source symbols tested, correlation 0.156982, direction Down, BH FDR 0.124634 in the primary model. Across ten leave-one-mouse-out fits the direction is Down throughout but BH FDR crosses 0.05 only when mouse 148 is omitted (0.044898). The general unfolded-protein set (94 genes) gives FDR 0.528535; the terminal-UPR set is held at 6 of 8 source symbols (0.75), below the frozen 0.80 coverage rule, with no spelling repair applied Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/ire1_stability_run.json`.",
+      "design_and_observation": "CAMERA with estimated inter-gene correlation on the same primary design; 47 of 49 source symbols tested, correlation 0.156982, direction Down, BH FDR 0.124634 in the primary model. Across ten leave-one-mouse-out fits the direction is Down throughout but BH FDR crosses 0.05 only when mouse 148 is omitted (0.044898). The general unfolded-protein set (94 genes) gives FDR 0.528535; the terminal-UPR set is held at 6 of 8 source symbols (0.75), below the frozen 0.80 coverage rule, with no spelling repair applied Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ire1_stability_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1/gene_set_camera.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1/gene_set_coverage.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/second_batch_verified/ire1_pathway_comparison.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1/gene_set_camera.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1/gene_set_coverage.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/second_batch_verified/ire1_pathway_comparison.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1/gene_set_camera.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/second_batch_verified/ire1_pathway_comparison.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1/gene_set_coverage.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1/gene_set_camera.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/second_batch_verified/ire1_pathway_comparison.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1/gene_set_coverage.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Not established (directionally consistent, significant only under one mouse omission; delegated reassessment 2026-09-29)",
       "status_group": "Not established",
@@ -7852,18 +7852,18 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "The available cell-resolved IRE1alpha follow-up deposit cannot supply a replicate-level treatment contrast",
-      "design_and_observation": "Eligibility screen of GSE243124: day-10 epithelial scRNA under saline, bleomycin, epithelial IRE1 knockout and KIRA8, each condition pooled into one GEM library from 2, 2, 3 and 3 contributing mice, with no recovered donor labels or author cell annotations; no test was fitted. The linked GSE243129 was excluded as a neonatal Tgfbr2 knockout/hyperoxia cohort rather than an IRE1 intervention Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`.",
+      "design_and_observation": "Eligibility screen of GSE243124: day-10 epithelial scRNA under saline, bleomycin, epithelial IRE1 knockout and KIRA8, each condition pooled into one GEM library from 2, 2, 3 and 3 contributing mice, with no recovered donor labels or author cell annotations; no test was fitted. The linked GSE243129 was excluded as a neonatal Tgfbr2 knockout/hyperoxia cohort rather than an IRE1 intervention Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`.",
       "datasets_explicit_in_row": [
         "GSE243124",
         "GSE243129"
       ],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/STUDY_MAP.md",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE243124.json",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE243129.json",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/STUDY_MAP.md",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE243124.json",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE243129.json",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/STUDY_MAP.md`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE243124.json`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE243129.json`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`; `RQ_Specified/A1_transitional_epithelial_state_distinction/STUDY_MAP.md`; `RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE243124.json`; `RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE243129.json`",
       "unresolved_artifact_labels": [],
       "status": "Not establishable with this deposit (one pooled library per condition; delegated reassessment 2026-09-29)",
       "status_group": "Not established",
@@ -7884,17 +7884,17 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "At the predefined CDKN1A promoter, induced transitional alveolar cells carry higher H3K27ac/H3 and lower H3K27me3/H3 than induced AT2 cells in both CUT preparations",
-      "design_and_observation": "GSE289683/GSE291333 native T2T-CHM13v2.0 CPM tracks: 24 tracks, three induced states (iATCs, iAT2, iAT1), two CUT preparations, marks H3K27ac, H3K4me3, H3K27me3 and matched H3, one B2-3 iPSC line; 23 frozen loci, 1,104 contrasts over +/-1 kb and +/-5 kb. CDKN1A narrow-promoter iATCs minus iAT2: H3K27ac/H3 +0.837460 (CUT1) and +1.272704 (CUT2), raw H3K27ac +0.820570 and +0.491513, H3K27me3/H3 -1.382503 and -0.888167. Seventy-two saved promoter measurements at SFTPC, AGER and CDKN1A agree with independent base-resolution reader values; a ratio requires >=80% coverage in both tracks and positive mark and H3 means, with no pseudocount rescue Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/direct_mark_run.json`.",
+      "design_and_observation": "GSE289683/GSE291333 native T2T-CHM13v2.0 CPM tracks: 24 tracks, three induced states (iATCs, iAT2, iAT1), two CUT preparations, marks H3K27ac, H3K4me3, H3K27me3 and matched H3, one B2-3 iPSC line; 23 frozen loci, 1,104 contrasts over +/-1 kb and +/-5 kb. CDKN1A narrow-promoter iATCs minus iAT2: H3K27ac/H3 +0.837460 (CUT1) and +1.272704 (CUT2), raw H3K27ac +0.820570 and +0.491513, H3K27me3/H3 -1.382503 and -0.888167. Seventy-two saved promoter measurements at SFTPC, AGER and CDKN1A agree with independent base-resolution reader values; a ratio requires >=80% coverage in both tracks and positive mark and H3 means, with no pseudocount rescue Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/direct_mark_run.json`.",
       "datasets_explicit_in_row": [
         "GSE289683",
         "GSE291333"
       ],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/direct_marks_2026-09-25/histone_contrasts.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/direct_marks_2026-09-25/sample_manifest.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/second_batch_verification/histone_window_and_H3_sensitivity.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/direct_marks_2026-09-25/histone_contrasts.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/direct_marks_2026-09-25/sample_manifest.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/second_batch_verification/histone_window_and_H3_sensitivity.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/direct_marks_2026-09-25/histone_contrasts.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/direct_marks_2026-09-25/sample_manifest.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/second_batch_verification/histone_window_and_H3_sensitivity.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/direct_marks_2026-09-25/histone_contrasts.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/direct_marks_2026-09-25/sample_manifest.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/second_batch_verification/histone_window_and_H3_sensitivity.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (one iPSC line, two preparations per state; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -7915,14 +7915,14 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "Transitional-marker promoters do not share one uniform histone-mark direction: several locus effects invert between raw mark and H3-normalised signal, and between promoter widths",
-      "design_and_observation": "Same 24 tracks and 23 loci. Of 92 possible preparation-contrasts per mark at +/-1 kb, 91 (H3K27ac), 86 (H3K4me3) and 87 (H3K27me3) are eligible; H3 reverses the raw-mark direction in 26, 15 and 18 of them, and 78/91, 75/86 and 78/87 keep direction between +/-1 and +/-5 kb. Between-preparation concordance is 36/45, 36/42 and 38/42 eligible locus-contrast pairs. Examples: CLDN4 raw H3K27ac +0.359763 and +0.412414 versus H3-adjusted -0.944304 and -0.889650; CLDN4 H3K27me3/H3 disagrees between preparations (+0.852554 CUT1 versus -1.265446 CUT2); CDKN1A H3K4me3/H3 versus iAT1 disagrees (-0.692496 versus +0.336453); AGER H3K27me3 ratios are held as ineligible for CUT2 at the narrow promoter; SFTPC H3K27ac/H3 -1.509063 and -2.399712; KRT8 +0.398034 and +0.392906. No locus was omitted for discordance and all ineligible ratios are listed Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/second_batch_verification.json`.",
+      "design_and_observation": "Same 24 tracks and 23 loci. Of 92 possible preparation-contrasts per mark at +/-1 kb, 91 (H3K27ac), 86 (H3K4me3) and 87 (H3K27me3) are eligible; H3 reverses the raw-mark direction in 26, 15 and 18 of them, and 78/91, 75/86 and 78/87 keep direction between +/-1 and +/-5 kb. Between-preparation concordance is 36/45, 36/42 and 38/42 eligible locus-contrast pairs. Examples: CLDN4 raw H3K27ac +0.359763 and +0.412414 versus H3-adjusted -0.944304 and -0.889650; CLDN4 H3K27me3/H3 disagrees between preparations (+0.852554 CUT1 versus -1.265446 CUT2); CDKN1A H3K4me3/H3 versus iAT1 disagrees (-0.692496 versus +0.336453); AGER H3K27me3 ratios are held as ineligible for CUT2 at the narrow promoter; SFTPC H3K27ac/H3 -1.509063 and -2.399712; KRT8 +0.398034 and +0.392906. No locus was omitted for discordance and all ineligible ratios are listed Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/second_batch_verification.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/identity_audit/held_histone_ratios.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/second_batch_verification/histone_sensitivity_counts.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/second_batch_verification/histone_window_and_H3_sensitivity.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/identity_audit/held_histone_ratios.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/second_batch_verification/histone_sensitivity_counts.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/second_batch_verification/histone_window_and_H3_sensitivity.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/second_batch_verification/histone_sensitivity_counts.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/second_batch_verification/histone_window_and_H3_sensitivity.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/identity_audit/held_histone_ratios.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/second_batch_verification/histone_sensitivity_counts.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/second_batch_verification/histone_window_and_H3_sensitivity.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/identity_audit/held_histone_ratios.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (denominator and window sensitivity, not a population test; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -7943,14 +7943,14 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "The CDKN1A acetylation lead is promoter-definition dependent and does not support a gene-wide activation reading",
-      "design_and_observation": "Requantification of the same 24 tracks at annotated alternative transcript starts from the cached native-CHM13 RefSeq Liftoff v5.3 annotation: 150 eligible parent-linked transcript features at 46 distinct gene/TSS positions over the 23 loci, 11 genes with an alternative position and 12 with baseline only; 2,208 signal rows and 1,104 contrasts. CDKN1A plus-strand starts chr6:36,497,107 and chr6:36,499,358 (2,251 bp apart); at +/-1 kb iATCs minus iAT2 H3K27ac/H3 moves +0.837460 to -0.654268 in CUT1 and +1.272704 to +0.859817 in CUT2, while H3K27me3/H3 stays lower at both starts in both preparations (-1.382503 to -2.566438; -0.888167 to -1.783313). Direction changes across eligible alternative-TSS comparisons: 13/87 H3K27ac, 7/75 H3K4me3, 18/90 H3K27me3 at +/-1 kb, and 18/92, 10/84, 20/92 at +/-5 kb Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/histone_tss_robustness_run.json`.",
+      "design_and_observation": "Requantification of the same 24 tracks at annotated alternative transcript starts from the cached native-CHM13 RefSeq Liftoff v5.3 annotation: 150 eligible parent-linked transcript features at 46 distinct gene/TSS positions over the 23 loci, 11 genes with an alternative position and 12 with baseline only; 2,208 signal rows and 1,104 contrasts. CDKN1A plus-strand starts chr6:36,497,107 and chr6:36,499,358 (2,251 bp apart); at +/-1 kb iATCs minus iAT2 H3K27ac/H3 moves +0.837460 to -0.654268 in CUT1 and +1.272704 to +0.859817 in CUT2, while H3K27me3/H3 stays lower at both starts in both preparations (-1.382503 to -2.566438; -0.888167 to -1.783313). Direction changes across eligible alternative-TSS comparisons: 13/87 H3K27ac, 7/75 H3K4me3, 18/90 H3K27me3 at +/-1 kb, and 18/92, 10/84, 20/92 at +/-5 kb Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/histone_tss_robustness_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/histone/contrasts.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/histone/sensitivity_summary.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/histone/tss_manifest.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/histone/contrasts.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/histone/sensitivity_summary.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/histone/tss_manifest.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/histone/contrasts.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/histone/sensitivity_summary.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/histone/tss_manifest.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/histone/contrasts.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/histone/sensitivity_summary.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/histone/tss_manifest.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (the gene-wide CDKN1A reading is withdrawn by its own sensitivity; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -7971,14 +7971,14 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "Promoter overlap with author-called methylation domains in normal AT2-to-AT1 culture is a stable genomic-context reference insensitive to the coordinate convention",
-      "design_and_observation": "GSE150527 WGBS, one donor at D0, D4 and D6, hg19 +/-1-kb promoters of the frozen loci. All 414 domain intersections (UMR, LMR, PMD) were independently reconstructed with per-base boolean unions; both coordinate interpretations are retained and the alternative BED interpretation changes an overlap fraction by at most 0.0005 (recomputed maximum 0.0005 over the 207 gene/day/domain pairs), one base in a 2,000-base window Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/second_batch_verification.json`.",
+      "design_and_observation": "GSE150527 WGBS, one donor at D0, D4 and D6, hg19 +/-1-kb promoters of the frozen loci. All 414 domain intersections (UMR, LMR, PMD) were independently reconstructed with per-base boolean unions; both coordinate interpretations are retained and the alternative BED interpretation changes an overlap fraction by at most 0.0005 (recomputed maximum 0.0005 over the 207 gene/day/domain pairs), one base in a 2,000-base window Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/second_batch_verification.json`.",
       "datasets_explicit_in_row": [
         "GSE150527"
       ],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/direct_marks_2026-09-25/methylation_domain_overlap.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/direct_marks_2026-09-25/methylation_domain_overlap.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/direct_marks_2026-09-25/methylation_domain_overlap.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/direct_marks_2026-09-25/methylation_domain_overlap.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (one donor; genomic context, not promoter CpG methylation; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -7998,13 +7998,13 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "Twelve days after bleomycin, about two thirds of Krt19-lineage-labelled alveolar cells are KRT8-positive and about a third AGER-positive by protein immunostaining",
-      "design_and_observation": "Reconstruction of the Kobayashi PATS Extended Data 4 source workbook (injury fields labelled BleoD12), three explicitly named mice per marker with fields nested within mouse; 38 source fields reconstructed. Mean within-mouse field fractions averaged over three mice give 64.69% KRT8-positive (per-mouse 67.519231, 67.417815, 59.120724) and 32.84% AGER-positive (33.485572, 32.401621, 32.620404) among alveolar tdTomato-labelled cells; count-pooled within-mouse summaries are retained beside them. Published design: Krt19-CreER pulse seven days after injury, harvest day 12, a nominal five-day interval. Eighteen control fields have zero numerator and zero denominator despite stored percentages of zero and were excluded from fraction estimates Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/lineage_run.json`.",
+      "design_and_observation": "Reconstruction of the Kobayashi PATS Extended Data 4 source workbook (injury fields labelled BleoD12), three explicitly named mice per marker with fields nested within mouse; 38 source fields reconstructed. Mean within-mouse field fractions averaged over three mice give 64.69% KRT8-positive (per-mouse 67.519231, 67.417815, 59.120724) and 32.84% AGER-positive (33.485572, 32.401621, 32.620404) among alveolar tdTomato-labelled cells; count-pooled within-mouse summaries are retained beside them. Published design: Krt19-CreER pulse seven days after injury, harvest day 12, a nominal five-day interval. Eighteen control fields have zero numerator and zero denominator despite stored percentages of zero and were excluded from fraction estimates Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/lineage_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/lineage/pats_mouse_endpoints.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/lineage/pats_source_fields.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/lineage/pats_mouse_endpoints.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/lineage/pats_source_fields.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/lineage/pats_mouse_endpoints.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/lineage/pats_source_fields.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/lineage/pats_mouse_endpoints.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/lineage/pats_source_fields.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (reproduction of the source study's own endpoint; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -8024,16 +8024,16 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "A quantitative between-condition histone amplitude comparison cannot be made from the deposited PATS tracks",
-      "design_and_observation": "Identity and resource audit of GSE141635: 20 GSM library records covering H3K4me3, H3K27ac, H3K36me3 and H3 in injured CTGF-positive epithelium versus homeostatic AT2, plus TP53 and input, with two replicate labels and no verified independent-unit count. The methods describe MintChIP/BWA/HOMER and H3-normalised peak calling and the cached generic pipeline calls HOMER makeUCSCfile, but neither establishes each deposited track's scale factors or paired controls; four bedGraphs were acquired and the two larger CTGF-positive mark files exceed the frozen 256-MiB per-file ceiling. Raw reprocessing was audited and pruned: 20 SRA experiments totalling 54,858,327,209 deposited original bytes (48.01 GB for 16 histone/H3 libraries) before reference and alignment storage, and no raw download was started Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`.",
+      "design_and_observation": "Identity and resource audit of GSE141635: 20 GSM library records covering H3K4me3, H3K27ac, H3K36me3 and H3 in injured CTGF-positive epithelium versus homeostatic AT2, plus TP53 and input, with two replicate labels and no verified independent-unit count. The methods describe MintChIP/BWA/HOMER and H3-normalised peak calling and the cached generic pipeline calls HOMER makeUCSCfile, but neither establishes each deposited track's scale factors or paired controls; four bedGraphs were acquired and the two larger CTGF-positive mark files exceed the frozen 256-MiB per-file ceiling. Raw reprocessing was audited and pruned: 20 SRA experiments totalling 54,858,327,209 deposited original bytes (48.01 GB for 16 histone/H3 libraries) before reference and alignment storage, and no raw download was started Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`.",
       "datasets_explicit_in_row": [
         "GSE141635"
       ],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/SOURCE_REQUEST_DRAFTS.md",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/evidence_closure/PATS_raw_resource_audit.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/reports/SOURCE_REQUEST_DRAFTS.md",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/evidence_closure/PATS_raw_resource_audit.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/evidence_closure/PATS_raw_resource_audit.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/SOURCE_REQUEST_DRAFTS.md`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/evidence_closure/PATS_raw_resource_audit.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`; `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/SOURCE_REQUEST_DRAFTS.md`",
       "unresolved_artifact_labels": [],
       "status": "Not establishable from the deposited material (scaling contract unrecoverable; reprocessing would not remove the design confounding; delegated reassessment 2026-09-29)",
       "status_group": "Not established",
@@ -8053,12 +8053,12 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "Peak-count or overlap contrasts between the deposited PATS H3K4me3 calls measure biology",
-      "design_and_observation": "Header audit of the deposited called-interval files: homeostatic AT2 was called with getDifferentialPeaksReplicates.pl -size 1000 -minDist 2000 -C 0 -L 50 and CTGF-positive bleomycin with -size 4000 -minDist 4000 -C 0 -L 0, with further parameter differences. The consequence is visible in the geometry: 27,564 called intervals at median width 1,766 bp (homeostasis) versus 21,379 at median width 6,142 bp (CTGF-positive injury) Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/FIRST_BATCH_REPORT.md`.",
+      "design_and_observation": "Header audit of the deposited called-interval files: homeostatic AT2 was called with getDifferentialPeaksReplicates.pl -size 1000 -minDist 2000 -C 0 -L 50 and CTGF-positive bleomycin with -size 4000 -minDist 4000 -C 0 -L 0, with further parameter differences. The consequence is visible in the geometry: 27,564 called intervals at median width 1,766 bp (homeostasis) versus 21,379 at median width 6,142 bp (CTGF-positive injury) Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/FIRST_BATCH_REPORT.md`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/descriptive/H3K4me3_technical_geometry.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/descriptive/H3K4me3_technical_geometry.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/descriptive/H3K4me3_technical_geometry.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/descriptive/H3K4me3_technical_geometry.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Refuted (the interval geometry is set by the caller parameters, so any count or overlap contrast is a technical diagnostic; delegated reassessment 2026-09-29)",
       "status_group": "Refuted or retracted",
@@ -8078,16 +8078,16 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "Among trace-sorted descendants of the tumour high-plasticity cell state, the fraction still carrying the HPCS RNA label differs markedly between deposited driver/chase groups",
-      "design_and_observation": "Metadata-only reconstruction of GSE277777 combined_data.h5ad (28,402 observation rows recovered in 113 byte-range requests, 7,405,568 of 8,045,265,618 bytes, 158.61 s). Under a separate source-informed contract, 5,333 author-designated traced cells across 22 source labels and all eight deposited RNA-state categories. HPCS fraction by group, equal-source mean then cell-pooled: Slc4a11 6wk_3d 5 sources, 586 cells, 93.0803% and 92.8328%; 8wk 4/742, 23.9975% and 23.9892%; 12wk_3d 6/877, 67.8584% and 66.8187%; 14wk 3/991, 43.7250% and 31.7861%; Hopx_12wk3d 2/1,226, 4.7674% and 4.8124%; Hopx_12wk14d 2/911, 4.3241% and 3.8419%. In the 14wk group one source supplies 811 of 991 cells, which is why the two weightings diverge Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/hpcs_source_composition_run.json`.",
+      "design_and_observation": "Metadata-only reconstruction of GSE277777 combined_data.h5ad (28,402 observation rows recovered in 113 byte-range requests, 7,405,568 of 8,045,265,618 bytes, 158.61 s). Under a separate source-informed contract, 5,333 author-designated traced cells across 22 source labels and all eight deposited RNA-state categories. HPCS fraction by group, equal-source mean then cell-pooled: Slc4a11 6wk_3d 5 sources, 586 cells, 93.0803% and 92.8328%; 8wk 4/742, 23.9975% and 23.9892%; 12wk_3d 6/877, 67.8584% and 66.8187%; 14wk 3/991, 43.7250% and 31.7861%; Hopx_12wk3d 2/1,226, 4.7674% and 4.8124%; Hopx_12wk14d 2/911, 4.3241% and 3.8419%. In the 14wk group one source supplies 811 of 991 cells, which is why the two weightings diverge Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/hpcs_source_composition_run.json`.",
       "datasets_explicit_in_row": [
         "GSE277777"
       ],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/hpcs_source_composition/group_descriptive_summary.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/hpcs_source_composition/source_manifest.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/hpcs_source_composition/source_state_counts.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/hpcs_source_composition/group_descriptive_summary.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/hpcs_source_composition/source_manifest.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/hpcs_source_composition/source_state_counts.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/hpcs_source_composition/group_descriptive_summary.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/hpcs_source_composition/source_state_counts.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/hpcs_source_composition/source_manifest.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/hpcs_source_composition/group_descriptive_summary.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/hpcs_source_composition/source_state_counts.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/hpcs_source_composition/source_manifest.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (RNA-label composition among retained trace-sorted cells; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -8107,13 +8107,13 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "All 22 retained HPCS trace-sorted source aliases correspond to 22 distinct named animals, and the Hopx IGO17543 group was harvested at 14 weeks",
-      "design_and_observation": "Join of the exact tag component of each author-demultiplexed alias to the Mice sheet of the source study's Supplementary Table 4; 22 distinct animal tags cover all 5,333 retained traced cells, with library and driver agreeing for every join and sex plus three genotype fields recorded per animal. Retained group composition is 5 and 4 Slc4a11 mice at the early 3/14-day chase, 6 and 3 at the late chase, and 2 and 2 Hopx mice. Four listed animals (BO1534, BR1311, BL1241, BH1719) have no retained traced alias and are recorded without assigning an exclusion mechanism. For IGO17543 the animal table range Mice!A90:M92, the main Fig. 2 tracing design and GEO agree on a 14-week harvest after induction at 12 weeks with a 14-day chase, superseding an earlier 12-week-harvest wording Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/regulatory_fate_analysis_run.json`.",
+      "design_and_observation": "Join of the exact tag component of each author-demultiplexed alias to the Mice sheet of the source study's Supplementary Table 4; 22 distinct animal tags cover all 5,333 retained traced cells, with library and driver agreeing for every join and sex plus three genotype fields recorded per animal. Retained group composition is 5 and 4 Slc4a11 mice at the early 3/14-day chase, 6 and 3 at the late chase, and 2 and 2 Hopx mice. Four listed animals (BO1534, BR1311, BL1241, BH1719) have no retained traced alias and are recorded without assigning an exclusion mechanism. For IGO17543 the animal table range Mice!A90:M92, the main Fig. 2 tracing design and GEO agree on a 14-week harvest after induction at 12 weeks with a 14-day chase, superseding an earlier 12-week-harvest wording Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/regulatory_fate_analysis_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/hpcs_mouse_crosswalk.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/hpcs_named_mouse_summary.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/hpcs_mouse_crosswalk.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/hpcs_named_mouse_summary.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/hpcs_mouse_crosswalk.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/hpcs_named_mouse_summary.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/hpcs_mouse_crosswalk.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/hpcs_named_mouse_summary.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (identity and schedule verification against the source study's primary animal table; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -8133,13 +8133,13 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "A library-adjusted chase effect is not estimable in the HPCS trace-sorted design",
-      "design_and_observation": "Source-level design audit over the 22 source aliases and six libraries: every library contains only one chase interval, so adding chase to unrestricted library indicators adds zero rank (6 to 6 overall, 5 to 5 within Slc4a11, 2 to 2 within Hopx). Driver adds one algebraic dimension overall (6 to 7), supported by the mixed IGO17402 library, which also contributes to both a Slc4a11 and a Hopx group. The audit records independent_biological_units_verified as false for all six scope/effect rows, and no model omitting or constraining library effects was fitted Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/hpcs_robustness_run.json`.",
+      "design_and_observation": "Source-level design audit over the 22 source aliases and six libraries: every library contains only one chase interval, so adding chase to unrestricted library indicators adds zero rank (6 to 6 overall, 5 to 5 within Slc4a11, 2 to 2 within Hopx). Driver adds one algebraic dimension overall (6 to 7), supported by the mixed IGO17402 library, which also contributes to both a Slc4a11 and a Hopx group. The audit records independent_biological_units_verified as false for all six scope/effect rows, and no model omitting or constraining library effects was fitted Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/hpcs_robustness_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/design_rank_audit.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/library_group_support.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/design_rank_audit.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/library_group_support.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/design_rank_audit.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/library_group_support.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/design_rank_audit.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/library_group_support.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Not establishable in this design (chase is perfectly aliased with source library; delegated reassessment 2026-09-29)",
       "status_group": "Not established",
@@ -8159,14 +8159,14 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "Group-level HPCS fractions in the trace-sorted deposit are strongly influenced by single source libraries where one source dominates the cell count",
-      "design_and_observation": "Each of the 22 sources omitted once within its group across three annotation fields: 22 distinct source omissions, 704 source/category omission rows and 192 group/category summaries, with no cells resampled as independent animals and no p-values. Equal-source omission ranges: 92.2432-93.9819% (6wk_3d), 22.7374-25.7165% (8wk), 65.7815-72.1197% (12wk_3d), 38.5384-51.8391% (14wk), 3.9792-5.5556% (Hopx_12wk3d), 2.0000-6.6482% (Hopx_12wk14d); cell-pooled ranges 92.5000-93.3333%, 23.2240-25.1656%, 62.5392-73.4226%, 29.3578-51.1111%, 3.9792-5.5556%, 2.0000-6.6482%. Omitting BF1303_B0301_GFP+, which supplies 811 of 991 cells in the 14wk group, raises the pooled HPCS fraction from 31.7861% to 51.1111% among the remaining 180 cells and the equal-source fraction from 43.7250% to 51.8391% Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/hpcs_robustness_run.json`.",
+      "design_and_observation": "Each of the 22 sources omitted once within its group across three annotation fields: 22 distinct source omissions, 704 source/category omission rows and 192 group/category summaries, with no cells resampled as independent animals and no p-values. Equal-source omission ranges: 92.2432-93.9819% (6wk_3d), 22.7374-25.7165% (8wk), 65.7815-72.1197% (12wk_3d), 38.5384-51.8391% (14wk), 3.9792-5.5556% (Hopx_12wk3d), 2.0000-6.6482% (Hopx_12wk14d); cell-pooled ranges 92.5000-93.3333%, 23.2240-25.1656%, 62.5392-73.4226%, 29.3578-51.1111%, 3.9792-5.5556%, 2.0000-6.6482%. Omitting BF1303_B0301_GFP+, which supplies 811 of 991 cells in the 14wk group, raises the pooled HPCS fraction from 31.7861% to 51.1111% among the remaining 180 cells and the equal-source fraction from 43.7250% to 51.8391% Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/hpcs_robustness_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/group_influence_summary.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/leave_one_source_out.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/source_annotation_counts.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/group_influence_summary.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/leave_one_source_out.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/source_annotation_counts.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/leave_one_source_out.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/group_influence_summary.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/source_annotation_counts.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/leave_one_source_out.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/group_influence_summary.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/source_annotation_counts.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (sensitivity ranges, not confidence intervals or temporal effect estimates; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -8186,14 +8186,14 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "The deposit's stringent cluster column is an independent classifier that validates the HPCS state labels",
-      "design_and_observation": "Author notebooks retrieved at 69,091,594 and 49,691,834 bytes from pinned commit b52d53c984e21d3bb3a163041fdb3f56b54c19c0, cell source text only. Notebook 01 cell 142 maps newleiden to the eight biological labels and reproduces all 28,402 deposited labels including all 5,333 traced cells (0 unmapped, 0 mismatches). Cell 116 sets clusterK12_stringent to other below a 0.8 classifier-confidence threshold: all 1,282 traced-cell changes (24.04%) and all 11,133 object-wide changes are abstentions, with zero switches between retained K12 codes. Abstention is uneven by state: 146/1,717 HPCS (8.50%), 538/1,277 AT2-like (42.13%), 331/531 lung-endoderm-like (62.34%). Label-invariant agreement over all 5,333 cells: ARI 0.633117 (cell type vs clusterK12), 0.572276 (vs clusterK12_stringent), 0.714829 (between the two cluster fields), across 87 partition comparisons Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/closure_identity_run.json`.",
+      "design_and_observation": "Author notebooks retrieved at 69,091,594 and 49,691,834 bytes from pinned commit b52d53c984e21d3bb3a163041fdb3f56b54c19c0, cell source text only. Notebook 01 cell 142 maps newleiden to the eight biological labels and reproduces all 28,402 deposited labels including all 5,333 traced cells (0 unmapped, 0 mismatches). Cell 116 sets clusterK12_stringent to other below a 0.8 classifier-confidence threshold: all 1,282 traced-cell changes (24.04%) and all 11,133 object-wide changes are abstentions, with zero switches between retained K12 codes. Abstention is uneven by state: 146/1,717 HPCS (8.50%), 538/1,277 AT2-like (42.13%), 331/531 lung-endoderm-like (62.34%). Label-invariant agreement over all 5,333 cells: ARI 0.633117 (cell type vs clusterK12), 0.572276 (vs clusterK12_stringent), 0.714829 (between the two cluster fields), across 87 partition comparisons Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/closure_identity_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/evidence_closure/hpcs_abstention_summary.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/evidence_closure/hpcs_annotation_audit.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/partition_agreement.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/evidence_closure/hpcs_abstention_summary.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/evidence_closure/hpcs_annotation_audit.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/partition_agreement.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/evidence_closure/hpcs_annotation_audit.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/evidence_closure/hpcs_abstention_summary.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/partition_agreement.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/evidence_closure/hpcs_annotation_audit.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/evidence_closure/hpcs_abstention_summary.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/robustness_2026-09-25/hpcs/partition_agreement.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Refuted (the stringent column is confidence filtering of the same prediction, not independent support; delegated reassessment 2026-09-29)",
       "status_group": "Refuted or retracted",
@@ -8213,17 +8213,17 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "The published mouse-paired TIGIT accessibility contrast can be refitted from the deposited records",
-      "design_and_observation": "Identity audit of all 24 relevant libraries (8 GSE154966 bulk ATAC plus 16 GSE273123 sorted RNA) with linked sample/experiment/biosample identifiers and source URLs, and SRA full records with original filenames retained for all 24, including the eight TIGIT ATAC libraries. The eight bulk ATAC libraries map to four source blocks (YY1181, YY1916, 106623 and the compound 106621_106642); the published article describes four mouse replicates and a paired ~ Mouse + Tigit_status analysis, but the sample and experiment XML repeats 106621_106642 with no pool-membership or non-overlap statement, and the pinned 2020 author repository supplies single-cell computational methods rather than an ATAC pool crosswalk. Every row is recorded as held: pool membership/non-overlap unresolved. No paired inference was fitted Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/closure_identity_run.json`.",
+      "design_and_observation": "Identity audit of all 24 relevant libraries (8 GSE154966 bulk ATAC plus 16 GSE273123 sorted RNA) with linked sample/experiment/biosample identifiers and source URLs, and SRA full records with original filenames retained for all 24, including the eight TIGIT ATAC libraries. The eight bulk ATAC libraries map to four source blocks (YY1181, YY1916, 106623 and the compound 106621_106642); the published article describes four mouse replicates and a paired ~ Mouse + Tigit_status analysis, but the sample and experiment XML repeats 106621_106642 with no pool-membership or non-overlap statement, and the pinned 2020 author repository supplies single-cell computational methods rather than an ATAC pool crosswalk. Every row is recorded as held: pool membership/non-overlap unresolved. No paired inference was fitted Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/closure_identity_run.json`.",
       "datasets_explicit_in_row": [
         "GSE154966",
         "GSE273123"
       ],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/SOURCE_REQUEST_DRAFTS.md",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/evidence_closure/SRA_explicit_identity_evidence.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/identity_audit/GEO_ENA_sample_audit.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/reports/SOURCE_REQUEST_DRAFTS.md",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/evidence_closure/SRA_explicit_identity_evidence.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/identity_audit/GEO_ENA_sample_audit.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/identity_audit/GEO_ENA_sample_audit.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/evidence_closure/SRA_explicit_identity_evidence.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/SOURCE_REQUEST_DRAFTS.md`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/identity_audit/GEO_ENA_sample_audit.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/evidence_closure/SRA_explicit_identity_evidence.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/SOURCE_REQUEST_DRAFTS.md`",
       "unresolved_artifact_labels": [],
       "status": "Not establishable from public records (targeted recovery exhausted; delegated reassessment 2026-09-29)",
       "status_group": "Not established",
@@ -8243,17 +8243,17 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "Six of eight transported transitional markers rise and Sftpc falls with CD44-positive sorting in both wild-type and SP-C mutant lungs, so the panel alone does not label a disease-specific population",
-      "design_and_observation": "GSE273123 sorted bulk RNA, eight mice (four paired per genotype), 16 libraries; matrix columns joined one-to-one to GSM, genotype, mouse and CD44 gate through the 16 SRA full records' original FASTQ filenames (only normalisation R26_1 to R261 and likewise 2/7/8), with GEO's WT1-4 / SPC Mut1-4 titles. edgeR filterByExpr retains 15,516 genes; TMM factors 0.897-1.084; raw library totals 9.02-21.36 million; design ~0 + mouse + positiveWT + positiveMutant, rank 10, six residual df; no mouse removed. Per-contrast FDR<0.05 counts 6,615 (WT) and 8,739 (mutant); pooled three-contrast counts 6,659 and 8,480 over 46,548 gene-contrast tests. Itgb6, Krt8, Krt19, Cldn4, Cdkn1a and Krt7 increase and Sftpc decreases in both genotypes; Ager passes neither contrast (pooled q 0.5165 WT, 0.1263 mutant) Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/cd44_closure_run.json`.",
+      "design_and_observation": "GSE273123 sorted bulk RNA, eight mice (four paired per genotype), 16 libraries; matrix columns joined one-to-one to GSM, genotype, mouse and CD44 gate through the 16 SRA full records' original FASTQ filenames (only normalisation R26_1 to R261 and likewise 2/7/8), with GEO's WT1-4 / SPC Mut1-4 titles. edgeR filterByExpr retains 15,516 genes; TMM factors 0.897-1.084; raw library totals 9.02-21.36 million; design ~0 + mouse + positiveWT + positiveMutant, rank 10, six residual df; no mouse removed. Per-contrast FDR<0.05 counts 6,615 (WT) and 8,739 (mutant); pooled three-contrast counts 6,659 and 8,480 over 46,548 gene-contrast tests. Itgb6, Krt8, Krt19, Cldn4, Cdkn1a and Krt7 increase and Sftpc decreases in both genotypes; Ager passes neither contrast (pooled q 0.5165 WT, 0.1263 mutant) Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/cd44_closure_run.json`.",
       "datasets_explicit_in_row": [
         "GSE273123"
       ],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/cd44_closure/all_gene_effects.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/cd44_closure/fit_summary.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/cd44_closure/focus_effects.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/evidence_closure/cd44_sample_manifest.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/all_gene_effects.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/fit_summary.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/focus_effects.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/evidence_closure/cd44_sample_manifest.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/cd44_closure/focus_effects.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/cd44_closure/fit_summary.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/evidence_closure/cd44_sample_manifest.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/cd44_closure/all_gene_effects.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/focus_effects.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/fit_summary.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/evidence_closure/cd44_sample_manifest.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/all_gene_effects.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (one deposited cohort, reused; not independent replication; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -8273,14 +8273,14 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "The size of the CD44-associated change differs between wild-type and SP-C mutant lungs for four of the eight markers, most strongly for Cldn4",
-      "design_and_observation": "Same eight-mouse paired design; the interaction is positiveMutant minus positiveWT. Per-contrast FDR<0.05 5,023 genes and pooled-family 5,321. Marker interactions with pooled three-contrast q: Cldn4 -1.722210 (3.39e-13), Krt19 -0.482592 (5.55e-08), Krt7 +0.197553 (0.0191), Sftpc -0.239219 (0.0251); Cdkn1a +0.157209 does not pass (0.0559) and Itgb6 (-0.103582) and Krt8 (+0.054775) show no interaction. Paired WT and mutant effects for Cldn4 are +2.942433 and +1.220223. All eight leave-one-mouse-pair-out fits keep all four detected interaction directions, but Sftpc's interaction shrinks from -0.239219 to -0.004610 when WT2 is removed, while Cldn4 stays -1.749277 to -1.536240, Krt19 -0.494218 to -0.349473 and Krt7 +0.170491 to +0.381314 Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/cd44_closure_run.json`.",
+      "design_and_observation": "Same eight-mouse paired design; the interaction is positiveMutant minus positiveWT. Per-contrast FDR<0.05 5,023 genes and pooled-family 5,321. Marker interactions with pooled three-contrast q: Cldn4 -1.722210 (3.39e-13), Krt19 -0.482592 (5.55e-08), Krt7 +0.197553 (0.0191), Sftpc -0.239219 (0.0251); Cdkn1a +0.157209 does not pass (0.0559) and Itgb6 (-0.103582) and Krt8 (+0.054775) show no interaction. Paired WT and mutant effects for Cldn4 are +2.942433 and +1.220223. All eight leave-one-mouse-pair-out fits keep all four detected interaction directions, but Sftpc's interaction shrinks from -0.239219 to -0.004610 when WT2 is removed, while Cldn4 stays -1.749277 to -1.536240, Krt19 -0.494218 to -0.349473 and Krt7 +0.170491 to +0.381314 Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/cd44_closure_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/cd44_closure/focus_effects.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/cd44_closure/marker_paired_differences.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/closure_verification/cd44_focus_stability.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/focus_effects.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/marker_paired_differences.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/closure_verification/cd44_focus_stability.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/cd44_closure/focus_effects.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/closure_verification/cd44_focus_stability.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/cd44_closure/marker_paired_differences.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/focus_effects.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/closure_verification/cd44_focus_stability.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/marker_paired_differences.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (eight mice; the Sftpc interaction is fragile; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -8300,15 +8300,15 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "In AP-1 mutant mice the effect of the mutation on HOPX acquisition by lineage-labelled cells runs in opposite directions in injured in-situ and intact de-novo regions",
-      "design_and_observation": "Reanalysis of the Lynch AP-1 preprint v2 Fig. 4I source workbook (DC5/media-5.xlsx) at the mouse level: three mice per genotype, three fields per mouse per region, counts summed within mouse and region then each mouse weighted equally. HOPX-positive fraction among GFP-labelled cells: wild type 17.300389% in situ and 3.625703% de novo; AP-1 mutant 1.240478% and 12.118925%; genotype-by-region difference 24.553134 percentage points (24.267267 under equal-field weighting). All nine leave-one-mouse-per-genotype omissions stay positive, 19.071082 to 27.622039 points. Exhaustive permutation of the six mouse-level regional differences has only 20 possible 3-versus-3 allocations, giving an exact two-sided p of 0.10, the smallest attainable here Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/regulatory_fate_analysis_run.json`.",
+      "design_and_observation": "Reanalysis of the Lynch AP-1 preprint v2 Fig. 4I source workbook (DC5/media-5.xlsx) at the mouse level: three mice per genotype, three fields per mouse per region, counts summed within mouse and region then each mouse weighted equally. HOPX-positive fraction among GFP-labelled cells: wild type 17.300389% in situ and 3.625703% de novo; AP-1 mutant 1.240478% and 12.118925%; genotype-by-region difference 24.553134 percentage points (24.267267 under equal-field weighting). All nine leave-one-mouse-per-genotype omissions stay positive, 19.071082 to 27.622039 points. Exhaustive permutation of the six mouse-level regional differences has only 20 possible 3-versus-3 allocations, giving an exact two-sided p of 0.10, the smallest attainable here Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/regulatory_fate_analysis_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_group_summary.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_mice.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_mouse_omissions.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_region_interaction.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_group_summary.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_mice.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_mouse_omissions.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_region_interaction.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_mice.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_group_summary.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_region_interaction.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_mouse_omissions.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_mice.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_group_summary.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_region_interaction.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_mouse_omissions.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (three mice per genotype; exact p 0.10 is the resolution floor, not a significant result; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -8328,13 +8328,13 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "iATC-derived cultures retain population-level capacity to induce both AT2 and AT1 programmes after medium switching",
-      "design_and_observation": "Reconstruction of the Tsutsui source workbook: 317 measurements across 65 endpoint/condition summaries checked against the workbook's averages and sample SDs, with unit of replication recorded as author-declared independent culture experiments from one parental iPSC line (n 3 to 7 per condition; derived reporter lines add no independent donor). Relative to day-zero population values, mean fold changes are SFTPC 229.878804 and SLC34A2 35.338470 under AT2 induction, and AGER 33.320133 and RTKN2 19.332821 under AT1 induction; the AGER HiBiT reporter is 158.446218-fold higher in AT1 than AT2 induction from iATC origin, three experiments per condition Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/regulatory_fate_analysis_run.json`.",
+      "design_and_observation": "Reconstruction of the Tsutsui source workbook: 317 measurements across 65 endpoint/condition summaries checked against the workbook's averages and sample SDs, with unit of replication recorded as author-declared independent culture experiments from one parental iPSC line (n 3 to 7 per condition; derived reporter lines add no independent donor). Relative to day-zero population values, mean fold changes are SFTPC 229.878804 and SLC34A2 35.338470 under AT2 induction, and AGER 33.320133 and RTKN2 19.332821 under AT1 induction; the AGER HiBiT reporter is 158.446218-fold higher in AT1 than AT2 induction from iATC origin, three experiments per condition Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/regulatory_fate_analysis_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_descriptive_ratios.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_endpoint_summary.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_descriptive_ratios.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_endpoint_summary.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_endpoint_summary.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_descriptive_ratios.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_endpoint_summary.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_descriptive_ratios.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (reproduction of the source study's own culture endpoints; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -8354,13 +8354,13 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "Knocking down ATF3 or HNF1B lowers all five supplied transitional markers in iATC cultures, and AP-1 inhibitors partially inhibit co-culture gel contraction",
-      "design_and_observation": "Same source reconstruction. Mean expression relative to siCont after ATF3 and HNF1B knockdown: ITGB6 0.454670 and 0.318811, KRT17 0.369441 and 0.192016, MMP7 0.246441 and 0.149216, TP63 0.436309 and 0.443711, COL1A1 0.478053 and 0.509602 (n 3 or 4 per condition). Normalised gel-contraction inhibition is 59.640182% (BLM+SR11392 as spelled in the workbook, identified as SR11302 in the figure and methods) and 57.889994% (BLM+T5224), three experiments each, against DMSO and BLM anchors fixed at 100 and 0 by construction Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/regulatory_fate_analysis_run.json`.",
+      "design_and_observation": "Same source reconstruction. Mean expression relative to siCont after ATF3 and HNF1B knockdown: ITGB6 0.454670 and 0.318811, KRT17 0.369441 and 0.192016, MMP7 0.246441 and 0.149216, TP63 0.436309 and 0.443711, COL1A1 0.478053 and 0.509602 (n 3 or 4 per condition). Normalised gel-contraction inhibition is 59.640182% (BLM+SR11392 as spelled in the workbook, identified as SR11302 in the figure and methods) and 57.889994% (BLM+T5224), three experiments each, against DMSO and BLM anchors fixed at 100 and 0 by construction Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/regulatory_fate_analysis_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_descriptive_ratios.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_endpoint_summary.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_descriptive_ratios.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_endpoint_summary.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_descriptive_ratios.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_endpoint_summary.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_descriptive_ratios.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_endpoint_summary.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (separate experiments from the differentiation assay; one parental iPSC line; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",
@@ -8380,13 +8380,13 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "The published inhibitor chromatin amplitudes can be compared with the deposited baseline CUT&Tag tracks analysed in A1",
-      "design_and_observation": "Full DDBJ SRA records resolve all 64 Tsutsui runs into 26 inhibitor CUT&Tag (PRJDB37980: DMSO, CBP30, GNE781 across two numbered CUT preparations and H3, H3K27ac, H3K4me3, H3K27me3, plus two DMSO p300 libraries), 32 epithelial organoid CUT&Tag (PRJDB37983, DMSO/BLM, days 14/17 and inhibitor conditions) and six fibroblast RNA libraries (PRJDB37982, three author-declared preparations per condition). The published Fig. 8/9 track captions specify E. coli DNA normalisation, whereas the deposited baseline tracks A1 quantified are CPM. No scaled per-replicate signal matrix, peak-count matrix or spike-in factor was recovered and no raw sequencing was downloaded Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/regulatory_fate_analysis_run.json`.",
+      "design_and_observation": "Full DDBJ SRA records resolve all 64 Tsutsui runs into 26 inhibitor CUT&Tag (PRJDB37980: DMSO, CBP30, GNE781 across two numbered CUT preparations and H3, H3K27ac, H3K4me3, H3K27me3, plus two DMSO p300 libraries), 32 epithelial organoid CUT&Tag (PRJDB37983, DMSO/BLM, days 14/17 and inhibitor conditions) and six fibroblast RNA libraries (PRJDB37982, three author-declared preparations per condition). The published Fig. 8/9 track captions specify E. coli DNA normalisation, whereas the deposited baseline tracks A1 quantified are CPM. No scaled per-replicate signal matrix, peak-count matrix or spike-in factor was recovered and no raw sequencing was downloaded Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/regulatory_fate_analysis_run.json`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_sequencing_crosswalk.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_sequencing_crosswalk.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_sequencing_crosswalk.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tsutsui_sequencing_crosswalk.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md`",
       "unresolved_artifact_labels": [],
       "status": "Not establishable as stated (different normalisation bases; absolute amplitudes are not comparable; delegated reassessment 2026-09-29)",
       "status_group": "Not established",
@@ -8410,16 +8410,16 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "The supplied AT1- and AT2-origin Mdm2-perturbation gene lists are upregulated sets, so shared significance means shared activation",
-      "design_and_observation": "Sign audit of the supplied selected differential-expression lists. The source description calls 3,984, 686 and 868 genes upregulated; the signed values give 2,049 increased and 1,935 decreased in the AT2-origin-only set, 245 increased and 441 decreased in the AT1-origin-only set, and in the 868-gene shared set 493 increased in both, 266 decreased in both and 109 changing in opposite directions between origins. Cldn4 and Cdkn1a increase in both supplied contrasts. GSE335749 and GSE335750 were observed private with a displayed scheduled release of Jun 01, 2027 against a manuscript claim of publicly available, checked 2026-09-25T10:38:03Z Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/regulatory_fate_input_audit.json`.",
+      "design_and_observation": "Sign audit of the supplied selected differential-expression lists. The source description calls 3,984, 686 and 868 genes upregulated; the signed values give 2,049 increased and 1,935 decreased in the AT2-origin-only set, 245 increased and 441 decreased in the AT1-origin-only set, and in the 868-gene shared set 493 increased in both, 266 decreased in both and 109 changing in opposite directions between origins. Cldn4 and Cdkn1a increase in both supplied contrasts. GSE335749 and GSE335750 were observed private with a displayed scheduled release of Jun 01, 2027 against a manuscript claim of publicly available, checked 2026-09-25T10:38:03Z Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/regulatory_fate_input_audit.json`.",
       "datasets_explicit_in_row": [
         "GSE335749",
         "GSE335750"
       ],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tp53_accessibility.tsv",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tp53_signed_set_summary.tsv"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tp53_accessibility.tsv",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tp53_signed_set_summary.tsv"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tp53_signed_set_summary.tsv`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tp53_accessibility.tsv`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tp53_signed_set_summary.tsv`; `RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/tp53_accessibility.tsv`",
       "unresolved_artifact_labels": [],
       "status": "Refuted (the supplied lists contain decreases, and 109 of 868 shared genes change in opposite directions; delegated reassessment 2026-09-29)",
       "status_group": "Refuted or retracted",
@@ -8441,16 +8441,16 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "An independent direct-mark comparator for the transitional-state histone profiles is available in public data",
-      "design_and_observation": "Context screen of GSE150527: 48 GSM records across human AT2-to-AT1 culture with three donor labels for RNA, two for selected histones and one donor for WGBS at D0/D4/D6; donor-matched input and H3K27ac BigWigs exist across the three days, but the catalog text describes aligned BigWigs without specifying their quantitative scale, and D4 is mixed cultured AT1-like differentiation rather than a purified injury transitional population. No quantitative comparison was made eligible Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`.",
+      "design_and_observation": "Context screen of GSE150527: 48 GSM records across human AT2-to-AT1 culture with three donor labels for RNA, two for selected histones and one donor for WGBS at D0/D4/D6; donor-matched input and H3K27ac BigWigs exist across the three days, but the catalog text describes aligned BigWigs without specifying their quantitative scale, and D4 is mixed cultured AT1-like differentiation rather than a purified injury transitional population. No quantitative comparison was made eligible Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`.",
       "datasets_explicit_in_row": [
         "GSE150527"
       ],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/STUDY_MAP.md",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE150527.json",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/STUDY_MAP.md",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE150527.json",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/STUDY_MAP.md`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE150527.json`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`; `RQ_Specified/A1_transitional_epithelial_state_distinction/STUDY_MAP.md`; `RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE150527.json`",
       "unresolved_artifact_labels": [],
       "status": "Not establishable with this deposit (track scale unspecified; state definition inappropriate; delegated reassessment 2026-09-29)",
       "status_group": "Not established",
@@ -8470,14 +8470,14 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "No outcome in the surveyed A1 evidence has an early regulatory measurement recorded in the same experimental units",
-      "design_and_observation": "Documentation pass over the 29 inventoried outcome records (O1-O29) and the 27 named evidence branches (B1-B27), every value copied from a tracked document or table in the folder. Across O1 to O25 no outcome has an early regulatory measurement in the same units: the PATS KRT8/AGER mice have no chromatin or RNA (histone from a separate day-12 CTGF-positive sort, TP53 ChIP from a separate day-8 sort); the AP-1 microscopy mice cannot be paired to a mutant RNA/ATAC experiment with one pooled library per condition; the Tsutsui medium-switch endpoints are RNA with chromatin in separate CUT&Tag preparations; the HPCS predictor and outcome are RNA labels on the same cells; the CD44 predictor and outcome share their libraries Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`.",
+      "design_and_observation": "Documentation pass over the 29 inventoried outcome records (O1-O29) and the 27 named evidence branches (B1-B27), every value copied from a tracked document or table in the folder. Across O1 to O25 no outcome has an early regulatory measurement in the same units: the PATS KRT8/AGER mice have no chromatin or RNA (histone from a separate day-12 CTGF-positive sort, TP53 ChIP from a separate day-8 sort); the AP-1 microscopy mice cannot be paired to a mutant RNA/ATAC experiment with one pooled library per condition; the Tsutsui medium-switch endpoints are RNA with chromatin in separate CUT&Tag preparations; the HPCS predictor and outcome are RNA labels on the same cells; the CD44 predictor and outcome share their libraries Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_BRANCH_INVENTORY.md",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_BRANCH_INVENTORY.md",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_BRANCH_INVENTORY.md`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`; `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_BRANCH_INVENTORY.md`; `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md`",
       "unresolved_artifact_labels": [],
       "status": "Not establishable from the current evidence base (the linked regulatory-to-fate comparison remains held; delegated reassessment 2026-09-29)",
       "status_group": "Not established",
@@ -8505,15 +8505,15 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "A proliferation readout based on EdU, BrdU or label retention exists somewhere in the A1 evidence base",
-      "design_and_observation": "Outcome-inventory row O29: no EdU, BrdU or label-retention assay is documented anywhere in the surveyed A1 evidence. The only Ki67-related record found is an Mki67-tagRFP sorting gate in the GSE141635 metadata, which is a sorting criterion rather than a proliferation outcome Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`.",
+      "design_and_observation": "Outcome-inventory row O29: no EdU, BrdU or label-retention assay is documented anywhere in the surveyed A1 evidence. The only Ki67-related record found is an Mki67-tagRFP sorting gate in the GSE141635 metadata, which is a sorting criterion rather than a proliferation outcome Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`.",
       "datasets_explicit_in_row": [
         "GSE141635"
       ],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE141635.json",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE141635.json",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE141635.json`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`; `RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE141635.json`",
       "unresolved_artifact_labels": [],
       "status": "Not established (a bounded assay-coverage gap, not a measured negative; delegated reassessment 2026-09-29)",
       "status_group": "Not established",
@@ -8975,14 +8975,14 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "An eligible dataset linking frozen RNA maturation components to an independently measured mature AT1 endpoint in the same biological units exists in the surveyed evidence",
-      "design_and_observation": "Documentation pass recorded as outcome row O27 over the 29 inventoried outcome records. Relevant measured endpoint types already exist: O2, the AGER-positive fraction among Krt19-lineage-labelled cells in three named mice (32.84%, protein on labelled cells, independent of any RNA predictor panel), and O3, the published day-14 labelled-cell AGER endpoint under KIRA8, whose numerical source and unit count are not recovered in the folder. What is absent is a dataset in which compatible RNA components and a noncircular mature endpoint are measured in the same verified biological units; O2's three mice carry no early measurement, and O3's RNA and microscopy arms are different experiments in different animals. A8 has computed nothing of its own; its workspace holds a README, rationale, plan and question contract only Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`.",
+      "design_and_observation": "Documentation pass recorded as outcome row O27 over the 29 inventoried outcome records. Relevant measured endpoint types already exist: O2, the AGER-positive fraction among Krt19-lineage-labelled cells in three named mice (32.84%, protein on labelled cells, independent of any RNA predictor panel), and O3, the published day-14 labelled-cell AGER endpoint under KIRA8, whose numerical source and unit count are not recovered in the folder. What is absent is a dataset in which compatible RNA components and a noncircular mature endpoint are measured in the same verified biological units; O2's three mice carry no early measurement, and O3's RNA and microscopy arms are different experiments in different animals. A8 has computed nothing of its own; its workspace holds a README, rationale, plan and question contract only Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md",
         "RQ_Specified/Retired/A8_maturation_component_at1_contribution/PLAN.md",
         "RQ_Specified/Retired/A8_maturation_component_at1_contribution/config/a8_question_contract.json"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`; `RQ_Specified/Retired/A8_maturation_component_at1_contribution/PLAN.md`; `RQ_Specified/Retired/A8_maturation_component_at1_contribution/config/a8_question_contract.json`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`; `RQ_Specified/Retired/A8_maturation_component_at1_contribution/PLAN.md`; `RQ_Specified/Retired/A8_maturation_component_at1_contribution/config/a8_question_contract.json`",
       "unresolved_artifact_labels": [],
       "status": "Not establishable at present (missing linkage and eligibility, not a missing endpoint category; delegated reassessment 2026-09-29)",
       "status_group": "Not established",
@@ -9004,14 +9004,14 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "An eligible dataset measuring mature-cell yield, viability, traced descendants or function after verified IL-1beta withdrawal exists in the surveyed evidence",
-      "design_and_observation": "Documentation pass recorded as outcome row O28 over the same 29 inventoried outcome records: no eligible recovery dataset is identified, and A14 remains unexecuted with a README, rationale, plan and question contract only and no tables directory. The required contract is the relevant exposure or reception contrast linked to viable traced mature output, with independent animals or culture preparations whose identities are known and comparable post-withdrawal intervals against time-matched controls Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`.",
+      "design_and_observation": "Documentation pass recorded as outcome row O28 over the same 29 inventoried outcome records: no eligible recovery dataset is identified, and A14 remains unexecuted with a README, rationale, plan and question contract only and no tables directory. The required contract is the relevant exposure or reception contrast linked to viable traced mature output, with independent animals or culture preparations whose identities are known and comparable post-withdrawal intervals against time-matched controls Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`.",
       "datasets_explicit_in_row": [],
       "artifacts": [
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md",
         "RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/PLAN.md",
-        "RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/config/a14_question_contract.json",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md"
+        "RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/config/a14_question_contract.json"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`; `RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/PLAN.md`; `RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/config/a14_question_contract.json`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md`; `RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/PLAN.md`; `RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/config/a14_question_contract.json`",
       "unresolved_artifact_labels": [],
       "status": "Not establishable at present (no eligible recovery observations identified; this is not proof that new data generation is necessary; delegated reassessment 2026-09-29)",
       "status_group": "Not established",
@@ -9029,7 +9029,7 @@
       "family": "Question-level: regulatory states and delivery (A1, A2, A8, A14, A15)",
       "register_section": "Question-level results: regulatory states and delivery (A1, A2, A8, A14, A15), registered 2026-09-29",
       "estimand_or_proposition": "Three deposits used or screened by A1 carry internal contradictions between sample titles, file names and sample characteristics that remain unresolved",
-      "design_and_observation": "Metadata audit of 32 cached GEO catalog extracts with response URLs, retrieval times and SHA-256 hashes. GSE154965: GSM4685041 is titled Tigit_neg with characteristics tigit: Negative but all its supplementary files are named T_plus, and GSM4685042 is the mirror case. GSE273122: WT titles and filenames carry SP-C mutant characteristics and C121G titles carry SP-C wild-type characteristics; this uncertainty was deliberately not transferred into GSE273123, whose identities were separately resolved from SRA originals. GSE309751: GSM9278491 and GSM9278492 are titled 49 day mock PBS with mock/PBS peak filenames but carry treatment: Sendai virus infected. No label was swapped on the basis of expected expression Run record: `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/catalog_audit.json`.",
+      "design_and_observation": "Metadata audit of 32 cached GEO catalog extracts with response URLs, retrieval times and SHA-256 hashes. GSE154965: GSM4685041 is titled Tigit_neg with characteristics tigit: Negative but all its supplementary files are named T_plus, and GSM4685042 is the mirror case. GSE273122: WT titles and filenames carry SP-C mutant characteristics and C121G titles carry SP-C wild-type characteristics; this uncertainty was deliberately not transferred into GSE273123, whose identities were separately resolved from SRA originals. GSE309751: GSM9278491 and GSM9278492 are titled 49 day mock PBS with mock/PBS peak filenames but carry treatment: Sendai virus infected. No label was swapped on the basis of expected expression Run record: `RQ_Specified/A1_transitional_epithelial_state_distinction/reports/catalog_audit.json`.",
       "datasets_explicit_in_row": [
         "GSE154965",
         "GSE273122",
@@ -9037,12 +9037,12 @@
         "GSE309751"
       ],
       "artifacts": [
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE154965.json",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE273122.json",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE309751.json",
-        "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/README.md"
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE154965.json",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE273122.json",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE309751.json",
+        "RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/README.md"
       ],
-      "artifact_text": "`RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/README.md`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE154965.json`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE309751.json`; `RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/metadata/GSE273122.json`",
+      "artifact_text": "`RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/README.md`; `RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE154965.json`; `RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE309751.json`; `RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE273122.json`",
       "unresolved_artifact_labels": [],
       "status": "Descriptive only (verified metadata contradictions; the affected contrasts are held rather than corrected; delegated reassessment 2026-09-29)",
       "status_group": "Descriptive or exploratory",

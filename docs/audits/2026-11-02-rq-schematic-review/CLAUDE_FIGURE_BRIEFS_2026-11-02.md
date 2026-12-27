@@ -72,13 +72,13 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A1_transitional_epithelial_state_distinction/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A1_transitional_epithelial_state_distinction/LITERATURE_CONTEXT.md](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A1.md](../../research_dossiers/A1.md)
-- [Entrypoint: RQ_Specified/A1_transitional_epithelial_state_distinction/README.md](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/README.md)
-- [Schematic: RQ_Specified/A1_transitional_epithelial_state_distinction/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A1_transitional_epithelial_state_distinction/README.md](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md)
+- [Schematic: RQ_Specified/A1_transitional_epithelial_state_distinction/schematics/hypothesis_v2.svg](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a1](../../../RESEARCH_QUESTIONS.md#a1)
-- [Current evidence: RQ_Specified/A1_transitional_epithelial_state_distinction/README.md](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/README.md)
-- [Current evidence: RQ_Specified/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
+- [Current evidence: RQ_Specified/A1_transitional_epithelial_state_distinction/README.md](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md)
+- [Current evidence: RQ_Specified/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/NOVELTY.md](../../research_dossiers/followup_2026-10-03/NOVELTY.md)
 - [Current evidence: docs/research_dossiers/followup_2026-10-03/OUTCOMES.md](../../research_dossiers/followup_2026-10-03/OUTCOMES.md)
 - [Current evidence: docs/research_dossiers/capabilities_2026-10-03/README.md](../../research_dossiers/capabilities_2026-10-03/README.md)
@@ -1085,13 +1085,13 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A27_cd8_repertoire_state_redistribution/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A27_cd8_repertoire_state_redistribution/LITERATURE_CONTEXT.md](../../../RQ_Specified/A27_cd8_repertoire_state_redistribution/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A27.md](../../research_dossiers/A27.md)
-- [Entrypoint: RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md](../../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/README.md)
-- [Schematic: RQ_Specified/A27_cd8_repertoire_state_redistribution/schematics/hypothesis_v1.svg](../../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/schematics/hypothesis_v1.svg)
+- [Entrypoint: RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md](../../../RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md)
+- [Schematic: RQ_Specified/A27_cd8_repertoire_state_redistribution/schematics/hypothesis_v1.svg](../../../RQ_Specified/A27_cd8_repertoire_state_redistribution/schematics/hypothesis_v1.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a27](../../../RESEARCH_QUESTIONS.md#a27)
-- [Current evidence: RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md](../../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/README.md)
-- [Current evidence: RQ_Specified/A27_cd8_repertoire_state_redistribution/PLAN.md](../../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/PLAN.md)
+- [Current evidence: RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md](../../../RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md)
+- [Current evidence: RQ_Specified/A27_cd8_repertoire_state_redistribution/PLAN.md](../../../RQ_Specified/A27_cd8_repertoire_state_redistribution/PLAN.md)
 - [Current evidence: Research Article/gate2_N4_nabhan_aging_atlas_2020/EXTENSION_COMPLETION.md](../../../Research%20Article/gate2_N4_nabhan_aging_atlas_2020/EXTENSION_COMPLETION.md)
 - [Current evidence: Research Article/gate2_N4_nabhan_aging_atlas_2020/EXTENSION_RESULTS.md](../../../Research%20Article/gate2_N4_nabhan_aging_atlas_2020/EXTENSION_RESULTS.md)
 - [Current evidence: Research Article/gate2_N4_nabhan_aging_atlas_2020/rq_review/README.md](../../../Research%20Article/gate2_N4_nabhan_aging_atlas_2020/rq_review/README.md)
@@ -1223,10 +1223,10 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 
 **Repository sources:**
 
-- [Context: RQ_Specified/A30_csf_compartment_effector_state/LITERATURE_CONTEXT.md](../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/LITERATURE_CONTEXT.md)
+- [Context: RQ_Specified/A30_csf_compartment_effector_state/LITERATURE_CONTEXT.md](../../../RQ_Specified/A30_csf_compartment_effector_state/LITERATURE_CONTEXT.md)
 - [Dossier: docs/research_dossiers/A30.md](../../research_dossiers/A30.md)
-- [Entrypoint: RQ_Specified/A30_csf_compartment_effector_state/README.md](../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/README.md)
-- [Schematic: RQ_Specified/A30_csf_compartment_effector_state/schematics/hypothesis_v2.svg](../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/schematics/hypothesis_v2.svg)
+- [Entrypoint: RQ_Specified/A30_csf_compartment_effector_state/README.md](../../../RQ_Specified/A30_csf_compartment_effector_state/README.md)
+- [Schematic: RQ_Specified/A30_csf_compartment_effector_state/schematics/hypothesis_v2.svg](../../../RQ_Specified/A30_csf_compartment_effector_state/schematics/hypothesis_v2.svg)
 - [Question card: RESEARCH_QUESTIONS.md#a30](../../../RESEARCH_QUESTIONS.md#a30)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/Q3_csf_compartment.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/Q3_csf_compartment.md)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/R4_RESULTS.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/R4_RESULTS.md)
@@ -1235,10 +1235,10 @@ Landscape biological hypothesis schematic with sparse labels and prominent cell/
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/E5_RESULTS.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/E5_RESULTS.md)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/OVERLAP_MATRIX.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/OVERLAP_MATRIX.md)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/SOURCES_AND_GROUNDING.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/SOURCES_AND_GROUNDING.md)
-- [Current evidence: RQ_Specified/A30_csf_compartment_effector_state/README.md](../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/README.md)
-- [Current evidence: RQ_Specified/A30_csf_compartment_effector_state/PLAN.md](../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/PLAN.md)
+- [Current evidence: RQ_Specified/A30_csf_compartment_effector_state/README.md](../../../RQ_Specified/A30_csf_compartment_effector_state/README.md)
+- [Current evidence: RQ_Specified/A30_csf_compartment_effector_state/PLAN.md](../../../RQ_Specified/A30_csf_compartment_effector_state/PLAN.md)
 - [Current evidence: docs/audits/2026-10-07-pr140/REPORT.md](../2026-10-07-pr140/REPORT.md)
-- [Current evidence: RQ_Specified/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md](../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md)
+- [Current evidence: RQ_Specified/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md](../../../RQ_Specified/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md)
 - [Current evidence: Research Article/gate2_W2_wagner_Th17_PGAM/CORRECTIONS_2026-10-07.md](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/CORRECTIONS_2026-10-07.md)
 - [Current evidence: docs/portfolio_extensions/2026-10-07/g3_immune/STATUS_LEDGER.md](../../portfolio_extensions/2026-10-07/g3_immune/STATUS_LEDGER.md)
 - [Current evidence: docs/portfolio_extensions/2026-10-07/g3_immune/A30_RESULTS.md](../../portfolio_extensions/2026-10-07/g3_immune/A30_RESULTS.md)

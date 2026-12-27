@@ -70,7 +70,7 @@ p-values are not contradictory evidence about an identical hypothesis.
 
 **Addressed editorially:** current README, canonical card, dossier, literature
 context and v2 schematic now state the bounded association and alternatives.
-The v2 measured plot is linked as historical. The [extension baseline](../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md)
+The v2 measured plot is linked as historical. The [extension baseline](../../../RQ_Specified/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md)
 separates existing measurement qualification from conditional new experiments.
 
 ### P2 — Random-set calibration and Monte Carlo claims exceed the evidence

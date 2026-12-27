@@ -1,6 +1,28 @@
 # Current project state
 
-## 2026-12-27 — Question registration and retirement review
+## 2026-12-27 — Owner review of the waiting list
+
+The owner returned A1, A18, A27 and A30 to [Waiting on data](RQ_Specified/WAITING_ON_DATA.md#questions-with-an-unresolved-premise).
+The 47 questions now comprise [4 working priorities](RQ_Specified/README.md),
+20 awaiting data and [23 retired questions](RQ_Specified/Retired/README.md).
+The [criteria](RQ_Specified/Retired/README.md#retirement-criteria) distinguish
+a missing biological comparison from a check that would only refine a measurement.
+The 16 original retirements and seven further retirements stand. All registered
+hypotheses and evidence grades remain unchanged.
+
+The four folders returned to their original paths. The [file map](analysis/research/path_migrations.json)
+retains every prior entry. The [restoration check](docs/RESEARCH_GOVERNANCE.md#return-of-a-retired-question)
+verified all 400 preserved files, including 12 original Markdown snapshots,
+with automatic line-ending conversion both enabled and disabled. The repository,
+claim and migration checks passed locally. The Windows symlink test remains
+unavailable. No biological analyses were rerun or external settings changed.
+
+Before integration, review the [return rules](analysis/lib/path_migrations.py),
+[base comparison](analysis/lib/research_governance.py) and [regression tests](analysis/tests/test_path_migrations.py)
+in [PR #214](https://github.com/xorca0711/ravel/pull/214) alongside both CI results.
+The pull request remains open for review.
+
+## 2026-12-27 — Question registration and initial retirement review
 
 [Pestal Q5](docs/research_dossiers/A45.md) and [Divekar Q7](docs/research_dossiers/A46.md)
 are registered as A45 and A46. Both [await data](RQ_Specified/WAITING_ON_DATA.md).
@@ -8,7 +30,7 @@ The [four working priorities](RQ_Specified/README.md) remain unchanged.
 The [retirement record](RQ_Specified/Retired/README.md) separates the 16 earlier
 owner decisions from ten measurement, replication or attribution questions
 and A42, whose injury premise rests on a misread comparison. The register
-now contains 47 questions, with 4 working, 16 waiting and 27 retired.
+at this checkpoint contained 47 questions, with 4 working, 16 waiting and 27 retired.
 
 The [review](docs/research_reviews/2026-12-27-waiting-literature/README.md) covers the
 original 25 waiting questions. Figures and results remain in their source
@@ -27,11 +49,11 @@ Divekar references. The [inventory update](docs/audits/2026-12-26-repository-rev
 distinguishes the 56 current files from the original 55. No biological analyses
 were rerun.
 
-Independent review should start with the [eleven retirement decisions](RQ_Specified/Retired/README.md#literature-review-of-27-december-2026)
+Independent review began with the [initial eleven retirement decisions](https://github.com/xorca0711/ravel/blob/ae29e9dd3f3f3c91cbc0bc0013c796ef5f693c90/RQ_Specified/Retired/README.md#literature-review-of-27-december-2026)
 and the [two paper discussions](docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md).
 Check the A42 correction against Fig. 7 and the distinction between receptor
 activity and receptor RNA in A45. In A46 the two cohorts remain separate.
-The [historical links](RQ_Specified/Retired/README.md#historical-records) give
+The [historical links at that revision](https://github.com/xorca0711/ravel/blob/ae29e9dd3f3f3c91cbc0bc0013c796ef5f693c90/RQ_Specified/Retired/README.md#historical-records) gave
 direct routes for eight original links in six frozen paper documents.
 The Windows symlink test remains unavailable. No claim grade or external
 setting changed.

@@ -147,7 +147,7 @@ replication requirements are fixed before outcome inspection; sourcing does not 
   human cross-sections; A14 asks whether fibroblast reception changes recovery under a controlled
   exposure. A13's negative does not bear on A14's H2.
 - **A8** shares the need to establish an eligible, linked mature epithelial endpoint and the
-  [shared inventory](../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md)
+  [shared inventory](../../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md)
   that separates measurement availability from design eligibility. A8 is observational and about
   a component definition; A14 is interventional and about exposure and reception.
 - **A1** owns the regulatory distinction between transitional states and the endpoint sourcing

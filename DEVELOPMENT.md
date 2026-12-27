@@ -776,9 +776,9 @@ scientific interpretations remains with the owner.
 | 2026-09-25 | Broad trajectory and spatial/proteomic work as the immediate A1 lineage/phenotype stages | It did not prioritize measured ancestry/descendants and same-study functional endpoints; modalities could be mistaken for interchangeable validation | Owner requested the challenge and revision; Codex developed the measured-endpoint-first implementation |
 | 2026-09-25 | A biological overlap comparison of the deposited PATS H3K4me3 calls | Input headers revealed different caller region/merging settings; interval differences cannot establish a biological state distinction | Codex input audit under the owner's authorized analysis; replaced with technical audit, without relaxing gates |
 
-The [lineage audit](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md)
+The [lineage audit](RQ_Specified/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md)
 records the primary sources. The
-[batch report](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/FIRST_BATCH_REPORT.md)
+[batch report](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/FIRST_BATCH_REPORT.md)
 records the PATS source reconstruction, frozen ten-mouse IRE1α model,
 descriptive ATAC/CD44 profiles, failed pathway coverage and remaining holds.
 Undefined control fractions were not converted into zeros; unrelated antibody
@@ -1108,8 +1108,8 @@ records the label-level rule so the next count does not have to rediscover it.
 | 2026-09-25 | Potential interpretation of stringent HPCS labels as independent annotation support, and shared markers as disease-specific validation | Every stringent change is abstention; seven transported markers change in both CD44 genotype contrasts | Codex narrowed interpretation from executed source/data audits; historical numerical outputs retained |
 | 2026-09-25 | Replicated IRE1 single-cell follow-up from the newly identified study | Each treatment group is one pooled GEM library; GSE243129 is a different neonatal experiment | Codex applied the prespecified unit/design gate before assay acquisition |
 
-The [closure report](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md)
-and [reference map](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md)
+The [closure report](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md)
+and [reference map](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md)
 record evidence dependencies and uncertainty. This is an authorized analysis
 delivery, not an invented human acceptance of the scientific conclusions.
 
@@ -1141,7 +1141,7 @@ as accepting the resulting scientific conclusions.
 | 2026-09-25 | TP53 shared significant genes described as uniformly upregulated | Source values contain 493 shared increases, 266 shared decreases and 109 opposite directions; counts remain private | Codex audited signs and declined an unsupported interaction fit |
 | 2026-09-25 | Adjacent-time ATAC correlation and large PATS raw-read processing | Shared middle time point, ambiguous age-control metadata and persistent injury/sort confounding would not resolve the proposed causal question | Codex pruned dependent work under the owner's adaptive instruction |
 
-See the [report](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md)
+See the [report](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md)
 for source definitions, checks and exact remaining requirements. Source requests
 are drafted but unsent; the concise Notion page was not expanded.
 

@@ -36,7 +36,7 @@ The [observations](PHASE57_RESULTS.md) narrow each interpretation. The *Slc34a2*
 
 ## Repository observation
 
-Read [current marker findings](FOLLOWUP_RESULTS.md), [the S5 audit](CONCORDANCE_AUDIT.md) and [candidate decisions](RQ_DERIVATION.md) alongside [A1](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/README.md), [A8](../../../RQ_Specified/Retired/A8_maturation_component_at1_contribution/README.md), [A22](../../../RQ_Specified/A22_epithelial_identity_niche_response/README.md) and [A23](../../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/README.md). The original [E2 contrasts](EXTENSION_REVIEW.md) separate IFN-high *Csnk2a1* from hypoxia-high *Nkx2-1*. The records do not show which cells express both. A22 and A23 retain their negative or mixed external checks.
+Read [current marker findings](FOLLOWUP_RESULTS.md), [the S5 audit](CONCORDANCE_AUDIT.md) and [candidate decisions](RQ_DERIVATION.md) alongside [A1](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md), [A8](../../../RQ_Specified/Retired/A8_maturation_component_at1_contribution/README.md), [A22](../../../RQ_Specified/A22_epithelial_identity_niche_response/README.md) and [A23](../../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/README.md). The original [E2 contrasts](EXTENSION_REVIEW.md) separate IFN-high *Csnk2a1* from hypoxia-high *Nkx2-1*. The records do not show which cells express both. A22 and A23 retain their negative or mixed external checks.
 
 ## What this question could add
 

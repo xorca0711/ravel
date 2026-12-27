@@ -96,7 +96,7 @@ observations largely come from different preparations. The original silenced-
 versus-closed reading was already retracted in the historical card; later work
 has not reinstated it. This is the clearest case where extensive supporting work
 can be mistaken for convergence. Specify one feature and a feasible linked
-comparison before adding another branch. [Comparison matrix](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
+comparison before adding another branch. [Comparison matrix](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
 · [dossier](../../research_dossiers/A1.md).
 
 ### A2 — AREG source and delivery — L
@@ -191,7 +191,7 @@ unit linkage; Arozamena does not provide the missing lung join. This is an
 outcome-definition advance, not selection of a maturation driver. Qualify a
 linked independent endpoint before another RNA score comparison.
 [Dossier](../../research_dossiers/A8.md)
-· [shared outcome inventory](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md).
+· [shared outcome inventory](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md).
 
 ### A9 — AREG recipient competence — L
 

@@ -7,7 +7,8 @@ import subprocess
 import unittest
 
 import test_research_governance as fixtures
-from lib.path_migrations import DAMANI_PATHS, MANIFEST, entries, migration_errors, resolve_historical
+from lib.path_migrations import (DAMANI_PATHS, MANIFEST, entries, migration_errors,
+                                 question_digest, resolve_historical)
 from lib.research_governance import ResearchError, check_registry, execute, receipt_errors, within
 from scripts.validate_repository import archived_markdown_target
 
@@ -81,6 +82,85 @@ class PathMigrationTests(unittest.TestCase):
         self.fixture.write(retired + data, 'value\n5\n')
         self.assertTrue(any('Migrated file missing or changed' in err
                             for err in check_registry(self.root, base=self.base)))
+
+    def return_home(self, home):
+        record = {'schema_version': 1, 'files': self.records,
+                  'restored_questions': {home: question_digest(self.records)}}
+        self.fixture.write(MANIFEST, json.dumps(record))
+        for item in self.records:
+            (self.root / item['to']).rename(self.root / item['from'])
+        return record
+
+    def test_return_verifies_both_bases_and_retains_historical_lookup(self):
+        home, archive = 'RQ_Specified/A2_example', 'RQ_Specified/Retired/A2_example'
+        table, svg = '/tables/result.tsv', '/schematics/hypothesis_v1.svg'
+        self.fixture.write(home + table, 'value\n3\n')
+        self.fixture.write(home + svg, self.fixture.guide_xml)
+        self.fixture.write(home + '/README.md', 'original\n')
+        digest = hashlib.sha256(b'value\n3\n').hexdigest()
+        self.fixture.write('analysis/research/legacy_artifacts.json', json.dumps({
+            'artifacts': [{'path': home + table, 'sha256': digest}]}))
+        self.freeze()
+        for name in (table, svg):
+            self.move(home + name, archive + name)
+        snapshot = archive + '/history/before_retirement/README.md.txt'
+        self.move(home + '/README.md', snapshot)
+        retired = self.commit_migration()
+        self.return_home(home)
+        for base in (self.base, retired):
+            self.assertEqual(check_registry(self.root, base=base), [])
+        self.assertEqual(resolve_historical(self.root, snapshot), self.root / home / 'README.md')
+        self.assertEqual(within(self.root, archive + table), self.root / (home + table))
+        self.assertIsNone(resolve_historical(self.root, archive + '/unlisted.tsv'))
+        self.fixture.write(home + '/extra.tsv', 'value\n4\n')
+        self.assertTrue(any('Unregistered scientific asset' in error and 'extra.tsv' in error
+                            for error in check_registry(self.root, base=retired)))
+
+    def test_return_rejects_duplicates_loss_and_changed_bytes(self):
+        home = 'RQ_Specified/A2_example'
+        source, target = home + '/record.txt', 'RQ_Specified/Retired/A2_example/record.txt'
+        self.fixture.write(source, 'saved\n')
+        self.freeze()
+        self.move(source, target)
+        self.return_home(home)
+        self.fixture.write(target, 'saved\n')
+        self.assertTrue(any('reappeared' in e for e in migration_errors(self.root)))
+        (self.root / target).unlink()
+        self.fixture.write(source, 'changed\n')
+        self.assertTrue(any('missing or changed' in e for e in migration_errors(self.root)))
+        (self.root / source).unlink()
+        self.assertTrue(any('missing or changed' in e for e in migration_errors(self.root)))
+
+    def test_return_only_covers_a_complete_witnessed_retirement(self):
+        home = 'RQ_Specified/A2_example'
+        for name in ('first', 'second'):
+            self.fixture.write(home + '/' + name, name)
+        self.freeze()
+        for name in ('first', 'second'):
+            self.move(home + '/' + name, 'RQ_Specified/Retired/A2_example/' + name)
+        retired = self.commit_migration()
+        record = self.return_home(home)
+        returned = self.commit_migration()
+        self.assertEqual(migration_errors(self.root, returned), [])
+        self.save()
+        self.assertTrue(any('restoration records are immutable' in e
+                            for e in migration_errors(self.root, returned)))
+        record['files'].pop()
+        self.fixture.write(MANIFEST, json.dumps(record))
+        with self.assertRaisesRegex(ValueError, 'Incomplete or changed'):
+            entries(self.root)
+        record['restored_questions'][home] = question_digest(record['files'])
+        self.fixture.write(MANIFEST, json.dumps(record))
+        self.assertTrue(any('retain every prior entry' in e for e in migration_errors(self.root, retired)))
+        record['files'][0]['to'] = 'RQ_Specified/Retired/A2_example/other'
+        record['restored_questions'][home] = question_digest(record['files'])
+        self.fixture.write(MANIFEST, json.dumps(record))
+        with self.assertRaisesRegex(ValueError, 'Invalid retirement route'):
+            entries(self.root)
+        record['restored_questions'] = {'analysis': question_digest(record['files'])}
+        self.fixture.write(MANIFEST, json.dumps(record))
+        with self.assertRaisesRegex(ValueError, 'Invalid restored question home'):
+            entries(self.root)
 
     def test_retirement_does_not_authorize_an_unregistered_asset(self):
         old = 'RQ_Specified/A2_example/extra.tsv'

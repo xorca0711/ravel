@@ -23,7 +23,7 @@ All 33 central dossiers retain the full scientific argument and link their home.
 | A7 | [README](../../../RQ_Specified/A7_cebpa_baseline_state_dependence/README.md) | [Dossier](../../research_dossiers/A7.md) |
 | A9 | [README](../../../RQ_Specified/Retired/A9_areg_recipient_competence/README.md) | [Dossier](../../research_dossiers/A9.md) |
 | A17 | [README](../../../RQ_Specified/A17_clonal_growth_persistence/README.md) | [Dossier](../../research_dossiers/A17.md) |
-| A18 | [README](../../../RQ_Specified/Retired/A18_neighbor_wt_expansion_identity/README.md) | [Dossier](../../research_dossiers/A18.md) |
+| A18 | [README](../../../RQ_Specified/A18_neighbor_wt_expansion_identity/README.md) | [Dossier](../../research_dossiers/A18.md) |
 
 ## Preservation and boundaries
 

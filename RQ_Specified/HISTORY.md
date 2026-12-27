@@ -3,7 +3,7 @@
 [Working priorities](README.md) · [Waiting on data](WAITING_ON_DATA.md) · [Retired questions](Retired/README.md) · [Full register](../RESEARCH_QUESTIONS.md)
 
 The 47 question folders share one numbering system. A0–A36 developed here
-from September to November 2026. The 27 retired folders now sit under
+from September to November 2026. The 23 retired folders now sit under
 [Retired](Retired/README.md). Each retains its original name and evidence.
 
 A37–A46 each have a short question page. Their results and figures remain
@@ -108,7 +108,9 @@ record the evidence available at that checkpoint. A33–A36 were registered
 later. On 27 December 2026, A37–A44 were registered from the Nabhan, Pestal
 and Mu discussions. A45 and A46 followed from Pestal Q5 and Divekar Q7.
 The [retirement record](Retired/README.md) distinguishes the original 16 owner
-decisions from the eleven subsequent changes after literature review.
+decisions from seven further retirements. After reviewing the reasons for
+the initial eleven changes, the owner returned A1, A18, A27 and A30 to the
+[waiting list](WAITING_ON_DATA.md#questions-with-an-unresolved-premise).
 
 ## Literature-informed screens — 3 November 2026
 

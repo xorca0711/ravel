@@ -12,9 +12,9 @@ A0–A36 have qualitative biological illustrations. Figures for A37–A46 remain
 
 ## A1 — Can early regulation add information about later output?
 
-![A1: qualitative question illustration](Retired/A1_transitional_epithelial_state_distinction/schematics/A1_gpt_matte_v1.png)
+![A1: qualitative question illustration](A1_transitional_epithelial_state_distinction/schematics/A1_gpt_matte_v1.png)
 
-[Full resolution](Retired/A1_transitional_epithelial_state_distinction/schematics/A1_gpt_matte_v1.png) · [Question](Retired/A1_transitional_epithelial_state_distinction/README.md) · [Context](Retired/A1_transitional_epithelial_state_distinction/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A1_transitional_epithelial_state_distinction/schematics/A1_gpt_matte_v1.prompt.txt)
+[Full resolution](A1_transitional_epithelial_state_distinction/schematics/A1_gpt_matte_v1.png) · [Question](A1_transitional_epithelial_state_distinction/README.md) · [Context](A1_transitional_epithelial_state_distinction/LITERATURE_CONTEXT.md) · [Selected prompt](A1_transitional_epithelial_state_distinction/schematics/A1_gpt_matte_v1.prompt.txt)
 
 ## A2 — Does epithelial AREG delivery change effective input?
 
@@ -114,9 +114,9 @@ A0–A36 have qualitative biological illustrations. Figures for A37–A46 remain
 
 ## A18 — Does mutant context change the neighbouring WT lineage?
 
-![A18: qualitative question illustration](Retired/A18_neighbor_wt_expansion_identity/schematics/A18_gpt_matte_v1.png)
+![A18: qualitative question illustration](A18_neighbor_wt_expansion_identity/schematics/A18_gpt_matte_v1.png)
 
-[Full resolution](Retired/A18_neighbor_wt_expansion_identity/schematics/A18_gpt_matte_v1.png) · [Question](Retired/A18_neighbor_wt_expansion_identity/README.md) · [Context](Retired/A18_neighbor_wt_expansion_identity/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A18_neighbor_wt_expansion_identity/schematics/A18_gpt_matte_v1.prompt.txt)
+[Full resolution](A18_neighbor_wt_expansion_identity/schematics/A18_gpt_matte_v1.png) · [Question](A18_neighbor_wt_expansion_identity/README.md) · [Context](A18_neighbor_wt_expansion_identity/LITERATURE_CONTEXT.md) · [Selected prompt](A18_neighbor_wt_expansion_identity/schematics/A18_gpt_matte_v1.prompt.txt)
 
 ## A19 — Does ending input separate maturation from AT2 reserve?
 
@@ -168,9 +168,9 @@ A0–A36 have qualitative biological illustrations. Figures for A37–A46 remain
 
 ## A27 — How does state composition relate to CD8 clonal ageing?
 
-![A27: qualitative question illustration](Retired/A27_cd8_repertoire_state_redistribution/schematics/A27_gpt_matte_v1.png)
+![A27: qualitative question illustration](A27_cd8_repertoire_state_redistribution/schematics/A27_gpt_matte_v1.png)
 
-[Full resolution](Retired/A27_cd8_repertoire_state_redistribution/schematics/A27_gpt_matte_v1.png) · [Question](Retired/A27_cd8_repertoire_state_redistribution/README.md) · [Context](Retired/A27_cd8_repertoire_state_redistribution/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A27_cd8_repertoire_state_redistribution/schematics/A27_gpt_matte_v1.prompt.txt)
+[Full resolution](A27_cd8_repertoire_state_redistribution/schematics/A27_gpt_matte_v1.png) · [Question](A27_cd8_repertoire_state_redistribution/README.md) · [Context](A27_cd8_repertoire_state_redistribution/LITERATURE_CONTEXT.md) · [Selected prompt](A27_cd8_repertoire_state_redistribution/schematics/A27_gpt_matte_v1.prompt.txt)
 
 ## A28 — Can marker outputs dissociate within the same Th17 cell?
 
@@ -186,9 +186,9 @@ A0–A36 have qualitative biological illustrations. Figures for A37–A46 remain
 
 ## A30 — Do matched CD4 RNA associations differ in CSF and blood?
 
-![A30: qualitative question illustration](Retired/A30_csf_compartment_effector_state/schematics/A30_gpt_matte_v1.png)
+![A30: qualitative question illustration](A30_csf_compartment_effector_state/schematics/A30_gpt_matte_v1.png)
 
-[Full resolution](Retired/A30_csf_compartment_effector_state/schematics/A30_gpt_matte_v1.png) · [Question](Retired/A30_csf_compartment_effector_state/README.md) · [Context](Retired/A30_csf_compartment_effector_state/LITERATURE_CONTEXT.md) · [Selected prompt](Retired/A30_csf_compartment_effector_state/schematics/A30_gpt_matte_v1.prompt.txt)
+[Full resolution](A30_csf_compartment_effector_state/schematics/A30_gpt_matte_v1.png) · [Question](A30_csf_compartment_effector_state/README.md) · [Context](A30_csf_compartment_effector_state/LITERATURE_CONTEXT.md) · [Selected prompt](A30_csf_compartment_effector_state/schematics/A30_gpt_matte_v1.prompt.txt)
 
 ## A31 — Can GRIA1 contribute to an acute fibroblast response?
 

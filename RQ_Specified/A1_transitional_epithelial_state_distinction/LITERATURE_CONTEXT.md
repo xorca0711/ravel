@@ -1,14 +1,14 @@
 # A1: literature context and hypothesis schematic
 
-[Question home](README.md) · [Scientific dossier](../../../docs/research_dossiers/A1.md).
+[Question home](README.md) · [Scientific dossier](../../docs/research_dossiers/A1.md).
 
 <!-- full-priority-screening-20261103:start -->
-**Screening follow-through — 3 November 2026:** The existing regulatory screens nominate source-specific chromatin features, not a general maturity score. CDKN1A H3K27me3 is comparatively stable across the checked TSS/preparation choices; other acetylation/AP1 findings depend on context. Early regulatory measurements are not linked to later lineage-derived output in the same biological units. Reuse the completed screens; reopen a predictive/functional comparison only when that linkage exists. [Reviewed screening sequence](../../../docs/research_reviews/2026-11-03-full-priority-screening/PLANS.md) · [Coordination and review](../../../docs/research_reviews/2026-11-03-full-priority-screening/README.md).
+**Screening follow-through — 3 November 2026:** The existing regulatory screens nominate source-specific chromatin features, not a general maturity score. CDKN1A H3K27me3 is comparatively stable across the checked TSS/preparation choices; other acetylation/AP1 findings depend on context. Early regulatory measurements are not linked to later lineage-derived output in the same biological units. Reuse the completed screens; reopen a predictive/functional comparison only when that linkage exists. [Reviewed screening sequence](../../docs/research_reviews/2026-11-03-full-priority-screening/PLANS.md) · [Coordination and review](../../docs/research_reviews/2026-11-03-full-priority-screening/README.md).
 <!-- full-priority-screening-20261103:end -->
 
-**External context, 1 November 2026:** [Arozamena article-local evidence and limits](../../../Research%20Article/gate4M_05_arozamena_2026/RQ_CONNECTIONS.md). RNA-QC and fixed TSS-window versus gene-body sensitivity in the intestinal reference distinguish measurement/selection from within-state regulation. The third-deposit four-locus recount supplies common regions and paired barcodes, but no qualified state labels or later-output join. This is a context link; the canonical hypothesis, registered illustration and scientific disposition are unchanged.
+**External context, 1 November 2026:** [Arozamena article-local evidence and limits](../../Research%20Article/gate4M_05_arozamena_2026/RQ_CONNECTIONS.md). RNA-QC and fixed TSS-window versus gene-body sensitivity in the intestinal reference distinguish measurement/selection from within-state regulation. The third-deposit four-locus recount supplies common regions and paired barcodes, but no qualified state labels or later-output join. This is a context link; the canonical hypothesis, registered illustration and scientific disposition are unchanged.
 
-**Proposed Wagner companion, 4 October 2026:** [Wg-P05](../../../Research%20Article/gate2_W1_wagner_th17_autoimmunity/rq_derivation/P05.md) nominates early epithelial glycolytic relaxation after IL-1β withdrawal as a proposed biochemical feature for this existing question. It remains an article-local proposal; the canonical hypothesis, prior outcomes and registered illustration here are unchanged. Linked biochemical/output measurements and scientific adoption are not yet qualified.
+**Proposed Wagner companion, 4 October 2026:** [Wg-P05](../../Research%20Article/gate2_W1_wagner_th17_autoimmunity/rq_derivation/P05.md) nominates early epithelial glycolytic relaxation after IL-1β withdrawal as a proposed biochemical feature for this existing question. It remains an article-local proposal; the canonical hypothesis, prior outcomes and registered illustration here are unchanged. Linked biochemical/output measurements and scientific adoption are not yet qualified.
 
 Reviewed 3 October 2026. This note connects published findings to the current proposed question. It is a bounded synthesis, not novelty clearance or scientific acceptance.
 
@@ -18,8 +18,8 @@ Published regulatory and reparative heterogeneity motivates looking beyond an RN
 
 | Primary source | Inspected locator and access record |
 |---|---|
-| [Hassan and Chen 2024](https://www.nature.com/articles/s41467-024-48632-3) | Results and Figs. 3, 5, 6. [Access / prior review](../../../docs/research_dossiers/review_2026-10-03/SOURCES.md#s02) |
-| [Sawhney 2025](https://www.nature.com/articles/s41467-025-64224-1) | Fig. 7 and Discussion. [Access / prior review](../../../docs/research_dossiers/review_2026-10-03/SOURCES.md#s03) |
+| [Hassan and Chen 2024](https://www.nature.com/articles/s41467-024-48632-3) | Results and Figs. 3, 5, 6. [Access / prior review](../../docs/research_dossiers/review_2026-10-03/SOURCES.md#s02) |
+| [Sawhney 2025](https://www.nature.com/articles/s41467-025-64224-1) | Fig. 7 and Discussion. [Access / prior review](../../docs/research_dossiers/review_2026-10-03/SOURCES.md#s03) |
 
 Sources above reuse the named review unless the update ledger explicitly records a fresh inspection. Published-source evidence and reanalysis of the same material are not independent replication.
 
@@ -49,7 +49,7 @@ Retain the descriptive evidence and choose one comparison that could change the 
 
 ![A1: reviewed matte qualitative illustration](schematics/A1_gpt_matte_v1.png)
 
-GPT-generated matte illustration, 3 November 2026. Proposed relationships and cell counts are qualitative; the owning context defines the comparison and interpretation limits. [Editorial review](../../../docs/audits/2026-11-02-rq-schematic-review/MATTE_PUBLICATION_2026-11-03.md) · [Selected edit prompt](schematics/A1_gpt_matte_v1.prompt.txt). Earlier SVG files are retained as history.
+GPT-generated matte illustration, 3 November 2026. Proposed relationships and cell counts are qualitative; the owning context defines the comparison and interpretation limits. [Editorial review](../../docs/audits/2026-11-02-rq-schematic-review/MATTE_PUBLICATION_2026-11-03.md) · [Selected edit prompt](schematics/A1_gpt_matte_v1.prompt.txt). Earlier SVG files are retained as history.
 
 A1 asks whether an early regulatory feature improves prediction of independent later mature AT1 output beyond RNA state. The feature and longitudinal biological-unit linkage remain missing; regulatory heterogeneity alone does not establish competence or causation.
 
@@ -57,10 +57,10 @@ Class-level glyphs and qualitative geometry are not molecular structures, organe
 
 ## Next literature check
 
-Planned query (not reported as newly executed): `early alveolar transitional chromatin regulatory competence lineage mature AT1 prediction 2025 2026`. Expand to synonyms, nearest source references/citations and conflicting results using the [literature workflow](../../../docs/governance/LITERATURE_WORKFLOW.md). Recheck the exact population, comparison, timing, unit and endpoint before making a stronger contribution claim.
+Planned query (not reported as newly executed): `early alveolar transitional chromatin regulatory competence lineage mature AT1 prediction 2025 2026`. Expand to synonyms, nearest source references/citations and conflicting results using the [literature workflow](../../docs/governance/LITERATURE_WORKFLOW.md). Recheck the exact population, comparison, timing, unit and endpoint before making a stronger contribution claim.
 
 **Current unresolved specification:** Which regulatory feature precedes a difference in independently measured mature output, rather than merely distinguishing contemporaneous states, is unresolved.
 
 **Interpretation limit:** Accessibility, histone marks and RNA similarity do not by themselves demonstrate recoverability or irreversible commitment.
 
-[Current dossier](../../../docs/research_dossiers/A1.md) · [All-question context index](../../../docs/research_dossiers/literature_context_2026-10-03/README.md)
+[Current dossier](../../docs/research_dossiers/A1.md) · [All-question context index](../../docs/research_dossiers/literature_context_2026-10-03/README.md)

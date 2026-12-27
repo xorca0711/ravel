@@ -356,7 +356,7 @@ completed serialized-model validation.
 
 **Decision:** how much of the remaining RNA association is defensible under
 traceable cell identity and a suitable signature-specificity reference? This
-uses the unfinished parts of the [existing v2 baseline](../../../RQ_Specified/Retired/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md).
+uses the unfinished parts of the [existing v2 baseline](../../../RQ_Specified/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md).
 
 1. Reuse the existing full-library denominator correction and barcode/QC export.
    Recover a verified barcode/library/donor join for the saved state assignments;

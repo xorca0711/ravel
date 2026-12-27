@@ -186,7 +186,7 @@ question and they cannot answer it.
 ### Register readiness: eligible withdrawal evidence is the blocking input
 
 The shared
-[outcome inventory](../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md)
+[outcome inventory](../../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md)
 records A14's requirement as row O28. **No eligible dataset has been identified in
 the reviewed evidence** for either hypothesis: measured mature output must be
 linked to verified withdrawal, the relevant contrast and independent biological
@@ -211,7 +211,7 @@ evidence remains unidentified; all routes retain the same endpoint and unit requ
 | [PLAN.md](PLAN.md) | Stage 0 registration, the two frozen arms, feasibility conditions and what execution would require |
 | [config/a14_question_contract.json](config/a14_question_contract.json) | Machine-readable scope, the two decision rules, prohibitions, and the declaration that nothing is scored |
 | [A12 recipient context](../../A12_recipient_context/README.md), [A13 fibroblast increment](../A13_fibroblast_beyond_macrophage_il1b/README.md) | The IL-1 RNA-context results that motivate H2 without answering it |
-| [A1 outcome inventory](../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md) | Shared endpoint sourcing; A14's requirement is row O28 |
+| [A1 outcome inventory](../../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md) | Shared endpoint sourcing; A14's requirement is row O28 |
 
 ### Six things a later session must not do
 

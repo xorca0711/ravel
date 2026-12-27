@@ -210,7 +210,7 @@ calls use incompatible region settings. The
 ## Remaining figure plan
 
 The existing
-[RNA/accessibility figure](../../../../analysis/figures/rq/rq_a1_chromatin.png)
+[RNA/accessibility figure](../../../analysis/figures/rq/rq_a1_chromatin.png)
 remains a historical descriptive result; it does not answer the expanded
 histone-modification or fate questions.
 

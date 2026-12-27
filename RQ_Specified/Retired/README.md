@@ -2,29 +2,41 @@
 
 [Working priorities](../README.md) · [Waiting on data](../WAITING_ON_DATA.md) · [Full register](../../RESEARCH_QUESTIONS.md)
 
-These 27 questions retain their identifiers, evidence and original hypotheses.
-Retirement closes further work on the current comparison. The criteria below
-describe what would justify reconsideration.
+## Retirement criteria
+
+Retirement closes work on the **current comparison**. All 23 questions keep
+their identifiers, hypotheses and evidence. This decision sets research
+priorities. It neither rejects a hypothesis nor changes its evidence grade.
+
+A question waits on data when a specific missing observation could change
+the biological interpretation. Prediction, replication and attribution can
+each meet that standard. For example, A27 asks whether a shift in CD8
+populations explains a pattern that might otherwise be attributed to changes
+within those populations.
+
+Retirement is appropriate when the premise fails, a publication already
+answers the stated comparison, or the remaining check would only qualify a
+measurement without resolving a distinct biological question. Each row
+identifies what would justify reopening the question.
 
 ## Literature review of 27 December 2026
 
-The [review of the former waiting list](../../docs/research_reviews/2026-12-27-waiting-literature/README.md)
-identified ten questions whose next comparison concerns measurement, replication,
-prediction or attribution. A42 has a separate problem with its original premise.
-These eleven changes reflect the review requested after the first decision.
+Seven retirements followed the [review of the former waiting list](../../docs/research_reviews/2026-12-27-waiting-literature/README.md).
+For A0, A5, A8 and A10, the available comparison stops at transfer, replication,
+panel stability or concurrent prediction. For A16 and A26, published work
+overlaps the original question and the proposed extension still needs a
+distinct endpoint or prediction. A42 rests on a misread comparison.
+[A1, A18, A27 and A30](../WAITING_ON_DATA.md#questions-with-an-unresolved-premise)
+returned to the waiting list after the owner reviewed the biological alternatives.
 
 | Question | Reason for retirement | Reopening criterion | Records |
 |---|---|---|---|
 | [A0](../../RESEARCH_QUESTIONS.md#a0) · [Cross-tissue epithelial conservation](A0_conserved_epithelial_transition_program/README.md) | The fixed lung programme failed to transfer to intestine. State correspondence still depends on the original mapping. | Establish comparable epithelial states independently of the transferred genes and identify a shared process with a distinct functional prediction. | [Dossier](../../docs/research_dossiers/A0.md) · [Package](../../docs/research_dossiers/packages_2026-10-03/A0.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a0) |
-| [A1](../../RESEARCH_QUESTIONS.md#a1) · [Regulatory competence](A1_transitional_epithelial_state_distinction/README.md) | Separate histone profiles do not link an early regulatory state to later lineage output. | Link an early chromatin feature and the corresponding RNA measurement to subsequent output in the same lineage. | [Dossier](../../docs/research_dossiers/A1.md) · [Package](../../docs/research_dossiers/packages_2026-10-03/A1.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a1) |
 | [A5](../../RESEARCH_QUESTIONS.md#a5) · [Developmental reuse](A5_developmental_programme_reuse/README.md) | The mixed junction and transport signal leaves productive repair and persistent transition indistinguishable. The pending barcode check addresses replication. | Link an early junction phenotype to later barrier function or persistent injury in the same biological units. | [Dossier](../../docs/research_dossiers/A5.md) · [Package](../../docs/research_dossiers/packages_2026-10-03/A5.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a5) |
 | [A8](../../RESEARCH_QUESTIONS.md#a8) · [Maturation component and later AT1 output](A8_maturation_component_at1_contribution/README.md) | A few genes and detection depth drive much of the maturation score. It has no linked later fate measurement. | Connect a defined early maturation component to mature AT1 contribution in the same animals, independently of marker detection depth. | [Dossier](../../docs/research_dossiers/A8.md) · [Package](../../docs/research_dossiers/packages_2026-10-03/A8.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a8) |
 | [A10](../../RESEARCH_QUESTIONS.md#a10) · [Organoid growth prediction](A10_organoid_growth_outcome/README.md) | Imaging and RNA were concurrent with growth. Held-out prediction was poor on three of four plates. | Show how a specific early epithelial or niche feature predicts subsequent growth in independent organoid preparations. | [Dossier](../../docs/research_dossiers/A10.md) · [Package](../../docs/research_dossiers/packages_2026-10-03/A10.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a10) |
-| [A16](../../RESEARCH_QUESTIONS.md#a16) · [CD177 as a prospective marker](A16_cd177_state_attribution/README.md) | Matching weakened the CD177 contrast. The remaining task is to qualify a marker against a specified response. | Link baseline CD177 protein to a defined later response within cells of comparable starting state and origin. | [Dossier](../../docs/research_dossiers/A16.md) · [Package](../../docs/research_dossiers/packages_2026-10-03/A16.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a16) |
-| [A18](../../RESEARCH_QUESTIONS.md#a18) · [Neighboring WT expansion versus identity](A18_neighbor_wt_expansion_identity/README.md) | Spatial measurements distinguish expansion from identity but cannot assign either change to the same neighbouring clones. | Link clone identity, expansion and cell state within individual animals to distinguish selective growth from a change of identity. | [Dossier](../../docs/research_dossiers/A18.md) · [Package](../../docs/research_dossiers/packages_2026-10-03/A18.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a18) |
-| [A26](../../RESEARCH_QUESTIONS.md#a26) · [CD8 repertoire ageing across tissues](A26_tissue_context_cd8_ageing/README.md) | Sparse paired marrow and CD8 receptor coverage leaves the tissue contrast unestimated. | Recover paired organs with adequate receptor coverage in each animal and a prediction that distinguishes tissue-specific ageing from sampling. | [Dossier](../../docs/research_dossiers/A26.md) · [Plan](A26_tissue_context_cd8_ageing/PLAN.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a26) |
-| [A27](../../RESEARCH_QUESTIONS.md#a27) · [CD8 repertoire redistribution](A27_cd8_repertoire_state_redistribution/README.md) | Repertoire concentration within states changes with eligibility and clone-dependent state definitions. | Define states independently of clone size and establish per-animal recovery sufficient to separate redistribution from expansion within a state. | [Dossier](../../docs/research_dossiers/A27.md) · [Plan](A27_cd8_repertoire_state_redistribution/PLAN.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a27) |
-| [A30](../../RESEARCH_QUESTIONS.md#a30) · [CSF-associated effector RNA](A30_csf_compartment_effector_state/README.md) | Paired CSF and blood differ in effector RNA. The unresolved identity key cannot establish where that difference arose. | Link verified cells and donors across compartments with evidence distinguishing local induction from selective recruitment. | [Dossier](../../docs/research_dossiers/A30.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a30) |
+| [A16](../../RESEARCH_QUESTIONS.md#a16) · [CD177 as a prospective marker](A16_cd177_state_attribution/README.md) | Prior work covers CD177 localization and plasticity. Matching weakened the RNA contrast, and the proposed marker has no specified later response. | Link baseline CD177 protein to a defined later response within cells of comparable starting state and origin. | [Dossier](../../docs/research_dossiers/A16.md) · [Package](../../docs/research_dossiers/packages_2026-10-03/A16.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a16) |
+| [A26](../../RESEARCH_QUESTIONS.md#a26) · [CD8 repertoire ageing across tissues](A26_tissue_context_cd8_ageing/README.md) | Mark et al. already compared age, tissue and CD8 subsets. Ravel lacked adequate paired marrow coverage. Changing the diversity statistic alone would not distinguish a tissue effect from sampling. | Recover paired organs with adequate receptor coverage in each animal and a prediction that distinguishes tissue-specific ageing from sampling. | [Dossier](../../docs/research_dossiers/A26.md) · [Plan](A26_tissue_context_cd8_ageing/PLAN.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a26) |
 | [A42](../../RESEARCH_QUESTIONS.md#a42) · [Airspace size and endurance after myeloid transfer](A42_myeloid_transfer_lung_repair/README.md) | Mu Fig. 7 compares T3 with Cre within donor lineages. Smaller airspaces accompanied longer treadmill times. Neither observation establishes an injury deficit. | Establish initial injury and a subsequent recovery course under comparable conditions before attributing the airspace difference to repair. | [Package](../../Research%20Article/gate3_2R_C1_mu_2026/README.md) · [Dossier](../../docs/research_dossiers/A42.md) · [Dialogue results](../../Research%20Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md) · [Experiment map](../../Research%20Article/gate3_2R_C1_mu_2026/RESULTS.md) · [Review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a42) |
 
 ## Owner decision of 27 December 2026
@@ -52,11 +64,12 @@ The owner confirmed the following 16 retirements in the original review.
 
 ## Historical records
 
-Eight links in six frozen Naik, Damani–Yokota and Arozamena documents
-retain their original paths. GitHub readers can reach the same records here.
+Three frozen documents retain links to the original paths. Current destinations
+for those links follow.
 
-- Question pages — [A1](A1_transitional_epithelial_state_distinction/README.md) and [A8](A8_maturation_component_at1_contribution/README.md)
-- Damani–Yokota notes — [A1 context](A1_transitional_epithelial_state_distinction/DY1_CONTEXT_2026-10-29.md), [A8 context](A8_maturation_component_at1_contribution/DY1_CONTEXT_2026-10-29.md) and [A1 comparison matrix](A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
+- Damani–Yokota context notes for [A2](A2_areg_source_delivery/DY1_CONTEXT_2026-10-29.md), [A8](A8_maturation_component_at1_contribution/DY1_CONTEXT_2026-10-29.md), [A14](A14_withdrawal_recovery_and_reception/DY1_CONTEXT_2026-10-29.md) and [A19](A19_fzd_response_reversibility/DY1_CONTEXT_2026-10-29.md)
+- Arozamena question links to [A8](A8_maturation_component_at1_contribution/README.md) and [A14](A14_withdrawal_recovery_and_reception/README.md)
+- A1 comparison matrix link to [A10 timing and units](A10_organoid_growth_outcome/reports/ENDPOINT_TIMING_UNITS_2026-09-28.md)
 
 The [file migration record](../../analysis/research/path_migrations.json) connects
 the original paths in frozen contracts and run records to their archived files.

@@ -47,8 +47,8 @@ now run in the bounded second batch described below.
 From the repository root:
 
 ```powershell
-python RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/scripts/02_preflight.py
-python RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/scripts/03_run_paired_counts.py --contrast A1_ATAC_TIGIT
+python RQ_Specified/A1_transitional_epithelial_state_distinction/scripts/02_preflight.py
+python RQ_Specified/A1_transitional_epithelial_state_distinction/scripts/03_run_paired_counts.py --contrast A1_ATAC_TIGIT
 ```
 
 The current configuration deliberately reports identity and payload holds.

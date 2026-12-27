@@ -115,8 +115,8 @@ it did.
 ## Connections and boundaries
 
 - **A1** owns the regulatory distinction between RNA-similar transitional states and, since 28
-  September 2026, the [comparison matrix](../A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
-  and the [shared outcome inventory](../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md).
+  September 2026, the [comparison matrix](../../A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
+  and the [shared outcome inventory](../../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md).
   A8 uses that inventory as its sourcing and does not maintain a second copy. A8 is narrower than
   A1: one component partition, one endpoint, no chromatin or regulatory layer.
 - **A10** owns the organoid growth endpoint. Its

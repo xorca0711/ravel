@@ -56,14 +56,14 @@ are still conditional on eligibility.
 
 ## A1. RNA/chromatin measurements: supporting diagnostics
 
-The question-specific [A1 gallery](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/figures/README.md)
+The question-specific [A1 gallery](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/figures/README.md)
 now includes verified IRE1α stability, native histone/H3 profiles, one-donor
 methylation-domain context and recovered HPCS descendant source composition.
-The [second-batch report](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/SECOND_BATCH_REPORT.md)
+The [second-batch report](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/SECOND_BATCH_REPORT.md)
 states their separate experimental units and remaining identity/normalization
 holds. These descriptive direct-mark and lineage panels do not upgrade the
 historical claim grades attached to the supporting diagnostic below.
-The [new robustness report](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/ROBUSTNESS_REPORT.md)
+The [new robustness report](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ROBUSTNESS_REPORT.md)
 and two new A1 figures qualify the CDKN1A lead by alternate promoter choice and
 expose HPCS source influence, annotation differences and chase/library aliasing.
 

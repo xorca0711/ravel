@@ -34,8 +34,8 @@ NAMED_USES = {
         ("script_reads", "Research Article/gate3_07_saxton_2021_il10/scripts/verify_v1.py"),
     "archive/portfolio_2026-08/lung_scrna_portfolio_thesis_context.pdf":
         ("own_record", "archive/portfolio_2026-08/09_write_portfolio_pdf.py"),
-    "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/cd44_closure/all_gene_effects.tsv":
-        ("script_reads", "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/scripts/31_verify_and_render_closure.py"),
+    "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/all_gene_effects.tsv":
+        ("script_reads", "RQ_Specified/A1_transitional_epithelial_state_distinction/scripts/31_verify_and_render_closure.py"),
     "Research Article/gate2_N1_nabhan_2023/branch_analysis/trials/extension_v1/tables/mouse_context_summary.tsv":
         ("own_record", "Research Article/gate2_N1_nabhan_2023/branch_analysis/scripts/03_mouse_context.py"),
     "Research Article/ungated_murthy_2022/GSE178360/tables/cell_metadata.csv":
@@ -44,8 +44,8 @@ NAMED_USES = {
         ("script_reads", "docs/audits/2026-10-07-repository-readiness/check_corrections.py"),
     "Research Article/gate1_01_niethamer_2025/GSE262927/tables/cell_metadata.csv":
         ("run", "Research Article/gate1_03_nabhan_2018/nb1/run_nb1.py"),
-    "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1_stability_2026-09-25/all_gene_sensitivity.tsv":
-        ("run", "RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/evidence_closure/prior_numerical_sha256.json"),
+    "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1_stability_2026-09-25/all_gene_sensitivity.tsv":
+        ("run", "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/evidence_closure/prior_numerical_sha256.json"),
     "Research Article/gate2_N1_nabhan_2023/trials/bulk_v1/tables/gene_effects.tsv.gz":
         ("run", "Research Article/gate2_N1_nabhan_2023/branch_analysis/scripts/02_bulk_extensions.py"),
     "Research Article/gate2_N1_nabhan_2023/trials/bulk_v1/tables/normalized_log2CPM.tsv":

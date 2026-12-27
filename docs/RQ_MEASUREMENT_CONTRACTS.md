@@ -31,7 +31,7 @@ confounded age, injury time and processing.
   [sample-level inference](../analysis/corrections/statistics/README.md): G1/W1 late
   contrasts retain confounding; reference CAMERA W1 has no significant sets.
   A seven-gene ornithine set failing the minimum size is not a negative result.
-- [A1 execution report](../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/FIRST_BATCH_REPORT.md):
+- [A1 execution report](../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/FIRST_BATCH_REPORT.md):
   IRE1α is day-7 epithelial RiboTag, five KIRA8 versus five vehicle mice,
   with batch and sex terms; exclude Axum8 antibody controls. PATS source endpoints
   use measured descendants, and control 0/0 fractions remain undefined.
@@ -58,7 +58,7 @@ an underidentified model or a claim of biological absence.
 
 Use the existing [ligand correction](../analysis/corrections/ligand/README.md),
 [ES1 definitions](../Research%20Article/epithelial_state_specificity/README.md) and
-[A1 assay plan](../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/PLAN.md).
+[A1 assay plan](../RQ_Specified/A1_transitional_epithelial_state_distinction/PLAN.md).
 Match the control to the biological contrast; a changed reference may itself be
 biology (A7), not merely a measurement nuisance.
 
@@ -91,7 +91,7 @@ Retain source labels alongside reviewed alternatives; record the evidence and
 version for each. Harmonize biological states before comparing them, and avoid
 defining a state using the same programme being tested. Histology alone does not
 prove malignant cell identity; RNA trajectories do not establish ancestry.
-The [lineage audit](../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md)
+The [lineage audit](../RQ_Specified/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md)
 separates measured labels/descendants from computational trajectories.
 
 <a id="a12-s1"></a>

@@ -6,7 +6,7 @@ The register contains **47 questions (A0–A46)**. Each card preserves the
 question, its biological rationale and the comparison that could change its
 interpretation. The linked question folders and paper packages retain the current measurements and amendments.
 
-The [December review](docs/research_reviews/2026-12-27-waiting-literature/README.md) records the reasons for the latest changes in priority. [A45](#a45) and [A46](#a46) are waiting on data.
+The [December review](docs/research_reviews/2026-12-27-waiting-literature/README.md) covers the original waiting list. [A1](#a1), [A18](#a18), [A27](#a27) and [A30](#a30) returned to that list following owner review. [A45](#a45) and [A46](#a46) also await data.
 
 <details>
 <summary>Registration history and original lung-repair rationale, September–December 2026</summary>
@@ -304,34 +304,34 @@ states; their names predetermine neither equivalence nor separate cell types.
 **Our observation.** AT2 RNA loss survives the specified depth controls in two
 same-laboratory deposits (C118). Distal-accessibility comparisons do not establish
 closure or its timing (C131/C133). The completed
-[first batch](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/FIRST_BATCH_REPORT.md)
+[first batch](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/FIRST_BATCH_REPORT.md)
 adds measured PATS endpoints, a separate ten-mouse IRE1α RiboTag contrast and
 descriptive ATAC/CD44 profiles. Four of 14,811 genes pass whole-family FDR;
 none of the predefined markers or eligible pathways does. The verified
-[second batch](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/SECOND_BATCH_REPORT.md)
+[second batch](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/SECOND_BATCH_REPORT.md)
 adds directionally stable but significance-sensitive IRE1α effects, direct
 histone profiles at 23 loci in two induced-cell preparations, and one-donor
 methylation-domain context. Histone directions can depend on H3/window choice.
 Recovered HPCS trace-linked RNA composition covers 5,333 cells / 22 sources;
 the latest primary animal table resolves the mouse identities, while current
 mScarlet remains unavailable.
-The [robustness batch](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/ROBUSTNESS_REPORT.md)
+The [robustness batch](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ROBUSTNESS_REPORT.md)
 shows promoter-dependent CDKN1A acetylation, source-sensitive HPCS fractions and
 chase/library aliasing that prevents the proposed fixed-library-adjusted temporal
-contrast. The [closure batch](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md)
+contrast. The [closure batch](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/EVIDENCE_CLOSURE_REPORT.md)
 recovers CD44's exact eight-mouse crosswalk and fits paired genotype contrasts
 plus their direct interaction. Seven transported markers change in both
 genotypes; four have detected effect-size interactions, although Sftpc's effect
 nearly vanishes when WT2 is omitted. HPCS's author biological
 map is now verified, and all stringent K12 changes are confidence abstentions.
-The [regulatory/outcome continuation](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md)
+The [regulatory/outcome continuation](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md)
 resolves HPCS harvest timing and Tsutsui perturbation-library identities, and
 reanalyzes AP-1 microscopy with fields nested within mice. HOPX responses have
 opposite directions by lung region; culture program suppression and
 differentiation capacity remain separate experiments. TP53 selected RNA lists
 include shared and opposing responses across AT1/AT2 origins. These results
 make origin and local context necessary parts of the proposed comparison.
-The [reference map](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md)
+The [reference map](RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md)
 connects published precedents, dependent reanalyses and the next decision.
 These within-context measurements do not establish an epigenetic taxonomy.
 
@@ -347,13 +347,13 @@ histone marks, methylation or chromosome conformation.
 **Decision / readiness.** A precise independent exclusion of the predefined
 meaningful regulatory effect or added endpoint information retires that specified
 discriminator. Incompatible callers, pooled identities or low replication leave
-it inconclusive. The [plan](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/PLAN.md),
-[assay map](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/STUDY_MAP.md)
-and [lineage audit](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md)
+it inconclusive. The [plan](RQ_Specified/A1_transitional_epithelial_state_distinction/PLAN.md),
+[assay map](RQ_Specified/A1_transitional_epithelial_state_distinction/STUDY_MAP.md)
+and [lineage audit](RQ_Specified/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md)
 govern the input gate. PATS track scaling and TIGIT pool membership remain
 specific holds. HPCS animal identities and Hopx harvest are resolved; library/chase
 confounding and the missing current reporter remain. CD44 count identities are
-resolved. The [corrected comparison matrix](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
+resolved. The [corrected comparison matrix](RQ_Specified/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
 records that the regulatory primary test is not executable: the regulatory
 predictor is unspecified and no cohort links it, early RNA and later mature
 output in the same biological units. The IRE1 RNA-to-outcome candidate alone
@@ -361,7 +361,7 @@ would not satisfy this gate. The newer IRE1 cell-resolved cohort has one pooled 
 condition and cannot supply replicated treatment inference. Temporal closure or memory additionally needs actual
 time/fate evidence (A14).
 
-**Figures / contracts.** [Existing assay and endpoint panels](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/figures/README.md);
+**Figures / contracts.** [Existing assay and endpoint panels](RQ_Specified/A1_transitional_epithelial_state_distinction/figures/README.md);
 Descriptive direct-mark and descendant-source panels are available; independently
 replicated regulatory/endpoint tests remain future work. [Depth panels](analysis/figures/rq/README.md#a1) are
 supporting diagnostics. [MC1–MC2](docs/RQ_MEASUREMENT_CONTRACTS.md#mc1).
@@ -665,7 +665,7 @@ and “mature” outcome with the same RNA panel.
 **Decision / readiness.** Added information that transports supports the nominated
 component; a precise absence of a meaningful increment weakens it. Missing
 independent endpoints or imprecision is inconclusive. The
-[A1 lineage audit](RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md)
+[A1 lineage audit](RQ_Specified/A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md)
 guides sourcing. [Overlap figures](analysis/figures/rq/README.md#a8) are diagnostics;
 desired panels compare component effects and held-out endpoint performance.
 [MC1](docs/RQ_MEASUREMENT_CONTRACTS.md#mc1), [MC5](docs/RQ_MEASUREMENT_CONTRACTS.md#mc5).
@@ -1562,7 +1562,7 @@ unfinished numerical design.
 
 **Scope and readiness.** Registered as a proposed descriptive attribution/replication question with source and state-definition work remaining. Scientific value can include reproducible measurement without mechanistic novelty. Human acceptance, precision and functional claims remain pending. A6 concerns IPF macrophage expression; A17 concerns persistent founder effects on mutant epithelial clone growth. A27 concerns TCR-defined spleen CD8 repertoires during ageing. Common mixture reasoning or the word clone cannot collapse distinct cells, clone identities and biological endpoints.
 
-[Dossier](docs/research_dossiers/A27.md) · [Workspace](RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/README.md) · [Development plan](RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/PLAN.md) · [Primary precedents and access](Research%20Article/gate2_N4_nabhan_aging_atlas_2020/rq_review/LITERATURE.md).
+[Dossier](docs/research_dossiers/A27.md) · [Workspace](RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md) · [Development plan](RQ_Specified/A27_cd8_repertoire_state_redistribution/PLAN.md) · [Primary precedents and access](Research%20Article/gate2_N4_nabhan_aging_atlas_2020/rq_review/LITERATURE.md).
 
 <a id="a28"></a>
 
@@ -1638,8 +1638,8 @@ Protein/TCR and intervention stages are conditional; no assay feasibility, effec
 margin or sample size is invented. A26/A27 remain distinct questions in their
 own population, tissue, endpoint and unit.
 
-[Dossier](docs/research_dossiers/A30.md) · [Illustrated workspace](RQ_Specified/Retired/A30_csf_compartment_effector_state/README.md)
-· [Revised extension baseline](RQ_Specified/Retired/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md)
+[Dossier](docs/research_dossiers/A30.md) · [Illustrated workspace](RQ_Specified/A30_csf_compartment_effector_state/README.md)
+· [Revised extension baseline](RQ_Specified/A30_csf_compartment_effector_state/EXTENSION_BASELINE_V2.md)
 · [Original derivation](Research%20Article/gate2_W2_wagner_Th17_PGAM/rq_derivation/README.md).
 
 <a id="a31"></a>

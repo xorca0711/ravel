@@ -5,7 +5,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-PATH = Path(__file__).resolve().parents[2]/'RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/scripts/a1_robustness.py'
+PATH = Path(__file__).resolve().parents[2]/'RQ_Specified/A1_transitional_epithelial_state_distinction/scripts/a1_robustness.py'
 SPEC = importlib.util.spec_from_file_location('a1_robustness_tested', PATH)
 M = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(M)

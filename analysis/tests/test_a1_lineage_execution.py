@@ -12,7 +12,7 @@ try:
 except ImportError as exc:
     raise unittest.SkipTest('Scientific-runtime integration checks; run locally with the analysis environment') from exc
 
-BASE = Path(__file__).resolve().parents[2] / 'RQ_Specified/Retired/A1_transitional_epithelial_state_distinction'
+BASE = Path(__file__).resolve().parents[2] / 'RQ_Specified/A1_transitional_epithelial_state_distinction'
 
 
 def module(name, filename):

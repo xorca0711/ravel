@@ -78,7 +78,7 @@ result. No condition is relaxed to obtain a testable dataset.
 
 **State on 29 September 2026.** No eligible linked candidate has been identified in the examined
 evidence, and **no public-data search has been performed under these contracts**. The
-[shared outcome inventory](../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md)
+[shared outcome inventory](../../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md)
 records A8's linkage requirement as row O27. O2/O3 already include non-RNA mature endpoints and
 genetic lineage-labelled outcomes; their compatibility with A8's RNA predictors and biological
 units is not established. O29's lack of documented EdU, BrdU or label-retention assays is a

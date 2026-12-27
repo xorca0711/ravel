@@ -2,11 +2,15 @@
 
 [Working priorities](README.md) · [Retired questions](Retired/README.md) · [Full register](../RESEARCH_QUESTIONS.md)
 
-Sixteen questions retain a biological rationale. Seven have a specific comparison
-that could distinguish competing explanations. Nine depend on evidence for an
-earlier step in the argument. The [literature review](../docs/research_reviews/2026-12-27-waiting-literature/README.md)
-covers the former waiting list. The [paper discussions](../docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md)
-trace the origins of A45 and A46.
+Twenty questions await data. Seven have a specific comparison that could
+distinguish competing explanations. Thirteen first need evidence for a premise
+such as comparable cell states, linked lineages or adequate sampling.
+
+The [literature review](../docs/research_reviews/2026-12-27-waiting-literature/README.md)
+covers the original 25 questions. Eighteen remain here, alongside
+[A45 and A46](../docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md).
+The [retirement criteria](Retired/README.md#retirement-criteria) distinguish
+a missing observation from a comparison that needs a new rationale.
 
 ## Biological alternatives
 
@@ -24,9 +28,13 @@ trace the origins of A45 and A46.
 
 | Question | Evidence to date | Missing comparison | Records |
 |---|---|---|---|
+| [A1](../RESEARCH_QUESTIONS.md#a1) · [Regulatory competence](A1_transitional_epithelial_state_distinction/README.md) | The histone comparisons were sensitive to sample preparation. They did not link an early regulatory state to later AT1 output. | Among lineages with similar transitional RNA, does an independently justified early chromatin feature predict later AT1 maturation? | [Dossier](../docs/research_dossiers/A1.md) · [Package](../docs/research_dossiers/packages_2026-10-03/A1.md) · [Review](../docs/research_reviews/2026-12-27-waiting-literature/README.md#a1) |
 | [A3](../RESEARCH_QUESTIONS.md#a3) · [Macrophage exposure history](A3_macrophage_injury_history/README.md) | Some RNA differences persist after a pulse. Cell origin can also change the apparent response. | A defined retained feature and later response in cells of comparable origin after recovery. | [Dossier](../docs/research_dossiers/A3.md) · [Package](../docs/research_dossiers/packages_2026-10-03/A3.md) · [Review](../docs/research_reviews/2026-12-27-waiting-literature/README.md#a3) |
 | [A7](../RESEARCH_QUESTIONS.md#a7) · [CEBPA starting-state dependence](A7_cebpa_baseline_state_dependence/README.md) | The CEBPA comparison used a reference defined after treatment. A susceptible starting population remains unidentified. | An independently defined starting state and a response comparison within the same biological context. | [Dossier](../docs/research_dossiers/A7.md) · [Package](../docs/research_dossiers/packages_2026-10-03/A7.md) · [Review](../docs/research_reviews/2026-12-27-waiting-literature/README.md#a7) |
+| [A18](../RESEARCH_QUESTIONS.md#a18) · [Neighboring WT expansion versus identity](A18_neighbor_wt_expansion_identity/README.md) | England et al. found larger wild-type clones near mutant cells without a matching distance gradient in pro-Sftpc loss. The pooled observations cannot link these outcomes in individual clones. | Within each animal, do the same neighbouring clones expand and retain alveolar identity, or does selective survival change which clones are observed? | [Dossier](../docs/research_dossiers/A18.md) · [Package](../docs/research_dossiers/packages_2026-10-03/A18.md) · [Review](../docs/research_reviews/2026-12-27-waiting-literature/README.md#a18) |
 | [A24](../RESEARCH_QUESTIONS.md#a24) · [Bladder stromal ageing](A24_bladder_stromal_urothelial_maintenance/README.md) | Bladder compartments showed opposing RNA patterns in three mice per age. | A link between a specific stromal population in the normal ageing bladder and urothelial permeability. | [Dossier](../docs/research_dossiers/A24.md) · [Plan](A24_bladder_stromal_urothelial_maintenance/PLAN.md) · [Review](../docs/research_reviews/2026-12-27-waiting-literature/README.md#a24) |
+| [A27](../RESEARCH_QUESTIONS.md#a27) · [CD8 repertoire redistribution](A27_cd8_repertoire_state_redistribution/README.md) | The estimated concentration of CD8 repertoires varied with receptor recovery and with state definitions that used clone size. | With states defined independently of clone size and comparable receptor recovery per animal, does concentration rise within states or do already concentrated states become more abundant? | [Dossier](../docs/research_dossiers/A27.md) · [Plan](A27_cd8_repertoire_state_redistribution/PLAN.md) · [Review](../docs/research_reviews/2026-12-27-waiting-literature/README.md#a27) |
+| [A30](../RESEARCH_QUESTIONS.md#a30) · [CSF-associated effector RNA](A30_csf_compartment_effector_state/README.md) | Effector RNA was higher in CSF than in blood in six of seven donors after restriction to comparable cells. Only 3.9% of CSF cells remained for one donor. | How much of the paired difference persists within comparable CD4 populations with verified donor and cell identities and sufficient coverage in both compartments? | [Dossier](../docs/research_dossiers/A30.md) · [Review](../docs/research_reviews/2026-12-27-waiting-literature/README.md#a30) |
 | [A34](../RESEARCH_QUESTIONS.md#a34) · [CCR2 movement and fitness](A34_ezh2_ccr2_movement_fitness/README.md) | Evidence for reduced CCR2 varies by context. Cell recovery combines recruitment and survival. | A reproducible surface CCR2 difference in comparable Tregs, with movement distinguished from survival. | [Dossier](../docs/research_dossiers/A34.md) · [Plan](A34_ezh2_ccr2_movement_fitness/PLAN.md) · [Review](../docs/research_reviews/2026-12-27-waiting-literature/README.md#a34) |
 | [A36](../RESEARCH_QUESTIONS.md#a36) · [Transient D25K and later neuronal output](A36_aged_il10_sustained_neuronal_output/README.md) | Early representation after transient D25K exposure was mixed. Early counts cannot identify later survival. | Later output of the same labelled neuronal cohort relative to its initial size in aged animals. | [Dossier](../docs/research_dossiers/A36.md) · [Plan](A36_aged_il10_sustained_neuronal_output/PLAN.md) · [Review](../docs/research_reviews/2026-12-27-waiting-literature/README.md#a36) |
 | [A37](../RESEARCH_QUESTIONS.md#a37) · [Resident fibroblast recovery lag](A37_resident_fibroblast_recovery_timetable/README.md) | AT2 RNA approached untreated levels by day 42. A resident fibroblast score remained lower at day 63. | AT2 renewal and fibroblast recovery in the same animals, with comparable sampling of the injury and recovery groups. | [Package](../Research%20Article/gate2_N2_nabhan_2026/README.md) · [Dossier](../docs/research_dossiers/A37.md) · [Phases 5–7](../Research%20Article/gate2_N2_nabhan_2026/reports/PHASE57_RESULTS.md) · [Review](../docs/research_reviews/2026-12-27-waiting-literature/README.md#a37) |

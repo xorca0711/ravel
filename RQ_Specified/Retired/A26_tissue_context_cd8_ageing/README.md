@@ -1,7 +1,7 @@
 # A26: Tissue context of CD8 repertoire ageing
 
 > **[Retired](../README.md) · 27 December 2026**
-> Sparse paired marrow and CD8 receptor coverage leaves the tissue contrast unestimated.
+> Mark et al. already compared age, tissue and CD8 subsets. Ravel lacked adequate paired marrow coverage. Changing the diversity statistic alone would not distinguish a tissue effect from sampling.
 >
 > **Reopening criterion.** Recover paired organs with adequate receptor coverage in each animal and a prediction that distinguishes tissue-specific ageing from sampling. [Evidence review](../../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a26)
 

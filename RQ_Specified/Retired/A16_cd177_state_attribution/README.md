@@ -1,7 +1,7 @@
 # A16: does CD177 identify a priming phenotype within comparable mutant cells?
 
 > **[Retired](../README.md) · 27 December 2026**
-> Matching weakened the CD177 contrast. The remaining task is to qualify a marker against a specified response.
+> Prior work covers CD177 localization and plasticity. Matching weakened the RNA contrast, and the proposed marker has no specified later response.
 >
 > **Reopening criterion.** Link baseline CD177 protein to a defined later response within cells of comparable starting state and origin. [Evidence review](../../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a16)
 

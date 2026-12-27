@@ -13,7 +13,7 @@ The [machine-readable index](rq_outcomes.json) covers every RQ plus the enabling
 | RQ | Current evidence | Remaining gate | Package |
 |---|---|---|---|
 | A0 | [Frozen 50-gene pilot failed the mature intestinal endpoint; P4 pruned.](../../../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/README.md) | Distinct independent branch and independently supported state identities | P2 |
-| A1 | [Direct marks and outcome descriptions exist; no replicated regulatory-to-future-fate link.](../../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/README.md) | Compatible early feature and later outcome linkage | P3 |
+| A1 | [Direct marks and outcome descriptions exist; no replicated regulatory-to-future-fate link.](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md) | Compatible early feature and later outcome linkage | P3 |
 | A2 | [ITGB6 median -0.938 log2 CPM in 3 readable groups; AREG decrement not established; standardized rho 0.2931, p 0.185637.](../../../RQ_Specified/Retired/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md) | Independent preparations and source/receiver engagement, protein and controlled presentation | P1/P4 |
 | A3 | [No standalone test separating prior injury from aging.](../../../RESEARCH_QUESTIONS.md#a3) | Matched injury/sham ages and harvests; tracing for same-cell persistence | P5 |
 | A4 | [Co-detection and Wnt source measurements do not establish sequence.](../../../RESEARCH_QUESTIONS.md#a4) | Reporter history, current activity, washout and ordered response | P5 |

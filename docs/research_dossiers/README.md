@@ -12,7 +12,7 @@ question pages and keep their results in the original paper packages.
 | Question | Dossier | Evidence |
 |---|---|---|
 | [A0](../../RESEARCH_QUESTIONS.md#a0) | [Cross-tissue epithelial conservation](A0.md) | [Retired record](../../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/README.md) |
-| [A1](../../RESEARCH_QUESTIONS.md#a1) | [Regulatory competence](A1.md) | [Retired record](../../RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/README.md) |
+| [A1](../../RESEARCH_QUESTIONS.md#a1) | [Regulatory competence](A1.md) | [Waiting on data](../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md) |
 | [A2](../../RESEARCH_QUESTIONS.md#a2) | [AREG source and delivery](A2.md) | [Retired record](../../RQ_Specified/Retired/A2_areg_source_delivery/README.md) |
 | [A3](../../RESEARCH_QUESTIONS.md#a3) | [Macrophage exposure history](A3.md) | [Evidence and plans](../../RQ_Specified/A3_macrophage_injury_history/README.md) |
 | [A4](../../RESEARCH_QUESTIONS.md#a4) | [Wnt history and IL-1 response](A4.md) | [Retired record](../../RQ_Specified/Retired/A4_wnt_history_il1_response/README.md) |
@@ -29,7 +29,7 @@ question pages and keep their results in the original paper packages.
 | [A15](../../RESEARCH_QUESTIONS.md#a15) | [Epithelial ITGB6 and TGF-beta activation](A15.md) | [Retired record](../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/README.md) |
 | [A16](../../RESEARCH_QUESTIONS.md#a16) | [CD177 as a prospective marker](A16.md) | [Retired record](../../RQ_Specified/Retired/A16_cd177_state_attribution/README.md) |
 | [A17](../../RESEARCH_QUESTIONS.md#a17) | [Clonal growth persistence](A17.md) | [Evidence and plans](../../RQ_Specified/A17_clonal_growth_persistence/README.md) |
-| [A18](../../RESEARCH_QUESTIONS.md#a18) | [Neighboring WT expansion versus identity](A18.md) | [Retired record](../../RQ_Specified/Retired/A18_neighbor_wt_expansion_identity/README.md) |
+| [A18](../../RESEARCH_QUESTIONS.md#a18) | [Neighboring WT expansion versus identity](A18.md) | [Waiting on data](../../RQ_Specified/A18_neighbor_wt_expansion_identity/README.md) |
 | [A19](../../RESEARCH_QUESTIONS.md#a19) | [Fzd input, maturation and reserve](A19.md) | [Retired record](../../RQ_Specified/Retired/A19_fzd_response_reversibility/README.md) |
 | [A20](../../RESEARCH_QUESTIONS.md#a20) | [Fzd2 versus Fzd1 fibroblast support](A20.md) | [Retired record](../../RQ_Specified/Retired/A20_fibroblast_fzd_context/README.md) |
 | [A21](../../RESEARCH_QUESTIONS.md#a21) | [Fzd4 capillary biology](A21.md) | [Retired record](../../RQ_Specified/Retired/A21_fzd4_capillary_function/README.md) |
@@ -38,10 +38,10 @@ question pages and keep their results in the original paper packages.
 | [A24](../../RESEARCH_QUESTIONS.md#a24) | [Bladder stromal ageing](A24.md) | [Evidence and plans](../../RQ_Specified/A24_bladder_stromal_urothelial_maintenance/README.md) |
 | [A25](../../RESEARCH_QUESTIONS.md#a25) | [Microglial midlife configuration](A25.md) | [Evidence and plans](../../RQ_Specified/A25_microglial_midlife_configuration/README.md) |
 | [A26](../../RESEARCH_QUESTIONS.md#a26) | [CD8 repertoire ageing across tissues](A26.md) | [Retired record](../../RQ_Specified/Retired/A26_tissue_context_cd8_ageing/README.md) |
-| [A27](../../RESEARCH_QUESTIONS.md#a27) | [CD8 repertoire redistribution](A27.md) | [Retired record](../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/README.md) |
+| [A27](../../RESEARCH_QUESTIONS.md#a27) | [CD8 repertoire redistribution](A27.md) | [Waiting on data](../../RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md) |
 | [A28](../../RESEARCH_QUESTIONS.md#a28) | [Regulatory and inflammatory RNA arms](A28.md) | [Retired record](../../RQ_Specified/Retired/A28_th17_arm_asymmetry/README.md) |
 | [A29](../../RESEARCH_QUESTIONS.md#a29) | [PGAM-associated effector output](A29.md) | [Retired record](../../RQ_Specified/Retired/A29_pgam_effector_mechanism/README.md) |
-| [A30](../../RESEARCH_QUESTIONS.md#a30) | [CSF-associated effector RNA](A30.md) | [Retired record](../../RQ_Specified/Retired/A30_csf_compartment_effector_state/README.md) |
+| [A30](../../RESEARCH_QUESTIONS.md#a30) | [CSF-associated effector RNA](A30.md) | [Waiting on data](../../RQ_Specified/A30_csf_compartment_effector_state/README.md) |
 | [A31](../../RESEARCH_QUESTIONS.md#a31) | [GRIA1 fibroblast response](A31.md) | [Retired record](../../RQ_Specified/Retired/A31_gria1_fibroblast_response/README.md) |
 | [A32](../../RESEARCH_QUESTIONS.md#a32) | [Myeloid ARG1 and recovery](A32.md) | [Retired record](../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/README.md) |
 | [A33](../../RESEARCH_QUESTIONS.md#a33) | [TIGIT-responsive AREG output](A33.md) | [Retired record](../../RQ_Specified/Retired/A33_ezh2_tigit_areg_output/README.md) |

@@ -3,7 +3,7 @@ import importlib.util
 from pathlib import Path
 import unittest
 
-PATH = Path(__file__).resolve().parents[2] / 'RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/scripts/a1_regulatory_fate.py'
+PATH = Path(__file__).resolve().parents[2] / 'RQ_Specified/A1_transitional_epithelial_state_distinction/scripts/a1_regulatory_fate.py'
 SPEC = importlib.util.spec_from_file_location('a1_regulatory_fate', PATH)
 M = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(M)

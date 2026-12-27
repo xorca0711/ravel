@@ -9,7 +9,7 @@ synthesis are complete and coordinator-reviewed. [Result](../../../RQ_Specified/
 Both A3 (`43f633f`) and A27 (`0b67a80`) pass independent numerical, visual and
 biological report review, with owner-context synthesis now complete and reviewed.
 [A3 result](../../../RQ_Specified/A3_macrophage_injury_history/reports/RNA_CONTEXT_DISPLAY_V1_RESULTS.md)
-· [A27 result](../../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/reports/SOURCE_CODE_CONCENTRATION_V1_RESULTS.md)
+· [A27 result](../../../RQ_Specified/A27_cd8_repertoire_state_redistribution/reports/SOURCE_CODE_CONCENTRATION_V1_RESULTS.md)
 · [Coordinator review](COORDINATOR_REVIEW.md). Reuse reviewed
 A31 results. A8/A9 numerical work still requires a meaningful biological decision;
 A12 remains coordinator-owned. Execution and biological resolution remain distinct.

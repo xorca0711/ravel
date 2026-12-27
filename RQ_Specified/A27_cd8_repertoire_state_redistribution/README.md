@@ -1,9 +1,6 @@
 # A27: Within-state and compositional CD8 repertoire ageing
 
-> **[Retired](../README.md) · 27 December 2026**
-> Repertoire concentration within states changes with eligibility and clone-dependent state definitions.
->
-> **Reopening criterion.** Define states independently of clone size and establish per-animal recovery sufficient to separate redistribution from expansion within a state. [Evidence review](../../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a27)
+**[Waiting on data](../WAITING_ON_DATA.md#questions-with-an-unresolved-premise)** · [Evidence review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a27)
 
 ## Organizing Biological Q
 
@@ -11,7 +8,7 @@ Does a CD8 repertoire concentration pattern reflect redistribution among states,
 
 The earlier ageing atlas motivated a spleen CD8 context, while its fixed finer-state contrasts remained unsupported. A later independent source can provide a different descriptive endpoint without validating the earlier age or diversity estimand.
 
-Current synthesis: 4 November 2026. [Full rationale](../../../docs/research_dossiers/A27.md) · [Source context](LITERATURE_CONTEXT.md).
+Current synthesis: 4 November 2026. [Full rationale](../../docs/research_dossiers/A27.md) · [Source context](LITERATURE_CONTEXT.md).
 
 <!-- literature-visual-context:start -->
 <a id="literature-context-and-visual-hypothesis"></a>
@@ -22,7 +19,7 @@ Current synthesis: 4 November 2026. [Full rationale](../../../docs/research_doss
 
 ![A27: reviewed matte qualitative illustration](schematics/A27_gpt_matte_v1.png)
 
-GPT-generated matte illustration, 3 November 2026. Proposed relationships and cell counts are qualitative; the owning context defines the comparison and interpretation limits. [Editorial review](../../../docs/audits/2026-11-02-rq-schematic-review/MATTE_PUBLICATION_2026-11-03.md) · [Selected edit prompt](schematics/A27_gpt_matte_v1.prompt.txt). Earlier SVG files are retained as history.
+GPT-generated matte illustration, 3 November 2026. Proposed relationships and cell counts are qualitative; the owning context defines the comparison and interpretation limits. [Editorial review](../../docs/audits/2026-11-02-rq-schematic-review/MATTE_PUBLICATION_2026-11-03.md) · [Selected edit prompt](schematics/A27_gpt_matte_v1.prompt.txt). Earlier SVG files are retained as history.
 
 *Explanatory proposal, not measured results. Read the linked context and caption; arrows do not certify a mechanism or novelty.*
 <!-- literature-visual-context:end -->
@@ -35,11 +32,11 @@ The newer source retains all nine mice and describes repeated operational alpha/
 
 [Current result, design and limits](reports/SOURCE_CODE_CONCENTRATION_V1_RESULTS.md).
 
-![Reviewed source-code concentration with N and NA](../../../analysis/research/runs/A27_source_code_concentration_v1_20261104/concentration_by_source_code.png)
+![Reviewed source-code concentration with N and NA](../../analysis/research/runs/A27_source_code_concentration_v1_20261104/concentration_by_source_code.png)
 
 The existing result figure is reused unchanged. Its owning report records the units, provenance and display limits.
 
-![Source RNA representation and chain-eligibility denominators](../../../analysis/research/runs/A27_source_code_concentration_v1_20261104/representation_and_eligibility.png)
+![Source RNA representation and chain-eligibility denominators](../../analysis/research/runs/A27_source_code_concentration_v1_20261104/representation_and_eligibility.png)
 
 The representation/eligibility display keeps the differing cell denominators visible; missing state labels are not treated as zero concentration.
 
@@ -64,7 +61,7 @@ In spleen CD8 cells, does the older repertoire concentration primarily reflect r
 
 **Unresolved gap:** Fine differentiation states, their independent definition, receptor recovery denominators and adequate mouse-level support remain unqualified. The common-depth eligibility minimum is not a power calculation. GSE145562 pools mice and cannot supply individual replicates without recovered identity.
 
-[Full working hypothesis and alternatives](../../../docs/research_dossiers/A27.md#working-hypothesis).
+[Full working hypothesis and alternatives](../../docs/research_dossiers/A27.md#working-hypothesis).
 
 
 
@@ -80,12 +77,12 @@ All nine source mice and 20 nominal codes remain visible. N<2 is unestimated; ob
 
 Concentration uses a shared [0,1] scale, with N/NA on every tile. Representation panels show explicit numerators/denominators. Conventions combine inclusion, matching and chain-observation differences; they are not independent replication or an isolated algorithm comparison. Complete tables and receipts are in the linked report.
 
-**Historical screen snapshot, 3 November 2026:** The fixed CD8 RNA-state screen has completed with separate denominators of 354 RNA cells and 288 prior repertoire-table rows. All four naive/effector-associated age contrasts remain unsupported; four mixed/indeterminate contrasts qualify without resolving state redistribution. The 237 blank source clone labels retain an inherited singleton convention, not verified sequence uniqueness. Prior-table representation is not productive assembly success, and within-state depth-five comparisons are not fixed-composition attribution. [Complete result and evidence](reports/STATE_REPRESENTATION_V1_RESULTS.md); [reviewed sequence and source rationale](../../../docs/research_reviews/2026-11-03-full-priority-screening/PLANS.md). Scientific acceptance and the registered hypothesis remain unchanged.
+**Historical screen snapshot, 3 November 2026:** The fixed CD8 RNA-state screen has completed with separate denominators of 354 RNA cells and 288 prior repertoire-table rows. All four naive/effector-associated age contrasts remain unsupported; four mixed/indeterminate contrasts qualify without resolving state redistribution. The 237 blank source clone labels retain an inherited singleton convention, not verified sequence uniqueness. Prior-table representation is not productive assembly success, and within-state depth-five comparisons are not fixed-composition attribution. [Complete result and evidence](reports/STATE_REPRESENTATION_V1_RESULTS.md); [reviewed sequence and source rationale](../../docs/research_reviews/2026-11-03-full-priority-screening/PLANS.md). Scientific acceptance and the registered hypothesis remain unchanged.
 
 <!-- evidence-followthrough:start -->
 **Evidence follow-through — 3 November 2026:** Exclude the affirmative claim
 “Broad CD8 restriction resolves fine-state expansion or a causal aging fraction.” from current conclusions.
-[Bounded fill, stop rule and reopening evidence](../../../docs/audits/2026-11-03-rq-evidence-trajectory/CUT_OR_FILL_PLAN.md#a27).
+[Bounded fill, stop rule and reopening evidence](../../docs/audits/2026-11-03-rq-evidence-trajectory/CUT_OR_FILL_PLAN.md#a27).
 The hypothesis remains a proposal where its decisive comparison is untested.
 <!-- evidence-followthrough:end -->
 
@@ -108,7 +105,7 @@ unfinished numerical design.
 
 **Next decision:** Qualify finer labels without using clone size or age-selected genes, retain all CD8 and receptor-recovered denominators, and identify independent animals in an external source. Fix clone definition, state set, standardization and sampling support in a new contract; do not relax failed strata after seeing effects.
 
-[Dossier](../../../docs/research_dossiers/A27.md) · [Development plan](PLAN.md) · [Canonical card](../../../RESEARCH_QUESTIONS.md#a27) · [Review and routing](../../../Research%20Article/gate2_N4_nabhan_aging_atlas_2020/rq_review/README.md).
+[Dossier](../../docs/research_dossiers/A27.md) · [Development plan](PLAN.md) · [Canonical card](../../RESEARCH_QUESTIONS.md#a27) · [Review and routing](../../Research%20Article/gate2_N4_nabhan_aging_atlas_2020/rq_review/README.md).
 
 This workspace owns future question-specific planning. Existing figures, tables,
 failed runs and amendments remain in the article package. No new analysis has

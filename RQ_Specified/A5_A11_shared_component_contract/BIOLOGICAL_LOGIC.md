@@ -110,7 +110,7 @@ origins. These results oppose a universal interpretation that a shared marker
 means the same state, or that reducing a transitional programme always improves
 repair. New RNA results should nominate a context-dependent programme for a later
 mechanistic test, not stand in for lineage, regulatory mediation or function.
-See [A1 regulatory/fate report](../Retired/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md).
+See [A1 regulatory/fate report](../A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md).
 
 ## Evidence and correction record
 

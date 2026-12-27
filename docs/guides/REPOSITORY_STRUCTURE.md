@@ -4,8 +4,8 @@ The [question register](../../RESEARCH_QUESTIONS.md) owns the canonical question
 inventory, and the [registry](../../analysis/research/registry.json) binds each
 question to its evidence. New questions develop inside the paper packages.
 [RQ_Specified](../../RQ_Specified/README.md) opens with the four carried questions.
-[Waiting on data](../../RQ_Specified/WAITING_ON_DATA.md) lists seven questions with
-local evidence and nine with evidence in paper packages. The 27 [retired questions](../../RQ_Specified/Retired/README.md)
+[Waiting on data](../../RQ_Specified/WAITING_ON_DATA.md) lists 20 questions, 11 with
+local evidence and nine with evidence in paper packages. The 23 [retired questions](../../RQ_Specified/Retired/README.md)
 retain their evidence and reopening criteria in a separate directory.
 The [article index](../../Research%20Article/README.md) records reading,
 execution and source eligibility by paper.

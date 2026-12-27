@@ -62,7 +62,7 @@ the antibody control and is not a vehicle control for KIRA8.
 
 The precedent check fired, correctly. A1 froze an analysis of **the same deposit, the same
 compartment and the same exposure** on 25 September 2026
-([`config/ire1_kira8.json`](../../A1_transitional_epithelial_state_distinction/config/ire1_kira8.json)),
+([`config/ire1_kira8.json`](../../../A1_transitional_epithelial_state_distinction/config/ire1_kira8.json)),
 and the counts file this audit downloaded is **byte-identical to A1's recorded hash**,
 `2c8a21fd…a0b595d1f7`. That is an input verification, not a coincidence.
 

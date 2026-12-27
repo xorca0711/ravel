@@ -71,7 +71,7 @@ An early, frozen maturation-associated RNA component may identify AT2 descendant
 | Current evidence and limit | The 119-gene overlap analysis is a measurement diagnostic. MYRF is not AT1-specific. Rochelle donor/stage and scaffold library labels improve provenance but do not establish the missing early-to-later functional join. |
 | Next decision / hold | Scientific acceptance is pending; M09 retains the linkage hold. Reopen for verified preparation/lineage and timing relationships with an independent mature endpoint. A concurrent association needs its own narrower scope. |
 
-**Read in this order:** [current evidence](../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md),
+**Read in this order:** [current evidence](../../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md),
 [development dossier](../../../docs/research_dossiers/A8.md),
 [conditional hypothesis package](../../../docs/research_dossiers/packages_2026-10-03/A8.md).
 Source-mapping closeout: [M09 and reopening conditions](../../../docs/research_dossiers/source_mapping_closeout_2026-10-03/README.md).
@@ -131,7 +131,7 @@ and a **biological claim** about a maturation-specific mechanism, which is not.
 
 **Read first:** [question card](../../../RESEARCH_QUESTIONS.md#a8),
 [rationale](RATIONALE.md), [plan](PLAN.md),
-[shared outcome inventory](../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md).
+[shared outcome inventory](../../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md).
 
 ### Evidence and analysis history
 
@@ -175,7 +175,7 @@ mature AT1 identity is merely an extension of the transition. The
 
 The blocking input is an eligible predictor–outcome linkage, and the component
 partition still needs to be frozen. The shared
-[outcome inventory](../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md)
+[outcome inventory](../../A1_transitional_epithelial_state_distinction/reports/A1_A8_A14_OUTCOME_INVENTORY.md)
 records A8's linkage requirement as row O27. Mature non-RNA endpoints already
 exist in the examined evidence, including O2/O3; no dataset linking a suitable
 endpoint to the required RNA measurements with verified biological units has
@@ -199,8 +199,8 @@ otherwise eligible association design.
 | [RATIONALE.md](RATIONALE.md) | Why signature overlap motivates a measurement check and not a maturation mechanism; rivals; what is open |
 | [PLAN.md](PLAN.md) | Stage 0 registration, the component-partition freeze, the eligibility gate, and what execution would require |
 | [config/a8_question_contract.json](config/a8_question_contract.json) | Machine-readable scope, prohibitions and the declaration that nothing is scored |
-| [A1 lineage audit](../A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md) | Sourcing guide named by the register card |
-| [A1 comparison matrix](../A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md) | Where A8's endpoint requirement sits among A1's branches |
+| [A1 lineage audit](../../A1_transitional_epithelial_state_distinction/LINEAGE_AUDIT.md) | Sourcing guide named by the register card |
+| [A1 comparison matrix](../../A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md) | Where A8's endpoint requirement sits among A1's branches |
 
 ### Five things a later session must not do
 

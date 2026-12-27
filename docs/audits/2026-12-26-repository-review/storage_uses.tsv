@@ -6,7 +6,7 @@ bytes	use	path	evidence
 29681718	own_record	analysis/research/runs/naik2017_s5m_molecular_integration_v2/gene_join.tsv.gz	-
 29666566	run	analysis/research/runs/naik2017_s5m_molecular_integration_v1/gene_join.tsv.gz	analysis/research/runs/naik2017_s5m_molecular_integration_v2/receipt.json
 26098310	run	analysis/research/runs/DY1_P02_genotype_reference_v1/atac_genotype_effects.tsv.gz	analysis/research/runs/PS3_DY1_identity_targets_v1_20261103/receipt.json
-22813223	run	RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/ire1_stability_2026-09-25/all_gene_sensitivity.tsv	RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/evidence_closure/prior_numerical_sha256.json
+22813223	run	RQ_Specified/A1_transitional_epithelial_state_distinction/tables/ire1_stability_2026-09-25/all_gene_sensitivity.tsv	RQ_Specified/A1_transitional_epithelial_state_distinction/tables/evidence_closure/prior_numerical_sha256.json
 20677138	run	analysis/research/runs/nb3_binding_v1/effects.tsv	analysis/research/runs/nb3_audit_v1/receipt.json
 18646125	run	analysis/research/runs/nb3_xenium_extract_v1/spatial.tsv.gz	analysis/research/runs/nb3_gallery34_v1/receipt.json
 18212103	own_record	analysis/research/runs/portfolio_dupage_figures_20261113_v1/supporting_data/dupage_peeters_genome_reference_v1/gene_contrasts.tsv	-
@@ -35,7 +35,7 @@ bytes	use	path	evidence
 8246957	run	analysis/research/runs/sx22_program_description_v1/primary_gene_expression.csv	analysis/research/runs/sx22_osmr_v1/receipt.json
 7078202	own_record	analysis/research/runs/nb5_completion_metadata_v1/kidney_annotation_join.tsv	-
 7078202	own_record	analysis/research/runs/nb5_completion_metadata_v2/kidney_annotation_join.tsv	-
-6881351	script_reads	RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/tables/cd44_closure/all_gene_effects.tsv	RQ_Specified/Retired/A1_transitional_epithelial_state_distinction/scripts/31_verify_and_render_closure.py:50 Read call.
+6881351	script_reads	RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/all_gene_effects.tsv	RQ_Specified/A1_transitional_epithelial_state_distinction/scripts/31_verify_and_render_closure.py:50 Read call.
 6866170	own_record	Research Article/ungated_murthy_2022/GSE178360/epithelial_subanalysis/figures/epithelial_featureplots_key_markers.png	-
 6804334	run	analysis/research/runs/DY1_P02_reference_source_v1/author_annotation_map.tsv	analysis/research/runs/DY1_P02_genotype_reference_v1/receipt.json
 6702316	run	docs/research_reviews/2026-11-03-tool-assisted-screening-review/prerequisites/A5_SELECTED_ANNOTATIONS_V2.json	analysis/research/runs/A5_feature_context_display_v1_20261104/receipt.json

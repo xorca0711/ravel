@@ -312,7 +312,7 @@ success and source-label singletons from sequence-unique clones. Operational
 RNA labels are not validated naive/memory identities; no label or support
 threshold was relaxed. Numerical and biological reports are cleared for
 descriptive integration.
-[Report](../../../RQ_Specified/Retired/A27_cd8_repertoire_state_redistribution/reports/STATE_REPRESENTATION_V1_RESULTS.md).
+[Report](../../../RQ_Specified/A27_cd8_repertoire_state_redistribution/reports/STATE_REPRESENTATION_V1_RESULTS.md).
 
 All seven new numerical results are cleared for descriptive integration. No human
 scientific retain/reject decision or claim-grade promotion is implied. The

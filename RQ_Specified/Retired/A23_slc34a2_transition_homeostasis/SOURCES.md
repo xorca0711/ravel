@@ -10,7 +10,7 @@ immutable initial registry and intake gates below record the earlier search stat
 | [GSE307112](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307112) | Preserve Nb3 discovery and audit exact subsets | Bulk technical wells; not independent validation |
 | [GSE199329](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199329) | First external processed-count and epithelial-coverage audit for P2 | Disease-case context with sampling/age/donor confounding; no replicated causal effect |
 | [Uehara 2023 source data](https://doi.org/10.1038/s41467-023-36810-8) | Audit biochemical endpoints and per-subject links for P3 | Same study as GSE199329; workbook retrieved in the execution batch; no explicit cross-assay subject IDs in selected biochemical sheets |
-| [GSE141259](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141259) | Reuse [A1's state/time source audit](../A1_transitional_epithelial_state_distinction/STUDY_MAP.md) | Repair reference, not an SLC34A2 intervention or independent validation of its mechanism |
+| [GSE141259](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141259) | Reuse [A1's state/time source audit](../../A1_transitional_epithelial_state_distinction/STUDY_MAP.md) | Repair reference, not an SLC34A2 intervention or independent validation of its mechanism |
 | [GSE215824](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215824) | Source-reused NKX2-1 comparison context only | Different perturbation; no routine new numerical fit proposed |
 
 ## Newly verified metadata
