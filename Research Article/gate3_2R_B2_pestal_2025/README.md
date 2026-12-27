@@ -19,7 +19,7 @@ Eight reading questions guided eight exploratory analyses. **The same apparent l
 
 The figures show RNA, genomic positions and chromatin measurements. **Dashed arrows in the diagrams are proposed relationships.** The comparisons reuse published samples and previously viewed outcomes. The questions below distinguish what an observation supports from what would decide between models.
 
-[Figure gallery](FIGURES.md) · [Ravel D · 18-page PDF](../../analysis/research/runs/pe25_standard_d_v1/Pestal_gallery.pdf)
+[Figure gallery](FIGURES.md) · [Ravel D · 18-page PDF](../../analysis/research/runs/pe25_standard_s6_v2/Pestal_gallery.pdf)
 
 ## Q1 · Clearance after maturation
 

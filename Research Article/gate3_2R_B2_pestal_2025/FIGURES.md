@@ -1,6 +1,6 @@
 # Pestal · tissue macrophage identity
 
-**[Ravel D · 18-page PDF](../../analysis/research/runs/pe25_standard_d_v1/Pestal_gallery.pdf)** · [Figure standard](../../docs/guides/FIGURE_STANDARD.md) · [Display contract](standard_d_v1.json) · [Receipt](../../analysis/research/runs/pe25_standard_d_v1/receipt.json) · [Previous gallery](FIGURES_LEGACY.md)
+**[Ravel D · 18-page PDF](../../analysis/research/runs/pe25_standard_s6_v2/Pestal_gallery.pdf)** · [Figure standard](../../docs/guides/FIGURE_STANDARD.md) · [Original D contract](standard_d_v1.json) · [Original D receipt](../../analysis/research/runs/pe25_standard_d_v1/receipt.json) · [Previous gallery](FIGURES_LEGACY.md)
 
 Figures 1–12 and S1–S6 use the archived numerical tables. S1 and S5 show one point per library and a black tick for the mean on the plotted scale. Animal-level independence is unknown. Links to earlier reports and source scripts document the underlying analyses.
 
@@ -154,10 +154,12 @@ Each point is one sorted-cell RNA library from the LysM comparison. The twelve p
 
 ## Markers in recovered alveolar macrophages
 
-![Full-size heatmap of marker expression in the two control and two knockout lung libraries](../../analysis/research/runs/pe25_standard_d_v1/Pe25_S06.png)
+![Full-size heatmap of marker expression in the two control and two knockout lung libraries](../../analysis/research/runs/pe25_standard_s6_v2/Pe25_S06.png)
 
-[Vector PDF](../../analysis/research/runs/pe25_standard_d_v1/Pe25_S06.pdf) · [Editable SVG](../../analysis/research/runs/pe25_standard_d_v1/Pe25_S06.svg)
+[Vector PDF](../../analysis/research/runs/pe25_standard_s6_v2/Pe25_S06.pdf) · [Editable SVG](../../analysis/research/runs/pe25_standard_s6_v2/Pe25_S06.svg)
 
-The deposited estimates here are normalized for effective transcript length and library size. Color shows log₂(gene TPM + 1). [Lung marker source values](../../analysis/research/runs/pestal_lung_v1/markers.tsv) · [Figure rendering receipt](../../analysis/research/runs/pestal_figures_v1/receipt.json)
+Columns group the two wild-type libraries and the two *Klf4* knockout libraries. Each cell reports log₂(gene TPM + 1) to two decimals on a common 0–11 scale. The pale yellow to navy gradient encodes abundance. The circle and square above the columns identify genotype. Library suffixes do not establish pairing.
+
+[Lung marker source values](../../analysis/research/runs/pestal_lung_v1/markers.tsv) · [S6 display amendment](standard_s6_v2.json) · [S6 verification](../../analysis/research/runs/pe25_standard_s6_v2/receipt.json) · [Previous S6](../../analysis/research/runs/pe25_standard_d_v1/Pe25_S06.pdf)
 
 The original [count-display script](count_gallery.py) and [run receipt](../../analysis/research/runs/pestal_gallery_counts_v1/receipt.json) identify the inputs to the two count plots. The earlier [cavity montage](../../analysis/research/runs/pestal_figures_v1/cavity_population.png) juxtaposes published Figs. 1 and 2. The earlier [lung composite](../../analysis/research/runs/pestal_figures_v1/lung_population_and_state.png) pairs published Fig. 7 with the Ravel TPM heatmap. Published material is credited to Pestal et al., CC BY 4.0.

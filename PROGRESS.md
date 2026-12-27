@@ -1,5 +1,9 @@
 # Current project state
 
+## 2026-12-27 — Four-gallery review and Pestal S6
+
+[Updated S6](analysis/research/runs/pe25_standard_s6_v2/Pe25_S06.pdf) groups WT and KO libraries and labels each value on one sequential scale. The renderer checked all 48 labels and the unchanged first 17 pages. The [current index](analysis/research/runs/ravel_d_audit_v2/page_index.tsv) verifies the four books. Local Git could not resolve GitHub, so publication uses the GitHub connector with matching file trees and distinct commit IDs. Review alongside [the Divekar comparison](https://github.com/xorca0711/ravel/pull/208). Before extending the palette to older galleries, check the measurement unit, scale and preserved figure records. No external settings changed.
+
 ## 2026-12-27 — Ravel D figure standard
 
 [Style and galleries](docs/guides/FIGURE_STANDARD.md) · [Mu](Research%20Article/gate3_2R_C1_mu_2026/FIGURES.md) · [Nabhan](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md) · [Pestal](Research%20Article/gate3_2R_B2_pestal_2025/FIGURES.md) · [Divekar](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_FIGURES.md)
