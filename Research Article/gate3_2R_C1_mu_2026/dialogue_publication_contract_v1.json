@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mu26-P01.dialogue_publication_v1",
+  "owner": "Mu26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "How do the eight questions map to the measured Mu endpoints and their sensitivity checks?",
+  "decision": "Present nine comparable publication figures from existing archived tables.",
+  "strongest_rival": "Recipient effects could reflect cell mixture, dose history or systemic response during continuing exposure. Concordant ranked changes can be driven by individual libraries.",
+  "discriminator": "Show unpaired measurements and distinct cohorts, stability of signs and marker reweighting side by side.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_FEASIBILITY.md",
+    "Research Article/gate3_2R_C1_mu_2026/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_C1_mu_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "All values, earlier gallery versions, and the neighboring publication figures were examined before reformatting.",
+  "biological_unit": "Published recipient or preparation measurement, promoter or barcode within a deposited library. Unknown source clustering.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Each figure reuses the stated source run. No new replication or animal-level pairing. Five reference slots per target can reuse promoters.",
+  "population_and_selection": "Selected priming, aging, blood count, transfer and RNA endpoints from S1-S4 and the five dialogue phases. Original full result tables remain linked.",
+  "contrast": "Old minus young, anti-IL-1β minus IgG and T3 minus Cre separately. Compare fraction of matched panel and background promoters with concordant histone directions and stable signs.",
+  "endpoint": "CD68 abundance, IL-6-high fraction, time to exhaustion, and previously reported endpoints. Agreement surviving each single-library omission.",
+  "methods": "Use archived values, group means, contrasts and agreement rates for publication panels. No raw-data reanalysis. Keep primary and sensitivity panels together. Export searchable vector PDF, SVG with editable labels and 300 dpi PNG.",
+  "missingness_and_exclusions": "No imputation. For legibility, the first three figures focus on recall, fractions and absolute counts, liver inflammation and recipient endurance. The full archive retains other endpoints.",
+  "multiplicity": "Descriptive endpoints and contrasts only. No significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Source clustering or biological replication unresolved. No population intervals or tests.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "A blockade-sensitive phenotype does not demonstrate direct mediation of T3, recipient memory, or epithelial repair. Repeated-source visualization only.",
+  "stop_rule": "Stop on missing panels or sources. Retain all earlier run outputs. No new inference.",
+  "inputs": [
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s1_v1/observations.tsv",
+      "sha256": "ad272a1de95bdc0d6d7e6c7e91fd172f34ac963d5ecb22f6b39bd2ecf8152ab4",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s2_v1/observations.tsv",
+      "sha256": "844606bb93e0171ea8e456f84872e2f3ff4b4665518a54004697151f557229fc",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s3_v1/observations.tsv",
+      "sha256": "0cb91e949615df9d0a22e3f3f76f888d660aea9fa421375ea46adf2afae64627",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s1_v1/contrasts.tsv",
+      "sha256": "e17b1d41ed302e9110c0f5c988b1935f5406ddae2de1ad817178589ac0ba29d8",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu2026_s4_rna_v1/hsc_counts.tsv",
+      "sha256": "8b3f6adc5c26f3c4e1feb9a53968a091fa3a64f0237d9faba667ac3f31aa3f85",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_lung_v1/observations.tsv",
+      "sha256": "de4b54186d7bb9802501d0a971a226a58157bdcc22b9e7de5796513871a1ae62",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_context_v1/observations.tsv",
+      "sha256": "48a29c9bb60b9ec5b5dca1c89271dc2036a14a5f38464c958820a06e0b737712",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_blood_v1/observations.tsv",
+      "sha256": "1771c0c12183305e4182218c9eb26bec203a695ed1b517d3bc1aefa6565e3c42",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_promoters_v1/panel.tsv",
+      "sha256": "cf28f4616be2ad1a77dd90fcb3aac9190848e966e9f495d43b00158b4161acc5",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_gallery_v1/agreement.tsv",
+      "sha256": "5b39b6492b3a74eac4e4b145dce570991c28473a267e8a77a6912d331b268ce8",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_fragments_v1/composition.tsv",
+      "sha256": "f9ff9bb0e25c59f0f53d613a80e0ad7a780996963bedb04955d4378945f47230",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_fragments_v1/standardized.tsv",
+      "sha256": "b6a54413d30559cb6f63163f4cbc457f910094332b582738347f3e2fa6d14360",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/mu26d_gallery_v1/recipient.tsv",
+      "sha256": "c0f362b68339d8bf612739557a77ee7a869b8e75242e52d41b3ef6e71ba5778f",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_publication.py",
+      "sha256": "9fed2e1a8900e47fed5a63bf8c07f5f34d06d798910ed4c655fea9df8ae5d6ba"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_C1_mu_2026/dialogue_publication.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "Mu_2026_gallery.pdf",
+    "Mu26_F01.pdf",
+    "Mu26_F01.svg",
+    "Mu26_F01.png",
+    "Mu26_F02.pdf",
+    "Mu26_F02.svg",
+    "Mu26_F02.png",
+    "Mu26_F03.pdf",
+    "Mu26_F03.svg",
+    "Mu26_F03.png",
+    "Mu26_F04.pdf",
+    "Mu26_F04.svg",
+    "Mu26_F04.png",
+    "Mu26_F05.pdf",
+    "Mu26_F05.svg",
+    "Mu26_F05.png",
+    "Mu26_F06.pdf",
+    "Mu26_F06.svg",
+    "Mu26_F06.png",
+    "Mu26_F07.pdf",
+    "Mu26_F07.svg",
+    "Mu26_F07.png",
+    "Mu26_F08.pdf",
+    "Mu26_F08.svg",
+    "Mu26_F08.png",
+    "Mu26_F09.pdf",
+    "Mu26_F09.svg",
+    "Mu26_F09.png"
+  ],
+  "amendment_of": "Research Article/gate3_2R_C1_mu_2026/dialogue_layout_contract_v1.json",
+  "amendment_reason": "Supersedes the assembled proof PDF for display only. Replot nine numbered figures with the shared palette, panel captions and editable SVG in the Divekar and Nabhan publication format. The prior full source plots and numerical summaries remain available."
+}
