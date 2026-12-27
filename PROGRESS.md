@@ -4,7 +4,7 @@
 
 [Style and galleries](docs/guides/FIGURE_STANDARD.md) · [Mu](Research%20Article/gate3_2R_C1_mu_2026/FIGURES.md) · [Nabhan](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md) · [Pestal](Research%20Article/gate3_2R_B2_pestal_2025/FIGURES.md) · [Divekar](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_FIGURES.md)
 
-D is the default for new figures. The four galleries cover 78 pages with individual PDF, SVG and PNG exports. All three new display receipts verified. Earlier evidence and interpretations remain in place. The original Mu SEMs apply only to the 90 checked groups. For the next figure, name the unit, confirm pairing and choose the summary before rendering. Animal-level precision for technical libraries still requires sample provenance. No external settings changed.
+D is the default for new figures. The four galleries cover 78 pages with individual PDF, SVG and PNG exports. All three new display receipts verified. The [display audit](analysis/research/runs/ravel_d_audit_v1/page_index.tsv) matched all 78 pages. The first integration check caught an unbound test and Windows line-ending drift in the Divekar checkout. The audit now binds the tests and LF attributes preserve the original Git bytes. Earlier evidence and interpretations remain in place. The original Mu SEMs apply only to the 90 checked groups. For the next figure, name the unit, confirm pairing and choose the summary before rendering. Animal-level precision for technical libraries still requires sample provenance. No external settings changed.
 
 ## 2026-12-27 — Mu figure comparison
 
