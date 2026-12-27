@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.tencontext_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "How common are mouse Wtap-sized accessibility shifts, and does improvement in clinical severity imply documented barrier normalization in the separate human studies?",
+  "decision": "Calibrate the mouse observation against the same assay and distinguish skin barrier measurements from global clinical response.",
+  "strongest_rival": "Broad rank variation can explain the Wtap contrast. Nonlesional skin can change with treatment, and clinical improvement may occur without documented recovery of the barrier.",
+  "discriminator": "Show global and pooled-rank-matched references for two widths. Compute possible overlap between clinical response and lack of documented normalization. Compare reported lesional differences using both references.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_TEN_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_RECALL.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Earlier mouse target and genome-wide summaries, clinical counts and both published TEWL contrasts observed before analysis.",
+  "biological_unit": "Pooled mouse libraries, correlated genomic windows for descriptive context, and participants summarized in two separate human studies.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Two widths per boundary. Cohorts never joined. Human contrasts within one study share participants and visits.",
+  "population_and_selection": "All other Naik S6C windows at each width and the same pooled day 30 decile. Published clinical margins in 78 people and four published lesion contrasts from a separate cohort.",
+  "contrast": "Day 30 absolute difference at least as large as Wtap, possible overlap of EASI75 with baseline-elevated TEWL without documented normalization, lesion vs nonlesional or healthy skin.",
+  "endpoint": "Window reference fractions, logically possible counts and fractions, published TEWL differences and confidence intervals.",
+  "methods": "Derive ranks from four D30 columns. Exclude the target window from its reference. Enumerate all feasible overlap counts and cross-check analytical bounds. Keep study-reported TEWL units and intervals.",
+  "missingness_and_exclusions": "Unobserved intersections are bounded. No imputation of missing clinical measurements or estimation of covariance across visits.",
+  "multiplicity": "All specified flanks, weeks and comparators. No inferential tests on correlated windows or new effect estimates from published intervals.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "No individual human expression link, attribution to WTAP, absolute mouse accessibility, normalized patient prognosis or recurrence estimate.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/naik2017_s6c_d180_proxy_v1_retry1/window_effects.tsv.gz",
+      "sha256": "e39a2896724ff075935b22ff74e5d790189555d29c57f14f67444717216c7bdf",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recall_v1/accessibility.tsv",
+      "sha256": "0fbf096a1483ba171b81ec471f3a0f02dd45c69ddd0b84d8cff81a1261215cdc",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/p9/ferrucci.tsv",
+      "sha256": "a6da129dbc92521101f4d86cb2c0f2608246f756449309d29cc3286e2cf44701",
+      "study_id": "PMC8655442",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/p9/tewl.tsv",
+      "sha256": "de953921cb9d929e3f0b2286a52667574691f30af39048d371649ec4998563bc",
+      "study_id": "PMC13695803",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ten_context.py",
+      "sha256": "f950896fc93aa0eb7287ccbc5655bfb5363b6196fb7a6dd416c20a6c4cab1f31"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ten_context.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "context.tsv",
+    "bounds.tsv",
+    "tewl.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
