@@ -67,7 +67,7 @@ The [3 October source-mapping closeout](source_mapping_closeout_2026-10-03/READM
 records the bounded recovery task and the work deferred at that checkpoint.
 Current owner pages record subsequent reviews and remaining evidence limits.
 
-All 37 current questions remain available; A24–A27 derive from Nb5, A28–A30 from Wp, proposed A31 from the Nb4-P09 functional-endpoint extension, and proposed A32 from Yd1-P02's joint matrix/mature-output question. Registration is not acceptance.
+All 42 current questions remain available; A37–A41 are package-held, so their dossiers link to the Nabhan 2026 and Pestal 2025 packages in place of a question home; A24–A27 derive from Nb5, A28–A30 from Wp, proposed A31 from the Nb4-P09 functional-endpoint extension, and proposed A32 from Yd1-P02's joint matrix/mature-output question. Registration is not acceptance.
 The canonical register owns question identity; these dossiers develop the missing
 scientific discriminator and experimental bridge. A completed computational
 analysis is not an experiment-ready hypothesis. Published background and

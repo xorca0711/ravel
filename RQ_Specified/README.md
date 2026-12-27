@@ -66,7 +66,12 @@ remain in place.
 
 <a id="all-33-current-questions"></a>
 <a id="current-questions"></a>
-## All 37 current questions
+## All 42 current questions
+
+
+**A37–A41 are package-held.** Their evidence stays in the paper package that produced
+it, so the home column names that package and the dossier column follows it with the
+results report, in place of a question home of their own.
 
 | ID | Biological question → what current evidence changes | Working priority · next comparison or missing evidence | Question home | Dossier and package | Topic tags |
 |---|---|---|---|---|---|
@@ -107,6 +112,11 @@ remain in place.
 | [A32](../RESEARCH_QUESTIONS.md#a32) | Myeloid ARG1 and recovery → supported myeloid/matrix RNA contexts coexist with unsupported epithelial contrasts; matrix reduction cannot stand in for regeneration. | **Retired** · Relate source-specific ARG1 perturbation to both matrix and mature epithelial output. | [RQ home](A32_myeloid_arg1_matrix_epithelial_recovery/README.md) | [Dossier](../docs/research_dossiers/A32.md) · [Plan](A32_myeloid_arg1_matrix_epithelial_recovery/PLAN.md) | [Epithelial states](../docs/guides/RESEARCH_TOPICS.md#epithelial-states) · [Myeloid context](../docs/guides/RESEARCH_TOPICS.md#myeloid-context) · [Stroma/vasculature](../docs/guides/RESEARCH_TOPICS.md#stroma-vasculature) · [Metabolism](../docs/guides/RESEARCH_TOPICS.md#metabolism) |
 | [A33](../RESEARCH_QUESTIONS.md#a33) | TIGIT-responsive AREG output → Wang separates basal RNA from evoked-output prediction; activation extension conditional. | **Retired** · Compare evoked AREG release under activation with basal RNA in the same source population. | [RQ home](A33_ezh2_tigit_areg_output/README.md) | [Dossier](../docs/research_dossiers/A33.md) · [Plan](A33_ezh2_tigit_areg_output/PLAN.md) | [Lymphocyte states](../docs/guides/RESEARCH_TOPICS.md#lymphocyte-states) · [Regulatory context](../docs/guides/RESEARCH_TOPICS.md#regulatory-context) · [Recipient signaling](../docs/guides/RESEARCH_TOPICS.md#recipient-signaling) |
 | [A35](../RESEARCH_QUESTIONS.md#a35) | IGFBP4 source and IGF response → Wang adds consistent RNA context; intact source protein precedes response/processing tests. | **Retired** · Establish whether the source produces intact IGFBP4 before testing processing or an IGF response. | [RQ home](A35_treg_igfbp4_source_igf_response/README.md) | [Dossier](../docs/research_dossiers/A35.md) · [Plan](A35_treg_igfbp4_source_igf_response/PLAN.md) | [Lymphocyte states](../docs/guides/RESEARCH_TOPICS.md#lymphocyte-states) · [Regulatory context](../docs/guides/RESEARCH_TOPICS.md#regulatory-context) · [Recipient signaling](../docs/guides/RESEARCH_TOPICS.md#recipient-signaling) |
+| [A37](../RESEARCH_QUESTIONS.md#a37) | Resident fibroblast recovery lag → AT2 RNA is back at untreated by day 42 while the resident score is still below it at day 63. | **Waiting on data** · Untreated, day-42, day-63 and LPS animals in one capture, with an AT2 function readout in the same animals. | [Paper package](../Research%20Article/gate2_N2_nabhan_2026/README.md) | [Dossier](../docs/research_dossiers/A37.md) · [Phases 5–7](../Research%20Article/gate2_N2_nabhan_2026/reports/PHASE57_RESULTS.md) | [Stroma/vasculature](../docs/guides/RESEARCH_TOPICS.md#stroma-vasculature) · [Epithelial states](../docs/guides/RESEARCH_TOPICS.md#epithelial-states) |
+| [A38](../RESEARCH_QUESTIONS.md#a38) | Proximity or lesion position → the near-far surfactant deficit survives donor omission and a label shuffle but vanishes at a fixed radius and against any fibroblast. | **Waiting on data** · An injury-severity measure independent of the panel's remodelling genes, or fields with graded fibroblast density at matched injury. | [Paper package](../Research%20Article/gate2_N2_nabhan_2026/README.md) | [Dossier](../docs/research_dossiers/A38.md) · [Phases 3–4](../Research%20Article/gate2_N2_nabhan_2026/reports/PHASE34_RESULTS.md) | [Stroma/vasculature](../docs/guides/RESEARCH_TOPICS.md#stroma-vasculature) · [Epithelial states](../docs/guides/RESEARCH_TOPICS.md#epithelial-states) |
+| [A39](../RESEARCH_QUESTIONS.md#a39) | Gastric response in the same cells or two populations → Becn1 raises all four gastric markers while its chromatin-linked loss matches Atg16l1, whose gastric response is small. | **Waiting on data** · A per-cell readout of the same wells scoring gastric markers, alveolar markers and target engagement together. | [Paper package](../Research%20Article/gate2_N2_nabhan_2026/README.md) | [Dossier](../docs/research_dossiers/A39.md) · [Phases 5–7](../Research%20Article/gate2_N2_nabhan_2026/reports/PHASE57_RESULTS.md) | [Epithelial states](../docs/guides/RESEARCH_TOPICS.md#epithelial-states) · [Regulatory context](../docs/guides/RESEARCH_TOPICS.md#regulatory-context) |
+| [A40](../RESEARCH_QUESTIONS.md#a40) | MARCO against TIM-4 → the two separate across Gata6 loss, culture and retinoid blockade, and MARCO alone tracks cargo status in three tissues. | **Waiting on data** · Uptake per surviving mature cell with MARCO and TIM-4 protein, before and after a defined cargo challenge. | [Pestal package](../Research%20Article/gate3_2R_B2_pestal_2025/README.md) | [Dossier](../docs/research_dossiers/A40.md) · [Phases 5–8](../Research%20Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md) · [Roberts](../Research%20Article/gate3_2R_B1_roberts_2017/RESULTS.md) | [Myeloid context](../docs/guides/RESEARCH_TOPICS.md#myeloid-context) · [Recipient signaling](../docs/guides/RESEARCH_TOPICS.md#recipient-signaling) |
+| [A41](../RESEARCH_QUESTIONS.md#a41) | KLF4 and C/EBPβ at shared elements → genome-wide agreement is near zero, yet three genes fall in all contrasts and local binding support differs between them. | **Waiting on data** · KLF4 occupancy in alveolar macrophages and a stage-matched early Klf4 loss. | [Pestal package](../Research%20Article/gate3_2R_B2_pestal_2025/README.md) | [Dossier](../docs/research_dossiers/A41.md) · [Phases 5–8](../Research%20Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md) | [Myeloid context](../docs/guides/RESEARCH_TOPICS.md#myeloid-context) · [Regulatory context](../docs/guides/RESEARCH_TOPICS.md#regulatory-context) |
 
 ## Shared and historical source work
 
@@ -160,7 +170,8 @@ comparisons. The [follow-up plan](../docs/audits/2026-11-03-rq-evidence-trajecto
 [technical ledger](../docs/audits/2026-11-03-rq-evidence-trajectory/TECHNICAL_STATUS.md)
 and [source review](../docs/audits/2026-11-03-article-rq-screening/README.md)
 record the evidence available at that checkpoint. A33–A36 were registered
-later. All 37 questions retain their identities and decisions.
+later. A37–A41 were registered on 27 December 2026 as package-held entries.
+All 42 questions retain their identities and decisions.
 
 ## Literature-informed screens — 3 November 2026
 
