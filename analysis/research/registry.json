@@ -1857,7 +1857,21 @@
     "Research Article/gate3_2R_N2_divekar_2026/Di26.adcells_v1.json",
     "Research Article/gate3_2R_N2_divekar_2026/Di26.adpairs_v1.json",
     "Research Article/gate3_2R_N2_divekar_2026/Di26.addepth_v1.json",
-    "Research Article/gate3_2R_N2_divekar_2026/Di26.adplates_v1.json"
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.adplates_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tan_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tanplot_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.granular_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.location_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.location_v2.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.support_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.nineplates_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.nineplates_v2.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.recall_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.recallplates_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tenskin_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tenskin_v2.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tencontext_v1.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tenplates_v1.json"
   ],
   "frozen_source_tables": {
     "Research Article/gate3_2R_M2_ma_2025/source/fig7_pixel_readback_v1.tsv": "analysis/research/runs/m2_ma_2025_s4_fig7_v1/receipt.json",
@@ -2251,7 +2265,18 @@
     "analysis/research/runs/dv26_adcells_v1/receipt.json",
     "analysis/research/runs/dv26_adpairs_v1/receipt.json",
     "analysis/research/runs/dv26_addepth_v1/receipt.json",
-    "analysis/research/runs/dv26_adplates_v1/receipt.json"
+    "analysis/research/runs/dv26_adplates_v1/receipt.json",
+    "analysis/research/runs/dv26_tan_v1/receipt.json",
+    "analysis/research/runs/dv26_tanplot_v1/receipt.json",
+    "analysis/research/runs/dv26_granular_v1/receipt.json",
+    "analysis/research/runs/dv26_location_v2/receipt.json",
+    "analysis/research/runs/dv26_support_v1/receipt.json",
+    "analysis/research/runs/dv26_nineplates_v2/receipt.json",
+    "analysis/research/runs/dv26_recall_v1/receipt.json",
+    "analysis/research/runs/dv26_recallplates_v1/receipt.json",
+    "analysis/research/runs/dv26_tenskin_v2/receipt.json",
+    "analysis/research/runs/dv26_tencontext_v1/receipt.json",
+    "analysis/research/runs/dv26_tenplates_v1/receipt.json"
   ],
   "infrastructure_paths": [
     "analysis/lib/research_governance.py",

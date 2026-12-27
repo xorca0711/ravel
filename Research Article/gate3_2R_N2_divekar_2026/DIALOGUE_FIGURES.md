@@ -1,10 +1,18 @@
 # Divekar extension figures
 
-[All 15 figures](../../analysis/research/runs/dv26_adplates_v1/Divekar_figures.pdf) · [Integrated report](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf) · [Skin report](../../analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf) · [Phases 6–8](../../analysis/research/runs/dv26_publication_v1/Divekar_followup.pdf) · [Figures 8–11](#figure-8-track-agreement) · [Reproduction gallery](FIGURES.md)
+[Figures 22–23](../../analysis/research/runs/dv26_tenplates_v1/Di26_phase10.pdf) · [Phase 10 findings](DIALOGUE_TEN.md)
+
+[Figures 20–21](../../analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf) · [Inflammatory history and relapse](DIALOGUE_RECALL.md)
+
+[Combined figures 1–15](../../analysis/research/runs/dv26_adplates_v1/Divekar_figures.pdf) · [Integrated report](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf) · [Skin report](../../analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf) · [Phases 6–8](../../analysis/research/runs/dv26_publication_v1/Divekar_followup.pdf) · [Figures 8–11](#figure-8-track-agreement) · [Reproduction gallery](FIGURES.md)
 
 The [article renderer](dialogue_publication.py) uses the repository palette and the [Nb3 publication format](../gate2_N2_nabhan_2026/FIGURES.md). Each figure has a concise caption, panel letters and labeled axes, with vector PDF, editable SVG and 300-dpi PNG versions. Dense points are rasterized where needed. [Contract](Di26.publication_v1.json) · [Receipt](../../analysis/research/runs/dv26_publication_v1/receipt.json) · [Phases 0–5](DIALOGUE_RESULTS.md) · [Phases 6–8](DIALOGUE_FOLLOWUP.md)
 
 [Skin results and ledger](DIALOGUE_SKIN.md) · [Skin renderer](dialogue_ad_plates.py) · [Figures 12–15](#figure-12-paired-keratinocyte-expression)
+
+[Comparison with Tan et al.](DIALOGUE_TAN.md) · [Figure 16](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf)
+
+[Phase 9 results](DIALOGUE_NINE.md) · [Clinical source review](DIALOGUE_RELAPSE.md) · [Figures 17–19](../../analysis/research/runs/dv26_nineplates_v2/Di26_Phase9.pdf)
 
 ## Figure 1. Where the CD55 libraries agree
 
@@ -125,3 +133,67 @@ A compares changes in EASI and the WTAP expression gap. B links first and last e
 A and B compare WTAP molecules and the fraction of cells with detectable transcripts. C reports the share of each transcript excluded by restricting to common states. D shows how this changes the FLG comparison.
 
 [Vector PDF](../../analysis/research/runs/dv26_adplates_v1/Di26_F15.pdf) · [SVG](../../analysis/research/runs/dv26_adplates_v1/Di26_F15.svg) · [PNG](../../analysis/research/runs/dv26_adplates_v1/Di26_F15.png) · [depth](../../analysis/research/runs/dv26_addepth_v1/depth.tsv) · [sensitivity](../../analysis/research/runs/dv26_addepth_v1/sensitivity.tsv)
+
+## Figure 16. WTAP across skin cohorts
+
+![WTAP in paired biopsies, captured skin cells and keratinocyte states](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.png)
+
+Paired whole-skin biopsies show a positive median lesional contrast. In the atlas, the difference in the percentage of WTAP-positive keratinocytes changes direction with the weight given to each donor. RNA abundance remains lower when cells are pooled. Different donor support limits comparisons between states.
+
+[Vector PDF](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf) · [SVG](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.svg) · [PNG](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.png) · [Tables and interpretation](DIALOGUE_TAN.md) · [Renderer](dialogue_tan_figure.py)
+
+## Figure 17. Paired WTAP differences in granular states
+
+![Paired changes and depth matching](../../analysis/research/runs/dv26_nineplates_v2/Di26_F17.png)
+
+Within the same six people, KC5 showed a larger normalized lesion contrast than KC4. The apparent positive KC5 median became small after restricting to the four donors with shared depth. Panel D shows why the RNA denominator matters.
+
+[Vector PDF](../../analysis/research/runs/dv26_nineplates_v2/Di26_F17.pdf) · [SVG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F17.svg) · [PNG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F17.png) · [Tables and interpretation](DIALOGUE_NINE.md) · [Renderer](dialogue_nine_plates_v2.py)
+
+## Figure 18. Barrier and inflammatory RNA by position
+
+![Fixed and relative skin depth comparisons](../../analysis/research/runs/dv26_nineplates_v2/Di26_F18.png)
+
+A–C show paired RNA changes in fixed-width bands and traced epidermal halves. D compares the stromal association with S100A9 before and after adjusting for position. The final two rows distinguish conditioning on the second ring from subtracting its coefficient.
+
+[Vector PDF](../../analysis/research/runs/dv26_nineplates_v2/Di26_F18.pdf) · [SVG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F18.svg) · [PNG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F18.png) · [Tables and interpretation](DIALOGUE_NINE.md) · [Renderer](dialogue_nine_plates_v2.py)
+
+## Figure 19. Image traces and spot positions
+
+![Visual quality checks for the six spatial pairs](../../analysis/research/runs/dv26_nineplates_v2/Di26_F19.png)
+
+The lines trace the outer edge and approximate inner boundary drawn from low-resolution histology. Each scale bar represents five spot spacings. Tissue sections have different orientations and thicknesses. The maps provide a check on the traces and spot locations without assigning precise cell layers.
+
+[Vector PDF](../../analysis/research/runs/dv26_nineplates_v2/Di26_F19.pdf) · [SVG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F19.svg) · [PNG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F19.png) · [Tables and interpretation](DIALOGUE_NINE.md) · [Renderer](dialogue_nine_plates_v2.py)
+
+## Figure 20. Mouse epidermal responses to a common wound
+
+![Wtap response and accessibility](../../analysis/research/runs/dv26_recallplates_v1/Di26_F20.png)
+
+A and B separate the change after wounding from the difference between inflammatory histories. C shows relative ATAC ranks at two widths. D places Wtap alongside five other genes with sufficient expression. All seven Flg records remain in the tables.
+
+[Vector PDF, page 1](../../analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf#page=1) · [SVG](../../analysis/research/runs/dv26_recallplates_v1/Di26_F20.svg) · [PNG](../../analysis/research/runs/dv26_recallplates_v1/Di26_F20.png) · [Tables and interpretation](DIALOGUE_RECALL.md) · [Renderer](dialogue_recall_plates.py)
+
+## Figure 21. Clinical overlap after local clearance
+
+![Relapse counts and overall clinical severity](../../analysis/research/runs/dv26_recallplates_v1/Di26_F21.png)
+
+A and B describe reported recurrence and group composition. C compares overall severity under different restrictions. The same participant may contribute to several comparisons. WTAP was unavailable for these participants.
+
+[Vector PDF, page 2](../../analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf#page=2) · [SVG](../../analysis/research/runs/dv26_recallplates_v1/Di26_F21.svg) · [PNG](../../analysis/research/runs/dv26_recallplates_v1/Di26_F21.png) · [Tables and interpretation](DIALOGUE_RECALL.md) · [Renderer](dialogue_recall_plates.py)
+
+## Figure 22. Marker identity and coverage in treated skin
+
+![State marker calibration and cell support](../../analysis/research/runs/dv26_tenplates_v1/Di26_F22.png)
+
+A shows individual atlas donors at lesional and nonlesional sites. B shows why marker comparisons were withheld in all nine treated samples. C and D show detection and compartment coverage.
+
+[Vector PDF, page 1](../../analysis/research/runs/dv26_tenplates_v1/Di26_phase10.pdf#page=1) · [SVG](../../analysis/research/runs/dv26_tenplates_v1/Di26_F22.svg) · [PNG](../../analysis/research/runs/dv26_tenplates_v1/Di26_F22.png) · [Tables](DIALOGUE_TEN.md) · [Renderer](dialogue_ten_plates.py)
+
+## Figure 23. Chromatin context and barrier recovery
+
+![Mouse accessibility reference frequencies and human water loss](../../analysis/research/runs/dv26_tenplates_v1/Di26_F23.png)
+
+A and B place the mouse Wtap rank shift in its assay distribution. C shows reported effects and confidence intervals. D gives bounds from clinical counts in a separate cohort.
+
+[Vector PDF, page 2](../../analysis/research/runs/dv26_tenplates_v1/Di26_phase10.pdf#page=2) · [SVG](../../analysis/research/runs/dv26_tenplates_v1/Di26_F23.svg) · [PNG](../../analysis/research/runs/dv26_tenplates_v1/Di26_F23.png) · [Tables](DIALOGUE_TEN.md) · [Renderer](dialogue_ten_plates.py)

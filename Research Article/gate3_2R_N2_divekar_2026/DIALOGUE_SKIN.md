@@ -4,6 +4,8 @@
 
 [Five-page report](../../analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf) · [Fifteen figures](../../analysis/research/runs/dv26_adplates_v1/Divekar_figures.pdf) · [Complete report](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf) · [Plan and search](DIALOGUE_SKIN_PLAN.md) · [Previous phases](DIALOGUE_FOLLOWUP.md)
 
+**Follow-up.** The [comparison with Tan et al.](DIALOGUE_TAN.md) tests whether the WTAP difference persists after matching visits, changing normalization and varying how each donor contributes. [Figure 16](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf)
+
 **WTAP RNA did not rise alongside the inflammatory transcripts in most paired samples.** In 8 of 10 donors, keratinocytes from lesional skin contained a lower relative abundance of WTAP RNA than those from nonlesional skin. S100A9 rose in 9 and SERPINB3 in all 10. The spatial and longitudinal data offer little support for using WTAP RNA alone to infer local exposure or clinical change. Whether WTAP activity during a flare helps establish a lasting cellular state remains unresolved.
 
 ## Why these three comparisons?

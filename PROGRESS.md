@@ -7,6 +7,37 @@
 ## 2026-12-27 — Mu transfer and promoter comparisons
 
 [Five-phase results](Research%20Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md) · [Nine publication figures](Research%20Article/gate3_2R_C1_mu_2026/FIGURES.md). The lineage difference extends to relative alveolar size. Donor contribution remained higher after secondary transfer. Only three panel promoters retained directional agreement in all three assays on library omission. Marrow comparisons depended on depth. Compressed reads exceeded local storage, so raw alignment and calibrated occupancy remain open. Next seek mouse-linked barcode annotations and post-withdrawal descendant recall before testing persistence. Source estimates and gallery receipts remain descriptive. No external settings changed.
+## 2026-12-27 — WTAP and inflammatory memory
+
+[Biological reassessment](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_MECHANISM.md) · [Primary studies and search record](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_MECHANISM_SOURCES.md)
+
+Numerical extensions paused. The closest skin precedent is a meeting abstract on METTL3. Whether WTAP acts during the first AD flare to alter later barrier repair remains open. Next revisit the timing question when fuller skin evidence separates initial injury, recovery and recall. No new analysis, registered question or claim promotion. During review Git could not resolve github.com. The GitHub connector verified that main 16ce49e7 and integrated 8d6df869 had identical files. The earlier numerical history needs its original commit IDs preserved when Git transport returns.
+
+## 2026-12-27 — Divekar Phase 10, skin state identity and barrier recovery
+
+[Results](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_TEN.md) · [Source decisions](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_TEN_PLAN.md) · [Figures 22–23](analysis/research/runs/dv26_tenplates_v1/Di26_phase10.pdf)
+
+Exploratory parts of 10A–D ran. The broader marker contrast retained the six-donor WTAP direction despite different mixtures of cells. None of nine treated specimens supported the state contrast. Immune RNA was detectable, stromal support was sensitive to marker requirements, and mouse ATAC reference frequencies depended on width. Clinical counts bound the disconnect between global improvement and documented barrier normalization. The initial skin run failed on float32 summation. Version 2 used exact counts and retained the checks.
+
+Next seek paired human biopsies through local clearance with independently validated granular states, local inflammation, barrier tests and follow-up. WTAP-dependent memory and recurrence remain unestimated. Git transport could not resolve github.com during publication. The connector verified that merged main 16ce49e7 has the same files as integrated 8d6df869. Retry the scoped Git push after connectivity returns. No scientific promotion.
+
+## 2026-12-27 — Divekar 8D and 9B, response to injury and local relapse
+
+[Results and refined hypothesis](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RECALL.md) · [Design and sources](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RECALL_PLAN.md) · [Figures 20–21](analysis/research/runs/dv26_recallplates_v1/Di26_recall.pdf)
+
+The 8D mouse comparison reused Naik libraries. Wtap RNA rose after wounding in both groups. The response contrast was sensitive to baseline choice despite a day 30 ATAC rank difference. The human 9B clinical comparison used 22 evaluable outcomes, with only 15 people represented in same-treatment, same-sex cubital-fossa comparisons. No ExL-linked expression matrix was verified. Direct server access had DNS failures. The GitHub comparison showed no file differences between available integration base 0e92d653 and main 2435aa29.
+
+Next obtain authorized ExL-linked counts and cell annotations for a descriptive recurrence analysis. Test human persistence separately using paired former lesions and uninvolved sites through recovery, then a matched challenge with functional barrier measurements. No scientific promotion or independent replication.
+
+## 2026-12-27 — Divekar Phase 9, skin differentiation and relapse
+
+[Results and receipts](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_NINE.md) · [Source qualification](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RELAPSE.md) · [Figures 17–19](analysis/research/runs/dv26_nineplates_v2/Di26_Phase9.pdf)
+
+9A and 9C ran with follow-up sensitivity checks. The relative granular WTAP contrast agreed across six donors. KC5 itself showed little median change in the four with shared depth. Fixed and relative position gave different superficial FLG directions. S100A9 remained higher throughout. The spatial scale assumption and a clipped figure label stopped initial runs. Versioned corrections retained those histories.
+
+9B recovered clinical follow-up identifiers, but the planned EGA deposit and matching expression key remain unverified. Obtain authorized sample-linked counts before estimating relapse risk. Verify independent state mapping and histological segmentation before translating RNA into cell function. Phase 8D still needs recovery, rechallenge, activity and barrier measurements.
+
+The GitHub connector verified merged PR #204 at 2435aa29. CLI DNS failure left origin/main at 93c4bce7. Incorporated the verified PR head 0e92d653 into this local branch and used it as the integration base. No remote settings or claim grades changed.
 
 ## 2026-12-27 — Question index and working priorities
 
@@ -79,6 +110,14 @@ P-values on results pages linked from the README, and in the study reports those
 pages link to, now say whether they are nominal or adjusted. The
 [record](docs/audits/2026-12-27-pvalue-labels/README.md) lists the hash-bound reports
 that could not be edited. Intervals for effects that lack them remain open. The numerical review tables were missing at this checkpoint.
+
+## 2026-12-26 — WTAP across skin cohorts
+
+[Phase 8A–C and earlier work merged in PR #203](https://github.com/xorca0711/ravel/pull/203) · [Follow-up comparison and execution records](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_TAN.md) · [Figure 16](analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf)
+
+Reusing Tan’s whole-skin data, WTAP RNA was higher in lesions in 22/27 donors after visit matching. In the Phase 8A atlas, cell weighting reversed the sign for detection frequency while RNA abundance stayed lower. GSE147424 library labels lack a verified donor key. After an archive delay, all nine relevant libraries were recovered and checked individually. The cross-cohort explanation remains incomplete.
+
+Next compare KC4 and KC5 in donors eligible for both, checking depth and donor sensitivity. Verify site histories, patient links, expression and follow-up in the proposed relapse study before analysis. Phase 8D still lacks a matched challenge after recovery and a barrier endpoint. No remote settings or claim grades changed.
 
 ## 2026-12-26 — Divekar skin extension, Phases 8A–C
 
