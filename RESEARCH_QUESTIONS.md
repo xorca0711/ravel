@@ -10,7 +10,7 @@ interpretation. Current measurements and amendments appear in the
 <details>
 <summary>Registration history and original lung-repair rationale, September–November 2026</summary>
 
-**Current registration — 27 December 2026:** owner-authorized [A37](#a37)–[A44](#a44) bring the register to **45 questions, A0–A44**. They are the first package-held entries: the evidence stays in the [Nabhan 2026](Research%20Article/gate2_N2_nabhan_2026/README.md), [Pestal 2025](Research%20Article/gate3_2R_B2_pestal_2025/README.md) and [Mu 2026](Research%20Article/gate3_2R_C1_mu_2026/README.md) packages, so each keeps a dossier and its hypothesis hash but carries no question home, literature file or illustration. A37–A41 came from the Nabhan and Pestal rounds and A42–A44 from the Mu round. A0–A36 keep their existing links and status. Registration is not acceptance.
+**Current registration — 27 December 2026:** owner-authorized [A37](#a37)–[A44](#a44) bring the register to **45 questions, A0–A44**. They are the first package-held entries: the evidence stays in the [Nabhan 2026](Research%20Article/gate2_N2_nabhan_2026/README.md), [Pestal 2025](Research%20Article/gate3_2R_B2_pestal_2025/README.md) and [Mu 2026](Research%20Article/gate3_2R_C1_mu_2026/README.md) packages, so each keeps a dossier and its hypothesis hash, its question home is a pointer page holding no evidence of its own, and it has no literature file or illustration. A37–A41 came from the Nabhan and Pestal rounds and A42–A44 from the Mu round. A0–A36 keep their existing links and status. Registration is not acceptance.
 
 **Current registration — 10 November 2026:** owner-authorized [A36](#a36) brings the register to **37 questions, A0–A36**. It owns transient D25K exposure and later surviving neuronal output; source reproduction stays with Nn26-P01. Registration is not acceptance.
 
@@ -1826,7 +1826,7 @@ predictions. [Strict extension review](RQ_Specified/A23_slc34a2_transition_homeo
 
 [Question index](RQ_Specified/README.md#current-questions) · [Biological topics](docs/guides/RESEARCH_TOPICS.md)
 
-**Format change, 27 December 2026.** From this registration a new question's evidence stays in the paper package that produced it. The entry keeps its dossier, and the dossier keeps the hypothesis hash that the governance check pins, but there is no separate question home, literature file or illustration: the links below go to the dossier and to the package where the work lives. A0–A36 keep the links and the illustration requirement they already have, and this change does not alter their status.
+**Format change, 27 December 2026.** From this registration a new question's evidence stays in the paper package that produced it. The entry keeps its dossier, and the dossier keeps the hypothesis hash that the governance check pins. Its question home in RQ_Specified is a pointer page: it carries the question, where the evidence lives and a link to the dossier, and no numbers, tables or figures, so there is only ever one copy of the evidence. There is no literature file or illustration. The links below go to the home, the dossier and the package where the work lives. A0–A36 keep the links and the illustration requirement they already have, and this change does not alter their status.
 
 A37–A41 were drawn from the Nabhan 2026 and Pestal 2025 packages and A42–A44 from the Mu 2026 package. Each names a measurement that does not exist yet.
 
@@ -1834,7 +1834,7 @@ A37–A41 were drawn from the Nabhan 2026 and Pestal 2025 packages and A42–A44
 
 ### A37. Does the resident fibroblast compartment stay altered after AT2 identity RNA has returned?
 
-**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A37.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
+**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A37_resident_fibroblast_recovery_timetable/README.md) · [Dossier](docs/research_dossiers/A37.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
 
 **Hypothesis and biology.** After a fibrosing injury resolves by epithelial criteria, the
 resident alveolar fibroblast compartment may remain in an altered state, and that lag may
@@ -1882,7 +1882,7 @@ scientific acceptance or experimental readiness.
 
 ### A38. Is the AT2 surfactant deficit near CTHRC1-positive fibroblasts about the neighbour or about position in the lesion?
 
-**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A38.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
+**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A38_cthrc1_proximity_surfactant_deficit/README.md) · [Dossier](docs/research_dossiers/A38.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
 
 **Hypothesis and biology.** In fibrotic human lung, AT2 nuclei nearer a CTHRC1-positive
 fibroblast carry lower surfactant RNA. That association may reflect something about the
@@ -1930,7 +1930,7 @@ effect. Registration does not supply scientific acceptance or experimental readi
 
 ### A39. Does Becn1 targeting shift the same alveolar cells toward a gastric programme, or does the well hold two populations?
 
-**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A39.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
+**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A39_becn1_gastric_programme_population/README.md) · [Dossier](docs/research_dossiers/A39.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
 
 **Hypothesis and biology.** *Becn1* targeting in the alveolosphere screen produces the
 largest gastric-marker response outside the *Nkx2-1* comparison. Either edited alveolar cells
@@ -1978,7 +1978,7 @@ not supply scientific acceptance or experimental readiness.
 
 ### A40. Does MARCO report cargo handling separately from the TIM-4 identity programme in a cavity macrophage?
 
-**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A40.md) · [Paper package](Research%20Article/gate3_2R_B2_pestal_2025/README.md).
+**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A40_marco_tim4_cargo_handling/README.md) · [Dossier](docs/research_dossiers/A40.md) · [Paper package](Research%20Article/gate3_2R_B2_pestal_2025/README.md).
 
 **Hypothesis and biology.** MARCO and TIM-4 are read together as a clearance-receptor
 signature of the large cavity macrophage. They may instead report different things: TIM-4
@@ -2027,7 +2027,7 @@ Registration does not supply scientific acceptance or experimental readiness.
 
 ### A41. Do KLF4 and C/EBPβ act at common elements near Perp and Cpne5 while Car4 changes by another route?
 
-**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A41.md) · [Paper package](Research%20Article/gate3_2R_B2_pestal_2025/README.md).
+**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A41_klf4_cebpb_shared_elements/README.md) · [Dossier](docs/research_dossiers/A41.md) · [Paper package](Research%20Article/gate3_2R_B2_pestal_2025/README.md).
 
 **Hypothesis and biology.** Pestal proposed that KLF4 might act upstream of C/EBPβ in
 alveolar macrophage identity. A weak genome-wide correspondence with a handful of strongly
@@ -2073,7 +2073,7 @@ regulation. Registration does not supply scientific acceptance or experimental r
 
 ### A42. Does the lung difference after myeloid transfer come from less injury or from more complete repair?
 
-**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A42.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
+**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A42_myeloid_transfer_lung_repair/README.md) · [Dossier](docs/research_dossiers/A42.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
 
 **Hypothesis and biology.** Aged myeloid cells transferred into a young host leave that
 host's lung with a smaller alveolar area and the host with lower endurance, while T cells from
@@ -2125,7 +2125,7 @@ readiness.
 
 ### A43. Does the promoter state at *Ccl2*, *Rela* and *Stat3* outlast SIRT3 expression?
 
-**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A43.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
+**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A43_promoter_state_sirt3_withdrawal/README.md) · [Dossier](docs/research_dossiers/A43.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
 
 **Hypothesis and biology.** Restoring SIRT3 in aged blood stem cells moves the chromatin state
 at inflammatory promoters. A moved state while the enzyme is present is a response to the
@@ -2182,7 +2182,7 @@ both marks. Registration does not supply scientific acceptance or experimental r
 
 ### A44. Does a transferred exposure leave a trace in the recipient's own marrow?
 
-**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A44.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
+**Proposed registration, 27 December 2026.** [Home](RQ_Specified/A44_transferred_exposure_recipient_marrow/README.md) · [Dossier](docs/research_dossiers/A44.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
 
 **Hypothesis and biology.** Aged cells transferred into a young host change that host's
 inflammatory readouts and its endurance, and blocking IL-1β reduces both. Those measurements

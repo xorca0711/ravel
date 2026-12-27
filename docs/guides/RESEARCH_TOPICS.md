@@ -1,6 +1,6 @@
 # Biological topic navigation
 
-This is the shared topic map for all **37 question homes and 38 paper packages**.
+This is the shared topic map for all **45 question homes and 38 paper packages**.
 Tags describe the question or package scope, including proposed and unresolved
 links. They do not mean that a mechanism is established, an analysis is complete,
 or a question has priority. A question can belong to several topics while keeping
