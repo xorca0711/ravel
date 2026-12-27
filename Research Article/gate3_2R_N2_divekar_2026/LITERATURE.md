@@ -1,5 +1,7 @@
 # Literature synthesis · Di26-P01
 
+The [WTAP comparison](DIALOGUE_TAN.md) revisits [Tan et al., Fig. 2e and n](https://www.jidonline.org/article/S0022202X23031135/pdf#page=3) using the same whole-skin and single-cell resources. Matching visits preserved the higher lesional whole-skin RNA signal. Weighting altered the direction of keratinocyte detection in a separate atlas. The [severity groups in Fig. 7](https://www.jidonline.org/article/S0022202X23031135/pdf#page=9) and changes in a person’s lesion contrast over time measure different relationships. The [design and sources](DIALOGUE_TAN_PLAN.md) record prior exposure.
+
 The [paired skin extension](DIALOGUE_SKIN.md#why-these-three-comparisons) uses the same GSE193309 resource as Tan et al., Fig. 5a. The new comparison separates changes within people from cross-sample associations. See [design and literature](DIALOGUE_SKIN_PLAN.md).
 
 The [26 December follow-up](DIALOGUE_CONTINUATION.md) distinguishes the HERV-K RNA measurement from a specific LTR5_Hs sequence. The [skin-source comparison](DIALOGUE_AUDIT.md#skin-studies) separates disease, repeated visits and acute challenge.

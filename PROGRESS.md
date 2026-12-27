@@ -1,5 +1,13 @@
 # Current project state
 
+## 2026-12-26 — WTAP across skin cohorts
+
+[Phase 8A–C and earlier work merged in PR #203](https://github.com/xorca0711/ravel/pull/203) · [Follow-up comparison and execution records](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_TAN.md) · [Figure 16](analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf)
+
+Reusing Tan’s whole-skin data, WTAP RNA was higher in lesions in 22/27 donors after visit matching. In the Phase 8A atlas, cell weighting reversed the sign for detection frequency while RNA abundance stayed lower. GSE147424 library labels lack a verified donor key. After an archive delay, all nine relevant libraries were recovered and checked individually. The cross-cohort explanation remains incomplete.
+
+Next compare KC4 and KC5 in donors eligible for both, checking depth and donor sensitivity. Verify site histories, patient links, expression and follow-up in the proposed relapse study before analysis. Phase 8D still lacks a matched challenge after recovery and a barrier endpoint. No remote settings or claim grades changed.
+
 ## 2026-12-26 — Divekar skin extension, Phases 8A–C
 
 [Results and execution records](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN.md) · [Skin report](analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf) · [15 figures](analysis/research/runs/dv26_adplates_v1/Divekar_figures.pdf)

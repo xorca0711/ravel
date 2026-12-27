@@ -1,10 +1,12 @@
 # Divekar extension figures
 
-[All 15 figures](../../analysis/research/runs/dv26_adplates_v1/Divekar_figures.pdf) · [Integrated report](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf) · [Skin report](../../analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf) · [Phases 6–8](../../analysis/research/runs/dv26_publication_v1/Divekar_followup.pdf) · [Figures 8–11](#figure-8-track-agreement) · [Reproduction gallery](FIGURES.md)
+[Combined figures 1–15](../../analysis/research/runs/dv26_adplates_v1/Divekar_figures.pdf) · [Integrated report](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf) · [Skin report](../../analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf) · [Phases 6–8](../../analysis/research/runs/dv26_publication_v1/Divekar_followup.pdf) · [Figures 8–11](#figure-8-track-agreement) · [Reproduction gallery](FIGURES.md)
 
 The [article renderer](dialogue_publication.py) uses the repository palette and the [Nb3 publication format](../gate2_N2_nabhan_2026/FIGURES.md). Each figure has a concise caption, panel letters and labeled axes, with vector PDF, editable SVG and 300-dpi PNG versions. Dense points are rasterized where needed. [Contract](Di26.publication_v1.json) · [Receipt](../../analysis/research/runs/dv26_publication_v1/receipt.json) · [Phases 0–5](DIALOGUE_RESULTS.md) · [Phases 6–8](DIALOGUE_FOLLOWUP.md)
 
 [Skin results and ledger](DIALOGUE_SKIN.md) · [Skin renderer](dialogue_ad_plates.py) · [Figures 12–15](#figure-12-paired-keratinocyte-expression)
+
+[Comparison with Tan et al.](DIALOGUE_TAN.md) · [Figure 16](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf)
 
 ## Figure 1. Where the CD55 libraries agree
 
@@ -125,3 +127,11 @@ A compares changes in EASI and the WTAP expression gap. B links first and last e
 A and B compare WTAP molecules and the fraction of cells with detectable transcripts. C reports the share of each transcript excluded by restricting to common states. D shows how this changes the FLG comparison.
 
 [Vector PDF](../../analysis/research/runs/dv26_adplates_v1/Di26_F15.pdf) · [SVG](../../analysis/research/runs/dv26_adplates_v1/Di26_F15.svg) · [PNG](../../analysis/research/runs/dv26_adplates_v1/Di26_F15.png) · [depth](../../analysis/research/runs/dv26_addepth_v1/depth.tsv) · [sensitivity](../../analysis/research/runs/dv26_addepth_v1/sensitivity.tsv)
+
+## Figure 16. WTAP across skin cohorts
+
+![WTAP in paired biopsies, captured skin cells and keratinocyte states](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.png)
+
+Paired whole-skin biopsies show a positive median lesional contrast. In the atlas, the difference in the percentage of WTAP-positive keratinocytes changes direction with the weight given to each donor. RNA abundance remains lower when cells are pooled. Different donor support limits comparisons between states.
+
+[Vector PDF](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf) · [SVG](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.svg) · [PNG](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.png) · [Tables and interpretation](DIALOGUE_TAN.md) · [Renderer](dialogue_tan_figure.py)

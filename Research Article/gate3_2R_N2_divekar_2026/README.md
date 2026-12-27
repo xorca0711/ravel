@@ -35,7 +35,7 @@ Early proximity is consistent with m⁶A machinery acting during establishment. 
 
 ## Seven questions about epigenetic memory
 
-[Phases 0–5](DIALOGUE_RESULTS.md) · [Phases 6–8](DIALOGUE_FOLLOWUP.md) · [Paired skin analyses](DIALOGUE_SKIN.md) · [Integrated report and fifteen figures](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf) · [Full gallery](DIALOGUE_FIGURES.md) · [Evidence and source decisions](DIALOGUE_EVIDENCE.md) · [Phase plan](DIALOGUE_PLAN.md)
+[Phases 0–5](DIALOGUE_RESULTS.md) · [Phases 6–8](DIALOGUE_FOLLOWUP.md) · [Paired skin analyses](DIALOGUE_SKIN.md) · [WTAP across cohorts](DIALOGUE_TAN.md) · [Integrated report and fifteen figures](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf) · [Full gallery](DIALOGUE_FIGURES.md) · [Evidence and source decisions](DIALOGUE_EVIDENCE.md) · [Phase plan](DIALOGUE_PLAN.md)
 
 **Where does the signal recur?** Of 223 genes on both early proximity lists, 82 favored CRISPRoff in both guide libraries. In an independent stem-cell dataset, 53 of the top 56 LTR5_Hs RNA increases in one group occurred in the other. Reversing the selection gave 50 of 56. The nearby host-gene difference became smaller under tighter matching. Only one of six preselected naïve-state genes entered the matched comparison.
 
@@ -54,6 +54,8 @@ Early proximity is consistent with m⁶A machinery acting during establishment. 
 ![Within-patient changes and trial attrition](../../analysis/research/runs/dv26_publication_v1/Di26_F06.png)
 
 **What do paired skin measurements add?** WTAP RNA was lower in lesional keratinocytes in eight of ten donors. S100A9 and SERPINB3 were higher in nine and ten, respectively. Regional WTAP associations and links to severity changes were weak. The FLG estimate was sensitive to the loss of rare keratinocyte states. [Skin results](DIALOGUE_SKIN.md) · [Five-page report](../../analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf)
+
+**Why did Tan et al. report higher WTAP?** The same whole-skin data show higher lesional WTAP RNA in 22 of 27 people after pairing visits. In the keratinocyte atlas, weighting by cell count reversed the difference in detection frequency, while WTAP abundance remained lower. The whole-skin and keratinocyte measurements still disagree. The two granular cell states merit a comparison within the same donors. [Comparison with Tan et al.](DIALOGUE_TAN.md) · [Figure 16](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf)
 
 ![Matched keratinocyte expression and captured cell fractions](../../analysis/research/runs/dv26_adplates_v1/Di26_F12.png)
 
