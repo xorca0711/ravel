@@ -1,5 +1,33 @@
 # C1 · Mu 2026 · source files and scripts
 
+## Five-phase extension
+
+[Results and limits](DIALOGUE_RESULTS.md) · [Gallery](FIGURES.md) · [Shared sample and reference checks](dialogue_sources.py)
+
+| Study material | Outputs | Code and record |
+|---|---|---|
+| Fig. 7f by lineage | [observations](../../analysis/research/runs/mu26d_lung_v1/observations.tsv) · [summaries](../../analysis/research/runs/mu26d_lung_v1/summaries.tsv) · [contrasts](../../analysis/research/runs/mu26d_lung_v1/contrasts.tsv) | [Script](dialogue_workbooks.py) · [Contract](dialogue_lung_contract_v1.json) · [Receipt](../../analysis/research/runs/mu26d_lung_v1/receipt.json) |
+| Figs. 3j and 6j | [observations](../../analysis/research/runs/mu26d_context_v1/observations.tsv) · [summaries](../../analysis/research/runs/mu26d_context_v1/summaries.tsv) · [contrasts](../../analysis/research/runs/mu26d_context_v1/contrasts.tsv) | [Script](dialogue_workbooks.py) · [Contract](dialogue_context_contract_v1.json) · [Receipt](../../analysis/research/runs/mu26d_context_v1/receipt.json) |
+| Extended Data Fig. 2a–c | [observations](../../analysis/research/runs/mu26d_blood_v1/observations.tsv) · [summaries](../../analysis/research/runs/mu26d_blood_v1/summaries.tsv) · [contrasts](../../analysis/research/runs/mu26d_blood_v1/contrasts.tsv) | [Script](dialogue_workbooks.py) · [Contract](dialogue_blood_contract_v1.json) · [Receipt](../../analysis/research/runs/mu26d_blood_v1/receipt.json) |
+| Relative HSC promoter signal | [libraries](../../analysis/research/runs/mu26d_promoters_v1/libraries.tsv) · [signal](../../analysis/research/runs/mu26d_promoters_v1/signal.tsv) · [promoters](../../analysis/research/runs/mu26d_promoters_v1/promoters.tsv) · [panel](../../analysis/research/runs/mu26d_promoters_v1/panel.tsv) · [matches](../../analysis/research/runs/mu26d_promoters_v1/matches.tsv) · [summary](../../analysis/research/runs/mu26d_promoters_v1/summary.tsv) | [Script](dialogue_promoters.py) · [Contract](dialogue_promoters_contract_v1.json) · [Receipt](../../analysis/research/runs/mu26d_promoters_v1/receipt.json) |
+| Lineage-negative marrow | [libraries](../../analysis/research/runs/mu26d_fragments_v1/libraries.tsv) · [sites](../../analysis/research/runs/mu26d_fragments_v1/sites.tsv) · [quality](../../analysis/research/runs/mu26d_fragments_v1/quality.tsv) · [barcodes](../../analysis/research/runs/mu26d_fragments_v1/barcodes.tsv) · [composition](../../analysis/research/runs/mu26d_fragments_v1/composition.tsv) · [standardized](../../analysis/research/runs/mu26d_fragments_v1/standardized.tsv) | [Script](dialogue_fragments.py) · [Contract](dialogue_fragments_contract_v1.json) · [Receipt](../../analysis/research/runs/mu26d_fragments_v1/receipt.json) |
+| Recipient table and omission counts | [recipient](../../analysis/research/runs/mu26d_gallery_v1/recipient.tsv) · [agreement](../../analysis/research/runs/mu26d_gallery_v1/agreement.tsv) | [Script](dialogue_gallery.py) · [Contract](dialogue_gallery_contract_v1.json) · [Receipt](../../analysis/research/runs/mu26d_gallery_v1/receipt.json) |
+| Archived Figure 8 layout correction | [Proof](../../analysis/research/runs/mu26d_layout_v1/Mu_2026_gallery.pdf) | [Script](dialogue_marrow_layout.py) · [Contract](dialogue_layout_contract_v1.json) · [Receipt](../../analysis/research/runs/mu26d_layout_v1/receipt.json) |
+| Current nine-figure gallery | [Publication PDF](../../analysis/research/runs/mu26d_publication_v1/Mu_2026_gallery.pdf) | [Script](dialogue_publication.py) · [Contract](dialogue_publication_contract_v1.json) · [Receipt](../../analysis/research/runs/mu26d_publication_v1/receipt.json) |
+
+The publication renderer replaces the display versions only. The gallery and layout runs remain frozen. The first gallery receipt supplies the agreement counts and recipient table. The layout amendment separated the keys on page eight from a divider. The final plates use the repository palette and the [Divekar](../gate3_2R_N2_divekar_2026/DIALOGUE_FIGURES.md) and [Nabhan](../gate2_N2_nabhan_2026/FIGURES.md) publication format. The phase ordering follows the [Pestal extension gallery](../gate3_2R_B2_pestal_2025/FIGURES.md).
+
+### Input recovery
+
+The [plan inventory](DIALOGUE_FEASIBILITY.md#public-sequence-inventory) identifies the GEO, ENA and paper records. The run contracts bind local filenames and SHA-256 digests under `raw_data/mu26d/`. Raw inputs stay outside Git.
+
+- [Publisher](https://doi.org/10.1038/s43587-026-01175-2) source files 43587_2026_1175_MOESM{5,8,9,11}_ESM.xlsx were stored as MOESM{number}.xlsx. Workbook addresses and checks are explicit in the [script](dialogue_workbooks.py).
+- Use each GSE supplementary RAW.tar and the GSE full SOFT text compressed with gzip mtime 0. The four BioProject TSVs use the ENA fields in the plan. [Bulk libraries](../../analysis/research/runs/mu26d_promoters_v1/libraries.tsv) and [fragment libraries](../../analysis/research/runs/mu26d_fragments_v1/libraries.tsv) retain accession, title, run and file mappings. The GSM record defines a library. SRR entries never increase sample size.
+- UCSC [mm10 refGene](https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/refGene.txt.gz) and [mm39 ncbiRefSeq](https://hgdownload.soe.ucsc.edu/goldenPath/mm39/database/ncbiRefSeq.txt.gz) are stored as mm10.txt.gz and mm39.txt.gz. Both use the longest curated NM transcript per autosomal gene with accession as tie-breaker. The genome builds remain separate. Mutable source files must match the archived digests before reuse.
+- Python 3.12 ran the registered jobs. The bulk reader used the x64 runtime with pybigtools 0.3.0, NumPy 2.4.6 and pandas 2.3.3. The other jobs used the local Python environment with openpyxl, NumPy, pandas, Matplotlib and PyMuPDF as required. Follow the [research runner](../../docs/RESEARCH_GOVERNANCE.md) with unused run IDs for any prospective rerun. The publication renderer reads the archived tables independently of raw data.
+
+## Initial replay
+
 The [results report](RESULTS.md) identifies the current analyses and their interpretation limits. The table includes earlier runs where a reference or method was subsequently amended. Each receipt records the generating command, source identifiers and output checksums.
 
 | Analysis | Original outputs | Analysis code and provenance |

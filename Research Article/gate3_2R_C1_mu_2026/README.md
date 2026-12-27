@@ -1,6 +1,6 @@
 # Mu et al. (2026) — Trained immunity links hematopoietic stem cell aging to aging-associated inflammation
 
-**gate3_2R_C1** · Brief owner read reported 26 November 2026. Descriptive recall, aging, transfer and HSC RNA replays complete.
+**gate3_2R_C1** · Brief owner read reported 26 November 2026. The [five-phase reanalysis](DIALOGUE_RESULTS.md) and [nine publication figures](FIGURES.md) extend the original descriptive replay.
 
 ## Published findings
 
@@ -33,17 +33,17 @@ Extended Data Fig. 1 supplies cytokine readouts for four combinations of stem-ce
 
 ## Interpretation and open questions
 
-The [five-phase plan for eight questions](DIALOGUE_FEASIBILITY.md#execution-order) starts with lung morphology after lineage transfer and blood reconstitution after serial transplantation. Bulk chromatin and single-nucleus comparisons can proceed independently. The final phase asks which effects have been observed in recipients and which would require a new challenge.
+The [five phases](DIALOGUE_RESULTS.md) link a second tissue phenotype to the lineage contrast. Relative alveolar size was 43% lower with T3-derived myeloid cells and 2% lower with T cells. The donor contribution advantage persisted into secondary transplantation (+10.92 percentage points). The two experiments address distinct outcomes. The first cannot separate damage from repair, and the second cannot establish reversal after decline.
 
-Recall may depend on priming in HSCs, differentiated myeloid cells or both. The aging and transfer experiments then ask how altered myeloid supply, inflammatory activity within macrophages and amplification in a young recipient contribute. Continued hematopoietic SIRT3 expression leaves persistence after withdrawal open.
+Both histone marks moved together at 14 of 16 inflammatory promoters, but only five retained both signs after each library omission. Three also retained the same direction in ATAC. In lineage-negative marrow, equalizing broad marker groups barely changed the promoter signal gap. Balancing sequencing depth as well reduced it substantially. One file per genotype and many ambiguous barcodes limit the comparison. The remaining biological question is whether the molecular state persists after SIRT3 returns to baseline and predicts later responses in identified descendants. [Plan and public accessions](DIALOGUE_FEASIBILITY.md) · [Measurements and uncertainty](DIALOGUE_RESULTS.md)
 
 ## Figures and supporting documentation
 
-[Figure gallery](FIGURES.md) · [Original source tables, scripts and run receipts](EVIDENCE.md)
+[Nine-figure PDF](../../analysis/research/runs/mu26d_publication_v1/Mu_2026_gallery.pdf) · [Figure gallery](FIGURES.md) · [Original source tables, scripts and run receipts](EVIDENCE.md)
 
-![Cytokine measurements by priming history and driver](../../analysis/research/runs/mu2026_gallery_previews_v1/cytokine_recall.png)
+![Lung structure and treadmill endurance after myeloid or T-cell transfer](../../analysis/research/runs/mu26d_publication_v1/Mu26_F05.png)
 
-Initial and later priming histories are shown separately. Dots are released observations and red bars are group means.
+Figure 5 shows individual measurements and means for lineage transfer. The separate marrow and mixed-cell comparisons in C have different exposure times. [All five extension phases](DIALOGUE_RESULTS.md) · [Editable figures](FIGURES.md)
 
 [Inflammatory recall, subset selection and recovery](LITERATURE_CONTEXT.md) · [Inflammatory recall, transfer and sequencing handoff](ANALYSIS_PLAN.md) · [Navarro Negredo’s animal and RNA evidence](../gate3_12_navarro_negredo_2026/STAGE_STATUS.md)
 

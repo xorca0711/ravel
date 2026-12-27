@@ -1,8 +1,8 @@
 # Current project state
 
-## 2026-12-27 — Mu extension sequence
+## 2026-12-27 — Mu transfer and promoter comparisons
 
-The [five-phase plan](Research%20Article/gate3_2R_C1_mu_2026/DIALOGUE_FEASIBILITY.md#execution-order) orders the eight questions by data readiness. Next verify Fig. 7f normalization and donor grouping for a descriptive contract. Serial transplantation can proceed independently. The bulk and single-nucleus studies use separate samples, and the latter still lacks a mouse key. Close with the existing transfer and blockade evidence. No new estimates, claims or external settings changed.
+[Five-phase results](Research%20Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md) · [Nine publication figures](Research%20Article/gate3_2R_C1_mu_2026/FIGURES.md). The lineage difference extends to relative alveolar size. Donor contribution remained higher after secondary transfer. Only three panel promoters retained directional agreement in all three assays on library omission. Marrow comparisons depended on depth. Compressed reads exceeded local storage, so raw alignment and calibrated occupancy remain open. Next seek mouse-linked barcode annotations and post-withdrawal descendant recall before testing persistence. Source estimates and gallery receipts remain descriptive. No external settings changed.
 
 ## 2026-12-27 — Question index and working priorities
 
