@@ -99,7 +99,14 @@ that does not exist yet.
 identity from [Pestal 2025](Research%20Article/gate3_2R_B2_pestal_2025/README.md) and
 seven on gene silencing from
 [Divekar 2026](Research%20Article/gate3_2R_N2_divekar_2026/README.md), which was then
-extended to paired skin samples. Each package states what is still unmeasured.
+extended to paired skin samples. A fourth round took eight on blood stem-cell ageing
+from [Mu 2026](Research%20Article/gate3_2R_C1_mu_2026/README.md): the lineage
+difference in endurance after myeloid transfer also appeared in lung structure, and
+the donor advantage held through secondary transplantation, while only three of
+sixteen inflammatory promoters kept one direction across both histone marks and
+accessibility through every single-library omission. The withdrawal and recovery
+comparison with identified descendants that would settle persistence has not been
+made. Each package states what is still unmeasured.
 
 Dated work is in [PROGRESS.md](PROGRESS.md), and earlier decisions are in
 [DEVELOPMENT.md](DEVELOPMENT.md).
