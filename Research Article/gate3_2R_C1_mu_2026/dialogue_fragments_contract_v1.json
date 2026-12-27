@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Mu26-P01.dialogue_fragments_v1",
+  "owner": "Mu26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Q5. Does balancing broad marker strata account for a file difference in inflammatory promoter accessibility?",
+  "decision": "Measure sensitivity to composition and sequencing depth within the only two deposited fragment files. Full cell-type estimates remain conditional on validated labels.",
+  "strongest_rival": "Sparse marker hits, quality and batch can alter composition and promoter rates. Marker scores do not establish progenitor identity.",
+  "discriminator": "Compare standardized and observed differences under both label definitions and two depth filters. Display unknown classes.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_FEASIBILITY.md",
+    "Research Article/gate3_2R_C1_mu_2026/LITERATURE_CONTEXT.md",
+    "Research Article/gate3_2R_C1_mu_2026/RESULTS.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Published results, S1-S4, archive headers, GEO genotype, assembly, sample IDs, ENA run mapping and annotation coverage known before this freeze. No new signal estimates inspected before freeze.",
+  "biological_unit": "Deposited library. Mouse identities and possible pools unresolved.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "ENA runs within one experiment map to one library. No paired animals assumed between samples or assays.",
+  "population_and_selection": "Lineage-negative marrow, one file per genotype. Retain barcodes at 1000+ autosomal fragments and repeat at 4000+.",
+  "contrast": "T3 minus control difference in average panel rate before and after assigning common strata the same average file shares, renormalized to shared support.",
+  "endpoint": "Mean barcode-level count of fragment midpoints within 2 kb of 16 prespecified inflammatory TSSs per 10000 autosomal fragments. Marker class proportions separately.",
+  "methods": "GRCm39 curated autosomal RefSeq longest transcript by span. Count rows once and assign nearest panel or marker gene. Four equal-size marker sets outside the endpoint. Unique winner with at least two distinct genes hit, otherwise unassigned. Repeat using fragment counts instead. Balance classes alone and crossed with twofold depth bins to 64000+.",
+  "missingness_and_exclusions": "No non-autosomal fragments or low-depth barcodes. Report unassigned, common support and omitted strata. No annotation of absent states.",
+  "multiplicity": "Descriptive endpoints and contrasts only. No significance tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Small groups with unassigned mice or pools. No population inference.",
+  "validation_scope": "none",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Descriptive chromatin strata, not validated cell types, clonal frequencies or reprogramming. One file per condition. No adjustment of sorted HSC libraries.",
+  "stop_rule": "Hold if files cannot be mapped or marker loci are absent. Withhold unmatched comparisons and mouse inference. Preserve unresolved annotations.",
+  "inputs": [
+    {
+      "path": "raw_data/mu26d/GSE307908_RAW.tar",
+      "sha256": "c7572a4d03049d8994538e80a95f0dcffa17539f78ca826e55fec9e1134c2250",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/mm39.txt.gz",
+      "sha256": "6ee9230280a3f9f0c4f4a9be718bcfff840053cb1ef54656bb1f29e532632017",
+      "study_id": "UCSC",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/GSE307908.soft.gz",
+      "sha256": "ccc1d5493f695b5e6e9f4a5b94f3af83884562872bb83e467d56843d2daca0fe",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/mu26d/PRJNA1327779.tsv",
+      "sha256": "b280e51e2d53145a14f80972f1b31ff7f31abf111d6f556e74e588097aecac8d",
+      "study_id": "Mu2026",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_fragments.py",
+      "sha256": "51176bc8c18af83b22fe544cfa960fb2c672f0ff44a7aed6cdcb354dac211cfc"
+    },
+    {
+      "path": "Research Article/gate3_2R_C1_mu_2026/dialogue_sources.py",
+      "sha256": "3273111449d48bbade1a6b70a874f21164a55b5f386f843305c3d3430ff80b58"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_C1_mu_2026/dialogue_fragments.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "sites.tsv",
+    "libraries.tsv",
+    "quality.tsv",
+    "standardized.tsv",
+    "composition.tsv",
+    "barcodes.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "New exploratory comparison extending the original descriptive replay. Prior outputs stay frozen."
+}
