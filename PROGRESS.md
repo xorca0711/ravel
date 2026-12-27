@@ -2,8 +2,9 @@
 
 ## 2026-12-27 — Question index and working priorities
 
+The owner confirmed the 4 / 17 / 16 verdicts on 27 December 2026.
 The [index](RQ_Specified/README.md#working-priorities) separates four questions
-for study, 17 awaiting data and 16 proposed for retirement from further
+for study, 17 awaiting data and 16 retired from further
 analysis of the current material. The last group includes the missing
 experimental comparison. A17 and A25 already have results. A6 lacks verified
 donor support by state, and A11 requires patients independent of discovery.

@@ -49,7 +49,7 @@ does not automatically create a new active analysis task.
 
 ## Working priorities
 
-The proposed agenda groups questions by what the existing evidence allows.
+The confirmed agenda groups questions by what the existing evidence allows.
 **Carried** includes two comparisons whose feasibility still needs review and
 two completed studies worth discussing. **Waiting on data** identifies a
 missing measurement or link. **Retired** applies to further analysis of the
