@@ -1,6 +1,6 @@
 # Research-question figure gallery
 
-A0–A36 have qualitative biological illustrations. The package-held entries A37–A41 carry none; their figures stay in the paper package that produced them. Each owning page displays its selected image. Measured results appear in the [result figure index](FIGURES.md).
+A0–A36 have qualitative biological illustrations. The package-held entries A37–A44 carry none; their figures stay in the paper package that produced them. Each owning page displays its selected image. Measured results appear in the [result figure index](FIGURES.md).
 
 [Question index](README.md) · [Publication and review record](../docs/audits/2026-11-02-rq-schematic-review/MATTE_PUBLICATION_2026-11-03.md) · [Searchable HTML](SCHEMATIC_GALLERY.html)
 
