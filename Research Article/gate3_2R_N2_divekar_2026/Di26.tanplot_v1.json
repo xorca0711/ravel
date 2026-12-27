@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.tanplot_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Which parts of the WTAP discrepancy depend on sample weighting?",
+  "decision": "Expose comparable signs and measurement differences, with separate axes and units.",
+  "strongest_rival": "Differences in coverage, cell definition and weighting could be mistaken for consistent biological changes.",
+  "discriminator": "Check medians from donor tables, library weights from cell counts and detection fractions from 8A. Show denominators by state.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_TAN_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Numerical results and preview plots visible before rendering.",
+  "biological_unit": "Participant when identified and released library otherwise.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Same Tan comparison results, no additional specimens or replication.",
+  "population_and_selection": "Published AD sample summaries from three source datasets. Show granular states with qualifying pairs.",
+  "contrast": "Lesional minus nonlesional within the previously defined display groups.",
+  "endpoint": "Figure 16 in vector PDF, SVG and 300 dpi PNG.",
+  "methods": "Display WTAP on separate scales. Raw counts and fractions retain the previous estimation units and thresholds.",
+  "missingness_and_exclusions": "Omit states with no eligible pairs and record that limitation in the caption notes.",
+  "multiplicity": "Prespecified descriptive contrasts. Display all eligible groups and sensitivity checks. No significance testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Display and arithmetic checks only. No causal interpretation or independent inference.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_tan_v1/bulk.tsv",
+      "sha256": "2ad9692aa18a22175bc61e58e7616a18146e33403e70858afd2515086480941e",
+      "study_id": "GSE193309",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tan_v1/donors.tsv",
+      "sha256": "fe64ff1263bdb4e47ea9f8122c9a6c9d4e14fe41b974611fa60afa788236dac5",
+      "study_id": "GSE193309",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tan_v1/he_contrasts.tsv",
+      "sha256": "97caac448e5dee402b4d4948a236e6824812a915f92581bdd50905f70bd45477",
+      "study_id": "GSE147424",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tan_v1/he_samples.tsv",
+      "sha256": "7bea41a1437f2db407b355c980da79b923f1cb2c1934abbc8a9676976ba014e9",
+      "study_id": "GSE147424",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tan_v1/atlas.tsv",
+      "sha256": "fce51e7af1781845c2ed11bd135b93fc78905e068625ff89cb75fd20c5f4d826",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/capture.tsv",
+      "sha256": "b6bc3e36938c575875f17fe2e9bb9313ca2407abc6f6f6d501570cfcf17af4d0",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_adpairs_v1/paired.tsv",
+      "sha256": "587a1f8e2064272e5539dbaf751e570e3949f61501cdce1522a33c309d144b01",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_tan_figure.py",
+      "sha256": "a0b270efeb84f090b51f837f9c071057948a96c93639fcf3cc789b4ce1ea5dbc"
+    },
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_tan_figure.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "Di26_F16.png",
+    "Di26_F16.svg",
+    "Di26_F16.pdf"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
