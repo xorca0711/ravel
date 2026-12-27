@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Pe25-P01.standard_d_v1",
+  "owner": "Pe25-P01",
+  "contract": "Research Article/gate3_2R_B2_pestal_2025/standard_d_v1.json",
+  "contract_sha256": "869c2cd364b3b019209d81ac202b85f2195ba41db764a2ed5243a33538fa93ec",
+  "git_commit": "9633d2dca2437e5bdce28553c57819f7f56fa92b",
+  "started_at": "2026-12-27T06:12:39.732739+00:00",
+  "argv": [
+    "python",
+    "analysis/scripts/standard_gallery_v1.py",
+    "Research Article/gate3_2R_B2_pestal_2025/standard_d_v1.json",
+    "analysis/research/runs/pe25_standard_d_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase5_v1/retention.tsv",
+      "sha256": "3bacaa4029f6d2bc1bedfbc3365b49e05731d6bd79bf6529e60f95c1654d775e",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase5b_v1/sensitivity.tsv",
+      "sha256": "8fede453f2267e3313562c559f90ed78936d345c48e5679584973a50fc4c8f4a",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase6_v1/comparison.tsv",
+      "sha256": "cb8bc3f939c4855e23631954550cbb1c2d25672efc940ecebcefa97ef5539995",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase6_v1/libraries.tsv",
+      "sha256": "ddf2bfed59245f269a3a0f4d0b2f146fdea35f0cd35fb95d8158645b62cec7d9",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase7_v2/contrasts.tsv",
+      "sha256": "6069ae58f7a7ec6786b4134ca83c4455e4dcf81fba1546054604b76a8e0ae40a",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase8_v2/stage.tsv",
+      "sha256": "c63fc0cae7e6006619a6f72ee7ddc57d97f0f7a663d268975c7a17885c2b30a2",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase1_v1/contrasts.tsv",
+      "sha256": "4244a9537b5a150b764cb5673dfbb7a51bbf7b8fbb86482c078ff9f541bedeb8",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/recovered.tsv",
+      "sha256": "67f6546888a7d5aceb4d96379e2d1d10ef9f64237b2ffc292448c5c357a584da",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase2_v2/origin_reference.tsv",
+      "sha256": "28df2435713c14c28b198124f47864da4d13814e4d72af29afd5f24dd793d988",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_phase3_v1/overlap.tsv",
+      "sha256": "654de1984f524464d4f6d04722bd7f8d276057efe882ff4f4ccdb872ba8ae3f8",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_verify_v2/joined.tsv",
+      "sha256": "4e70079e32864547ce4f441679334fbe2173c0f9b2c9a92555c997e54943de15",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_verify_v2/concordance.tsv",
+      "sha256": "413e7ed96493b21ff01bfb77d2aead36cc74600d80fe9ac39f9b3b68516d881a",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_detail_v1/markers.tsv",
+      "sha256": "88f3533cbaf2b727ce8cedc730e9f02a1955f0a5329c3586222d445ba627452d",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_dialogue_detail_v1/locus_summary.tsv",
+      "sha256": "354845a82fa79413a4535950046f07399c0a843a47f1321b51ca56e581c8c9f7",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_gallery_counts_v1/plot_values.tsv",
+      "sha256": "abeb90b95dae39107f3d6b3f7806114309d50b06bb93cd6f6cb04582348604ae",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_gallery_counts_v1/libraries.tsv",
+      "sha256": "9010a454a5655c100ea0b9a1e09a4d4f260cc15fb3f14afc77fb16f768b44045",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_transfer_v1/markers.tsv",
+      "sha256": "5ca338e060223de7ba93cc603d1e038ae13e68ee9016baafaba5f848657fe024",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_transfer_v1/libraries.tsv",
+      "sha256": "6fb8dd38e4b0f8fadddcafe1c1425427d4d4832a2d32b7a53e02b51eb5ca680f",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_regulatory_v1/markers.tsv",
+      "sha256": "fc579e6baefbf16a3bf3e50c472181c7d54bd4d7722b5e6dd655437de9aa194a",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_regulatory_v1/libraries.tsv",
+      "sha256": "1d443ec256fb011136a4b599ac530144e1e98119231ad46dbfb5bc715e94335b",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/markers.tsv",
+      "sha256": "2ba73dbe49da9ad88a36a586ca506fa365a2b85467c796d18e93640236c8b836",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/pestal_lung_v1/libraries.tsv",
+      "sha256": "05cff8b0239fcfe72cb6102c67b18f45842b603d966ffa092dc0dc0c4ba74ffe",
+      "study_id": "Pe25",
+      "unit_ids": [],
+      "role": "context",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "analysis/scripts/standard_gallery_v1.py",
+      "sha256": "1980bee9ab3c99e3b994cfee946679a1e9869d117fca0096696a394be64d9e33"
+    },
+    {
+      "path": "analysis/lib/figure_style_v1.py",
+      "sha256": "06c11cc3df678d958d5a7bca506718bb3df869b883d324ce795c6c20ffde6f87"
+    },
+    {
+      "path": "analysis/config/figure_style_v1.json",
+      "sha256": "24bc3ec8bfb96b287cf9be97f13614a84683e7927483b173f3acf8c2c0bb1618"
+    },
+    {
+      "path": "analysis/lib/figure_tables_v1.py",
+      "sha256": "c663a33ea4a22c9ea955ee2b0796db57827d0e090388de50fc66ac0d9ee6ccb7"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pestal_gallery.pdf",
+      "sha256": "f503d89a1b8f10001e07084995f4371acd2302f0e929e0fdd5c05631acf655f2"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F01.pdf",
+      "sha256": "e9f534082d78b079be9552a7bfc9a037b531202890e10135b4913e19e3415066"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F01.svg",
+      "sha256": "aa5d077fd93e7957575d985beb40a5455407a70296764bf94ad4921faacdd8bc"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F01.png",
+      "sha256": "2910551b320b86f0ea9c95af1949fad621828c905edf7227bbc18366fd3a3d9f"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F02.pdf",
+      "sha256": "aef73a43db4e29ed79de8aacdd4fc48fdcbfff596f10a6dbb29f93dc04af0445"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F02.svg",
+      "sha256": "5aef1b8283ccb167e3d9dbc474c577da05250a48ee71e1f1fada7aa4ee06efe2"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F02.png",
+      "sha256": "85bf009672bab0acba0a53ac8024a5de60893fa418c798ddf25ffd05a3a2d90f"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F03.pdf",
+      "sha256": "a53f52e83e2271579eeeba4ac4c61b0ef70b48ba3094c210017d2492fdbbf679"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F03.svg",
+      "sha256": "dabfc32f722cb82dc8cfdbd793a3b489c07fe6337c45a7d30b7511ec6376e685"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F03.png",
+      "sha256": "bdffa6e6efacf3c291d6591a463f58b5e0367bccc178addb216e55b2541478bd"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F04.pdf",
+      "sha256": "8bd9adfc4e436c0a7aff66f75bd72b73a5a4876e0883a5c13ff1335ba024e1ca"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F04.svg",
+      "sha256": "bb66a9391067793aed9278283197ab7dd41d43a8dbd3c8f71a2b3e3b5a3a37df"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F04.png",
+      "sha256": "bdb8c79b50927deee2492cf493b0a9b54fd9a267bdfba41c9f7889a80edb775b"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F05.pdf",
+      "sha256": "c33468ab19a2d7f82e810f8cb0c1a14a8c68148e3c23108bdb2aaf9d3e760999"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F05.svg",
+      "sha256": "8de7bce8c7b0db864dfe6817ee6ab5c323cf4430158c64566a017186f09ef58c"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F05.png",
+      "sha256": "5dc464ae62ae88ea7c186eb251c6f03bcca8eb73ddd9f2e4816619bbf6622cfe"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F06.pdf",
+      "sha256": "8b213530f44936c7794f706fe5a5a0ad715490e7f7c777f200eeff3e0ec690dc"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F06.svg",
+      "sha256": "db23cd6c4ea6de7557b7454b5bffaee2726f6675ff8660682a29f322b1f9e2de"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F06.png",
+      "sha256": "40e0dff9323e3bbb5c851fb4561e9cbb659c0589a169d79fdc0617bd6274549c"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F07.pdf",
+      "sha256": "d8abf8ba274965b2d2861c5e2020136b2ba66eb830dc61fa95c6442e55ec0729"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F07.svg",
+      "sha256": "18c254a45831aba2f887c11446487b0af40c0fd457ee5e5f766553060442716f"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F07.png",
+      "sha256": "dcc9a615fd487f418a54e9795e9cacb2577e23e9616b644676167697733cc4c6"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F08.pdf",
+      "sha256": "b8240147b7b56677240848db2600ea09bf0c65170e8aaff7c599ad9bd5621774"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F08.svg",
+      "sha256": "fba0f13a2d009d2901d9d9dcc23b3e249672e831c563db9010857be0f95f674d"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F08.png",
+      "sha256": "bfa106902ca5cd6fc8077f86757d2f264edbb628e9687e4f6c8ebd1fd155504a"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F09.pdf",
+      "sha256": "36b073585a37db99d930c982465c128c7a8469d3afc6e4e411f3c711e88f896c"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F09.svg",
+      "sha256": "b9d9f2b5e04011cf25b6cd2b29c2055c2b1543985310046fee05fb8350c3c033"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F09.png",
+      "sha256": "6048f8cd05513a0e0c224851d47fd6c7c0cbe69a3fa7a207b0513ae288c62f4d"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F10.pdf",
+      "sha256": "d0f2695f5501df7b1e23464491cd6f9ddcb27ac4256f2e5fdcb9de9b808373bb"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F10.svg",
+      "sha256": "a8ed28cc1296b0ee670ce389a45de4f1963c85273b84a908ab77046d3f43632f"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F10.png",
+      "sha256": "2558c48bf137f670f5d650924866c292c0abcaf5b12e380fc13bccd9ca99e565"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F11.pdf",
+      "sha256": "e7892b7078f3e59cdd8f0b099e0b3aa6fa6c0ffdeada167d1a40e8e8a21f6742"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F11.svg",
+      "sha256": "8814434eef5008a5c9d337b42e98b0d5959b8dfbafc953176c8cd33683c67ad8"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F11.png",
+      "sha256": "651709ec53ff37ccd9b2c6f622c5a2428bafaf793ca2da05cc441c7470838fe4"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F12.pdf",
+      "sha256": "2f5bfba566fed60dca8394b381f2c2f8bac2a0513c5911848e0f1bcf2e92ebf8"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F12.svg",
+      "sha256": "82567005a88ec7814e38d11cf3da7c2cf7dd10482e7adb732b33fe21a6d1b401"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_F12.png",
+      "sha256": "2288ce82cb23474d236ef2bf4fdcc4bf90c24eecfd45493ab5c8ca49d01ce517"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S01.pdf",
+      "sha256": "09a5aa4fb9cdce8bc2e58fb652d3006d1fd7f5feb5a2a320fd1e57090639d830"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S01.svg",
+      "sha256": "94812f4f675e49a8f8c3da0523311f5b3822d2d81dd4359b13460422b00bb428"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S01.png",
+      "sha256": "a1650339e564c25a645cb04a0be87e0ad55e324ebc4c7b8a189aad886f395d83"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S02.pdf",
+      "sha256": "da76bbf02f24263cf395ad1804723f156ffe7b7968601b06951296d9dc239f64"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S02.svg",
+      "sha256": "a4bbe2cfc04c4afa03aee92fa8bfee56f9bae61cf08831b576203c8e6179b030"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S02.png",
+      "sha256": "ac36004a7504312b86dcdab380b111d50c28a80b7087738787da22a31ca5cfea"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S03.pdf",
+      "sha256": "aa8543f53cd5d9053059fdf99a3119bdaaaff8a9660f1a7e9373cc18350c105a"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S03.svg",
+      "sha256": "e158f7fcd18c5bccfbbb477cba3bb18fcb6932dace1d08ab9acae10135a975a5"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S03.png",
+      "sha256": "bc9cae6d6999b51325c9e9be8f6b48c7daa8c8ba2ca6a80f692efcf2b050870d"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S04.pdf",
+      "sha256": "06640c53c779b4b6c77a2bc96fe4c6440081a1a3eb27e7674aa732d2ca2ffd49"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S04.svg",
+      "sha256": "697a50e22a32e5e7b3ee5426fb218d0a465604a0c61006a935c46b076b6b9ee8"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S04.png",
+      "sha256": "b1be7cac59be3a70fe735049605e92802e371530df076450f5e64f7477dded66"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S05.pdf",
+      "sha256": "35c45f40fdd44a4e98499dcf0c3b140bbdd98dc935ae0df4ff8fb8a2b2c1501b"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S05.svg",
+      "sha256": "2f827be2865d6e75e07a6870dedbd02161a1bb5930e294844142498af4b9e521"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S05.png",
+      "sha256": "aad044e9d8ca659c04f41cfa66351db19b2e11612d25635417e2e043af4363b9"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S06.pdf",
+      "sha256": "3d08f310c7eb2f42ac7b6a0c5c69f8c671fbdc69999ab1702418941592087e90"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S06.svg",
+      "sha256": "74ba64e07f31080c42c3345371c1155f0149feaa877947a8f2f5fdac7ee62893"
+    },
+    {
+      "path": "analysis/research/runs/pe25_standard_d_v1/Pe25_S06.png",
+      "sha256": "93612ccb912cc204efcd4d4689b4a73b674c32003f8eedf7ea38aed05b34de06"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-27T06:13:07.195963+00:00"
+}
