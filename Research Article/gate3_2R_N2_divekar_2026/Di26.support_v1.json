@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.support_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Do the state and depth patterns persist on common donor support and a relative tissue coordinate?",
+  "decision": "Evaluate donor restriction and tissue thickness before interpreting state differences.",
+  "strongest_rival": "Differences in patient support and in the tissue sampled at a fixed absolute distance.",
+  "discriminator": "Compare equal donors under all state rules and partition traced epidermal ribbons at equal relative location.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_NINE_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_TAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_SKIN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_NINE_SENSITIVITY.md"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "Granular and image-based results seen before fixing these checks, including opposite fixed-distance FLG directions.",
+  "biological_unit": "Individual within each skin study.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "No new people. The 9A and 9C cohorts are analyzed separately.",
+  "population_and_selection": "Common retained donors under both depth checks. Six processed pairs of skin sections with spot centers in the traced ribbons.",
+  "contrast": "State differences on identical donors. Lesion minus control RNA in outer and inner halves with complete-pair fixed bands for comparison.",
+  "endpoint": "Log2(1+CPM) in previously defined states or image regions.",
+  "methods": "Paired medians and signs, age of primary results recorded in design. Shift the inner boundary by plus or minus 0.25 pitch. Check paired differences and donor omission for the spatial comparisons.",
+  "missingness_and_exclusions": "At least 500 UMIs and 5 spots in each assessed region. Require both regions for the cross-region difference.",
+  "multiplicity": "Descriptive post-result checks. No formal testing.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "Neither state checks nor approximate image coordinates establish cell function or a true morphological layer.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "raw_data/dv26/197023.soft.gz",
+      "sha256": "6d0f40ec80de1e82e435a589b3c8856a9dd29d22311bea5e3e947fbbbda7102b",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/GSE197023_RAW.tar",
+      "sha256": "9fee00552a3c3a63f2526f9cdf6967a5d065902f59452e74bdd7eefad136e4bf",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_granular_v1/paired.tsv",
+      "sha256": "837b0593c9565f2214f70f991be26d6761d089ef4041d251c13aa44519d3cc99",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_granular_v1/sites.tsv",
+      "sha256": "eeb3e8a67ea06035c86e33aa58bcfc7f2bcbf003dce9d339bb088efdb9ac6140",
+      "study_id": "GSE204762",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_location_v2/geometry.tsv",
+      "sha256": "df14daafbba2d07fa1c4498ba9665e9853b02af4971ebae188968158eb653612",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_location_v2/pairs.tsv",
+      "sha256": "b48017a5a88cdcbd363d5a5c21d7c43a2c67e5513443c46e7382fe971a316539",
+      "study_id": "GSE197023",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_support.py",
+      "sha256": "b201c6db387d61f62801a9103d64efbbbe1c3e0a7ef12df38b8c1666c1ab509b"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_location_v2.py",
+      "sha256": "87ae016570ec0dc6e7b24432d6551ca559a3615b24ffbcbacfaa82b7d2eccd53"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_traces.py",
+      "sha256": "6073987792bcdd6bcceda47729673088bf38e2b40aa74ca527a6ed89c8126c08"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_space.py",
+      "sha256": "610bac4889c8aad4d876ca8d7d17eded6b0aed50608e753e11dd247727531635"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ad_sources.py",
+      "sha256": "eb8695a8a9e5e9d5827763d82890720163989e32a1191317df2669a97d9615a4"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_concordance.py",
+      "sha256": "c2c31bbe13c6e768e9847c133073eb7e64d6aaa8ffc388ec44cbd33c4050ce1f"
+    },
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_audit_v2.py",
+      "sha256": "aedfb92a385d1209d12b8cbe4996108c25e40f44bdba0aa969533e8dda9ad7d1"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_skin_support.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "fixed.tsv",
+    "markers.tsv",
+    "ribbon.tsv",
+    "ribbon_pairs.tsv",
+    "ribbon_summary.tsv"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
