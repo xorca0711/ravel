@@ -1,16 +1,31 @@
 # Research articles and reading roadmap
 
-The gate number says why a paper is being read. It is not a grade of evidence. Gate 1 covers lung injury and repair, Gate 2 what shapes the outcome, and Gate 3 cytokine and regulatory T-cell control. Gate 4 takes one topic at a time, starting with inflammatory memory (4M). The gates opened in that order, and the nine-paper second round of Gate 3 followed Gate 4M in late November 2026. [How the project developed](../README.md#how-the-project-developed)
-
 Use this index to find a paper, its measured results and the evidence behind each figure. The original lung-repair sequence and the Gate 4 topic series have separate identifiers. [Machine-readable roadmap](ROADMAP.json) · [Question index](../RQ_Specified/README.md) · [Current project state](../PROGRESS.md)
 
 | Looking for | Entry point |
 |---|---|
+| What each gate covers and the order they opened | [Reading gates](#reading-gates) |
 | Barton, Chen, Nuñez, Mann and Raulet second-round studies | [Gate 3 second round](#gate-3-second-round) |
 | Papers on inflammatory and epigenetic memory | [Gate 4M series](#gate-4-topic-centered-reading) |
 | Study results, limitations and figures | [Study inventory and galleries](#studies-with-ravel-analyses) · [Biological topics](#biological-topics) |
 | Earlier reading order and study-note status | [Gates 1–3 and reading records](#reading-sequence-and-study-status) · [Reading and analysis status](#reading-and-analysis-status) |
 | Additional source studies and shared materials | [Outside-sequence papers](#studies-outside-the-reading-sequence) · [Article package structure](#article-package-structure) · [Historical index](INDEX_HISTORY_2026-11-02.md) |
+
+## Reading gates
+
+Papers are read in numbered gates. A gate says why a paper is being read. It is not a grade of evidence. The sequence began on 9 September 2026 with eleven papers and one question: which epithelial and immune-state programmes distinguish productive lung repair from persistent dysplastic remodelling after inflammatory injury?
+
+The reading followed that question's order: which states alveolar cells enter, then what decides the outcome once they are in them, which brought in niche signals, immune and stromal crosstalk, and metabolism. That moved the question. If a state can persist after the signal that produced it is gone, the thing to ask is what a tissue keeps once inflammation ends, and whether RNA returning to baseline means anything has returned.
+
+In the order they opened:
+
+| Gate | What it reads for | How it opened |
+|---|---|---|
+| [Gate 1 · Lung injury and repair](#order-and-status) | Which states alveolar cells enter after injury, which niche signals guide them, and how new data map to a reference atlas. | The first four papers of the September sequence. |
+| [Gate 2 · What shapes the outcome](#order-and-status) | 2C: alveolar states in fibrosis and early tumours. 2N: niche signals, with human lung and mouse ageing atlases. 2W: metabolism in T cells and lung fibrosis. | Split into three branches on 15 September. |
+| [Gate 3 · Immune regulation](#order-and-status) | 3A: whether a cytokine's protective and inflammatory effects can be separated. 3B: what keeps regulatory T cells stable, and what follows when they change. | In the plan from the start and paused in September. Its papers were analysed from late October. The two lung pilots first meant to open these branches remain unrun. |
+| [Gate 4 · One topic at a time](#gate-4-topic-centered-reading) | 4M, epigenetic and inflammatory memory: what a tissue retains after inflammation, and how that changes the response to a later challenge. | Opened on 19 November on the question the earlier reading had raised, across skin, gut and lung rather than in one organ. |
+| [Gate 3, second round](#gate-3-second-round) | Where else a history is held: macrophage identity, blood stem-cell ageing, heritable gene silencing, and T and NK cells after prolonged stimulation. | Nine papers added from 26 to 30 November, after Gate 4 had asked what an epithelium retains. |
 
 <a id="browse-by-biological-topic"></a>
 

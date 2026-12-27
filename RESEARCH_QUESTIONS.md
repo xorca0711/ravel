@@ -1,8 +1,8 @@
 # Research questions
 
-[Current findings](RQ_Specified/README.md#current-questions) · [Biological hypotheses and evidence](#biological-hypotheses-and-evidence) · [Hypothesis cards](#hypothesis-cards) · [A33](#a33)–[A36](#a36) · [A37](#a37)–[A41](#a41) · [Topic map](docs/guides/RESEARCH_TOPICS.md)
+[Current findings](RQ_Specified/README.md#current-questions) · [Biological hypotheses and evidence](#biological-hypotheses-and-evidence) · [Hypothesis cards](#hypothesis-cards) · [A33](#a33)–[A36](#a36) · [A37](#a37)–[A44](#a44) · [Topic map](docs/guides/RESEARCH_TOPICS.md)
 
-The register contains **42 questions (A0–A41)**. Each card preserves the
+The register contains **45 questions (A0–A44)**. Each card preserves the
 question, its biological rationale and the comparison that could change its
 interpretation. Current measurements and amendments appear in the
 [question homes](RQ_Specified/README.md).
@@ -10,7 +10,7 @@ interpretation. Current measurements and amendments appear in the
 <details>
 <summary>Registration history and original lung-repair rationale, September–November 2026</summary>
 
-**Current registration — 27 December 2026:** owner-authorized [A37](#a37)–[A41](#a41) bring the register to **42 questions, A0–A41**. They are the first package-held entries: the evidence stays in the [Nabhan 2026](Research%20Article/gate2_N2_nabhan_2026/README.md) and [Pestal 2025](Research%20Article/gate3_2R_B2_pestal_2025/README.md) packages, so each keeps a dossier and its hypothesis hash but carries no question home, literature file or illustration. A0–A36 keep their existing links and status. Registration is not acceptance.
+**Current registration — 27 December 2026:** owner-authorized [A37](#a37)–[A44](#a44) bring the register to **45 questions, A0–A44**. They are the first package-held entries: the evidence stays in the [Nabhan 2026](Research%20Article/gate2_N2_nabhan_2026/README.md), [Pestal 2025](Research%20Article/gate3_2R_B2_pestal_2025/README.md) and [Mu 2026](Research%20Article/gate3_2R_C1_mu_2026/README.md) packages, so each keeps a dossier and its hypothesis hash but carries no question home, literature file or illustration. A37–A41 came from the Nabhan and Pestal rounds and A42–A44 from the Mu round. A0–A36 keep their existing links and status. Registration is not acceptance.
 
 **Current registration — 10 November 2026:** owner-authorized [A36](#a36) brings the register to **37 questions, A0–A36**. It owns transient D25K exposure and later surviving neuronal output; source reproduction stays with Nn26-P01. Registration is not acceptance.
 
@@ -1822,17 +1822,19 @@ predictions. [Strict extension review](RQ_Specified/A23_slc34a2_transition_homeo
 
 **Boundary.** Similar ligand benefits, early-only changes, direct neural effects, capture and within-bin mixture remain alternatives. Later interval, exposure specification, meaningful effect and sample-size rationale are unresolved. Young vehicle cannot identify age modification; physiological aging is not a lesion. Registration and execution do not establish scientific acceptance.
 
-## Package-held research questions, A37–A41
+## Package-held research questions, A37–A44
 
 [Question index](RQ_Specified/README.md#current-questions) · [Biological topics](docs/guides/RESEARCH_TOPICS.md)
 
 **Format change, 27 December 2026.** From this registration a new question's evidence stays in the paper package that produced it. The entry keeps its dossier, and the dossier keeps the hypothesis hash that the governance check pins, but there is no separate question home, literature file or illustration: the links below go to the dossier and to the package where the work lives. A0–A36 keep the links and the illustration requirement they already have, and this change does not alter their status.
 
+A37–A41 were drawn from the Nabhan 2026 and Pestal 2025 packages and A42–A44 from the Mu 2026 package. Each names a measurement that does not exist yet.
+
 <a id="a37"></a>
 
 ### A37. Does the resident fibroblast compartment stay altered after AT2 identity RNA has returned?
 
-**Proposed registration, 27 December 2026.** Home · Dossier · Literature.
+**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A37.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
 
 **Hypothesis and biology.** After a fibrosing injury resolves by epithelial criteria, the
 resident alveolar fibroblast compartment may remain in an altered state, and that lag may
@@ -1880,7 +1882,7 @@ scientific acceptance or experimental readiness.
 
 ### A38. Is the AT2 surfactant deficit near CTHRC1-positive fibroblasts about the neighbour or about position in the lesion?
 
-**Proposed registration, 27 December 2026.** Home · Dossier · Literature.
+**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A38.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
 
 **Hypothesis and biology.** In fibrotic human lung, AT2 nuclei nearer a CTHRC1-positive
 fibroblast carry lower surfactant RNA. That association may reflect something about the
@@ -1928,7 +1930,7 @@ effect. Registration does not supply scientific acceptance or experimental readi
 
 ### A39. Does Becn1 targeting shift the same alveolar cells toward a gastric programme, or does the well hold two populations?
 
-**Proposed registration, 27 December 2026.** Home · Dossier · Literature.
+**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A39.md) · [Paper package](Research%20Article/gate2_N2_nabhan_2026/README.md).
 
 **Hypothesis and biology.** *Becn1* targeting in the alveolosphere screen produces the
 largest gastric-marker response outside the *Nkx2-1* comparison. Either edited alveolar cells
@@ -1976,7 +1978,7 @@ not supply scientific acceptance or experimental readiness.
 
 ### A40. Does MARCO report cargo handling separately from the TIM-4 identity programme in a cavity macrophage?
 
-**Proposed registration, 27 December 2026.** Home · Dossier · Literature.
+**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A40.md) · [Paper package](Research%20Article/gate3_2R_B2_pestal_2025/README.md).
 
 **Hypothesis and biology.** MARCO and TIM-4 are read together as a clearance-receptor
 signature of the large cavity macrophage. They may instead report different things: TIM-4
@@ -2025,7 +2027,7 @@ Registration does not supply scientific acceptance or experimental readiness.
 
 ### A41. Do KLF4 and C/EBPβ act at common elements near Perp and Cpne5 while Car4 changes by another route?
 
-**Proposed registration, 27 December 2026.** Home · Dossier · Literature.
+**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A41.md) · [Paper package](Research%20Article/gate3_2R_B2_pestal_2025/README.md).
 
 **Hypothesis and biology.** Pestal proposed that KLF4 might act upstream of C/EBPβ in
 alveolar macrophage identity. A weak genome-wide correspondence with a handful of strongly
@@ -2064,3 +2066,166 @@ nesting at E18 are unknown. Differences in surviving cells can affect all these 
 Alternative promoters, distal regulation and isoform usage sit outside the ±2 kb windows used.
 A shared local peak does not establish cooperation, and the absence of one does not exclude
 regulation. Registration does not supply scientific acceptance or experimental readiness.
+
+---
+
+<a id="a42"></a>
+
+### A42. Does the lung difference after myeloid transfer come from less injury or from more complete repair?
+
+**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A42.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
+
+**Hypothesis and biology.** Aged myeloid cells transferred into a young host leave that
+host's lung with a smaller alveolar area and the host with lower endurance, while T cells from
+the same preparation do neither. A smaller alveolar area at one late time fits two different
+histories: the lung was damaged more, or it was damaged comparably and rebuilt less. The rival
+accounts are greater initial injury with intact repair, a measurement difference in fixation,
+inflation or section plane, and a composition difference between the transferred preparations
+rather than the lineage itself. This is a question about which step of the sequence the
+architecture reports, not a claim that repair is where the lineage acts.
+
+**Current evidence.** In the Mu Phase 1 lung comparison, relative alveolar size after myeloid
+transfer is 0.567 of control (single-value omission 0.543–0.585) against 0.982 after T-cell
+transfer (0.929–1.022, crossing one). The ratio of the two within-lineage ratios is 0.578
+(0.553–0.610), assuming multiplicative normalisation within each lineage. The matched endurance
+differences are +26.58 and +1.32 minutes, a +25.26-minute interaction, and distance also favours
+the myeloid contrast (+361.53 against +33.96 m). Inverted-screen latency rose in *both* arms
+(+39.81 against +23.71 s), so the pattern is specific to these two endpoints rather than a
+general difference in recipient condition. Two separate lung comparisons give 0.683 after
+marrow transplantation and ageing (Fig. 3j) and 0.466 after mixed splenocyte transfer (Fig. 6j),
+with different follow-up and source populations. The package's own words: "Neither endpoint
+locates the effect in epithelial repair."
+
+**Contribution and overlap.** A32 is the closest existing entry: it shares the mouse lung and
+asks whether a source-restricted myeloid change alters matrix production and mature epithelial
+recovery differently, but its manipulation is one myeloid effector in bleomycin, not transferred
+marrow output, and it does not ask which step of the injury-and-repair sequence a late endpoint
+reports. A37 asks a recovery-timetable question about the resident fibroblast compartment in a
+different injury model. No question in A0–A41 concerns transfer of aged immune cells into a
+young host.
+
+**Next comparison.** Myeloid and T-cell preparations transferred into matched young hosts, with
+lung injury measured at an early time point and again across a recovery course under one
+fixation and inflation protocol, lineage-traced mature alveolar epithelial output counted, and
+endurance recorded in the same animals so the two endpoints can be paired within a recipient.
+Independent recipients are the units, with each preparation characterised for composition.
+
+**Boundary.** Every value is group-level, from an endpoint measurement at a single late time,
+and the lung and endurance readouts are never joined within an animal. The workbook does not
+establish a common normalisation denominator or how fields were combined, which is why the
+comparison is made between within-lineage ratios. The three lung comparisons differ in
+follow-up, source population and sample size and are not interchangeable. Omission ranges
+describe sensitivity to single displayed values, not sampling uncertainty. Nothing here measures
+epithelial turnover. Registration does not supply scientific acceptance or experimental
+readiness.
+
+---
+
+<a id="a43"></a>
+
+### A43. Does the promoter state at *Ccl2*, *Rela* and *Stat3* outlast SIRT3 expression?
+
+**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A43.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
+
+**Hypothesis and biology.** Restoring SIRT3 in aged blood stem cells moves the chromatin state
+at inflammatory promoters. A moved state while the enzyme is present is a response to the
+enzyme; whether any of it remains once expression returns to baseline is what decides whether
+these promoters carry a memory of the exposure or only report the current signal. The rivals
+are that the state tracks current expression and reverts, that the three surviving loci are
+simply the least variable rather than the most durable, and that differences in the cells
+recovered under each condition produce a rank difference with no cell changing. The value of
+this card is that it narrows the persistence question from inflammatory promoters in general to
+three named loci.
+
+**Current evidence.** All 16 deposited mm10 tracks from aged blood stem cells were processed:
+accessibility 3 + 3 libraries, H3K18la 2 + 2, H3K4me3 3 + 3. Signal was averaged in a 2 kb
+window at the transcription start site, ranked within each library and compared between groups,
+with 16 prespecified inflammatory genes each matched to five background promoters of similar
+control rank in all three assays; the panel was fixed before promoter signals were viewed. Of
+the 16, 14 agree across both histone marks, 5 keep their signs under single-library omission,
+and 3 hold one direction across both marks *and* accessibility through every single-library
+omission: *Ccl2* higher, *Rela* and *Stat3* lower. Seven ranked higher and two lower across all
+three assays before the omission test. At *Il6* both histone ranks fell while accessibility
+rose, and the H3K4me3 direction there also depended on scaling. The matched background gives 3
+of 80 under the same rule. Serial transplantation tests durability only during continued
+expression.
+
+**Contribution and overlap.** A3 is the closest existing entry and asks whether prior lung
+injury leaves a macrophage programme beyond normal ageing. The difference is the cell and the
+test: A3 compares injured and uninjured animals at a late time in a tissue macrophage
+population, while this asks whether a chromatin state at three named promoters survives the
+withdrawal of the signal that set it, in a sorted stem-cell population. A44 shares the stem-cell
+compartment but concerns a different animal: A43 asks whether the donor cell's own state
+outlasts its driver, A44 whether an exposure writes anything into a previously unexposed host.
+No question in A0–A41 concerns blood stem cells or chromatin persistence after withdrawal.
+
+**Next comparison.** SIRT3 expression restored, then withdrawn for a defined interval with the
+inflammatory environment held comparable, and accessibility and both histone marks measured at
+the three loci and their matched background promoters in sorted stem cells, with calibrated
+occupancy and reported cell counts; paired with a matched second challenge of identified
+descendants, so a retained state can be read against a retained response. Independent animals
+are the units.
+
+**Boundary.** The contract asks a narrow question about relative signal within each released
+track, because the compressed reads exceeded available storage: read-level quality control,
+alignment, calibrated occupancy and reconstruction of the original peak enrichment are all open.
+Two H3K18la libraries per group and matching on noisy control ranks limit what the counts
+support, and the H3K4me3 deposit labels its controls WT, with equivalence to the paper's own
+controls unverified. Three of 16 against 3 of 80 is a direction, not a tested enrichment. The
+omission test rewards low variance, so the three survivors may be the steadiest rather than the
+most durable. Nothing here measures transcription, protein activity, or whether one cell carries
+both marks. Registration does not supply scientific acceptance or experimental readiness.
+
+---
+
+<a id="a44"></a>
+
+### A44. Does a transferred exposure leave a trace in the recipient's own marrow?
+
+**Proposed registration, 27 December 2026.** [Dossier](docs/research_dossiers/A44.md) · [Paper package](Research%20Article/gate3_2R_C1_mu_2026/README.md).
+
+**Hypothesis and biology.** Aged cells transferred into a young host change that host's
+inflammatory readouts and its endurance, and blocking IL-1β reduces both. Those measurements
+describe the host while the transferred cells are still present. Whether the episode leaves
+anything in the host's own blood stem cells, after the donor cells have cleared and the
+inflammation has resolved, is a separate question, and the one that would make this a
+transmissible inflammatory history rather than a transient host response. The rivals are
+surviving donor cells sustaining the readouts, a trace that sits in the tissue macrophage
+compartment or the niche rather than in stem cells, and a composition difference between the
+preparations that the lineage label does not name.
+
+**Current evidence.** All final recipients were young wild-type mice. An old rather than young
+source raised the IL-6-high fraction among CD68-positive cells by 18.16 points at week 6 and
+cost 20.70 minutes of endurance at week 2, against a −2.70-minute difference before transfer.
+Anti-IL-1β against IgG with old cells moved the same endpoints by −10.24 points at week 2 and
++18.31 minutes at week 1, and reduced CD68 abundance by 28.00. A T3 rather than Cre source, from
+separate aged chimeras, gave −15.21 points at week 4 and +17.20 minutes at week 4. Cell dose was
+fixed by design. The blockade began *before* transfer and was never crossed with the two donor
+genotypes, so the parallel between the two arms is descriptive and does not establish mediation.
+Donor composition and post-transfer persistence are unresolved for the reported source values.
+The package's own words: host-derived progeny "challenged after donor-cell clearance and
+resolution would be needed to test feedback into recipient marrow."
+
+**Contribution and overlap.** A3 is again the closest existing entry, and the same distinction
+applies: A3 asks about a tissue macrophage population in an animal that was itself injured,
+while this asks whether a previously unexposed host carries anything in its own stem cells after
+an episode that was delivered to it. A43 shares the stem-cell compartment but tests the donor
+cell's own state against withdrawal of its driver, not a host's response to an episode. No
+question in A0–A41 concerns transfer into a naive host, donor clearance or the recipient's
+marrow.
+
+**Next comparison.** Aged and young preparations transferred into matched young hosts, donor
+persistence tracked to clearance, the inflammatory readouts allowed to return to baseline, then
+host stem cells profiled and identified host-derived progeny challenged against the same
+challenge given to unexposed controls, with IL-1β blockade crossed with the two donor genotypes
+in the same design and donor composition reported for each preparation. Independent recipients
+are the units.
+
+**Boundary.** The endpoints come from different weeks and different assays with no
+within-recipient join between inflammatory readouts and physiology, and no randomisation shared
+across the three comparisons. Antibody present before transfer alters engraftment itself, which
+changes exposure rather than only the response to it. The aged stem-cell RNA libraries belong
+upstream and have no individual linkage to recipient physiology. Nothing here measures donor
+persistence, host stem cells, or any descendant of one, so even attributing a week-6 readout to
+a host response rather than to surviving donor cells is open. Registration does not supply
+scientific acceptance or experimental readiness.

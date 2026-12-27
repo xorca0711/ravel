@@ -8,27 +8,19 @@ signals from immune and stromal cells shape the states that alveolar epithelial
 cells enter after injury, and what determines whether those states lead to
 functional repair or persistent remodelling?
 
-The project uses critical reading of primary literature and reanalysis of public
-data to investigate cell identity, signalling and function across tissues and
-experimental contexts. Analyses include single-cell and bulk RNA
+The project reads primary literature critically and reanalyses public data on cell
+identity, signalling and function. Analyses cover single-cell and bulk RNA
 sequencing, RNA–chromatin comparisons, and accessible spatial, imaging,
-perturbation and clonal measurements. Each study retains its own biological
-units, measured endpoints and interpretation limits.
+perturbation and clonal measurements. Each study starts with a published finding
+and a defined comparison, and keeps its own biological units and interpretation
+limits. Mixed and unfavorable results stay in the record.
 
-Each study starts with a published finding and a defined comparison. Positive,
-mixed and unfavorable results can narrow the biological context, reveal a failed
-generalization or identify a measurement needed to answer the next question.
+**Research interests** · What tissues keep after inflammation · epigenetic memory
+and persistent cell states · repair, remodelling and ageing shaped by inflammatory
+history.
 
-**Research interests** · What a tissue keeps after inflammation resolves.
-Epigenetic regulation, inflammatory memory and the persistence of
-injury-associated cell states · how a retained state shapes the next response:
-repair, pathological remodelling, or the decline that accumulates with age ·
-the measurements that would tell those apart.
-
-**Related interests** · Epithelial–immune–stromal crosstalk and spatial niches ·
-metabolic regulation of immune and tissue function · cell fate and lineage
-dynamics. The question began in lung repair after influenza and is not specific
-to one organ.
+**Related interests** · Epithelial–immune–stromal crosstalk · immune and tissue
+metabolism · cell fate and lineage dynamics.
 
 A difference between disease and control is not by itself something retained.
 Where the data allow, the repository separates persistence after recovery from
@@ -38,82 +30,34 @@ ongoing stimulation, shifts in cell composition and clonal selection.
 
 The question started in the lung. In a 2026 undergraduate project on repair after
 influenza, injury-associated epithelial states were still present well after the
-injury, which raised the question of why they remain and how they relate to
-recovery.
+injury. Ravel began that August with public lung atlases and became a reading
+sequence in September. The reading moved the question from which state a cell is in
+to what a tissue keeps once inflammation ends.
 
-Ravel began in August 2026 with the reanalysis of public lung atlases. On 9
-September it became a reading sequence of eleven papers around one question: which
-epithelial and immune-state programmes distinguish productive lung repair from
-persistent dysplastic remodelling after inflammatory injury? The papers were grouped
-into numbered gates. A gate says why a paper is being read. It is not a grade of
-evidence.
-
-The reading followed the question's own order: which states alveolar cells enter,
-then what decides the outcome once they are in them, which brought in niche signals,
-immune and stromal crosstalk, and metabolism. Reading those papers moved the
-question. If a state can persist after the signal that produced it is gone, the
-thing to ask is not which state a cell is in, but what a tissue keeps once
-inflammation ends, and whether RNA returning to baseline means anything has
-returned.
-
-In the order they opened:
-
-- **Gate 1 · Lung injury and repair.** Which states alveolar cells enter after
-  injury, which niche signals guide them, and how new data map to a reference atlas.
-- **Gate 2 · What shapes the outcome.** Split into three branches on 15 September:
-  alveolar states in fibrosis and early tumours (2C), niche signals with human lung
-  and mouse ageing atlases (2N), and metabolism in T cells and lung fibrosis (2W).
-- **Gate 3 · Immune regulation.** In the plan from the start. 3A asks whether a
-  cytokine's protective and inflammatory effects can be separated. 3B asks what
-  keeps regulatory T cells stable and what follows when they change. Paused in
-  September, its papers were analysed from late October. The two lung pilots first
-  meant to open these branches remain unrun.
-- **Gate 4 · One topic at a time.** Opened on 19 November on the question the
-  earlier reading had raised, with epigenetic and inflammatory memory (4M) read
-  across skin, gut and lung rather than in one organ: what a tissue retains after
-  inflammation, and how that changes the response to a later challenge.
-- **Gate 3, second round.** Nine papers added from 26 to 30 November, after Gate 4
-  had opened, and from the same turn: having asked what an epithelium retains, the
-  next question was where else a history is held. They cover macrophage identity,
-  blood stem-cell ageing, heritable gene silencing, and how T and NK cells respond
-  after prolonged stimulation.
-
-The repository was renamed from `scRNA_seq` to Ravel on 7 October 2026
-([migration record](docs/migrations/2026-10-07-ravel/README.md)), when the work was
-no longer one assay but paper-driven reanalysis across tissues and measurement
-types.
+The repository was renamed from `scRNA_seq` on 7 October 2026
+([migration record](docs/migrations/2026-10-07-ravel/README.md)), when the work had
+become paper-driven reanalysis across tissues and measurement types. The
+[article index](Research%20Article/README.md#reading-gates) describes the reading
+gates in the order they opened.
 
 **Where it stands.** The [article index](Research%20Article/README.md) covers
-38 papers, and the [question register](RESEARCH_QUESTIONS.md) holds 42 questions,
-A0–A41. A0–A36 were developed in [RQ_Specified](RQ_Specified/README.md), which
-keeps their homes, dossiers and illustrations. New questions are now developed
-inside the paper packages, beside their results, and registered as package-held:
-[A37–A41](RESEARCH_QUESTIONS.md#package-held-research-questions-a37a41), added on
-27 December from the Nabhan 2026 and Pestal 2025 rounds, keep a dossier and the
-hypothesis hash the register pins, and their evidence stays in those two packages
-rather than in a question home of its own. Each of the five names a measurement
-that does not exist yet.
+38 papers, and the [question register](RESEARCH_QUESTIONS.md) holds 45 questions,
+A0–A44. A0–A36 were developed in [RQ_Specified](RQ_Specified/README.md).
+[A37–A44](RESEARCH_QUESTIONS.md#package-held-research-questions-a37a44) came from the
+Nabhan 2026, Pestal 2025 and Mu 2026 rounds. Their evidence stays in those paper
+packages, where new questions are now developed.
 
-**Recent work.** December's rounds took eight questions on alveolar repair from
-[Nabhan 2026](Research%20Article/gate2_N2_nabhan_2026/README.md), eight on macrophage
-identity from [Pestal 2025](Research%20Article/gate3_2R_B2_pestal_2025/README.md) and
-seven on gene silencing from
-[Divekar 2026](Research%20Article/gate3_2R_N2_divekar_2026/README.md), which was then
-extended to paired skin samples. A fourth round took eight on blood stem-cell ageing
-from [Mu 2026](Research%20Article/gate3_2R_C1_mu_2026/README.md): the lineage
-difference in endurance after myeloid transfer also appeared in lung structure, and
-the donor advantage held through secondary transplantation, while only three of
-sixteen inflammatory promoters kept one direction across both histone marks and
-accessibility through every single-library omission. The withdrawal and recovery
-comparison with identified descendants that would settle persistence has not been
-made. Each package states what is still unmeasured.
-
-Dated work is in [PROGRESS.md](PROGRESS.md), and earlier decisions are in
-[DEVELOPMENT.md](DEVELOPMENT.md).
+**Recent work.** December's rounds covered alveolar repair
+([Nabhan 2026](Research%20Article/gate2_N2_nabhan_2026/README.md)), macrophage
+identity ([Pestal 2025](Research%20Article/gate3_2R_B2_pestal_2025/README.md)), gene
+silencing ([Divekar 2026](Research%20Article/gate3_2R_N2_divekar_2026/README.md)) and
+blood stem-cell ageing
+([Mu 2026](Research%20Article/gate3_2R_C1_mu_2026/README.md)). Each package gives its
+results and what is still unmeasured.
 
 ## Start here
 
-The [confirmed study priorities](RQ_Specified/README.md#working-priorities) carry four of 42 questions forward, leave 22 awaiting data and retire 16 from further analysis of the current material. The five registered on 27 December 2026 each await a measurement that does not exist yet.
+The [confirmed study priorities](RQ_Specified/README.md#working-priorities) carry four of 45 questions forward, leave 25 awaiting data and retire 16 from further analysis of the current material.
 
 | What you need | Where to start |
 |---|---|
@@ -156,68 +100,55 @@ research status remain in the
 
 ## How it works
 
-The research moves through six stages. Findings can revise an earlier question,
-connect previously separate questions or close a branch that the evidence does
-not support.
+Findings can revise an earlier question, connect separate questions or close a
+branch that the evidence does not support.
 
-1. **Read the paper.** Examine its question, design, findings and unresolved issues;
-   identify accessible data and source-specific limitations.
+1. **Read the paper.** Examine its question, design and findings, and identify
+   accessible data and source limitations.
 2. **Reanalyse eligible data.** Reproduce accessible findings and test defined
-   comparisons with appropriate quality control, biological units and sensitivity checks.
+   comparisons with suitable quality control, biological units and sensitivity checks.
 3. **Develop a research question.** Connect published findings and repository
-   observations through the [literature workflow](docs/governance/LITERATURE_WORKFLOW.md).
-   State the remaining gap, informative comparison and interpretation limit.
-4. **Investigate the question.** Develop its plan in the
+   observations through the [literature workflow](docs/governance/LITERATURE_WORKFLOW.md),
+   and state the remaining gap.
+4. **Investigate the question.** Plan it in the
    [paper package](Research%20Article/README.md) it came from, qualify inputs, and
-   freeze a versioned contract before running a new analysis. Retain prior outcome
-   exposure and all results.
-5. **Connect the evidence.** Assess recurring phenotypes, complementary measurements
-   and differences across studies. Check shared samples and gene sets before
-   interpreting agreement as independent replication or biological convergence.
+   freeze a versioned contract before a new analysis. Retain prior outcome exposure
+   and all results.
+5. **Connect the evidence.** Compare phenotypes and measurements across studies.
+   Check shared samples and gene sets before treating agreement as independent
+   replication.
 6. **Evaluate what changed.** Decide whether the evidence narrows an explanation,
    supports a description or prediction, limits generalization, or leaves the
-   comparison unresolved. For confirmatory testing, define predictions and
-   contrary outcomes in advance. Comparisons requiring new experiments remain
-   proposed, with the missing measurements stated.
+   comparison unresolved. Comparisons that need new experiments stay proposed, with
+   the missing measurements stated.
 
-Different questions are at different stages. Completing an analysis can resolve a
-measurement or data limitation while leaving the biological hypothesis open. The
-[research architecture](docs/RESEARCH_ARCHITECTURE.md) explains the evidence layers,
-while [current project state](PROGRESS.md), the [question homes](RQ_Specified/README.md)
-and [article reports](Research%20Article/README.md) locate active dependencies.
-The [older remaining-work ledger](docs/history/planning/REMAINING_WORK.md)
-preserves dated grounding and package decisions.
+Completing an analysis can resolve a data limitation while the biological hypothesis
+stays open. The [research architecture](docs/RESEARCH_ARCHITECTURE.md) explains the
+evidence layers. The
+[older remaining-work ledger](docs/history/planning/REMAINING_WORK.md) preserves dated
+package decisions.
 
 ## How the research is organized
 
 Paper packages own source context, study-specific analyses and new question work.
-The canonical question register owns stable A-series identities. The
-[RQ_Specified](RQ_Specified/README.md) workspaces and
-[dossiers](docs/research_dossiers/README.md) hold the evidence and proposed tests
-developed for those questions.
-The research registry locates prospective contracts, execution receipts and
-versioned outputs. Registration or successful execution does not imply scientific
-acceptance; dated reports preserve earlier results and corrections.
+The question register owns stable A-series identities, and
+[dossiers](docs/research_dossiers/README.md) hold the argument and proposed tests.
+The research registry locates contracts, execution receipts and versioned outputs.
+Registration or successful execution does not imply scientific acceptance.
 
 ## Datasets
 
-The [single public-source register](docs/DATASETS.md) lists sources used in
-analyses, inspected or rejected for particular comparisons, pending qualification,
-and retained as search leads or references. Each entry links its decision and
-source evidence. Parent accessions and reused cohorts do not become independent
-replication.
-
-The same page links dated local-directory/file inventories. Local raw caches
-are ignored and are not supplied by a fresh clone. Source use, accession mentions
-and files present on one machine are distinct records.
+The [single public-source register](docs/DATASETS.md) lists sources that were used,
+inspected, rejected, pending or kept as references, each linked to its decision and
+evidence. Reused cohorts do not become independent replication. Local raw caches are
+ignored and are not supplied by a fresh clone.
 
 ## Try it yourself
 
-Use a clone with full Git history and Python 3.12. The first command restores
-the archived Choi outputs and verifies their hashes. The checks do not require
-the original raw datasets. See the [verification guide](REPRODUCIBILITY.md)
-for a [reading-only checkout](REPRODUCIBILITY.md#documentation-only-checkout)
-or verification with a local archive.
+Use a clone with full Git history and Python 3.12. The first command restores the
+archived Choi outputs and verifies their hashes. The original raw datasets are not
+required. A [reading-only checkout](REPRODUCIBILITY.md#documentation-only-checkout)
+is also available.
 
 ```bash
 python analysis/scripts/restore_published_outputs.py
@@ -225,11 +156,10 @@ python analysis/scripts/validate_repository.py
 python -m unittest discover -s analysis/tests -q
 ```
 
-These checks cover artifact consistency and selected numerical contracts;
-they do not reproduce every scientific result. Scientific reruns require the
-inputs, dependencies and run-specific instructions in
-[REPRODUCIBILITY.md](REPRODUCIBILITY.md). Completed evidence directories should
-be preserved when running a new version.
+These checks cover artifact consistency and selected numerical contracts, not every
+scientific result. Scientific reruns need the inputs and run-specific instructions in
+[REPRODUCIBILITY.md](REPRODUCIBILITY.md). Preserve completed evidence directories when
+running a new version.
 
 ## Repository map
 
@@ -249,18 +179,16 @@ AI_CONTEXT.md               working context for agents
 ```
 
 The [structure contract](docs/guides/REPOSITORY_STRUCTURE.md) defines ownership and
-identifier scope. [References](REFERENCES.md) and study reports provide source
-citations. [DEVELOPMENT.md](DEVELOPMENT.md) records AI assistance, responsibility
-and rejected or revised proposals.
+identifier scope. [References](REFERENCES.md) and study reports give source citations.
+[DEVELOPMENT.md](DEVELOPMENT.md) records AI assistance, responsibility and rejected or
+revised proposals.
 
 ## Still open
 
-Open requirements differ by question: independent biological replication,
-linked early/later measurements, qualified source metadata or a direct functional
-endpoint. Some repair comparisons lack a common functional outcome. Age,
-genotype, processing and cell mixtures can remain alternative explanations.
-Molecular scores alone do not establish fate or causality. Negative results,
-stopped branches and corrections remain part of the evidence record.
+Open requirements differ by question: independent replication, linked early and later
+measurements, qualified source metadata or a direct functional endpoint. Age,
+genotype, processing and cell mixtures can remain alternative explanations. Molecular
+scores alone do not establish fate or causality.
 
 ## Licence
 

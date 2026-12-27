@@ -1,5 +1,24 @@
 # Current project state
 
+## 2026-12-27 — Package-held questions A42–A44
+
+Three questions from the December Mu 2026 round are
+[registered](RESEARCH_QUESTIONS.md#package-held-research-questions-a37a44) as package-held
+entries, bringing the register to 45 questions, A0–A44: A42 asks whether the lung difference
+after myeloid transfer comes from less injury or poorer repair, A43 whether the promoter state
+at *Ccl2*, *Rela* and *Stat3* outlasts SIRT3 expression, and A44 whether a transferred exposure
+leaves a trace in the recipient's own marrow. Their evidence stays in the Mu 2026 package, so
+each keeps a dossier and its hypothesis hash but carries no question home, literature file or
+illustration. A43 and A44 both sit next to A3 and are worded to stay apart from it and from
+each other: A3 concerns a tissue macrophage population in an animal that was itself injured,
+A43 a sorted stem-cell state against withdrawal of its driver, A44 a previously unexposed host.
+No question in A0–A41 concerns blood stem cells. Five further candidates from the same round
+were screened out, the clone-selection question because the marrow difference falls from −0.533
+to −0.317 once sequencing depth is balanced. The five A37–A41 status lines, which read
+"Home · Dossier · Literature" with no links for entries that have neither a home nor a
+literature file, now link to the dossier and the package. Registration is not acceptance, and
+all three await a measurement that does not exist yet.
+
 ## 2026-12-27 — Project history in the root README
 
 The [root README](README.md#how-the-project-developed) now explains how the reading
@@ -72,7 +91,7 @@ The GitHub connector verified merged PR #204 at 2435aa29. CLI DNS failure left o
 ## 2026-12-27 — Package-held questions A37–A41
 
 Five questions from the December Nabhan 2026 and Pestal 2025 rounds are
-[registered](RESEARCH_QUESTIONS.md#package-held-research-questions-a37a41) as the first
+[registered](RESEARCH_QUESTIONS.md#package-held-research-questions-a37a44) as the first
 package-held entries: A37 resident fibroblast recovery, A38 proximity against lesion
 position, A39 the Becn1 gastric response, A40 MARCO against TIM-4, A41 KLF4 and C/EBPβ at
 shared elements. Their evidence stays in the paper package that produced it, so each keeps a
