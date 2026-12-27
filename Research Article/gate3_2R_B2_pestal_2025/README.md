@@ -11,7 +11,7 @@ Eight reading questions guided eight exploratory analyses. **The same apparent l
 | [1 · Clearance](#q1--clearance-after-maturation) | *Marco* and *Timd4* diverge across Gata6 loss and culture. Both fall under receptor blockade. |
 | [2 · Developmental routes](#q2--which-cavity-route) | The surviving populations still need separate fate tests. |
 | [3 · Competition](#q3--competition-or-redistribution) | Expression in recovered cells cannot locate the missing donors. |
-| [4 · PU.1](#q4--where-could-pu1-and-klf2-cooperate) | The distal overlap difference shrinks with accessibility matching and depends on which sites remain. |
+| [4 · PU.1](#q4--where-could-pu1-and-klf2-cooperate) | The distal overlap difference depends on which sites meet the accessibility criteria. |
 | [5 · Retinoids](#q5--initiation-or-reinforcement) | Established cells respond to retinoids. The precursor arrays cannot resolve the onset of *Gata6* expression. |
 | [6 · Compensation](#q6--can-klf2-substitute-for-klf4) | Donor origin predicts opposite *Klf2* directions in two early injury comparisons. |
 | [7 · Regulatory order](#q7--one-lung-pathway-or-partial-convergence) | Three shared changes appear before birth under Cebpb loss. Adult binding support differs by gene. |
@@ -71,7 +71,9 @@ The Phase 7 *Marco* increase illustrates why the remaining cells can look distin
 
 **Original question.** [Gosselin et al. (2014), Fig. 4C](https://pubmed.ncbi.nlm.nih.gov/25480297/) found KLF motifs at PU.1 sites. Pestal Fig. 4B found ETS motifs at KLF2 sites. Does PU.1 prepare these regions for KLF2, or does KLF2 help maintain PU.1 occupancy?
 
-Phase 3 moved from sequence motifs to **occupied genomic positions**. Of 5,018 matched pairs, 28.3% of KLF2-centered windows intersected a PU.1 peak versus 22.7% of controls. The difference was 10.5 percentage points at least 2 kb from a transcription start site (TSS) and 2.9 points closer to a TSS. Requiring both windows to fit inside a marked domain left the distal difference at 9.1 points. This excess has not been shown to survive accessibility matching; see [Phase 5](EXTENSION_RESULTS.md#phase-5--how-much-pu1-overlap-survives-accessibility-matching).
+Phase 3 moved from sequence motifs to **occupied genomic positions**. Of 5,018 matched pairs, 28.3% of KLF2-centered windows intersected a PU.1 peak versus 22.7% of controls. The difference was 2.9 percentage points within 2 kb of a transcription start site. At least 2 kb away, it was +10.49 points across 1,792 pairs. Requiring both windows to fit inside a marked domain gave a distal difference of 9.1 points.
+
+In [Phase 5](EXTENSION_RESULTS.md#phase-5--how-much-pu1-overlap-survives-accessibility-matching), requiring positive ATAC signal on both sides in both Lavin tracks left 1,072 pairs (+4.29 points). Requiring signals within twofold in each track left 136 pairs (+2.94 points). These filters select different sites and leave too few closely matched pairs to distinguish a small excess from zero. Whether the difference persists at similar accessibility remains unresolved.
 
 ![Figure 3. Matched PU.1 overlap by distance and chromatin marks](../../analysis/research/runs/pestal_dialogue_phase3_v1/occupancy.png)
 
@@ -94,7 +96,7 @@ flowchart LR
 
 ![Figure 7. PU.1 overlap after matching resting ATAC peaks](../../analysis/research/runs/pestal_dialogue_phase5_v1/accessibility.png)
 
-A second check used the same 200 bp windows in two Lavin ATAC tracks because those 35 pairs might be unusual. Within a twofold signal ratio, **136 distal pairs** remained and the difference was +2.94 points. With closer matching it was zero in 37 pairs. Only eight pairs passed the Tang and twofold Lavin filters. Shared accessibility is a stronger explanation than it looked in Phase 3. The small reversal alone gives little reason to infer antagonism. [Peak counts](../../analysis/research/runs/pestal_dialogue_phase5_v1/retention.tsv) · [Track sensitivity](../../analysis/research/runs/pestal_dialogue_phase5b_v1/sensitivity.tsv)
+A second check used the same 200 bp windows in two Lavin ATAC tracks because those 35 pairs might be unusual. Within a twofold signal ratio, **136 distal pairs** remained and the difference was +2.94 points. With closer matching it was zero in 37 pairs. Only eight pairs passed the Tang and twofold Lavin filters. We cannot tell how much of the original difference reflects shared accessibility and how much reflects the selection of sites. The small reversal alone gives little reason to infer antagonism. [Peak counts](../../analysis/research/runs/pestal_dialogue_phase5_v1/retention.tsv) · [Track sensitivity](../../analysis/research/runs/pestal_dialogue_phase5b_v1/sensitivity.tsv)
 
 ![Figure 8. PU.1 overlap using exact-window ATAC signal](../../analysis/research/runs/pestal_dialogue_phase5b_v1/tracks.png)
 

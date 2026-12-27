@@ -3,3 +3,6 @@
 "research_reviews/2026-11-03-full-priority-screening/A12_TARGET_SOURCE_REVIEW.md" text eol=lf
 "research_reviews/2026-11-03-full-priority-screening/A27_TARGET_SOURCE_REVIEW.md" text eol=lf
 "research_reviews/2026-11-03-full-priority-screening/A9_TARGET_SOURCE_REVIEW.md" text eol=lf
+
+# Preserve archived CRLF bytes while checking for trailing spaces and tabs.
+NEGATIVE_RESULTS.md whitespace=cr-at-eol

@@ -1,5 +1,25 @@
 # Current project state
 
+## 2026-12-27 — Independent review of the restructuring
+
+The [question matrix and arithmetic checks](docs/audits/2026-12-26-repository-review/README.md#numerical-evidence)
+now accompany the audit. All 45 calculations matched. Five scripts read large
+files, including one that also writes its own input. The 26 files with no
+downstream use found remain available. A script writing a similarly named
+PDF elsewhere had been counted as a consumer.
+
+[Pestal](Research%20Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md)
+now gives both RNA direction counts by reference and the changing pair counts
+in the PU.1 comparison. The [p-value review](docs/audits/2026-12-27-pvalue-labels/README.md#independent-comparison-with-the-retained-results)
+distinguishes checked sources from text comparisons. All 342 claim records
+retain their prior status. The 26 whitespace warnings came from stored CRLF
+in three files. Local attributes preserve their bytes.
+
+Next, review the corrections against main before integration. Questions and
+session assistance remain separate review items. No source analysis, claim
+decision or GitHub setting changed. The outstanding private series and
+unavailable intervals remain unresolved.
+
 ## 2026-12-26 — Documentation and evidence review
 
 [Audit and scope](docs/audits/2026-12-26-repository-review/README.md) · [Source register](docs/DATASETS.md#article-source-updates) · [Numerical checks](docs/methods/NUMERICAL_REVIEW.md) · [Reading checkout](REPRODUCIBILITY.md#documentation-only-checkout)
@@ -28,8 +48,7 @@ Still open: the question labels, the reasoning-skill section and the Stop hook.
 P-values on results pages linked from the README, and in the study reports those
 pages link to, now say whether they are nominal or adjusted. The
 [record](docs/audits/2026-12-27-pvalue-labels/README.md) lists the hash-bound reports
-that could not be edited. Intervals for effects that lack them remain open. The tables behind the numerical review of the
-questions are not in the repository and need to be added or marked unverified.
+that could not be edited. Intervals for effects that lack them remain open. The numerical review tables were missing at this checkpoint.
 
 ## 2026-12-26 — Divekar skin extension, Phases 8A–C
 

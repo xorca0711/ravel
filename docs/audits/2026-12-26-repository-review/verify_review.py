@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Recompute the RNA reference and storage figures quoted in this audit.
+"""Verify the RNA reference, storage inventory and numerical review tables.
 
-Reads committed files only and uses the standard library. It re-derives saved
-values; it runs no analysis and changes no result. Without --write it compares
-the recomputed tables with the committed ones and exits 1 on a difference.
+Use tracked sources in the working tree and blob sizes from HEAD. The default
+check compares retained values without writing files or running any pipeline.
 """
 from __future__ import annotations
 
@@ -17,6 +16,8 @@ import statistics
 import subprocess
 import sys
 
+from recheck_selected_results import verify as verify_arithmetic
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 RUN = "analysis/research/runs/pestal_dialogue_phase2_v2/origin_reference.tsv"
@@ -24,19 +25,19 @@ KO, WT = ("KOAM1", "KOAM2"), ("WTAM1", "WTAM2")
 LARGE = 5_000_000
 
 # Uses that receipts cannot show: a script builds the path in pieces, or an older
-# analysis recorded its inputs elsewhere. Found by reading; the check below only
-# confirms that each cited file still names the table.
+# analysis recorded its inputs elsewhere. Script witnesses below distinguish
+# actual read calls from references to the file's creation.
 NAMED_USES = {
     "Research Article/gate2_C2_england_2025/trials/continuation/EN6/simulation_ccdf.csv":
         ("script_reads", "Research Article/gate2_C2_england_2025/scripts/verify_continuation.py"),
     "analysis/research/runs/sx10_description_v1/all_gene_primary.csv":
         ("script_reads", "Research Article/gate3_07_saxton_2021_il10/scripts/verify_v1.py"),
     "archive/portfolio_2026-08/lung_scrna_portfolio_thesis_context.pdf":
-        ("script_writes", "archive/portfolio_2026-08/09_write_portfolio_pdf.py"),
+        ("own_record", "archive/portfolio_2026-08/09_write_portfolio_pdf.py"),
     "RQ_Specified/A1_transitional_epithelial_state_distinction/tables/cd44_closure/all_gene_effects.tsv":
         ("script_reads", "RQ_Specified/A1_transitional_epithelial_state_distinction/scripts/31_verify_and_render_closure.py"),
     "Research Article/gate2_N1_nabhan_2023/branch_analysis/trials/extension_v1/tables/mouse_context_summary.tsv":
-        ("script_writes", "Research Article/gate2_N1_nabhan_2023/branch_analysis/scripts/03_mouse_context.py"),
+        ("own_record", "Research Article/gate2_N1_nabhan_2023/branch_analysis/scripts/03_mouse_context.py"),
     "Research Article/ungated_murthy_2022/GSE178360/tables/cell_metadata.csv":
         ("script_reads", "analysis/scripts/run_scrna_analysis.py"),
     "analysis/research/runs/wp_human_signature_transfer_v3/cell_scores.csv.gz":
@@ -52,6 +53,41 @@ NAMED_USES = {
     "docs/research_reviews/2026-11-03-tool-assisted-screening-review/prerequisites/A5_SELECTED_ANNOTATIONS_V2.json":
         ("run", "analysis/research/runs/A5_feature_context_display_v1_20261104/receipt.json"),
 }
+
+
+# The cited excerpts are checked verbatim. These are manual path resolutions,
+# not a general parser for Python I/O or a proof that no other reader exists.
+SCRIPT_EVIDENCE = {
+    "simulation_ccdf.csv": ("pd.read_csv(T / 'EN6/simulation_ccdf.csv')",),
+    "all_gene_primary.csv": ("read(RUN/'all_gene_primary.csv')",),
+    "all_gene_effects.tsv": ("pd.read_csv(table/'all_gene_effects.tsv',",),
+    "cell_metadata.csv": (
+        'final_obs = dirs["tables"] / "cell_metadata.csv"',
+        'pd.read_csv(final_obs, index_col=0)',
+        'meta.to_csv(dirs["tables"] / "cell_metadata.csv",',
+    ),
+    "cell_scores.csv.gz": ("pd.read_csv(r4/'cell_scores.csv.gz')",),
+    "mouse_context_summary.tsv": ("write(pd.concat(summaries),'mouse_context_summary.tsv')",),
+    "lung_scrna_portfolio_thesis_context.pdf": (
+        'OUT = ROOT / "output" / "pdf" / "lung_scrna_portfolio_thesis_context.pdf"',
+        'PortfolioDoc(OUT)',
+    ),
+}
+NOTES = {
+    "cell_metadata.csv": "Same pipeline reads and writes metadata. No separate consumer found.",
+    "mouse_context_summary.tsv": "Writer only.",
+    "lung_scrna_portfolio_thesis_context.pdf": "Writer targets output/pdf, not this archived copy.",
+}
+
+
+def script_evidence(path: str, evidence: str, text: str) -> str:
+    name = Path(path).name
+    locators = []
+    for excerpt in SCRIPT_EVIDENCE[name]:
+        if text.count(excerpt) != 1:
+            raise ValueError(f"Review {evidence}: cannot locate {excerpt!r} uniquely")
+        locators.append(str(text.count("\n", 0, text.index(excerpt)) + 1))
+    return f"{evidence}:{','.join(locators)} " + NOTES.get(name, "Read call.")
 
 
 def tsv(rows: list[dict]) -> str:
@@ -125,6 +161,8 @@ def storage() -> list[dict]:
             text = (ROOT / evidence).read_text(encoding="utf-8", errors="replace")
             if Path(path).name not in text:
                 raise SystemExit(f"{evidence} does not name {Path(path).name}")
+            if use in ("script_reads", "own_record"):
+                evidence = script_evidence(path, evidence, text)
         else:
             use, evidence = "own_record", "-"
         rows.append(dict(bytes=size, use=use, path=path, evidence=evidence))
@@ -133,7 +171,7 @@ def storage() -> list[dict]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--write", action="store_true", help="replace the committed tables")
+    parser.add_argument("--write", action="store_true", help="regenerate the RNA and storage TSVs only")
     args = parser.parse_args()
     stores = storage()
     failed = False
@@ -144,9 +182,10 @@ def main() -> int:
         same = target.is_file() and target.read_text(encoding="utf-8") == text
         failed |= not same
         print(f"{name}: {'matches' if same else 'DIFFERS'} ({len(rows)} rows)")
-    for use in ("run", "script_reads", "script_writes", "own_record"):
+    for use in ("run", "script_reads", "own_record"):
         sizes = [r["bytes"] for r in stores if r["use"] == use]
         print(f"  {use}: {len(sizes)} files, {sum(sizes) / 1e6:.0f} MB")
+    verify_arithmetic()
     return int(failed)
 
 

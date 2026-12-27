@@ -130,6 +130,52 @@ evidence index, so it was not edited. Read these values as nominal.
 The other hash-bound reports in this pass quote adjusted values, values already
 called nominal, or the authors' values.
 
+## Independent comparison with the retained results
+
+The review compared the edits in `c2d9e1e0` and `f2ce2257` with their parents.
+The 149 new labels count quotations, including repetitions of the same result.
+The comparison against source values covered the first 28, all 14 further A15
+quotations and the three A29 programme values. The other 104 received a check
+for changes to numbers in the edited text. Their individual test families
+were outside this second inspection.
+
+**A15.** The [freeze](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/config/a15_rival2_freeze_v3.json)
+names two panels, the omnibus distance and the engagement control in one
+decision family. It specifies BH for per-gene results only. The reported
+panel values are nominal two-sided exact tests. The omnibus p uses the upper
+tail of a distance, which has no biological direction.
+
+- The [original run](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/tables/rival2/stage3_execute_run.json)
+  contains the standardized and unstandardized panels, the two omnibus
+  measures, the handling and injury comparisons and the original normalization
+  sensitivity. The last pair (0.342857, 0.885714) occurs in the erratum
+  as a withdrawn calculation.
+- The [corrected sensitivity](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/tables/rival2_normalization_correction_v1/correction_run.json)
+  gives 0.685714 and 0.885714. The corrected and withdrawn identity values
+  happen to coincide. Both versions matched their respective records.
+- The 28 quotations comprise 11 in the claim register, three in the question
+  register, four on the question page, two in the dossier and eight in the
+  erratum. Only the prespecified endpoints belong to the decision family.
+
+**Other comparisons.** In A11 the [primary and secondary table](../../../RQ_Specified/A11_lesion_programme_addition/tables/test_v2/inference.tsv)
+separates the primary exact test from the three BH-adjusted secondary tests.
+The four-donor [diagnostic](../../../RQ_Specified/A11_lesion_programme_addition/tables/acute_injury_gse198864/diagnostics/gene_level_diagnostic.json)
+records the exact p of 0.125 even though the planned interval was unavailable.
+The [identity restriction](../../../RQ_Specified/A11_lesion_programme_addition/tables/acute_injury_gse198864/concordant_identity/inference_concordant.tsv)
+leaves three donors (0.25). In A1 the [regional interaction](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/tables/regulatory_fate/ap1_region_interaction.tsv)
+has two extreme allocations out of 20. The A2, E2, [E6](../../../Research%20Article/gate2_05_cardoso_2026/trials/e6_donor_level_axis_coupling/e6_correlations.csv),
+D7 and G1 values agree with the tables cited here and above. A29 uses the
+expression-matched null column in the [programme table](../../../analysis/research/runs/wp_e3_global_shift_v1/programme_shift.csv).
+For *SESN2* in Th17n.Div.1.EGCG, the gene table gives +1.619535 before
+centering, +1.527738 after centering and an adjusted p of 0.0004079.
+
+**Claim preservation.** Comparing the [manifest](../../../analysis/claims/manifest.json)
+at `215b199d` and `f2ce2257` found identical IDs, status, review state,
+limitations and numerical bindings for all 342 claims. Eleven observation
+texts and the source hash changed. Added numbers in those texts identify
+the 200 permutations in C103 and zero of 500 draws in C158. No estimate
+or claim grade changed. The repaired *SESN2* quotation is in the dossier.
+
 ## Not covered
 
 - Pages further away than two links from the main README.

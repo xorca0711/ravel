@@ -163,3 +163,6 @@
 "gate4M_05_arozamena_2026/RNA_RESULTS.md" text eol=lf
 "gate4M_05_arozamena_2026/RQ_CONNECTIONS.md" text eol=lf
 "gate4M_05_arozamena_2026/SOURCE_QUALIFICATION.md" text eol=lf
+
+# Preserve archived CRLF bytes while checking for trailing spaces and tabs.
+gate2_W2_wagner_Th17_PGAM/REPRODUCTION_SCOPE.md whitespace=cr-at-eol

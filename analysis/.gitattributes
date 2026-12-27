@@ -14,3 +14,6 @@
 "cut_fill_20261103/a5_source_v1.json" text eol=lf
 "cut_fill_20261103/a5_source_v1.py" text eol=lf
 "cut_fill_20261103/render_results_v1.py" text eol=lf
+
+# Preserve archived CRLF bytes while checking for trailing spaces and tabs.
+claims/manifest.json whitespace=cr-at-eol
