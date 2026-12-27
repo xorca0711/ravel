@@ -638,6 +638,36 @@
         "Research Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md",
         "Research Article/gate3_2R_B2_pestal_2025/DIALOGUE_RESULTS.md"
       ]
+    },
+    {
+      "id": "A42",
+      "card": "RESEARCH_QUESTIONS.md#a42",
+      "dossier": "docs/research_dossiers/A42.md",
+      "evidence": [
+        "Research Article/gate3_2R_C1_mu_2026/README.md",
+        "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md",
+        "Research Article/gate3_2R_C1_mu_2026/RESULTS.md"
+      ]
+    },
+    {
+      "id": "A43",
+      "card": "RESEARCH_QUESTIONS.md#a43",
+      "dossier": "docs/research_dossiers/A43.md",
+      "evidence": [
+        "Research Article/gate3_2R_C1_mu_2026/README.md",
+        "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md",
+        "Research Article/gate3_2R_C1_mu_2026/CLOSEOUT.md"
+      ]
+    },
+    {
+      "id": "A44",
+      "card": "RESEARCH_QUESTIONS.md#a44",
+      "dossier": "docs/research_dossiers/A44.md",
+      "evidence": [
+        "Research Article/gate3_2R_C1_mu_2026/README.md",
+        "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md",
+        "Research Article/gate3_2R_C1_mu_2026/CLOSEOUT.md"
+      ]
     }
   ],
   "article_candidates": [
@@ -2770,6 +2800,30 @@
       "kind": "package_held",
       "source_revision": "16ce49e7ea9518402b8dcb7927aefe87b7e22066",
       "hypothesis_sha256": "a200a51c03d71bd0568f8381da126ed9a31985a4312aa7747b9e78cb9ec51545"
+    },
+    {
+      "question": "A42",
+      "context": "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md",
+      "entrypoint": "Research Article/gate3_2R_C1_mu_2026/README.md",
+      "kind": "package_held",
+      "source_revision": "af23b76cae6e2db846368cdc7dc286e2bf6b9af4",
+      "hypothesis_sha256": "d599ef70719b3f3fa61b47a0d8278245fc3fc0d9b35e3af1a2094df39db5b696"
+    },
+    {
+      "question": "A43",
+      "context": "Research Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md",
+      "entrypoint": "Research Article/gate3_2R_C1_mu_2026/README.md",
+      "kind": "package_held",
+      "source_revision": "af23b76cae6e2db846368cdc7dc286e2bf6b9af4",
+      "hypothesis_sha256": "5738e8f3f1660172bd07ad70816a7bb8db8a2469e88287fd688b3e73d8f5e7d8"
+    },
+    {
+      "question": "A44",
+      "context": "Research Article/gate3_2R_C1_mu_2026/CLOSEOUT.md",
+      "entrypoint": "Research Article/gate3_2R_C1_mu_2026/README.md",
+      "kind": "package_held",
+      "source_revision": "af23b76cae6e2db846368cdc7dc286e2bf6b9af4",
+      "hypothesis_sha256": "d157cfeb7e3e5477f1f74bf9343b072e86dfc4cb90d6cdf7ff7128bae2780078"
     }
   ],
   "question_raster_provenance": [

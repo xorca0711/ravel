@@ -7,7 +7,7 @@ beside the analyses it comes from. The [question register](../RESEARCH_QUESTIONS
 remains the current list of question identities, because the paper packages cite
 those IDs.
 
-**A0–A36** each have a dedicated home here. The package-held entries **A37–A41**
+**A0–A36** each have a dedicated home here. The package-held entries **A37–A44**
 do not: their evidence stays in the paper package that produced it. Folder presence
 does not imply completed analysis, scientific acceptance or experimental readiness.
 The [canonical register](../RESEARCH_QUESTIONS.md) owns identity; the
@@ -62,8 +62,8 @@ The confirmed agenda groups questions by what the existing evidence allows.
 two completed studies worth discussing. **Waiting on data** identifies a
 missing measurement or link. **Retired** applies to further analysis of the
 current material. The last group identifies a measurement or comparison that
-could reopen each question. The five package-held entries registered on 27 December are
-all waiting on data. All 42 questions, evidence records and scientific assessments
+could reopen each question. The eight package-held entries registered on 27 December are
+all waiting on data. All 45 questions, evidence records and scientific assessments
 remain in place.
 
 | Carried question | Current evidence |
@@ -75,10 +75,10 @@ remain in place.
 
 <a id="all-33-current-questions"></a>
 <a id="current-questions"></a>
-## All 42 current questions
+## All 45 current questions
 
 
-**A37–A41 are package-held.** Their evidence stays in the paper package that produced
+**A37–A44 are package-held.** Their evidence stays in the paper package that produced
 it, so the home column names that package and the dossier column follows it with the
 results report, in place of a question home of their own.
 
@@ -126,6 +126,9 @@ results report, in place of a question home of their own.
 | [A39](../RESEARCH_QUESTIONS.md#a39) | Gastric response in the same cells or two populations → Becn1 raises all four gastric markers while its chromatin-linked loss matches Atg16l1, whose gastric response is small. | **Waiting on data** · A per-cell readout of the same wells scoring gastric markers, alveolar markers and target engagement together. | [Paper package](../Research%20Article/gate2_N2_nabhan_2026/README.md) | [Dossier](../docs/research_dossiers/A39.md) · [Phases 5–7](../Research%20Article/gate2_N2_nabhan_2026/reports/PHASE57_RESULTS.md) | [Epithelial states](../docs/guides/RESEARCH_TOPICS.md#epithelial-states) · [Regulatory context](../docs/guides/RESEARCH_TOPICS.md#regulatory-context) |
 | [A40](../RESEARCH_QUESTIONS.md#a40) | MARCO against TIM-4 → the two separate across Gata6 loss, culture and retinoid blockade, and MARCO alone tracks cargo status in three tissues. | **Waiting on data** · Uptake per surviving mature cell with MARCO and TIM-4 protein, before and after a defined cargo challenge. | [Pestal package](../Research%20Article/gate3_2R_B2_pestal_2025/README.md) | [Dossier](../docs/research_dossiers/A40.md) · [Phases 5–8](../Research%20Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md) · [Roberts](../Research%20Article/gate3_2R_B1_roberts_2017/RESULTS.md) | [Myeloid context](../docs/guides/RESEARCH_TOPICS.md#myeloid-context) · [Recipient signaling](../docs/guides/RESEARCH_TOPICS.md#recipient-signaling) |
 | [A41](../RESEARCH_QUESTIONS.md#a41) | KLF4 and C/EBPβ at shared elements → genome-wide agreement is near zero, yet three genes fall in all contrasts and local binding support differs between them. | **Waiting on data** · KLF4 occupancy in alveolar macrophages and a stage-matched early Klf4 loss. | [Pestal package](../Research%20Article/gate3_2R_B2_pestal_2025/README.md) | [Dossier](../docs/research_dossiers/A41.md) · [Phases 5–8](../Research%20Article/gate3_2R_B2_pestal_2025/EXTENSION_RESULTS.md) | [Myeloid context](../docs/guides/RESEARCH_TOPICS.md#myeloid-context) · [Regulatory context](../docs/guides/RESEARCH_TOPICS.md#regulatory-context) |
+| [A42](../RESEARCH_QUESTIONS.md#a42) | Less injury or poorer repair after myeloid transfer → alveolar area falls to 0.567 of control after myeloid transfer against 0.982 after T cells, while inverted-screen latency rises in both arms. | **Waiting on data** · Early injury and a recovery course under one protocol, with traced mature alveolar output and endurance paired within recipients. | [Mu package](../Research%20Article/gate3_2R_C1_mu_2026/README.md) | [Dossier](../docs/research_dossiers/A42.md) · [Dialogue results](../Research%20Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md) · [Experiment map](../Research%20Article/gate3_2R_C1_mu_2026/RESULTS.md) | [Epithelial states](../docs/guides/RESEARCH_TOPICS.md#epithelial-states) · [Tissue ageing](../docs/guides/RESEARCH_TOPICS.md#tissue-ageing) |
+| [A43](../RESEARCH_QUESTIONS.md#a43) | Promoter state against SIRT3 withdrawal → of 16 inflammatory promoters only *Ccl2*, *Rela* and *Stat3* hold one direction across both histone marks and accessibility through every single-library omission. | **Waiting on data** · A defined withdrawal interval, then those three loci and their matched background, paired with a second challenge of identified descendants. | [Mu package](../Research%20Article/gate3_2R_C1_mu_2026/README.md) | [Dossier](../docs/research_dossiers/A43.md) · [Dialogue results](../Research%20Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md) · [Closeout](../Research%20Article/gate3_2R_C1_mu_2026/CLOSEOUT.md) | [Regulatory context](../docs/guides/RESEARCH_TOPICS.md#regulatory-context) · [Tissue ageing](../docs/guides/RESEARCH_TOPICS.md#tissue-ageing) |
+| [A44](../RESEARCH_QUESTIONS.md#a44) | A transferred exposure in the host's own marrow → three manipulations move recipient inflammation and endurance together, but the host's own stem cells were never profiled and donor persistence is unmeasured. | **Waiting on data** · Donor clearance tracked, inflammation resolved, then host stem cells profiled and identified host progeny rechallenged. | [Mu package](../Research%20Article/gate3_2R_C1_mu_2026/README.md) | [Dossier](../docs/research_dossiers/A44.md) · [Dialogue results](../Research%20Article/gate3_2R_C1_mu_2026/DIALOGUE_RESULTS.md) · [Closeout](../Research%20Article/gate3_2R_C1_mu_2026/CLOSEOUT.md) | [Myeloid context](../docs/guides/RESEARCH_TOPICS.md#myeloid-context) · [Tissue ageing](../docs/guides/RESEARCH_TOPICS.md#tissue-ageing) |
 
 ## Shared and historical source work
 
@@ -179,8 +182,8 @@ comparisons. The [follow-up plan](../docs/audits/2026-11-03-rq-evidence-trajecto
 [technical ledger](../docs/audits/2026-11-03-rq-evidence-trajectory/TECHNICAL_STATUS.md)
 and [source review](../docs/audits/2026-11-03-article-rq-screening/README.md)
 record the evidence available at that checkpoint. A33–A36 were registered
-later. A37–A41 were registered on 27 December 2026 as package-held entries.
-All 42 questions retain their identities and decisions.
+later. A37–A44 were registered on 27 December 2026 as package-held entries.
+All 45 questions retain their identities and decisions.
 
 ## Literature-informed screens — 3 November 2026
 
