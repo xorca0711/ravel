@@ -4,6 +4,8 @@ Updated 8 November 2026. Read [AGENTS.md](AGENTS.md), [current state](PROGRESS.m
 and [research governance](docs/RESEARCH_GOVERNANCE.md) before substantive work.
 This file is navigation, not a second scientific status register.
 
+For new plots, use the [Ravel D figure standard](docs/guides/FIGURE_STANDARD.md). Choose the graph and summary from the biological unit and comparison.
+
 **Project identity:** Ravel (`ravel`), formerly `scRNA_seq`, is paper-driven
 biological research across relevant tissues, organisms and molecular layers.
 Study-specific topics do not define the project-wide mission.

@@ -1,6 +1,6 @@
 # Mu et al. (2026) — Trained immunity links hematopoietic stem cell aging to aging-associated inflammation
 
-**gate3_2R_C1** · Brief owner read reported 26 November 2026. The [five-phase reanalysis](DIALOGUE_RESULTS.md) and [nine publication figures](FIGURES.md) extend the original descriptive replay.
+**gate3_2R_C1** · Brief owner read reported 26 November 2026. The [five-phase reanalysis](DIALOGUE_RESULTS.md) and [nine figures and two sensitivity panels](FIGURES.md) extend the original descriptive replay.
 
 ## Published findings
 
@@ -39,13 +39,11 @@ Both histone marks moved together at 14 of 16 inflammatory promoters, but only f
 
 ## Figures and supporting documentation
 
-[Alternate gallery with source SEMs and omission ranges](FIGURES_SEM.md) · [11-page PDF](../../analysis/research/runs/mu26d_sem_v1/Mu_2026_gallery.pdf)
+[Ravel D · 11-page PDF](../../analysis/research/runs/mu26d_sem_v1/Mu_2026_gallery.pdf) · [Figure gallery](FIGURES.md) · [Original source tables, scripts and run receipts](EVIDENCE.md)
 
-[Nine-figure PDF](../../analysis/research/runs/mu26d_publication_v1/Mu_2026_gallery.pdf) · [Figure gallery](FIGURES.md) · [Original source tables, scripts and run receipts](EVIDENCE.md)
+![Lung structure and treadmill endurance after myeloid or T-cell transfer](../../analysis/research/runs/mu26d_sem_v1/Mu26_F05.png)
 
-![Lung structure and treadmill endurance after myeloid or T-cell transfer](../../analysis/research/runs/mu26d_publication_v1/Mu26_F05.png)
-
-Figure 5 shows individual measurements and means for lineage transfer. The separate marrow and mixed-cell comparisons in C have different exposure times. [All five extension phases](DIALOGUE_RESULTS.md) · [Editable figures](FIGURES.md)
+Figure 5 shows individual measurements, means and source-verified SEMs for lineage transfer. The separate marrow and mixed-cell comparisons in C have different exposure times. [All five extension phases](DIALOGUE_RESULTS.md) · [Editable figures](FIGURES.md)
 
 [Inflammatory recall, subset selection and recovery](LITERATURE_CONTEXT.md) · [Inflammatory recall, transfer and sequencing handoff](ANALYSIS_PLAN.md) · [Navarro Negredo’s animal and RNA evidence](../gate3_12_navarro_negredo_2026/STAGE_STATUS.md)
 

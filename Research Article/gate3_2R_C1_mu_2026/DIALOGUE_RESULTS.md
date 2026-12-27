@@ -2,7 +2,7 @@
 
 **Mu26-P01 · 27 December 2026**
 
-[Figure gallery](FIGURES.md) · [Nine-figure PDF](../../analysis/research/runs/mu26d_publication_v1/Mu_2026_gallery.pdf) · [Five-phase plan](DIALOGUE_FEASIBILITY.md) · [Sources and receipts](EVIDENCE.md) · [Mu et al., Nature Aging](https://doi.org/10.1038/s43587-026-01175-2)
+[Figure gallery](FIGURES.md) · [Ravel D · 11-page PDF](../../analysis/research/runs/mu26d_sem_v1/Mu_2026_gallery.pdf) · [Five-phase plan](DIALOGUE_FEASIBILITY.md) · [Sources and receipts](EVIDENCE.md) · [Mu et al., Nature Aging](https://doi.org/10.1038/s43587-026-01175-2)
 
 **Two physiological findings held up.** The myeloid transfer difference in endurance extended to lung structure. Aged T3 donor cells also contributed more circulating blood cells through secondary transplantation. **The molecular evidence was mixed.** Only three of 16 inflammatory promoters had a common direction across both histone marks and accessibility that survived all single-library omissions. The separate marrow comparison was sensitive to sequencing depth.
 

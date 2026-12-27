@@ -1,5 +1,11 @@
 # Current project state
 
+## 2026-12-27 — Ravel D figure standard
+
+[Style and galleries](docs/guides/FIGURE_STANDARD.md) · [Mu](Research%20Article/gate3_2R_C1_mu_2026/FIGURES.md) · [Nabhan](Research%20Article/gate2_N2_nabhan_2026/FIGURES.md) · [Pestal](Research%20Article/gate3_2R_B2_pestal_2025/FIGURES.md) · [Divekar](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_FIGURES.md)
+
+D is the default for new figures. The four galleries cover 78 pages with individual PDF, SVG and PNG exports. All three new display receipts verified. Earlier evidence and interpretations remain in place. The original Mu SEMs apply only to the 90 checked groups. For the next figure, name the unit, confirm pairing and choose the summary before rendering. Animal-level precision for technical libraries still requires sample provenance. No external settings changed.
+
 ## 2026-12-27 — Mu figure comparison
 
 [Alternate gallery](Research%20Article/gate3_2R_C1_mu_2026/FIGURES_SEM.md) preserves the original Ravel edition. All 90 displayed group means and SEMs matched the publisher summaries. S1 and S2 show existing omission ranges separately. The navy and rose choice applies only here. Before interpreting SEM as between-animal precision, obtain preparation and donor identifiers. No external settings changed.

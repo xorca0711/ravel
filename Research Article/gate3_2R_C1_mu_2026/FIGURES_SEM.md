@@ -1,6 +1,6 @@
 # Mu · Mean ± SEM and sensitivity to individual observations
 
-[Download all 11 pages](../../analysis/research/runs/mu26d_sem_v1/Mu_2026_gallery.pdf) · [Original gallery](FIGURES.md) · [All 90 group checks](../../analysis/research/runs/mu26d_sem_v1/sem_audit.tsv) · [Biological interpretation](DIALOGUE_RESULTS.md)
+[Download all 11 pages](../../analysis/research/runs/mu26d_sem_v1/Mu_2026_gallery.pdf) · [Original gallery](FIGURES_LEGACY.md) · [Current gallery](FIGURES.md) · [All 90 group checks](../../analysis/research/runs/mu26d_sem_v1/sem_audit.tsv) · [Biological interpretation](DIALOGUE_RESULTS.md)
 
 In Figures 1–3, 5 and 6A–C the horizontal line shows the mean. Capped whiskers show one standard error of that mean (SEM) in each direction. Points remain visible. For all 90 groups, the mean and sample standard deviation divided by the square root of the number of released values reproduced the respective workbook summaries within rounding tolerance.
 
