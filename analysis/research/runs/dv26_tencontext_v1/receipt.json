@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.tencontext_v1",
+  "owner": "Di26-P01",
+  "contract": "Research Article/gate3_2R_N2_divekar_2026/Di26.tencontext_v1.json",
+  "contract_sha256": "caab3ab56ed13a53135e595332ec7cc4403ebb1f5471591d66caaba287118b8d",
+  "git_commit": "92f7b73fad205961daa99046ce492caebd03410e",
+  "started_at": "2026-12-27T05:21:46.284879+00:00",
+  "argv": [
+    "python",
+    "Research Article/gate3_2R_N2_divekar_2026/dialogue_ten_context.py",
+    "analysis/research/runs/dv26_tencontext_v1"
+  ],
+  "argv_format": "repository_relative",
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:31:18) [MSC v.1943 64 bit (ARM64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "inputs": [
+    {
+      "path": "analysis/research/runs/naik2017_s6c_d180_proxy_v1_retry1/window_effects.tsv.gz",
+      "sha256": "e39a2896724ff075935b22ff74e5d790189555d29c57f14f67444717216c7bdf",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_recall_v1/accessibility.tsv",
+      "sha256": "0fbf096a1483ba171b81ec471f3a0f02dd45c69ddd0b84d8cff81a1261215cdc",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/p9/ferrucci.tsv",
+      "sha256": "a6da129dbc92521101f4d86cb2c0f2608246f756449309d29cc3286e2cf44701",
+      "study_id": "PMC8655442",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "raw_data/dv26/p9/tewl.tsv",
+      "sha256": "de953921cb9d929e3f0b2286a52667574691f30af39048d371649ec4998563bc",
+      "study_id": "PMC13695803",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ten_context.py",
+      "sha256": "f950896fc93aa0eb7287ccbc5655bfb5363b6196fb7a6dd416c20a6c4cab1f31"
+    }
+  ],
+  "status": "executed",
+  "outputs": [
+    {
+      "path": "analysis/research/runs/dv26_tencontext_v1/context.tsv",
+      "sha256": "621e4191136e2f48e8c0a442303fd6f7df34bc34882030437e19a29be0085c83"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tencontext_v1/bounds.tsv",
+      "sha256": "e48a327478391b36539abbd876654011b1776e225f14a207cc069a440bd8941e"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tencontext_v1/tewl.tsv",
+      "sha256": "db9d19868c5558e31bc1999290f975a3cf3c7d5985a5c5ec4bd41ddb05ea15f8"
+    }
+  ],
+  "scientific_acceptance": "not_assessed",
+  "verification": "pending",
+  "exit_code": 0,
+  "finished_at": "2026-12-27T05:21:49.332603+00:00"
+}

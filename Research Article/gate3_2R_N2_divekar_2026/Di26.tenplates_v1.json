@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "analysis_id": "Di26-P01.tenplates_v1",
+  "owner": "Di26-P01",
+  "status": "frozen",
+  "analysis_type": "descriptive",
+  "question": "Which state, chromatin and clinical comparisons are interpretable in Phase 10?",
+  "decision": "Display limits of cell and sample support separately from window frequencies and clinical bounds.",
+  "strongest_rival": "Proxies can obscure label mixing and aggregate bounds can resemble measured trajectories.",
+  "discriminator": "Label all biological units, distinguish observed detection from eligibility and separate intervals from bounds.",
+  "evidence_refs": [
+    "Research Article/gate3_2R_N2_divekar_2026/DIALOGUE_TEN_PLAN.md",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tenskin_v2.json",
+    "Research Article/gate3_2R_N2_divekar_2026/Di26.tencontext_v1.json"
+  ],
+  "prior_outcome_exposure": "exposed",
+  "exposure_record": "All Phase 10 numerical results inspected before figure design.",
+  "biological_unit": "People and samples in two different single-cell sources, pooled mouse libraries and people in two clinical cohorts.",
+  "unit_status": "unknown",
+  "nesting_and_overlap": "Reuses the numerical results without new participants or independent replication.",
+  "population_and_selection": "All eligible atlas sites and nine treated skin specimens, all window contexts, weeks and clinical comparators in the design.",
+  "contrast": "Show composition and sample support, accessibility differences and human barrier outcomes separately.",
+  "endpoint": "Two vector figures and PNG previews. Display published intervals separately from overlap bounds.",
+  "methods": "Verify RNA support and bound arithmetic. Show donor values, eligible clinical counts and the two reported TEWL reference differences.",
+  "missingness_and_exclusions": "Preserve unsupported comparisons. No clinical or RNA imputation.",
+  "multiplicity": "Two descriptive displays. No added hypothesis tests.",
+  "precision_status": "unknown",
+  "precision_basis": "Descriptive summaries only. Small or unknown preparation counts and dependent features preclude population precision claims.",
+  "validation_scope": "internal",
+  "design_identifiability": "unknown",
+  "inference_scope": "descriptive",
+  "interpretation_limit": "No extrapolation from marker groups to recovery or from marginal counts to an individual-level association.",
+  "stop_rule": "Stop on identity or file mismatch. Omit unsupported comparisons and record the affected denominator. No substitution of studies or imputation of missing observations.",
+  "inputs": [
+    {
+      "path": "analysis/research/runs/dv26_tenskin_v2/calibration.tsv",
+      "sha256": "1a1b5516e47528bfff2af76973458295d1f457fb3c7f3b5c434034c441169167",
+      "study_id": "GSE204762_GSE158432",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tenskin_v2/contrasts.tsv",
+      "sha256": "1af709d813ecb6fa1b77e2dd629d11df856b7908c08f0c5147fe4ac0a9a3fa11",
+      "study_id": "GSE204762_GSE158432",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tenskin_v2/compartments.tsv",
+      "sha256": "01118bfff97d6392b08df038e7145d8032f4f5504379badd9b5a5268edbd5b3e",
+      "study_id": "GSE204762_GSE158432",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tencontext_v1/context.tsv",
+      "sha256": "621e4191136e2f48e8c0a442303fd6f7df34bc34882030437e19a29be0085c83",
+      "study_id": "GSE92967",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tencontext_v1/bounds.tsv",
+      "sha256": "e48a327478391b36539abbd876654011b1776e225f14a207cc069a440bd8941e",
+      "study_id": "PMC8655442",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    },
+    {
+      "path": "analysis/research/runs/dv26_tencontext_v1/tewl.tsv",
+      "sha256": "db9d19868c5558e31bc1999290f975a3cf3c7d5985a5c5ec4bd41ddb05ea15f8",
+      "study_id": "PMC13695803",
+      "unit_ids": [],
+      "role": "discovery",
+      "independence": "unknown",
+      "exposure": "exposed"
+    }
+  ],
+  "code": [
+    {
+      "path": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ten_plates.py",
+      "sha256": "699f13ac3dec9688719491701dc333eb32681689f231b8ccfb3a565130245a62"
+    },
+    {
+      "path": "analysis/config/palette.json",
+      "sha256": "004f44afff8ccc524c75ecc081eb25604ddf8aa8e3cd22dbac226e93f40ac36c"
+    }
+  ],
+  "runtime": "python",
+  "entrypoint": "Research Article/gate3_2R_N2_divekar_2026/dialogue_ten_plates.py",
+  "arguments": [
+    "{run_dir}"
+  ],
+  "expected_outputs": [
+    "Di26_F22.png",
+    "Di26_F22.svg",
+    "Di26_F23.png",
+    "Di26_F23.svg",
+    "Di26_phase10.pdf"
+  ],
+  "amendment_of": "",
+  "amendment_reason": "First exploratory version for this comparison. Prior evidence remains intact."
+}
