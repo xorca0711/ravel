@@ -90,7 +90,7 @@ transcriptome):
 | Th17p DHEA | +0.09 | +0.22 | +0.00 | +0.08 | +0.22 |
 
 Post-hoc readout of the governed table (not a frozen endpoint): a two-sided
-Mann-Whitney between the two gene groups gives *p* = 0.97 for Th17n EGCG,
+Mann-Whitney between the two gene groups gives nominal *p* = 0.97 for Th17n EGCG,
 4.0 × 10⁻⁴ for Th17n DHEA, 2.5 × 10⁻⁵ for Th17p EGCG and 0.22 for Th17p DHEA.
 
 **This qualifies the paper's bulk argument in one specific place.** PGAM

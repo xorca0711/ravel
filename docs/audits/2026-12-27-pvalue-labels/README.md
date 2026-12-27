@@ -4,13 +4,15 @@
 
 ## Scope
 
-This covers every p-value or adjusted value quoted as a number on a results page
-that the main README links directly. Thresholds such as "q < 0.05", counts of
+The first pass covers every p-value or adjusted value quoted as a number on a
+results page that the main README links directly. The
+[second pass](#second-pass-study-reports-one-link-further-in) covers the study
+reports one link further in. Thresholds such as "q < 0.05", counts of
 null draws and model parameters named q are not p-values and are not counted.
 No analysis was rerun and no adjusted value was calculated. Statuses and claim
 grades are unchanged.
 
-| Disposition | Values |
+| Disposition, first pass | Values |
 |---|---:|
 | Labelled nominal here | 28 |
 | Already labelled nominal | 4 |
@@ -61,14 +63,77 @@ The four values already called nominal are three A2 correlations (0.044 and
   [claim summary](../../CLAIM_SUMMARY.md). Statuses were not edited. The status
   already says that 0.10 is the resolution floor and not a significant result.
 
-No value was left because of a frozen hash. The edited pages are not bound to a
-receipt. [Negative results](../../NEGATIVE_RESULTS.md) and the claim manifest were
+In the first pass, no value was left because of a frozen hash. The edited pages
+are not bound to a receipt. [Negative results](../../NEGATIVE_RESULTS.md) and the claim manifest were
 regenerated from the [claim register](../../../CLAIMS.md).
+
+## Second pass: study reports one link further in
+
+This pass covers question homes, research dossiers, article pages, corrections
+and result reports that the pages above link to. It labels **121 further values**
+as nominal in 19 pages. None was newly corrected. Counts are given for edited
+values only.
+
+| Where | Values | Test family on record |
+|---|---:|---|
+| Wp-R4, [matched random sets](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/R4_RESULTS.md) | 10 | 30 tests, 15 scores in two tissues, each against its own null. Unadjusted. A note now says that 0.000 is 0 of 1,000 draws. The page is superseded by the 7 October correction |
+| Wp-R4, paired tissue and disease difference, same page | 16 | One test for each score. The [contract](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/config/human_signature_transfer_v2.json) reports the paired contrast without adjustment |
+| Wp-M3, [CSF against blood](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/METADATA_PHENOTYPES_RESULTS.md) | 20 | 14 gene sets. The [contract](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/config/metadata_phenotypes_v2.json) treats each as its own specificity test |
+| Wp-R1, [glucose interactions](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/R1_RESULTS.md) | 10 | Named genes out of 10,732 tested. The page already says that none passes BH |
+| Wp-R2, [Compass sensitivity](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/R2_RESULTS.md) | 9 | 83 reactions. The BH value stands beside each one |
+| Wp-R3, [module shift](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/R3_RESULTS.md) | 4 | Four post hoc Mann-Whitney tests, unadjusted |
+| Wagner [reproduction scope](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/REPRODUCTION_SCOPE.md) | 7 | Three of the Wp-R3 tests again, and four versions of one test on the published incidence table |
+| A15, [question home](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/README.md), [dossier](../../research_dossiers/A15.md) and [normalization erratum](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md) | 14 | Two panels under each scoring version, unadjusted |
+| A11, [question home](../../../RQ_Specified/A11_lesion_programme_addition/README.md) and [acute injury](../../../RQ_Specified/A11_lesion_programme_addition/reports/ACUTE_INJURY_RESULTS.md) | 9 | The primary test, and six exact paired tests across two viruses |
+| [Fos follow-up](../../../Research%20Article/gate4M_02_nagaraja_2026/post_s5/RESULTS.md) | 8 | Lower-tail values in a 50-reporter panel. The panel's BH decision uses the two-sided test |
+| AREG source, [ligand corrections](../../../analysis/corrections/ligand/RESULTS.md) and [article page](../../../Research%20Article/gate2_05_cardoso_2026/README.md) | 5 | The unstandardized comparison and three molecule budgets, correlated and unadjusted |
+| A1, [question home](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md), [dossier](../../research_dossiers/A1.md) and [regulatory report](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/REGULATORY_FATE_REPORT.md) | 4 | One exploratory permutation test over 20 allocations |
+| [A29 dossier](../../research_dossiers/A29.md) | 3 | 14 gene sets in each of four contrasts. The [contract](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/config/e3_global_shift_v1.json) applies no adjustment across sets |
+| Navarro, [cognition tests](../../../Research%20Article/gate3_12_navarro_negredo_2026/README.md) | 2 | Two published rank-sum tests that the local calculation reproduces without adjustment |
+
+**One damaged value restored.** The A29 dossier gave the *SESN2* result as
+"adjusted 0/1,000 null draws as extreme; not an exact zero p value4". A text
+replacement on 7 October had broken "adjusted p 0.0004". The original wording is
+back. It matches the [E3 result](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/E3_RESULTS.md)
+and the [run table](../../../analysis/research/runs/wp_e3_isr_sensitivity_v1/member_gene_logfc.csv).
+
+### Already labelled, adjusted or published
+
+- **Already nominal or unadjusted:** the A2 and A28 question homes and dossiers,
+  and the 7 October Wagner correction.
+- **Adjusted, family on record:** A11 beyond-shared (three secondary tests), A29
+  Compass (83 reactions), A30 (six primary tests), Zhang enrichment (236 pathways
+  in each contrast), Wagner 2021 metareactions (1,722 groups) and gene models (all
+  retained genes in each contrast), and the Fos follow-up's published values.
+- **The authors' own values:** Sikkema, Pestal, Song and Núñez. These pages already
+  attribute them to the paper or its tables.
+
+### Left as written
+
+- The [proposed C37 claim](../../../analysis/corrections/ligand/RESULTS.md) is
+  quoted text and repeats two values labelled in the table above it.
+- The [A1 comparison matrix](../../../RQ_Specified/A1_transitional_epithelial_state_distinction/COMPARISON_MATRIX.md)
+  gives 0.10 as the resolution of the design, not as a result.
+
+### Not labelled because the file is hash-bound
+
+The current hash of each page below is stored in a run record, manifest or
+evidence index, so it was not edited. Read these values as nominal.
+
+| Page | Values without a label |
+|---|---|
+| A15 [RIVAL2_RESULTS](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_RESULTS.md) | Every exact rank-sum p, from 0.028571 to 0.8857 |
+| Cardoso [retrospective review](../../../Research%20Article/gate2_05_cardoso_2026/RQ_RETROSPECTIVE_REVIEW.md) and [trial index](../../../Research%20Article/gate2_05_cardoso_2026/trials/README.md) | E6: 0.112 and 0.506. C37: 0.131. E1: 0.0020 |
+| Navarro [RESULTS](../../../Research%20Article/gate3_12_navarro_negredo_2026/RESULTS.md) and [follow-up](../../../Research%20Article/gate3_12_navarro_negredo_2026/followup_20261110/README.md) | Cognition, nesting, open-field and IFITM3 tests. The neural-marker table is already described as unadjusted |
+| Nagaraja [S2](../../../Research%20Article/gate4M_02_nagaraja_2026/s2/RESULTS.md), [S3](../../../Research%20Article/gate4M_02_nagaraja_2026/s3/RESULTS.md), [S5](../../../Research%20Article/gate4M_02_nagaraja_2026/s5/RESULTS.md) and [synthesis](../../../Research%20Article/gate4M_02_nagaraja_2026/SYNTHESIS.md) | Clone-level and line-level Welch or pooled tests, and the S5 permutation values |
+
+The other hash-bound reports in this pass quote adjusted values, values already
+called nominal, or the authors' values.
 
 ## Not covered
 
-Pages one step further away, such as individual study reports, were not reviewed.
-Neither were rows of the claim register that the negative-results page does not
-show. The decision history in [DEVELOPMENT.md](../../../DEVELOPMENT.md) and the
-older entries in [PROGRESS.md](../../../PROGRESS.md) also quote p-values and were
-kept as history.
+- Pages further away than two links from the main README.
+- Rows of the claim register that the negative-results page does not show.
+- Dated audits, plans, handoffs and method documents.
+- The decision history in [DEVELOPMENT.md](../../../DEVELOPMENT.md) and the older
+  entries in [PROGRESS.md](../../../PROGRESS.md), which were kept as history.

@@ -388,7 +388,7 @@ establish a post-transcriptional escape mechanism (C105/C107 remain Not establis
 **C37 depends on the measurement scale.** “Original” here means unstandardized
 detection under the corrected deposited labels, not the historical marker gate.
 All ten donors are epithelial-higher before standardization; at the primary
-1,000-UMI budget, six of ten are higher and the paired p is 0.130859. The figure
+1,000-UMI budget, six of ten are higher and the nominal paired p is 0.130859. The figure
 does not establish a depth-independent source hierarchy, exclusive secretion
 or biological absence. The 2,000-UMI sensitivity excludes some cells and is not
 a replacement for the primary comparison.

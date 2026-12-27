@@ -144,7 +144,7 @@ donor's blood, and recorded that this paired contrast had never been tested
 against the matched random-set null that defeated the disease contrast. Running
 that test on the ten paired donors:
 
-| Gene set | Genes | CSF − blood | Donors up | Random-set 95 % | Empirical p |
+| Gene set | Genes | CSF − blood | Donors up | Random-set 95 % | Nominal empirical p |
 |---|---|---|---|---|---|
 | Pro-inflammatory (S1 HVG) | 58 | +0.061 | 10/10 | −0.005 to +0.046 | **0.003** |
 | Programme N3 | 25 | +0.081 | 10/10 | −0.018 to +0.058 | **0.007** |
@@ -162,9 +162,9 @@ that test on the ten paired donors:
 | Pro-regulatory (all genes) | 58 | +0.022 | 7/10 | −0.002 to +0.045 | 0.931 |
 
 **This is the first module-specific result in the package.** The
-pro-inflammatory arm exceeds its own matched-size null (p = 0.003) and rises in
+pro-inflammatory arm exceeds its own matched-size null (nominal p = 0.003) and rises in
 every one of the ten donors, while the pro-regulatory arm does not move at all
-(p = 0.39, six donors up). The arm asymmetry is the opposite of the mouse
+(nominal p = 0.39, six donors up). The arm asymmetry is the opposite of the mouse
 glucose experiment, where the pro-regulatory arm fell and the pro-inflammatory
 arm did not rise ([Wp-R1](R1_RESULTS.md)) — both are arm-asymmetric, but in
 different arms, which is a statement about two different perturbations rather
@@ -173,14 +173,14 @@ than a contradiction.
 All fourteen gene sets the run scored are listed, ordered by empirical p, as
 the contract requires. Bold marks p ≤ 0.05 against the matched null. Note that
 the pro-regulatory arm fails on both definitions — the authors' HVG set
-(p = 0.394) and all 58 mapped genes (p = 0.931).
+(nominal p = 0.394) and all 58 mapped genes (nominal p = 0.931).
 
 Note also what fails: the Table S3 EGCG signature, 805 mapped genes, sits inside
-its null (p = 0.30). A large transported signature does not separate the
+its null (nominal p = 0.30). A large transported signature does not separate the
 compartments beyond what any 805 genes would.
 
 **The limit that cannot be removed by this design.** The activation set also
-exceeds its null (p = 0.013), in the same direction. CSF T cells being more
+exceeds its null (nominal p = 0.013), in the same direction. CSF T cells being more
 activated than blood T cells is the expected finding, and nothing in a paired
 donor-level contrast on ten donors can separate "the pro-inflammatory module is
 specifically elevated" from "activation is elevated and the module overlaps it".

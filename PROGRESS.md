@@ -25,9 +25,10 @@ pages point from the original distal difference to the Phase 5 follow-up.
 
 Decided by the owner: question folders and large outputs stay where they are.
 Still open: the question labels, the reasoning-skill section and the Stop hook.
-P-values on results pages linked from the README now say whether they are nominal
-or adjusted ([record](docs/audits/2026-12-27-pvalue-labels/README.md)). Study reports
-further in, and intervals for effects that lack them, remain open. The tables behind the numerical review of the
+P-values on results pages linked from the README, and in the study reports those
+pages link to, now say whether they are nominal or adjusted. The
+[record](docs/audits/2026-12-27-pvalue-labels/README.md) lists the hash-bound reports
+that could not be edited. Intervals for effects that lack them remain open. The tables behind the numerical review of the
 questions are not in the repository and need to be added or marked unverified.
 
 ## 2026-12-26 — Divekar skin extension, Phases 8A–C

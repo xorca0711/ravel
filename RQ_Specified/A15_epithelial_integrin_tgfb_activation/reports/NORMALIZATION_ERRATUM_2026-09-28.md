@@ -16,7 +16,7 @@ These are **unstandardized log2 normalized-count scores**, with a +1 normalized-
 
 Every contrast retains the original four case mice (218, 219, 226R, 228) versus four references (204, 206, 208R, 225), epithelial compartment, bleomycin exposure and S151 batch. The exact two-sided rank-sum test enumerates all 70 assignments; the gate is p <= 2/70. No saline or new exploratory contrast was added.
 
-| Version and score units | Panel | Case minus reference mean | Exact two-sided p | Separates |
+| Version and score units | Panel | Case minus reference mean | Nominal exact two-sided p | Separates |
 |---|---|--:|--:|---|
 | Preserved primary, standardized log2 CPM | Transitional | -0.3599 | 0.885714 | No |
 | Preserved primary, standardized log2 CPM | Identity | -0.2107 | 0.685714 | No |

@@ -38,7 +38,7 @@ contract [config/source_qualification_v1.json](config/source_qualification_v1.js
 [receipt](../../analysis/research/runs/wp_source_qualification_v1/receipt.json).
 
 A discrepancy recorded during qualification and not yet reconciled with the
-authors: the EAE incidence table (10/12 versus 0/12) gives a two-sided Fisher
+authors: the EAE incidence table (10/12 versus 0/12) gives a nominal two-sided Fisher
 p = 6.7e-5 (one-sided 3.4e-5, Barnard 8.4e-6, Boschloo 1.4e-5) against the
 published 1.1e-4. Our value is smaller, so the published figure is the more
 conservative of the two and the conclusion is unaffected; the test the authors
@@ -139,8 +139,8 @@ prediction that motivates the whole study sits in the one stage that is blocked.
 | N1 is the least pathogenic programme | Wp-R1 | Reproduced, 12/12 library-metric checks, and again after removing shared marker genes |
 | Figure 3D glucose-by-condition genes | Wp-R1 | All 6 directional claims reproduce in sign; no gene survives BH across 10,732; 69 at the paper's p < 0.001 |
 | Table S3 bulk EGCG and DHEA contrasts | Wp-R3 | Reproduced on the first-division gate (log2FC r 0.83-0.92); Th17n EGCG materially weaker (recall 0.405) |
-| EGCG raises the pathogenic programme in Th17n | Wp-R3 | Single genes yes (IL17A +1.96, IL17F +1.19); at module level **not selective** once the global shift is centred out (Mann-Whitney p = 0.97) |
-| DHEA promotes the regulatory programme only in Th17p | Wp-R3 | Partly: the selective shift toward Th17p-associated genes appears in Th17n DHEA (p = 4e-4), not Th17p DHEA (p = 0.22) |
+| EGCG raises the pathogenic programme in Th17n | Wp-R3 | Single genes yes (IL17A +1.96, IL17F +1.19); at module level **not selective** once the global shift is centred out (Mann-Whitney nominal p = 0.97) |
+| DHEA promotes the regulatory programme only in Th17p | Wp-R3 | Partly: the selective shift toward Th17p-associated genes appears in Th17n DHEA (nominal p = 4e-4), not Th17p DHEA (nominal p = 0.22) |
 | Both modules up in MS CSF (Fig. S4) | Wp-R4 | **Not reproduced** — every score flat in CSF (BH >= 0.93) |
 | Both modules up in MS blood; N1/P1/P4 higher | Wp-R4 | Numerically reproduced for the modules, N1 and P4 (not P1), but **a matched-size random gene set separates the cohorts equally well**, so the effect is a donor-level axis, not the module |
 | Compass reaction-level prediction (Fig. 1) | Wp-R2 | Not reproducible as published (input never deposited). As a declared sensitivity ([R2_RESULTS.md](R2_RESULTS.md)) the **sign reproduces** - PGAM forward rho -0.29 against pathogenicity, serine arm -0.26 - but PGAM ranks 11/83 and fails BH, while lactate dehydrogenase reaches rho -0.52 |
