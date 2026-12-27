@@ -8,6 +8,8 @@ The [article renderer](dialogue_publication.py) uses the repository palette and 
 
 [Comparison with Tan et al.](DIALOGUE_TAN.md) · [Figure 16](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf)
 
+[Phase 9 results](DIALOGUE_NINE.md) · [Clinical source review](DIALOGUE_RELAPSE.md) · [Figures 17–19](../../analysis/research/runs/dv26_nineplates_v2/Di26_Phase9.pdf)
+
 ## Figure 1. Where the CD55 libraries agree
 
 ![Where the CD55 libraries agree](../../analysis/research/runs/dv26_publication_v1/Di26_F01.png)
@@ -135,3 +137,27 @@ A and B compare WTAP molecules and the fraction of cells with detectable transcr
 Paired whole-skin biopsies show a positive median lesional contrast. In the atlas, the difference in the percentage of WTAP-positive keratinocytes changes direction with the weight given to each donor. RNA abundance remains lower when cells are pooled. Different donor support limits comparisons between states.
 
 [Vector PDF](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf) · [SVG](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.svg) · [PNG](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.png) · [Tables and interpretation](DIALOGUE_TAN.md) · [Renderer](dialogue_tan_figure.py)
+
+## Figure 17. Paired WTAP differences in granular states
+
+![Paired changes and depth matching](../../analysis/research/runs/dv26_nineplates_v2/Di26_F17.png)
+
+Within the same six people, KC5 showed a larger normalized lesion contrast than KC4. The apparent positive KC5 median became small after restricting to the four donors with shared depth. Panel D shows why the RNA denominator matters.
+
+[Vector PDF](../../analysis/research/runs/dv26_nineplates_v2/Di26_F17.pdf) · [SVG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F17.svg) · [PNG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F17.png) · [Tables and interpretation](DIALOGUE_NINE.md) · [Renderer](dialogue_nine_plates_v2.py)
+
+## Figure 18. Barrier and inflammatory RNA by position
+
+![Fixed and relative skin depth comparisons](../../analysis/research/runs/dv26_nineplates_v2/Di26_F18.png)
+
+A–C show paired RNA changes in fixed-width bands and traced epidermal halves. D compares the stromal association with S100A9 before and after adjusting for position. The final two rows distinguish conditioning on the second ring from subtracting its coefficient.
+
+[Vector PDF](../../analysis/research/runs/dv26_nineplates_v2/Di26_F18.pdf) · [SVG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F18.svg) · [PNG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F18.png) · [Tables and interpretation](DIALOGUE_NINE.md) · [Renderer](dialogue_nine_plates_v2.py)
+
+## Figure 19. Image traces and spot positions
+
+![Visual quality checks for the six spatial pairs](../../analysis/research/runs/dv26_nineplates_v2/Di26_F19.png)
+
+The lines trace the outer edge and approximate inner boundary drawn from low-resolution histology. Each scale bar represents five spot spacings. Tissue sections have different orientations and thicknesses. The maps provide a check on the traces and spot locations without assigning precise cell layers.
+
+[Vector PDF](../../analysis/research/runs/dv26_nineplates_v2/Di26_F19.pdf) · [SVG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F19.svg) · [PNG](../../analysis/research/runs/dv26_nineplates_v2/Di26_F19.png) · [Tables and interpretation](DIALOGUE_NINE.md) · [Renderer](dialogue_nine_plates_v2.py)

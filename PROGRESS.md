@@ -1,5 +1,15 @@
 # Current project state
 
+## 2026-12-27 — Divekar Phase 9, skin differentiation and relapse
+
+[Results and receipts](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_NINE.md) · [Source qualification](Research%20Article/gate3_2R_N2_divekar_2026/DIALOGUE_RELAPSE.md) · [Figures 17–19](analysis/research/runs/dv26_nineplates_v2/Di26_Phase9.pdf)
+
+9A and 9C ran with follow-up sensitivity checks. The relative granular WTAP contrast agreed across six donors. KC5 itself showed little median change in the four with shared depth. Fixed and relative position gave different superficial FLG directions. S100A9 remained higher throughout. The spatial scale assumption and a clipped figure label stopped initial runs. Versioned corrections retained those histories.
+
+9B recovered clinical follow-up identifiers, but the planned EGA deposit and matching expression key remain unverified. Obtain authorized sample-linked counts before estimating relapse risk. Verify independent state mapping and histological segmentation before translating RNA into cell function. Phase 8D still needs recovery, rechallenge, activity and barrier measurements.
+
+The GitHub connector verified merged PR #204 at 2435aa29. CLI DNS failure left origin/main at 93c4bce7. Incorporated the verified PR head 0e92d653 into this local branch and used it as the integration base. No remote settings or claim grades changed.
+
 ## 2026-12-27 — Independent review of the restructuring
 
 The [question matrix and arithmetic checks](docs/audits/2026-12-26-repository-review/README.md#numerical-evidence)

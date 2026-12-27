@@ -55,7 +55,11 @@ Early proximity is consistent with m⁶A machinery acting during establishment. 
 
 **What do paired skin measurements add?** WTAP RNA was lower in lesional keratinocytes in eight of ten donors. S100A9 and SERPINB3 were higher in nine and ten, respectively. Regional WTAP associations and links to severity changes were weak. The FLG estimate was sensitive to the loss of rare keratinocyte states. [Skin results](DIALOGUE_SKIN.md) · [Five-page report](../../analysis/research/runs/dv26_adplates_v1/Divekar_skin.pdf)
 
-**Why did Tan et al. report higher WTAP?** The same whole-skin data show higher lesional WTAP RNA in 22 of 27 people after pairing visits. In the keratinocyte atlas, weighting by cell count reversed the difference in detection frequency, while WTAP abundance remained lower. The whole-skin and keratinocyte measurements still disagree. The two granular cell states merit a comparison within the same donors. [Comparison with Tan et al.](DIALOGUE_TAN.md) · [Figure 16](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf)
+**Why did Tan et al. report higher WTAP?** The same whole-skin data show higher lesional WTAP RNA in 22 of 27 people after pairing visits. In the keratinocyte atlas, weighting by cell count reversed the difference in detection frequency, while WTAP abundance remained lower. The whole-skin and keratinocyte measurements still disagree. [Comparison with Tan et al.](DIALOGUE_TAN.md) · [Figure 16](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf)
+
+**What survived donor matching?** All six eligible donors showed a more positive WTAP lesion contrast in KC5 than KC4. KC5 itself changed little at the median in the four donors with shared depth. Relative position changed the interpretation of superficial FLG, while S100A9 remained higher across the sampled regions. No expression matrix linked to later relapse was verified. [Phase 9 results](DIALOGUE_NINE.md) · [Clinical source review](DIALOGUE_RELAPSE.md) · [Figures 17–19](../../analysis/research/runs/dv26_nineplates_v2/Di26_Phase9.pdf)
+
+![WTAP across granular states with fixed donors and depth matching](../../analysis/research/runs/dv26_nineplates_v2/Di26_F17.png)
 
 ![Matched keratinocyte expression and captured cell fractions](../../analysis/research/runs/dv26_adplates_v1/Di26_F12.png)
 

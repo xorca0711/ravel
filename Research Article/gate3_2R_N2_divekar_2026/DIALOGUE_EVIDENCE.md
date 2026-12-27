@@ -1,5 +1,7 @@
 # Divekar extension evidence and reproducibility
 
+[Phase 9 execution records](DIALOGUE_NINE.md#execution-records) · [Clinical linkage and access](DIALOGUE_RELAPSE.md)
+
 For the later analyses, see the [Phase 6–8 source audit and execution ledger](DIALOGUE_AUDIT.md). Earlier print editions remain archived. The [current gallery](DIALOGUE_FIGURES.md) includes [Figure 16](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf). The [Tan comparison](DIALOGUE_TAN.md#evidence-and-reproduction) links the follow-up contracts, scripts and receipts. The [skin analysis ledger](DIALOGUE_SKIN.md#reproduction) covers the three paired comparisons.
 
 [Results](DIALOGUE_RESULTS.md) · [Gallery](DIALOGUE_FIGURES.md) · [Proposal](DIALOGUE_PLAN.md) · [Literature and source search](DIALOGUE_SOURCES.md)

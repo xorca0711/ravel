@@ -4,6 +4,8 @@
 
 [Comparison with Tan et al.](DIALOGUE_TAN.md) · [Figure 16](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf)
 
+[Phase 9 results](DIALOGUE_NINE.md) · [Clinical source review](DIALOGUE_RELAPSE.md) · [Figures 17–19](../../analysis/research/runs/dv26_nineplates_v2/Di26_Phase9.pdf)
+
 The [extension figures](DIALOGUE_FIGURES.md) and [annotated report](../../analysis/research/runs/dv26_adplates_v1/Divekar_integrated_report.pdf) cover the additional datasets. The panels below document the initial reproduction.
 
 All plots regenerate from the October 22 bioRxiv v1 supplements (DOI 10.64898/2026.10.21.760774, PMC13738763). They are original plots of author-processed source values, a shared-source reproduction. [Generating script](supplement_replay_v2.py) · [Frozen contract](supplement_contract_v2.json) · [Result receipt](../../analysis/research/runs/n2_divekar_2026_supplement_v2/receipt.json) · [Source manifest](SOURCE_MANIFEST.md)

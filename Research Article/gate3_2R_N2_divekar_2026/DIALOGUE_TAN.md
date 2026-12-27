@@ -4,6 +4,8 @@
 
 [Figure 16](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.pdf) · [Design and exposure record](DIALOGUE_TAN_PLAN.md) · [Evidence by question](DIALOGUE_RESULTS.md)
 
+**Follow-up on 27 December.** The relative KC5 contrast persisted among matched donors. Its absolute increase was sensitive to donor inclusion. [Phase 9 results](DIALOGUE_NINE.md) · [Clinical source review](DIALOGUE_RELAPSE.md) · [Figures 17–19](../../analysis/research/runs/dv26_nineplates_v2/Di26_Phase9.pdf)
+
 **The positive bulk signal is reproducible in the same tissue data used by Tan et al.** It survives donor and visit matching. In the Phase 8A atlas, WTAP RNA is lower in most paired keratinocyte samples. Giving each cell equal weight can reverse the direction of the *detection percentage* within that atlas, while the difference in *mean captured molecules per cell* remains negative. A residual difference between cohorts remains unexplained.
 
 ![WTAP by skin source, cell weighting and differentiation state](../../analysis/research/runs/dv26_tanplot_v1/Di26_F16.png)
