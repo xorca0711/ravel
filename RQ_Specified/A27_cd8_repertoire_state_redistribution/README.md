@@ -1,5 +1,7 @@
 # A27: Within-state and compositional CD8 repertoire ageing
 
+**[Waiting on data](../WAITING_ON_DATA.md#questions-with-an-unresolved-premise)** · [Evidence review](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a27)
+
 ## Organizing Biological Q
 
 Does a CD8 repertoire concentration pattern reflect redistribution among states, concentration within comparable states, or how receptor-bearing cells and state labels were observed?

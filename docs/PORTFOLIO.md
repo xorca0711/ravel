@@ -68,7 +68,7 @@ and the surrounding fibroblast RNA response?
 **Work:** [Nb2](../Research%20Article/gate2_N1_nabhan_2023/README.md) reconstructs
 accessible receptor-agonist RNA comparisons; [Nb3](../Research%20Article/gate2_N2_nabhan_2026/README.md)
 reconstructs selected imaging and compartment-specific RNA results and tests
-descriptive extensions. [A10](../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
+descriptive extensions. [A10](../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
 and [A22](../RQ_Specified/A22_epithelial_identity_niche_response/reports/identity_amount_v2/RESULTS.md)
 provide completed outcome and generalization diagnostics.
 

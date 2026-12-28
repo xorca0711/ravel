@@ -16,12 +16,12 @@ grades, frozen evidence and the interpretation of unresolved experiments intact.
 | Paper and question indexes | The [nine topics](../../guides/RESEARCH_TOPICS.md) now cover every study. The [roadmap](../../../Research%20Article/ROADMAP.json) retains the original second-round selection alongside all nine entries. Dossiers link to the owning results. |
 | Sources | The [source register](../../DATASETS.md#article-source-updates) gained 107 GEO series and 21 other identifiers from the article folders. All 274 article series returned matching GEO summaries. Fifty appeared in several studies. A shared series needs a sample-level check before a claim of independent replication. |
 | Older sources | Of 302 additional series, 298 returned matching summaries. Four direct GEO records reported private access. The register retains earlier source observations, including a conflicting public listing. |
-| Numerical evidence | Of the 37 questions, 36 were checked at varying depth and [A14](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/README.md) was not checkable, because it lacks eligible source measurements. Selected statistics were recomputed from saved values for 20 questions, eleven more received contrast checks and five received coverage checks. No checked current direction reversed. This leaves untested calculations and source assignments open. [Question coverage and arithmetic](#numerical-evidence). |
+| Numerical evidence | Of the 37 questions, 36 were checked at varying depth and [A14](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/README.md) was not checkable, because it lacks eligible source measurements. Selected statistics were recomputed from saved values for 20 questions, eleven more received contrast checks and five received coverage checks. No checked current direction reversed. This leaves untested calculations and source assignments open. [Question coverage and arithmetic](#numerical-evidence). |
 | Historical links | Ten references in nine frozen documents predate the Gate 4M migration. The [cross-reference table](../../../Research%20Article/README.md#historical-cross-references) maps their five destinations. The original links remain in those documents. |
 
 ## Interpretation corrections and sensitivities
 
-- [A2](../../../RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md).
+- [A2](../../../RQ_Specified/Retired/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md).
   The current register links the correction beside the earlier synthesis.
   A positive, imprecise estimate across 22 donors leaves coupling unresolved.
 - [A22](../../../RQ_Specified/A22_epithelial_identity_niche_response/README.md).
@@ -77,7 +77,7 @@ with the same owner and analysis family. A subsequent execution can change
 the comparison or leave a source limitation unresolved. The original failures
 remain available for inspection.
 
-Two files required follow-up after format checks. The A5 [deposited text file](../../../RQ_Specified/A5_developmental_programme_reuse/replication_gate_20260928/sources/GSE303646_sample_GSM9131916_dge_summary.txt)
+Two files required follow-up after format checks. The A5 [deposited text file](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/replication_gate_20260928/sources/GSE303646_sample_GSM9131916_dge_summary.txt)
 contains a readable gzip stream despite its suffix. The [Python check](../../../tools/check_python_sources.py)
 recognizes the archived Song v1 syntax failure. The [subsequent script](../../../Research%20Article/gate3_2R_C2_song_2024/scripts/analyze_v2.py)
 remains separate. File parsing cannot validate model choice or biological meaning.
@@ -109,7 +109,14 @@ size, 41 were recorded outputs and 11 were legacy evidence. The other three
 were a bound annotation snapshot, an input to a second analysis and a linked
 historical portfolio. The 533 empty files were logs.
 
-The [file inventory](storage_uses.tsv) separates preservation from later use.
+**27 December update.** The [current inventory](storage_uses.tsv) covers 56 files
+of at least 5 MB, totalling 722,807,904 bytes. The [Mu gallery](../../../analysis/research/runs/mu26d_gallery_v1/receipt.json)
+uses a promoter table added after the review. The [Divekar recall analysis](../../../analysis/research/runs/dv26_recall_v1/receipt.json)
+uses three Naik tables, one previously listed without downstream use.
+The current counts are 26 inputs to recorded runs, five files read by named
+scripts and 25 with no downstream use identified.
+
+The [original 55-file inventory](https://github.com/xorca0711/ravel/blob/dc24ff7bd3cdd4ac86ef2c2697a8a242426ceb46/docs/audits/2026-12-26-repository-review/storage_uses.tsv) underlies the original findings below.
 The 55 files of at least 5 MB total 717,445,207 bytes. Sizes below are decimal
 megabytes rounded independently. All files remain in the tree.
 
@@ -160,8 +167,8 @@ question review dependent on inspection of the sources in the matrix.
 
 Run the [verification script](verify_review.py) from the root of a full
 checkout with Python 3.10 or later. It checks the [RNA reference](rna_reference.tsv),
-the [storage inventory](storage_uses.tsv), all question IDs, homes, review
-groups and cited paths, and the [arithmetic checks](recheck_selected_results.py).
+the [storage inventory](storage_uses.tsv), the original A0–A36 review cohort,
+its question homes, review groups and cited paths, and the [arithmetic checks](recheck_selected_results.py).
 
 ```bash
 python docs/audits/2026-12-26-repository-review/verify_review.py

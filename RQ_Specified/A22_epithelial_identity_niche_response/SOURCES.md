@@ -15,7 +15,7 @@ exhaustive literature search or a claim that suitable functional data are absent
 
 The exact inherited metadata are in Nb3's [context audit](../../Research%20Article/gate2_N2_nabhan_2026/reports/CONTEXT_ELIGIBILITY.md)
 and hashed R5 records. [Nb3 dataset roles](../../Research%20Article/gate2_N2_nabhan_2026/DATASETS.md)
-and [A10 design results](../A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
+and [A10 design results](../Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
 own the screen's source/replication limitations. A22 does not create a duplicate
 raw dataset or claim independent replication by reusing another RQ's analysis.
 

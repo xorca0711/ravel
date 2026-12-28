@@ -35,8 +35,8 @@ either study's measurements or treat shared datasets as independent support.
 
 ## Repository observation and decision
 
-The existing [A21 result](../../../RQ_Specified/A21_fzd4_capillary_function/RESULTS.md)
-and [extension](../../../RQ_Specified/A21_fzd4_capillary_function/extensions/extension_v1/RESULTS.md)
+The existing [A21 result](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/RESULTS.md)
+and [extension](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/extensions/extension_v1/RESULTS.md)
 already screen all ten Fzd receptors, Foxf1/Lrp6 context and the Bian source
 workbooks. Bian Fig. 7 supports a tumor-vessel restoration precedent. Its separate
 Fig. 3F Foxf1-loss perfusion result is not an Fzd4-rescue perfusion measurement.

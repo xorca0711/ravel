@@ -34,7 +34,7 @@ Spatial exports still lack those identities; RNA captures still pool lungs.
 
 Current captions apply the already completed
 [source/claim audit](../2026-09-28-england-paper-rqs/REPORT.md) and
-[A16 integration review](../../../RQ_Specified/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md).
+[A16 integration review](../../../RQ_Specified/Retired/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md).
 They explicitly qualify depth attribution, same-cell gate calibration,
 cycling equivalence, projected topology and distance independence. Original
 image labels remain intact, with conflicting claims identified in the captions.

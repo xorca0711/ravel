@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-PATH = ROOT / 'RQ_Specified/A23_slc34a2_transition_homeostasis/scripts/00_intake.py'
+PATH = ROOT / 'RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/scripts/00_intake.py'
 SPEC = importlib.util.spec_from_file_location('a23_intake', PATH)
 INTAKE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(INTAKE)

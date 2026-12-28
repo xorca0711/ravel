@@ -11,8 +11,8 @@ bytes	use	path	evidence
 18646125	run	analysis/research/runs/nb3_xenium_extract_v1/spatial.tsv.gz	analysis/research/runs/nb3_gallery34_v1/receipt.json
 18212103	own_record	analysis/research/runs/portfolio_dupage_figures_20261113_v1/supporting_data/dupage_peeters_genome_reference_v1/gene_contrasts.tsv	-
 17970745	run	analysis/research/runs/naik2017_s2_rna_description_v1/gene_effects.tsv	analysis/research/runs/naik2017_s5m_molecular_integration_v1/receipt.json
-16385338	run	analysis/research/runs/naik2017_s4_recall_description_v1/gene_effects.tsv.gz	analysis/research/runs/naik2017_s4b_baseline_reference_v1/receipt.json
-16362252	own_record	analysis/research/runs/naik2017_s6c_d180_proxy_v1_retry1/window_effects.tsv.gz	-
+16385338	run	analysis/research/runs/naik2017_s4_recall_description_v1/gene_effects.tsv.gz	analysis/research/runs/dv26_recall_v1/receipt.json
+16362252	run	analysis/research/runs/naik2017_s6c_d180_proxy_v1_retry1/window_effects.tsv.gz	analysis/research/runs/dv26_recall_v1/receipt.json
 14878613	own_record	Research Article/gate1_01_niethamer_2025/GSE262927/figures/featureplots/featureplots_key_markers.png	-
 14813519	own_record	analysis/research/runs/wg_bulk_limma_v1/all_contrasts.tsv.gz	-
 14212026	script_reads	Research Article/gate2_C2_england_2025/trials/continuation/EN6/simulation_ccdf.csv	Research Article/gate2_C2_england_2025/scripts/verify_continuation.py:115 Read call.
@@ -28,7 +28,7 @@ bytes	use	path	evidence
 10779467	run	analysis/research/runs/nb5_metadata_v3/cell_metadata.tsv	analysis/research/runs/nb5_completion_metadata_v1/receipt.json
 9890514	own_record	Research Article/gate1_01_niethamer_2025/GSE262927/epithelial_subanalysis/figures/epithelial_featureplots_key_markers.png	-
 9309976	own_record	analysis/research/runs/arz1_rna_description_v1/gene_contrasts.csv.gz	-
-9037116	run	analysis/research/runs/naik2017_s4b_baseline_reference_v1/reference_effects.tsv.gz	analysis/research/runs/naik2017_s5m_molecular_integration_v1/receipt.json
+9037116	run	analysis/research/runs/naik2017_s4b_baseline_reference_v1/reference_effects.tsv.gz	analysis/research/runs/dv26_recall_v1/receipt.json
 8767347	own_record	archive/portfolio_2026-08/lung_scrna_portfolio_thesis_context.pdf	archive/portfolio_2026-08/09_write_portfolio_pdf.py:30,575 Writer targets output/pdf, not this archived copy.
 8444244	own_record	analysis/research/runs/nb5_failed_run_preservation_v1/cell_metadata.tsv	-
 8444244	own_record	analysis/research/runs/nb5_metadata_v2/cell_metadata.tsv	-
@@ -50,6 +50,7 @@ bytes	use	path	evidence
 5584672	run	Research Article/gate2_N1_nabhan_2023/trials/bulk_v1/tables/normalized_log2CPM.tsv	Research Article/gate2_N1_nabhan_2023/branch_analysis/scripts/02_bulk_extensions.py
 5572030	run	analysis/research/runs/nb5_completion_metadata_v2/case_brain_join.tsv	analysis/research/runs/a25_region_occupancy_v1/receipt.json
 5434376	script_reads	Research Article/ungated_murthy_2022/GSE178360/tables/cell_metadata.csv	analysis/scripts/run_scrna_analysis.py:1885,1889,2007 Same pipeline reads and writes metadata. No separate consumer found.
+5362697	run	analysis/research/runs/mu26d_promoters_v1/promoters.tsv	analysis/research/runs/mu26d_gallery_v1/receipt.json
 5129502	run	analysis/research/runs/dupage_target_screen_v2/all_annotated.tsv	analysis/research/runs/dupage_candidate_followup_v1/receipt.json
 5065278	script_reads	analysis/research/runs/wp_human_signature_transfer_v3/cell_scores.csv.gz	docs/audits/2026-10-07-repository-readiness/check_corrections.py:34 Read call.
 5048079	own_record	analysis/research/runs/wp_human_signature_transfer_v1/cell_scores.csv.gz	-

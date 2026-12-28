@@ -30,6 +30,11 @@ Nabhan et al. used the species of origin of each transcript to separate epitheli
 
 ### Alveolar identity and regulatory plasticity
 
+[Nabhan et al., Fig. 3G](https://doi.org/10.1073/pnas.2606113123) already
+show the gastric response to *Becn1* targeting in this screen. [A39](../../docs/research_dossiers/A39.md)
+asks whether individual cells retain both programmes.
+
+
 *Becn1* and *Atg16l1* targeting produced similar relative decreases in genes linked to sites that lost accessibility after *Nkx2-1* deletion. Yet the median change in four gastric markers was **+2.60** log₂ units for *Becn1* and **+0.32** for *Atg16l1*. The similar RNA changes in this subset did little to explain the difference in gastric markers. A well can contain separate populations expressing gastric and alveolar markers. [Figures 12, 16 and 19](#study-figures) · [Target comparisons](reports/PHASE57_RESULTS.md#q1--does-the-gastric-response-generalize-across-perturbations)
 
 ### Inflammation and transitional epithelial states
@@ -101,6 +106,8 @@ The first mouse time-course selection retained too few epithelial cells. The [re
 
 ## Interpretation and open questions
 
+[A37 literature update](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a37) · Jones et al. report an AT2 proliferation response in a fibroblast perturbation model. The late functional consequence of the RNA lag in the injury time course remains open. [Partial loss of epithelial identity](../../docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md#nabhan) connects Q5 and Q8.
+
 The clearest distinction is between **what an AT2 cell expresses and what it can do**. After low-dose bleomycin, AT2 marker expression approached the untreated level by day 42 while resident fibroblast markers remained lower. The data leave open whether cells expressing those AT2 markers had recovered the capacity to renew or generate AT1 cells.
 
 ### Eight questions from the paper
@@ -125,7 +132,7 @@ The [Q1–Q8 reading questions](DIALOGUE_ANALYSIS_PLAN.md#eight-questions-and-th
 
 ### Outstanding research questions
 
-[A22](../../RQ_Specified/A22_epithelial_identity_niche_response/README.md) asks how broadly epithelial identity influences fibroblast chemokine RNA and whether that change extends to secreted protein. [A23](../../RQ_Specified/A23_slc34a2_transition_homeostasis/README.md) asks whether impaired phosphate homeostasis changes entry into a transitional state or the time cells spend there. The article analyses leave both questions open.
+[A22](../../RQ_Specified/A22_epithelial_identity_niche_response/README.md) asks how broadly epithelial identity influences fibroblast chemokine RNA and whether that change extends to secreted protein. [A23](../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/README.md) asks whether impaired phosphate homeostasis changes entry into a transitional state or the time cells spend there. The article analyses leave both questions open.
 
 The [ID correction](reports/RQ_ID_CORRECTION_2026-10-01.json) records the earlier numbering. The [pre-RQ plan](reports/PRE_RQ_ANALYSIS_PLAN.md) documents outstanding source, spatial and cancer-data requirements, including the original DepMap comparison.
 
@@ -226,7 +233,7 @@ The [original 11-page atlas](figures/Nb3_complete_figure_atlas_v2.pdf) and [exte
 ### Related literature and hypotheses
 
 - [A22 · Epithelial identity and fibroblast chemokine output](../../RQ_Specified/A22_epithelial_identity_niche_response/LITERATURE_CONTEXT.md)
-- [A23 · Phosphate homeostasis and transitional states](../../RQ_Specified/A23_slc34a2_transition_homeostasis/LITERATURE_CONTEXT.md)
+- [A23 · Phosphate homeostasis and transitional states](../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/LITERATURE_CONTEXT.md)
 - [A9 · Published premises, proposed increment and hypothesis schematic](../../docs/research_dossiers/literature_context_2026-10-03/A9.md)
 
 <a id="additional-display-archive"></a>

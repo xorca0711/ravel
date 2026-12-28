@@ -217,7 +217,7 @@ receptor/ligand +0.148310, transport -0.093947 and structure +0.024687.
 The 81 unreviewed members contribute +0.782240. Eya2 overlaps roles, so those
 rows are not additive. The report correctly limits inference to these fixed,
 partially annotated members rather than claiming a complete regulatory split,
-regulator activity or productive repair. [Report](../../../RQ_Specified/A5_developmental_programme_reuse/reports/COMPONENT_ATTRIBUTION_V1_RESULTS.md).
+regulator activity or productive repair. [Report](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/COMPONENT_ATTRIBUTION_V1_RESULTS.md).
 
 ### A12 numerical result review
 
@@ -253,7 +253,7 @@ other sentinels are often zero or assay-dependent. These are shared-donor
 contexts, not ten independent people. The report correctly avoids absence,
 assembly or functional-response claims. A uniform partner programme is not
 supported; the focused GRIA1-associated context remains a candidate.
-[Report](../../../RQ_Specified/A31_gria1_fibroblast_response/reports/PARTNER_CONTEXT_V1_RESULTS.md).
+[Report](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/reports/PARTNER_CONTEXT_V1_RESULTS.md).
 
 ### A9 numerical verification
 
@@ -268,7 +268,7 @@ donor pairs: EGFR and ERRFI1 are lower in Myofibroblast in all 19; other targets
 have mixed directions. The report correctly retains the old 7/22 complex
 failure and avoids competence, AREG-dependence or feedback-function inference.
 The biological report is also cleared for integration.
-[Report](../../../RQ_Specified/A9_areg_recipient_competence/reports/RECEPTOR_CONTEXT_V1_RESULTS.md).
+[Report](../../../RQ_Specified/Retired/A9_areg_recipient_competence/reports/RECEPTOR_CONTEXT_V1_RESULTS.md).
 
 ### A8 numerical verification
 
@@ -285,7 +285,7 @@ The highlighted member directions were independently checked: opposing members
 and seed-sensitive late totals are retained, including the sole eligible external
 animal. The selected three/four-gene scope, pooled-library limitations and absent
 future AT1 outcome are explicit. Biological report review is also cleared.
-[Report](../../../RQ_Specified/A8_maturation_component_at1_contribution/reports/PANEL_ATTRIBUTION_V1_RESULTS.md).
+[Report](../../../RQ_Specified/Retired/A8_maturation_component_at1_contribution/reports/PANEL_ATTRIBUTION_V1_RESULTS.md).
 
 ### A14 intake disposition
 

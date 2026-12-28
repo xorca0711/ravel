@@ -254,13 +254,13 @@ Direct work on an established RQ belongs under its existing folder, linked back
 here. A conceptual resemblance alone justifies a context note, not a duplicate
 analysis. Inspect current results/amendments and dossier before extending:
 
-- [A19](../../RQ_Specified/A19_fzd_response_reversibility/RESULTS.md): receptor context
+- [A19](../../RQ_Specified/Retired/A19_fzd_response_reversibility/RESULTS.md): receptor context
   and reversibility; Saxton does not supply receptor-specific Fzd withdrawal or
   mature AT1 recovery.
-- [A14](../../RQ_Specified/A14_withdrawal_recovery_and_reception/README.md): ongoing
+- [A14](../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/README.md): ongoing
   input versus inflammatory history; no post-cessation memory claim from acute RNA.
 - [A22](../../RQ_Specified/A22_epithelial_identity_niche_response/README.md) and
-  [A2](../../RQ_Specified/A2_areg_source_delivery/README.md): recipient response,
+  [A2](../../RQ_Specified/Retired/A2_areg_source_delivery/README.md): recipient response,
   ligand delivery and extracellular output remain distinct measurements.
 - A1/A8 supply regulatory-state and mature-output limits; DY1's discordance and
   STAT6/ARG1 questions remain separate from IL-22 signaling.

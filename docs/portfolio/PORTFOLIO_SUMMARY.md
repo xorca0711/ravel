@@ -51,7 +51,7 @@ the 2026 screen and developed descriptive extensions. Its focal NKX2-1 RNA
 pattern motivates questions about epithelial identity and fibroblast response;
 the source data and their reanalysis are not independent replication.
 
-**Completed outcome work.** [A10](../../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
+**Completed outcome work.** [A10](../../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
 has already joined organoid RNA and imaging and completed model follow-ups.
 Relative gains coexist with negative absolute held-out R-squared on three of
 four plates. Independent preparations and genuinely early-to-later prediction

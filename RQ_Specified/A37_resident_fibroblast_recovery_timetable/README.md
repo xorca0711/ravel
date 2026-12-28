@@ -18,6 +18,8 @@ three places the question actually lives.
 
 ## Working hypothesis
 
+The [literature update](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a37) distinguishes the published preprint on fibroblast recovery from the missing late AT2 function comparison.
+
 The dossier holds it, and the registry pins the hash of that section:
 [A37, working hypothesis](../../docs/research_dossiers/A37.md#working-hypothesis). It is not repeated here. A second copy
 would drift from the pinned one with no check catching it, and a reworded one fails the

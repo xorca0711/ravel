@@ -194,6 +194,17 @@ paths and hashes. These references resolve for verification only. The runner
 refuses migrated contracts/code/inputs; future execution needs new versioned
 contracts and code. Existing receipts and the historical baseline are unchanged.
 
+### Return of a retired question
+
+A restored question keeps every original migration entry. The
+`restored_questions` field in the [file map](../analysis/research/path_migrations.json)
+pins the complete set of those entries for each returning question. Only
+the recorded retirement paths and preserved Markdown snapshots qualify.
+The original Git revision and file hashes still apply. The historical path
+in `Retired/` must be absent and the restored file must match its original
+bytes. The gate checks each file individually. Both paths remain excluded
+from replay, and a change of priority confers no scientific approval.
+
 ### Damani–Yokota second relocation
 
 The [Gate 4M migration](migrations/2026-11-21-gate4m/README.md) proposes one

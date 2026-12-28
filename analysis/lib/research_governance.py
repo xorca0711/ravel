@@ -17,7 +17,7 @@ import sys
 from datetime import datetime, timezone
 
 from .path_migrations import (MANIFEST as MIGRATION_MANIFEST, entries as migration_entries,
-                              final_destinations, migration_errors, resolve_historical)
+                              checked_entries, final_destinations, migration_errors, resolve_historical)
 
 SCIENTIFIC_ROOTS = ('analysis/', 'Research Article/', 'RQ_Specified/')
 # Keep the historical repository identity for hash-bound illustrations.
@@ -617,16 +617,25 @@ def check_registry(root: Path, *, base: str | None = None) -> list[str]:
     table_errors, source_tables = frozen_source_table_errors(root, index, contracts)
     errors.extend(table_errors)
     legacy=read_json(root/'analysis/research/legacy_artifacts.json')
+    verified_legacy = set()
     for item in legacy['artifacts']:
         try:
             if content_hash(within(root,item['path'])) != item['sha256']:
                 errors.append(f'Historical artifact changed: {item["path"]}; use a versioned correction')
+            else:
+                verified_legacy.add(item['path'])
         except ResearchError as exc:
             errors.append(str(exc))
     if base:
         paths=git(root,'diff','--name-only','--diff-filter=ACDMRTUXB',base,'--').decode().splitlines()
         paths+=git(root,'ls-files','--others','--exclude-standard').decode().splitlines()
         approved=set(index['infrastructure_paths'])|set(index['contracts'])|set(index['receipts'])|bound_code|bound_outputs|illustrations|source_tables
+        # Push bases may already contain the relocation, unlike the PR base.
+        # Use only that revision's retained, validated map for its Git blobs.
+        base_migrations = {}
+        if not relocation_errors and git(root, 'ls-tree', '--name-only', base, '--', MIGRATION_MANIFEST).strip():
+            base_map = json.loads(git(root, 'show', f'{base}:{MIGRATION_MANIFEST}'))
+            base_migrations = final_destinations(checked_entries(base_map))
         # Only exact byte-preserving moves of already approved assets qualify.
         if not relocation_errors:
             records = migration_entries(root)
@@ -635,6 +644,31 @@ def check_registry(root: Path, *, base: str | None = None) -> list[str]:
             for item in records:
                 if item['from'] in previous_approved:
                     approved.update((item['to'], destinations[item['from']]['to']))
+                # A retired home must preserve the entire relative path. The
+                # baseline and frozen receipts still identify the original file.
+                old, new = item['from'], item['to']
+                if item.get('restored'):
+                    old, new = new, old
+                    if old in previous_approved:
+                        approved.add(new)
+                if (not re.fullmatch(r'RQ_Specified/A\d+_[^/]+/.+', old)
+                        or new != old.replace('RQ_Specified/', 'RQ_Specified/Retired/', 1)):
+                    continue
+                if old in verified_legacy or item['to'] in illustrations:
+                    approved.update((old, new))
+                elif (re.fullmatch(r'schematics/hypothesis_v[12]\.svg', old.split('/', 2)[2])
+                      and (old in paths or new in paths)):
+                    # Superseded drawings have no current guide. Require the
+                    # exact base blob as well as the verified historical move.
+                    try:
+                        base_path = base_migrations.get(old, {}).get('to', old)
+                        prior_svg = git(root, 'show', f'{base}:{base_path}')
+                        if hashlib.sha256(prior_svg).hexdigest() != item['sha256']:
+                            raise ResearchError('the drawing differs from its base revision')
+                        _inert_svg(within(root, item['to']))
+                        approved.update((old, new))
+                    except (subprocess.CalledProcessError, ResearchError) as exc:
+                        errors.append(f'Invalid archived illustration {old}: {exc}')
         for path in set(paths):
             if path.startswith(SCIENTIFIC_ROOTS) and Path(path).suffix.lower() in ASSET_SUFFIXES and path not in approved:
                 errors.append(f'Unregistered scientific asset change: {path}')
@@ -654,12 +688,6 @@ def check_registry(root: Path, *, base: str | None = None) -> list[str]:
             for path, receipt in previous.get('frozen_source_tables', {}).items():
                 if not isinstance(current_tables, dict) or current_tables.get(path) != receipt:
                     errors.append(f'Frozen source table registration changed: {path}; retain the original registration')
-            # Push bases may already contain the relocation, unlike the PR base.
-            # Use only that revision's retained, validated map for its Git blobs.
-            base_migrations = {}
-            if not relocation_errors and git(root, 'ls-tree', '--name-only', base, '--', MIGRATION_MANIFEST).strip():
-                base_map = json.loads(git(root, 'show', f'{base}:{MIGRATION_MANIFEST}'))
-                base_migrations = final_destinations(base_map['files'])
             for preview in previous.get('question_raster_provenance', []):
                 try:
                     if sha256(within(root, preview['image'])) != preview['image_sha256']:

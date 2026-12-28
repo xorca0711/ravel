@@ -31,7 +31,7 @@ Read the current candidate results/amendments and A1/A3/A8/A13/A14/A19/A20/A22
 dossiers before comparison. A3 already asks about macrophage history beyond age,
 origin and ongoing context; A1 asks about regulatory competence for later mature
 epithelial output. These established scopes explain the support mappings above.
-The [A32 context note](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/LITERATURE_CONTEXT.md)
+The [A32 context note](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/LITERATURE_CONTEXT.md)
 records today's source reads, exact queries, older contrary finding and access
 limits for the only newly registered biological comparison.
 

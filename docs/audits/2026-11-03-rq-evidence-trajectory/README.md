@@ -82,7 +82,7 @@ and construct validity. This is a useful failed operational generalization,
 not a new conserved mechanism and not a refutation of all shared repair biology.
 The next decision is whether independent biological evidence justifies the
 source/target mapping; retuning genes on the failed target would answer a new,
-exposed question. [Result](../../../RQ_Specified/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md)
+exposed question. [Result](../../../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md)
 · [current dossier](../../research_dossiers/A0.md).
 
 ### A1 — regulatory competence of transitional epithelium — Q
@@ -110,7 +110,7 @@ The historical inference that a null favored delivery over abundance was not
 warranted. The question has moved from measurement auditing to a biological
 hypothesis without acquiring the decisive delivery measurements. Next requires
 a qualified effective-input/recipient-response comparison, not another ligand
-ranking. [Interpretation amendment](../../../RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md)
+ranking. [Interpretation amendment](../../../RQ_Specified/Retired/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md)
 · [current portfolio audit](../../portfolio_extensions/2026-10-07/g2_niche/AUDIT.md).
 
 ### A3 — macrophage injury history — Q
@@ -151,8 +151,8 @@ paper's poor overall developmental-signature correspondence: subset recruitment
 and global identity are different claims. External injury replication remains
 held on the library–mouse–author-state map. Resolve that map and preserve the
 component before making a functional claim. [Measured results](../../../RQ_Specified/A5_A11_shared_component_contract/reports/REVISED_TEST_RESULTS.md)
-· [inference table](../../../RQ_Specified/A5_developmental_programme_reuse/tables/test_v1/inference.tsv)
-· [replication gate](../../../RQ_Specified/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md).
+· [inference table](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/tables/test_v1/inference.tsv)
+· [replication gate](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md).
 
 ### A6 — IPF macrophage state versus mixture — Q
 
@@ -216,8 +216,8 @@ plates are entangled, and biological preparation IDs are unresolved. This
 supports some within-screen information and a useful transport limit, not
 reliable early growth prediction. The next advance requires earlier features,
 later growth and qualified preparation units. Another split of these same wells
-does not supply them. [Follow-up](../../../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
-· [design audit](../../../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_DESIGN_REPORT.md).
+does not supply them. [Follow-up](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
+· [design audit](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_DESIGN_REPORT.md).
 
 ### A11 — lesion information beyond shared plasticity — L
 
@@ -258,7 +258,7 @@ generic pathway scoring would add little to the current biological question.
 A specific source product and an independently measured epithelial consequence
 are still missing; calling an association reciprocal feedback would exceed
 the evidence. [Dossier](../../research_dossiers/A13.md)
-· [coverage results](../../../RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/reports/COVERAGE_RESULTS.md)
+· [coverage results](../../../RQ_Specified/Retired/A13_fibroblast_beyond_macrophage_il1b/reports/COVERAGE_RESULTS.md)
 · [current audit](../../portfolio_extensions/2026-10-07/g1_epithelial/AUDIT.md).
 
 ### A14 — recovery after withdrawal — Q
@@ -286,7 +286,7 @@ Split-well/position issues and the weak epithelial rival bound remain. This is
 a named, context-specific hypothesis; it has not won against delivery/ligand
 alternatives. Next requires the relevant active-versus-total input and recipient
 effect, not another downstream pathway score.
-[Rival comparison](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_RESULTS.md)
+[Rival comparison](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_RESULTS.md)
 · [normalization-qualified audit](../../portfolio_extensions/2026-10-07/g2_niche/AUDIT.md).
 
 ### A16 — CD177 state attribution — L
@@ -299,7 +299,7 @@ exclusion support a priming claim. The screen has limited the marker's
 interpretation; it has not discovered a cell-intrinsic programme. A prospective
 marker claim needs source/protein attribution and a specified later response;
 it does not require pretending CD177 is causal.
-[Corrected C1 result](../../../RQ_Specified/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
+[Corrected C1 result](../../../RQ_Specified/Retired/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
 · [dossier](../../research_dossiers/A16.md).
 
 ### A17 — founder classes and clone growth — L
@@ -340,7 +340,7 @@ The current design is more focused; the biological effect is still untested.
 Fzd5 was source-motivated, not selected by a completed functional screen here.
 Qualify an identity-preserving primary context and the intended joint outcome
 before calling a schedule regenerative.
-[Results](../../../RQ_Specified/A19_fzd_response_reversibility/RESULTS.md)
+[Results](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/RESULTS.md)
 · [dossier](../../research_dossiers/A19.md).
 
 ### A20 — Fzd2 versus Fzd1 in fibroblast support — Q
@@ -354,7 +354,7 @@ The narrower proposal is valuable, but source literature already nominates
 Fzd2 and the matched functional contrast has not run. The first dossier's
 inverted mechanism was corrected; preserve the restored direction. This is
 design narrowing, not a screened receptor-dependence result.
-[Narrowing amendment](../../../RQ_Specified/A20_fibroblast_fzd_context/NARROWED_HYPOTHESIS.md)
+[Narrowing amendment](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/NARROWED_HYPOTHESIS.md)
 · [dossier](../../research_dossiers/A20.md).
 
 ### A21 — Fzd4 vascular context — N
@@ -367,7 +367,7 @@ evidence. This narrows the expression context and weakens a simple entry story.
 It does not select vascular integrity as the causal route; the current
 integrity-to-lineage hypothesis is an alternative awaiting direct evidence.
 Separate functional integrity, survival and descendant production in the next
-qualified comparison. [Results](../../../RQ_Specified/A21_fzd4_capillary_function/RESULTS.md)
+qualified comparison. [Results](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/RESULTS.md)
 · [dossier](../../research_dossiers/A21.md).
 
 ### A22 — epithelial identity and fibroblast chemokine output — L
@@ -394,8 +394,8 @@ versus-delayed-exit question is a legitimate distinction, but no transport or
 lineage-timing measurement decides it. SLC34A2 repair biology was already a
 published premise. Keep the unfavorable external result and avoid reading
 endpoint occupancy as transition rate or duration.
-[External result](../../../RQ_Specified/A23_slc34a2_transition_homeostasis/reports/external_pilot_v2/RESULTS.md)
-· [transporter context](../../../RQ_Specified/A23_slc34a2_transition_homeostasis/reports/transporter_context_v1/RESULTS.md)
+[External result](../../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/reports/external_pilot_v2/RESULTS.md)
+· [transporter context](../../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/reports/transporter_context_v1/RESULTS.md)
 · [dossier](../../research_dossiers/A23.md).
 
 ### A24 — aged bladder stroma and urothelial maintenance — Q

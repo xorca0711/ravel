@@ -19,9 +19,9 @@ contexts; they do not identify activation as the cause of disagreement.
 
 | Owner | What changed | Next informative decision | Conditional extension |
 |---|---|---|---|
-| [A33](../../RQ_Specified/A33_ezh2_tigit_areg_output/PLAN.md) | Lower Tigit/Prdm1 with higher Areg further separates basal RNA from evoked output. | Estimate TIGIT-engagement-minus-control AREG release for each genotype, alongside basal output and recovery. | If qualified output is measured, test whether a prespecified activation context modifies the genotype response difference. |
+| [A33](../../RQ_Specified/Retired/A33_ezh2_tigit_areg_output/PLAN.md) | Lower Tigit/Prdm1 with higher Areg further separates basal RNA from evoked output. | Estimate TIGIT-engagement-minus-control AREG release for each genotype, alongside basal output and recovery. | If qualified output is measured, test whether a prespecified activation context modifies the genotype response difference. |
 | [A34](../../RQ_Specified/A34_ezh2_ccr2_movement_fitness/PLAN.md) | Positive but omission-sensitive Ccr2 in Wang limits transfer of the DuPage reduction. | Qualify CCR2 protein in the actual model and measure directed movement separately from recovery/signaling. | If protein and movement disagree, test receptor abundance versus response competence in a bounded activation or ligand context. |
-| [A35](../../RQ_Specified/A35_treg_igfbp4_source_igf_response/PLAN.md) | Higher Igfbp4 adds a consistent cultured-loss RNA context, without resolving source or molecular form. | Establish intact Treg-derived extracellular protein before testing native-IGF response. | If protein is established but RNA/protein/response disagree, test whether processing or ligand availability accounts for the discordance. |
+| [A35](../../RQ_Specified/Retired/A35_treg_igfbp4_source_igf_response/PLAN.md) | Higher Igfbp4 adds a consistent cultured-loss RNA context, without resolving source or molecular form. | Establish intact Treg-derived extracellular protein before testing native-IGF response. | If protein is established but RNA/protein/response disagree, test whether processing or ligand availability accounts for the discordance. |
 
 These extensions ask about effect modification or measurement-to-function
 relationships. They do not establish a single EZH2→TIGIT→CCR2→IGFBP4 pathway.

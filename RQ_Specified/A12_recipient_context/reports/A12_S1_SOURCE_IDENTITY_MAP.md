@@ -2,7 +2,7 @@
 
 Written 28 September 2026 as a single evidence map for the enabling source-identity question,
 linked from [A12](../RATIONALE.md) and
-[A13](../../A13_fibroblast_beyond_macrophage_il1b/RATIONALE.md). It assembles existing
+[A13](../../Retired/A13_fibroblast_beyond_macrophage_il1b/RATIONALE.md). It assembles existing
 measurements and adds none. The question is registered on the
 [A12-S1 card](../../../RESEARCH_QUESTIONS.md#a12-s1) with its
 [annotation contract](../../../docs/RQ_MEASUREMENT_CONTRACTS.md#a12-s1).

@@ -59,7 +59,7 @@ or a universal biological mechanism.
 
 ## New-question decision
 
-Register **[A31](../../../RQ_Specified/A31_gria1_fibroblast_response/README.md)**
+Register **[A31](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/README.md)**
 as a proposed adult alveolar-fibroblast GRIA1 acute-response question. Existing
 Nb4-P09 owns the exposed expression premise. Closest published expression and
 nerve/fibroblast precedents limit novelty; the planned increment is a specific

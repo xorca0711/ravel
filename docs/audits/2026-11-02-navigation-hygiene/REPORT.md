@@ -27,7 +27,7 @@ scientific audit of every historical report or figure.
 
 The distinct proposed comparison estimates source-restricted myeloid ARG1
 effects on matrix and mature epithelial output separately in one qualified
-non-infectious design. [A32](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/README.md)
+non-infectious design. [A32](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/README.md)
 has a card, dossier, plan, dated primary-source context and versioned qualitative
 SVG. The owner rejected the first text-box draft as insufficiently biological.
 The active version 2 depicts myeloid source, enzyme/metabolites, fibroblast,

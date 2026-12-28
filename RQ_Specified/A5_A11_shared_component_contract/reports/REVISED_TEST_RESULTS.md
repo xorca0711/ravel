@@ -9,7 +9,7 @@ associations, with the distinct biological limits below.
 25 September 2026. Plans and external A5 definitions were committed in `eb5317e`
 before new expression scores. Implementation and the passed discovery check were
 committed in `19fa116`. See [biological logic](../BIOLOGICAL_LOGIC.md),
-[A5 plan](../../A5_developmental_programme_reuse/PLAN.md) and
+[A5 plan](../../Retired/A5_developmental_programme_reuse/PLAN.md) and
 [A11 plan](../../A11_lesion_programme_addition/PLAN.md).
 
 ## A5: partial developmental-signature recruitment
@@ -113,3 +113,5 @@ non-neoplastic human injury arm and supported epithelial identity would be neede
 for A11 specificity. Neither new cohort acquisition nor a functional perturbation
 is replaced by re-scoring existing pooled data. There is no result-dependent
 subtype search, threshold change or automatic expansion into these new studies.
+
+[Original text cited in the historical review](history/before_retirement/REVISED_TEST_RESULTS.md.txt)

@@ -1,5 +1,104 @@
 # Current project state
 
+## 2026-12-27 — Owner review of the waiting list
+
+The owner returned A1, A18, A27 and A30 to [Waiting on data](RQ_Specified/WAITING_ON_DATA.md#questions-with-an-unresolved-premise).
+The 47 questions now comprise [4 working priorities](RQ_Specified/README.md),
+20 awaiting data and [23 retired questions](RQ_Specified/Retired/README.md).
+The [criteria](RQ_Specified/Retired/README.md#retirement-criteria) distinguish
+a missing biological comparison from a check that would only refine a measurement.
+The 16 original retirements and seven further retirements stand. All registered
+hypotheses and evidence grades remain unchanged.
+
+The four folders returned to their original paths. The [file map](analysis/research/path_migrations.json)
+retains every prior entry. The [restoration check](docs/RESEARCH_GOVERNANCE.md#return-of-a-retired-question)
+verified all 400 preserved files, including 12 original Markdown snapshots,
+with automatic line-ending conversion both enabled and disabled. The repository,
+claim and migration checks passed locally. The Windows symlink test remains
+unavailable. No biological analyses were rerun or external settings changed.
+
+Before integration, review the [return rules](analysis/lib/path_migrations.py),
+[base comparison](analysis/lib/research_governance.py) and [regression tests](analysis/tests/test_path_migrations.py)
+in [PR #214](https://github.com/xorca0711/ravel/pull/214) alongside both CI results.
+The pull request remains open for review.
+
+## 2026-12-27 — Question registration and initial retirement review
+
+[Pestal Q5](docs/research_dossiers/A45.md) and [Divekar Q7](docs/research_dossiers/A46.md)
+are registered as A45 and A46. Both [await data](RQ_Specified/WAITING_ON_DATA.md).
+The [four working priorities](RQ_Specified/README.md) remain unchanged.
+The [retirement record](RQ_Specified/Retired/README.md) separates the 16 earlier
+owner decisions from ten measurement, replication or attribution questions
+and A42, whose injury premise rests on a misread comparison. The register
+at this checkpoint contained 47 questions, with 4 working, 16 waiting and 27 retired.
+
+The [review](docs/research_reviews/2026-12-27-waiting-literature/README.md) covers the
+original 25 waiting questions. Figures and results remain in their source
+packages. The [migration record](analysis/research/path_migrations.json) preserves
+the historical references. A0 checks the original report and A16 verifies its
+evidence in a temporary copy of the recorded layout.
+
+Initial checks identified a stale claim manifest, two A0 report references,
+broken links and eight missing contract documents. The corrected references
+preserve the original hashes. Local checkout checks covered 789 migrations
+and six historical snapshots with both line-ending settings. All 45 prior
+hypotheses and 342 claim records retain their content. The numerical audit
+still reproduces its 45 arithmetic checks. The storage check initially failed
+because the dated inventory lacked the Mu promoter table and three later
+Divekar references. The [inventory update](docs/audits/2026-12-26-repository-review/README.md#storage-and-access)
+distinguishes the 56 current files from the original 55. No biological analyses
+were rerun.
+
+Independent review began with the [initial eleven retirement decisions](https://github.com/xorca0711/ravel/blob/ae29e9dd3f3f3c91cbc0bc0013c796ef5f693c90/RQ_Specified/Retired/README.md#literature-review-of-27-december-2026)
+and the [two paper discussions](docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md).
+Check the A42 correction against Fig. 7 and the distinction between receptor
+activity and receptor RNA in A45. In A46 the two cohorts remain separate.
+The [historical links at that revision](https://github.com/xorca0711/ravel/blob/ae29e9dd3f3f3c91cbc0bc0013c796ef5f693c90/RQ_Specified/Retired/README.md#historical-records) gave
+direct routes for eight original links in six frozen paper documents.
+The Windows symlink test remains unavailable. No claim grade or external
+setting changed.
+
+## 2026-12-27 — Literature review of the waiting questions
+
+The [literature review](docs/research_reviews/2026-12-27-waiting-literature/README.md) covers all 25 waiting questions.
+[Four paper discussions](docs/research_reviews/2026-12-27-waiting-literature/PAPERS.md) trace additional possibilities.
+This review preceded registration of A45 and A46 and the subsequent priority changes.
+
+[Mu Fig. 7](docs/research_reviews/2026-12-27-waiting-literature/README.md#a42) compares T3 and Cre sources within
+each lineage. The earlier A42 summary reversed the endurance direction.
+The later retirement decision preserves the original hypothesis. A3 uses
+a subseries of Daniel et al.’s study. The A37 timing question remains open.
+[A16](docs/research_reviews/2026-12-27-waiting-literature/README.md#a16)
+already has published protein localization and plasticity results. A separate
+prospective response would need a biological rationale of its own.
+
+At the review checkpoint five comparisons warranted discussion. The waiting
+list was unchanged and all 45 hypotheses matched their recorded hashes.
+The repository and governance checks passed. The Windows host skipped the
+symlink privilege test. No analyses were rerun or external settings changed.
+
+## 2026-12-27 — Question folders and biological rationale
+
+[Working priorities](RQ_Specified/README.md) now lists the four carried questions.
+[Waiting on data](RQ_Specified/WAITING_ON_DATA.md) covers 25, including the eight
+pages for A37–A44. The 16 [retired folders](RQ_Specified/Retired/README.md) retain
+their identifiers, evidence and reopening criteria. The [rationale review](docs/research_reviews/2026-12-27-question-rationale/README.md)
+covers all 45 and compares five with the literature. No priority, hypothesis
+or claim grade changed.
+
+The first migration check exposed missing A31/A32 source references and
+different line-ending conventions in the legacy and migration hashes.
+The [file map](analysis/research/path_migrations.json) preserves the original
+references and exact bytes. The first Windows checkout also changed one
+archived A31 specification. After pinning its line endings, 612 files matched
+their expected hashes with automatic conversion both on and off. The check
+against main `db2ee82c` passed. The [A23 check](analysis/scripts/verify_retired_a23.py)
+runs the unchanged verifier in a temporary copy of its recorded layout.
+Review the relocation checks and CI entry point before integration.
+The *Trp53* scoring difference in [A39](docs/research_reviews/2026-12-27-question-rationale/README.md#a39)
+remains unresolved. No external settings changed.
+
+
 ## 2026-12-27 — Question homes for the package-held entries A37–A44
 
 Each package-held question now has a home in
@@ -2132,7 +2231,7 @@ links and preserved framing-marker contents passed final synthesis checks.
 The result narrows toward junction/polarity-associated RNA with selected matrix
 context, retaining heterogeneous signaling/matrix members and negative original
 transport means. No assembly, maturation, repair-function or independent-replication
-claim follows. [Result and figures](RQ_Specified/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md)
+claim follows. [Result and figures](RQ_Specified/Retired/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md)
 · [Coordinator review](docs/research_reviews/2026-11-03-tool-assisted-screening-review/COORDINATOR_REVIEW.md).
 
 A3's recovered source/methods passed bounded review and report biological
@@ -2312,7 +2411,7 @@ unestimated. Sparse epithelial/later fibroblast support required narrowing to
 myeloid comparisons and young D14 fibroblasts. Source-labelled AM2/AM3 in early
 injury carry the useful Arg1 RNA population lead; their PBS comparisons remain
 unsupported. Late AM1 Arg1 is only 2-5 UMIs per injured mouse, not a maintained
-programme. [Results and three measured figures](RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_CONTEXT_RESULTS_V1.md).
+programme. [Results and three measured figures](RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_CONTEXT_RESULTS_V1.md).
 
 The [coordinator review](docs/research_reviews/2026-11-03-primary-candidate-literature/A32_COORDINATOR_REVIEW.md)
 records independent metadata/arithmetic checks, native-R original-matrix
@@ -2378,7 +2477,7 @@ Numerical outputs and scientific validation rules were not changed.
 ## Literature-informed biological screening — 3 November 2026
 
 Two actual numerical comparisons completed under freeze `94f6efb`:
-[A5 named features](RQ_Specified/A5_developmental_programme_reuse/reports/DESTINATION_SCREEN_V1_RESULTS.md)
+[A5 named features](RQ_Specified/Retired/A5_developmental_programme_reuse/reports/DESTINATION_SCREEN_V1_RESULTS.md)
 show mixed transitional identity RNA, with Klf4/5 above activated AT2 but no
 single destination assignment (24 primary mice; ten common reference mice).
 Basal support remains below floor; this panel does not explain the fixed Guo result.

@@ -66,6 +66,6 @@ The main agent owns shared registries, integration and delivery. Three explicitl
 authorized subagents own nonoverlapping group directories. All reports and receipts are available in the [G1](g1_epithelial/README.md),
 [G2](g2_niche/README.md) and [G3](g3_immune/README.md) reports. Five initial
 extensions and one A11 qualification ran; existing questions retain their owners.
-The baseline 31 RQs are now joined by proposed [A31](../../../RQ_Specified/A31_gria1_fibroblast_response/README.md),
+The baseline 31 RQs are now joined by proposed [A31](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/README.md),
 with a canonical card, dossier, conventional experiment baseline and registered
 qualitative schematic. No functional experiment was run.

@@ -64,7 +64,7 @@ IL-22 response or functional outcome.
 
 Repository authorities: [A14/A19 outcome-linkage review](../../docs/research_dossiers/followup_2026-10-03/OUTCOMES.md),
 [current closeout M10/M11](../../docs/research_dossiers/source_mapping_closeout_2026-10-03/README.md),
-[A19 current result/limitations](../../RQ_Specified/A19_fzd_response_reversibility/RESULTS.md),
+[A19 current result/limitations](../../RQ_Specified/Retired/A19_fzd_response_reversibility/RESULTS.md),
 [Rochelle source qualification](../../docs/research_dossiers/continuation_2026-10-03/SOURCE_LINKAGE.md).
 Current dossiers and question identities were located through the registry and
 remain unchanged. The existing [A22 source-map limits](../../docs/research_dossiers/followup_2026-10-03/METADATA.md)

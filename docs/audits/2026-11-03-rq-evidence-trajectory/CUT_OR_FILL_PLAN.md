@@ -248,7 +248,7 @@ because a package is listed here.
 
 **Decision:** can the same developmental component be measured reproducibly in
 an independently qualified repair cohort? This is observational replication,
-not a causal-function test. [Existing gate](../../../RQ_Specified/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md).
+not a causal-function test. [Existing gate](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md).
 
 1. Resolve the existing GSE303646 candidate's barcode → library → mouse → author
    state mapping and the 56-library/55-mouse discrepancy. Check cohort overlap,

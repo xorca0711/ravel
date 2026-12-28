@@ -1,61 +1,70 @@
 # Research development index
 
-[Biological topic map](../guides/RESEARCH_TOPICS.md) · [Current findings](../../RQ_Specified/README.md#current-questions) · [Question register](../../RESEARCH_QUESTIONS.md)
+[Biological topic map](../guides/RESEARCH_TOPICS.md) · [Working priorities](../../RQ_Specified/README.md) · [Waiting on data](../../RQ_Specified/WAITING_ON_DATA.md) · [Retired questions](../../RQ_Specified/Retired/README.md) · [Question register](../../RESEARCH_QUESTIONS.md)
 
 ## Scientific dossiers
 
-The [question index](../../RQ_Specified/README.md#current-questions) reports
-current findings. The dossiers develop the biological rationale, alternative
-explanations and proposed comparisons. Dated reviews retain their original scope.
+The dossiers record the evidence, alternative explanations and proposed
+comparisons for all 47 questions. The [biological rationale review](../research_reviews/2026-12-27-question-rationale/README.md)
+covers A0–A44. The [waiting-list review](../research_reviews/2026-12-27-waiting-literature/README.md) explains the subsequent retirements and [two additions](../research_reviews/2026-12-27-waiting-literature/PAPERS.md). A37–A46 have short
+question pages and keep their results in the original paper packages.
 
-| Question | Dossier | Question home |
+| Question | Dossier | Evidence |
 |---|---|---|
-| [A0](../../RESEARCH_QUESTIONS.md#a0) | [Cross-tissue epithelial conservation](A0.md) | [Evidence and plans](../../RQ_Specified/A0_conserved_epithelial_transition_program/README.md) |
-| [A1](../../RESEARCH_QUESTIONS.md#a1) | [Regulatory competence](A1.md) | [Evidence and plans](../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md) |
-| [A2](../../RESEARCH_QUESTIONS.md#a2) | [AREG source and delivery](A2.md) | [Evidence and plans](../../RQ_Specified/A2_areg_source_delivery/README.md) |
+| [A0](../../RESEARCH_QUESTIONS.md#a0) | [Cross-tissue epithelial conservation](A0.md) | [Retired record](../../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/README.md) |
+| [A1](../../RESEARCH_QUESTIONS.md#a1) | [Regulatory competence](A1.md) | [Waiting on data](../../RQ_Specified/A1_transitional_epithelial_state_distinction/README.md) |
+| [A2](../../RESEARCH_QUESTIONS.md#a2) | [AREG source and delivery](A2.md) | [Retired record](../../RQ_Specified/Retired/A2_areg_source_delivery/README.md) |
 | [A3](../../RESEARCH_QUESTIONS.md#a3) | [Macrophage exposure history](A3.md) | [Evidence and plans](../../RQ_Specified/A3_macrophage_injury_history/README.md) |
-| [A4](../../RESEARCH_QUESTIONS.md#a4) | [Wnt history and IL-1 response](A4.md) | [Evidence and plans](../../RQ_Specified/A4_wnt_history_il1_response/README.md) |
-| [A5](../../RESEARCH_QUESTIONS.md#a5) | [Developmental reuse](A5.md) | [Evidence and plans](../../RQ_Specified/A5_developmental_programme_reuse/README.md) |
+| [A4](../../RESEARCH_QUESTIONS.md#a4) | [Wnt history and IL-1 response](A4.md) | [Retired record](../../RQ_Specified/Retired/A4_wnt_history_il1_response/README.md) |
+| [A5](../../RESEARCH_QUESTIONS.md#a5) | [Developmental reuse](A5.md) | [Retired record](../../RQ_Specified/Retired/A5_developmental_programme_reuse/README.md) |
 | [A6](../../RESEARCH_QUESTIONS.md#a6) | [IPF macrophage change](A6.md) | [Evidence and plans](../../RQ_Specified/A6_ipf_macrophage_state_composition/README.md) |
 | [A7](../../RESEARCH_QUESTIONS.md#a7) | [CEBPA starting-state dependence](A7.md) | [Evidence and plans](../../RQ_Specified/A7_cebpa_baseline_state_dependence/README.md) |
-| [A8](../../RESEARCH_QUESTIONS.md#a8) | [Maturation component and later AT1 output](A8.md) | [Evidence and plans](../../RQ_Specified/A8_maturation_component_at1_contribution/README.md) |
-| [A9](../../RESEARCH_QUESTIONS.md#a9) | [AREG recipient competence](A9.md) | [Evidence and plans](../../RQ_Specified/A9_areg_recipient_competence/README.md) |
-| [A10](../../RESEARCH_QUESTIONS.md#a10) | [Organoid growth prediction](A10.md) | [Evidence and plans](../../RQ_Specified/A10_organoid_growth_outcome/README.md) |
+| [A8](../../RESEARCH_QUESTIONS.md#a8) | [Maturation component and later AT1 output](A8.md) | [Retired record](../../RQ_Specified/Retired/A8_maturation_component_at1_contribution/README.md) |
+| [A9](../../RESEARCH_QUESTIONS.md#a9) | [AREG recipient competence](A9.md) | [Retired record](../../RQ_Specified/Retired/A9_areg_recipient_competence/README.md) |
+| [A10](../../RESEARCH_QUESTIONS.md#a10) | [Organoid growth prediction](A10.md) | [Retired record](../../RQ_Specified/Retired/A10_organoid_growth_outcome/README.md) |
 | [A11](../../RESEARCH_QUESTIONS.md#a11) | [Lesion information beyond plasticity](A11.md) | [Evidence and plans](../../RQ_Specified/A11_lesion_programme_addition/README.md) |
 | [A12](../../RESEARCH_QUESTIONS.md#a12) | [Inflammatory recipient context](A12.md) | [Evidence and plans](../../RQ_Specified/A12_recipient_context/README.md) |
-| [A13](../../RESEARCH_QUESTIONS.md#a13) | [Fibroblast contribution beyond macrophage IL1B](A13.md) | [Evidence and plans](../../RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/README.md) |
-| [A14](../../RESEARCH_QUESTIONS.md#a14) | [Recovery after exposure ends](A14.md) | [Evidence and plans](../../RQ_Specified/A14_withdrawal_recovery_and_reception/README.md) |
-| [A15](../../RESEARCH_QUESTIONS.md#a15) | [Epithelial ITGB6 and TGF-beta activation](A15.md) | [Evidence and plans](../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/README.md) |
-| [A16](../../RESEARCH_QUESTIONS.md#a16) | [CD177 as a prospective marker](A16.md) | [Evidence and plans](../../RQ_Specified/A16_cd177_state_attribution/README.md) |
+| [A13](../../RESEARCH_QUESTIONS.md#a13) | [Fibroblast contribution beyond macrophage IL1B](A13.md) | [Retired record](../../RQ_Specified/Retired/A13_fibroblast_beyond_macrophage_il1b/README.md) |
+| [A14](../../RESEARCH_QUESTIONS.md#a14) | [Recovery after exposure ends](A14.md) | [Retired record](../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/README.md) |
+| [A15](../../RESEARCH_QUESTIONS.md#a15) | [Epithelial ITGB6 and TGF-beta activation](A15.md) | [Retired record](../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/README.md) |
+| [A16](../../RESEARCH_QUESTIONS.md#a16) | [CD177 as a prospective marker](A16.md) | [Retired record](../../RQ_Specified/Retired/A16_cd177_state_attribution/README.md) |
 | [A17](../../RESEARCH_QUESTIONS.md#a17) | [Clonal growth persistence](A17.md) | [Evidence and plans](../../RQ_Specified/A17_clonal_growth_persistence/README.md) |
-| [A18](../../RESEARCH_QUESTIONS.md#a18) | [Neighboring WT expansion versus identity](A18.md) | [Evidence and plans](../../RQ_Specified/A18_neighbor_wt_expansion_identity/README.md) |
-| [A19](../../RESEARCH_QUESTIONS.md#a19) | [Fzd input, maturation and reserve](A19.md) | [Evidence and plans](../../RQ_Specified/A19_fzd_response_reversibility/README.md) |
-| [A20](../../RESEARCH_QUESTIONS.md#a20) | [Fzd2 versus Fzd1 fibroblast support](A20.md) | [Evidence and plans](../../RQ_Specified/A20_fibroblast_fzd_context/README.md) |
-| [A21](../../RESEARCH_QUESTIONS.md#a21) | [Fzd4 capillary biology](A21.md) | [Evidence and plans](../../RQ_Specified/A21_fzd4_capillary_function/README.md) |
+| [A18](../../RESEARCH_QUESTIONS.md#a18) | [Neighboring WT expansion versus identity](A18.md) | [Waiting on data](../../RQ_Specified/A18_neighbor_wt_expansion_identity/README.md) |
+| [A19](../../RESEARCH_QUESTIONS.md#a19) | [Fzd input, maturation and reserve](A19.md) | [Retired record](../../RQ_Specified/Retired/A19_fzd_response_reversibility/README.md) |
+| [A20](../../RESEARCH_QUESTIONS.md#a20) | [Fzd2 versus Fzd1 fibroblast support](A20.md) | [Retired record](../../RQ_Specified/Retired/A20_fibroblast_fzd_context/README.md) |
+| [A21](../../RESEARCH_QUESTIONS.md#a21) | [Fzd4 capillary biology](A21.md) | [Retired record](../../RQ_Specified/Retired/A21_fzd4_capillary_function/README.md) |
 | [A22](../../RESEARCH_QUESTIONS.md#a22) | [Epithelial identity and fibroblast output](A22.md) | [Evidence and plans](../../RQ_Specified/A22_epithelial_identity_niche_response/README.md) |
-| [A23](../../RESEARCH_QUESTIONS.md#a23) | [SLC34A2 and transition occupancy](A23.md) | [Evidence and plans](../../RQ_Specified/A23_slc34a2_transition_homeostasis/README.md) |
+| [A23](../../RESEARCH_QUESTIONS.md#a23) | [SLC34A2 and transition occupancy](A23.md) | [Retired record](../../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/README.md) |
 | [A24](../../RESEARCH_QUESTIONS.md#a24) | [Bladder stromal ageing](A24.md) | [Evidence and plans](../../RQ_Specified/A24_bladder_stromal_urothelial_maintenance/README.md) |
 | [A25](../../RESEARCH_QUESTIONS.md#a25) | [Microglial midlife configuration](A25.md) | [Evidence and plans](../../RQ_Specified/A25_microglial_midlife_configuration/README.md) |
-| [A26](../../RESEARCH_QUESTIONS.md#a26) | [CD8 repertoire ageing across tissues](A26.md) | [Evidence and plans](../../RQ_Specified/A26_tissue_context_cd8_ageing/README.md) |
-| [A27](../../RESEARCH_QUESTIONS.md#a27) | [CD8 repertoire redistribution](A27.md) | [Evidence and plans](../../RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md) |
-| [A28](../../RESEARCH_QUESTIONS.md#a28) | [Regulatory and inflammatory RNA arms](A28.md) | [Evidence and plans](../../RQ_Specified/A28_th17_arm_asymmetry/README.md) |
-| [A29](../../RESEARCH_QUESTIONS.md#a29) | [PGAM-associated effector output](A29.md) | [Evidence and plans](../../RQ_Specified/A29_pgam_effector_mechanism/README.md) |
-| [A30](../../RESEARCH_QUESTIONS.md#a30) | [CSF-associated effector RNA](A30.md) | [Evidence and plans](../../RQ_Specified/A30_csf_compartment_effector_state/README.md) |
-| [A31](../../RESEARCH_QUESTIONS.md#a31) | [GRIA1 fibroblast response](A31.md) | [Evidence and plans](../../RQ_Specified/A31_gria1_fibroblast_response/README.md) |
-| [A32](../../RESEARCH_QUESTIONS.md#a32) | [Myeloid ARG1 and recovery](A32.md) | [Evidence and plans](../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/README.md) |
-| [A33](../../RESEARCH_QUESTIONS.md#a33) | [TIGIT-responsive AREG output](A33.md) | [Evidence and plans](../../RQ_Specified/A33_ezh2_tigit_areg_output/README.md) |
+| [A26](../../RESEARCH_QUESTIONS.md#a26) | [CD8 repertoire ageing across tissues](A26.md) | [Retired record](../../RQ_Specified/Retired/A26_tissue_context_cd8_ageing/README.md) |
+| [A27](../../RESEARCH_QUESTIONS.md#a27) | [CD8 repertoire redistribution](A27.md) | [Waiting on data](../../RQ_Specified/A27_cd8_repertoire_state_redistribution/README.md) |
+| [A28](../../RESEARCH_QUESTIONS.md#a28) | [Regulatory and inflammatory RNA arms](A28.md) | [Retired record](../../RQ_Specified/Retired/A28_th17_arm_asymmetry/README.md) |
+| [A29](../../RESEARCH_QUESTIONS.md#a29) | [PGAM-associated effector output](A29.md) | [Retired record](../../RQ_Specified/Retired/A29_pgam_effector_mechanism/README.md) |
+| [A30](../../RESEARCH_QUESTIONS.md#a30) | [CSF-associated effector RNA](A30.md) | [Waiting on data](../../RQ_Specified/A30_csf_compartment_effector_state/README.md) |
+| [A31](../../RESEARCH_QUESTIONS.md#a31) | [GRIA1 fibroblast response](A31.md) | [Retired record](../../RQ_Specified/Retired/A31_gria1_fibroblast_response/README.md) |
+| [A32](../../RESEARCH_QUESTIONS.md#a32) | [Myeloid ARG1 and recovery](A32.md) | [Retired record](../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/README.md) |
+| [A33](../../RESEARCH_QUESTIONS.md#a33) | [TIGIT-responsive AREG output](A33.md) | [Retired record](../../RQ_Specified/Retired/A33_ezh2_tigit_areg_output/README.md) |
 | [A34](../../RESEARCH_QUESTIONS.md#a34) | [CCR2 movement and fitness](A34.md) | [Evidence and plans](../../RQ_Specified/A34_ezh2_ccr2_movement_fitness/README.md) |
-| [A35](../../RESEARCH_QUESTIONS.md#a35) | [IGFBP4 source and IGF response](A35.md) | [Evidence and plans](../../RQ_Specified/A35_treg_igfbp4_source_igf_response/README.md) |
+| [A35](../../RESEARCH_QUESTIONS.md#a35) | [IGFBP4 source and IGF response](A35.md) | [Retired record](../../RQ_Specified/Retired/A35_treg_igfbp4_source_igf_response/README.md) |
 | [A36](../../RESEARCH_QUESTIONS.md#a36) | [Transient IL-10 and later neuronal output](A36.md) | [Evidence and plans](../../RQ_Specified/A36_aged_il10_sustained_neuronal_output/README.md) |
-
-**A36.** Mixed captured representation, later survival unestimated.
+| [A37](../../RESEARCH_QUESTIONS.md#a37) | [Resident fibroblast recovery](A37.md) | [Question home](../../RQ_Specified/A37_resident_fibroblast_recovery_timetable/README.md) · [Paper package](../../Research%20Article/gate2_N2_nabhan_2026/README.md) |
+| [A38](../../RESEARCH_QUESTIONS.md#a38) | [Fibroblast proximity and lesion position](A38.md) | [Question home](../../RQ_Specified/A38_cthrc1_proximity_surfactant_deficit/README.md) · [Paper package](../../Research%20Article/gate2_N2_nabhan_2026/README.md) |
+| [A39](../../RESEARCH_QUESTIONS.md#a39) | [Gastric and alveolar markers in the same cells](A39.md) | [Question home](../../RQ_Specified/A39_becn1_gastric_programme_population/README.md) · [Paper package](../../Research%20Article/gate2_N2_nabhan_2026/README.md) |
+| [A40](../../RESEARCH_QUESTIONS.md#a40) | [MARCO and TIM-4 in cavity macrophages](A40.md) | [Question home](../../RQ_Specified/A40_marco_tim4_cargo_handling/README.md) · [Paper package](../../Research%20Article/gate3_2R_B2_pestal_2025/README.md) |
+| [A41](../../RESEARCH_QUESTIONS.md#a41) | [KLF4 and C/EBPβ at shared regulatory elements](A41.md) | [Question home](../../RQ_Specified/A41_klf4_cebpb_shared_elements/README.md) · [Paper package](../../Research%20Article/gate3_2R_B2_pestal_2025/README.md) |
+| [A42](../../RESEARCH_QUESTIONS.md#a42) | [Airspace size and endurance after myeloid transfer](A42.md) | [Retired record](../../RQ_Specified/Retired/A42_myeloid_transfer_lung_repair/README.md) · [Paper package](../../Research%20Article/gate3_2R_C1_mu_2026/README.md) |
+| [A43](../../RESEARCH_QUESTIONS.md#a43) | [Promoter persistence after SIRT3 withdrawal](A43.md) | [Question home](../../RQ_Specified/A43_promoter_state_sirt3_withdrawal/README.md) · [Paper package](../../Research%20Article/gate3_2R_C1_mu_2026/README.md) |
+| [A44](../../RESEARCH_QUESTIONS.md#a44) | [Lasting effects in the recipient’s own marrow](A44.md) | [Question home](../../RQ_Specified/A44_transferred_exposure_recipient_marrow/README.md) · [Paper package](../../Research%20Article/gate3_2R_C1_mu_2026/README.md) |
+| [A45](../../RESEARCH_QUESTIONS.md#a45) | [Retinoid dependence during acquisition of cavity macrophage identity](A45.md) | [Question home](../../RQ_Specified/A45_klf2_retinoid_gata6_initiation/README.md) · [Paper package](../../Research%20Article/gate3_2R_B2_pestal_2025/README.md) |
+| [A46](../../RESEARCH_QUESTIONS.md#a46) | [Keratinocyte differentiation and local immune activity after dermatitis](A46.md) | [Question home](../../RQ_Specified/A46_wtap_epidermal_recovery/README.md) · [Paper package](../../Research%20Article/gate3_2R_N2_divekar_2026/README.md) |
 
 <details>
 <summary>Question origins and earlier reviews, October–November 2026</summary>
 
-**November 2026 registrations.** [A33](A33.md), [A34](A34.md) and [A35](A35.md) develop distinct DuPage-derived Treg comparisons. [A36](A36.md) develops the Navarro-derived question about later neuronal output after transient IL-10 exposure. The [question homes](../../RQ_Specified/README.md#current-questions) link their current evidence.
+**November 2026 registrations.** [A33](A33.md), [A34](A34.md) and [A35](A35.md) develop distinct DuPage-derived Treg comparisons. [A36](A36.md) develops the Navarro-derived question about later neuronal output after transient IL-10 exposure. The dossiers above link their current evidence.
 
-**Question records.** all 45 question homes are listed in [RQ_Specified](../../RQ_Specified/README.md). The 37 homes of A0–A36 have a local README, literature context and visual hypothesis; the eight package-held homes of A37–A44 have a README alone. These central dossiers retain the full scientific argument; current result reports and amendments own the measured evidence. Wp score corrections supersede affected earlier summaries; registration is not acceptance.
+**Question records.** A0–A36 retain their literature notes and illustrations. The ten entries A37–A46 link back to the paper packages for their analyses. Current reports and amendments take precedence over earlier summaries.
 
 **Historical review coverage.** The [7 October readiness review](../audits/2026-10-07-repository-readiness/REPORT.md) and its [31-question review ledger](../audits/2026-10-07-repository-readiness/QUESTION_REVIEW.md) describe the October checkpoint.
 
@@ -67,7 +76,7 @@ The [3 October source-mapping closeout](source_mapping_closeout_2026-10-03/READM
 records the bounded recovery task and the work deferred at that checkpoint.
 Current owner pages record subsequent reviews and remaining evidence limits.
 
-All 45 current questions remain available; A37–A44 are package-held, so their dossiers link to the Nabhan 2026, Pestal 2025 and Mu 2026 packages, and their question homes are pointer pages holding no evidence of their own; A24–A27 derive from Nb5, A28–A30 from Wp, proposed A31 from the Nb4-P09 functional-endpoint extension, and proposed A32 from Yd1-P02's joint matrix/mature-output question. Registration is not acceptance.
+The table above covers all 47 registered questions, including the [retired records](../../RQ_Specified/Retired/README.md).
 The canonical register owns question identity; these dossiers develop the missing
 scientific discriminator and experimental bridge. A completed computational
 analysis is not an experiment-ready hypothesis. Published background and
@@ -80,7 +89,7 @@ what changed → state the next decision. For a hypothesis-driven study, identif
 the prediction and consequential alternative; descriptive, replication and
 predictive work instead need a clear endpoint and their relevant validity limits.
 A model diagnostic or an informative negative result can complete a useful branch.
-The [question index](../../RQ_Specified/README.md#browse-by-scientific-contribution)
+The [question index](../../RQ_Specified/HISTORY.md#browse-by-scientific-contribution)
 offers examples by contribution as well as biological topic. Historical packages
 remain evidence and proposals, not automatic commitments to execute every plan.
 

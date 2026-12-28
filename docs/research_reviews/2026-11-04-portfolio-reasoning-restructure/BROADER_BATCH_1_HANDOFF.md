@@ -31,12 +31,12 @@ scientific calculation was introduced.
 
 ## Edited owners and evidence authority
 
-- **A32:** [README](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/README.md), [literature context](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/LITERATURE_CONTEXT.md), [dossier](../../../docs/research_dossiers/A32.md); [current result/amendment](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_CONTEXT_RESULTS_V1.md).
-- **A15:** [README](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/README.md), [literature context](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/LITERATURE_CONTEXT.md), [dossier](../../../docs/research_dossiers/A15.md); [current result/amendment](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md).
-- **A20:** [README](../../../RQ_Specified/A20_fibroblast_fzd_context/README.md), [literature context](../../../RQ_Specified/A20_fibroblast_fzd_context/LITERATURE_CONTEXT.md), [dossier](../../../docs/research_dossiers/A20.md); [current result/amendment](../../../RQ_Specified/A20_fibroblast_fzd_context/extensions/extension_v1/RESULTS.md).
-- **A19:** [README](../../../RQ_Specified/A19_fzd_response_reversibility/README.md), [literature context](../../../RQ_Specified/A19_fzd_response_reversibility/LITERATURE_CONTEXT.md), [dossier](../../../docs/research_dossiers/A19.md); [current result/amendment](../../../RQ_Specified/A19_fzd_response_reversibility/RESULTS.md).
-- **A4:** [README](../../../RQ_Specified/A4_wnt_history_il1_response/README.md), [literature context](../../../RQ_Specified/A4_wnt_history_il1_response/LITERATURE_CONTEXT.md), [dossier](../../../docs/research_dossiers/A4.md); [current result/amendment](../../../Research%20Article/gate1_02_choi_2020/axin2_il1r1/ROUTE_B_OUTCOME.md).
-- **A29:** [README](../../../RQ_Specified/A29_pgam_effector_mechanism/README.md), [literature context](../../../RQ_Specified/A29_pgam_effector_mechanism/LITERATURE_CONTEXT.md), [dossier](../../../docs/research_dossiers/A29.md); [current result/amendment](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/CORRECTIONS_2026-10-07.md).
+- **A32:** [README](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/README.md), [literature context](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/LITERATURE_CONTEXT.md), [dossier](../../../docs/research_dossiers/A32.md); [current result/amendment](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_CONTEXT_RESULTS_V1.md).
+- **A15:** [README](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/README.md), [literature context](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/LITERATURE_CONTEXT.md), [dossier](../../../docs/research_dossiers/A15.md); [current result/amendment](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md).
+- **A20:** [README](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/README.md), [literature context](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/LITERATURE_CONTEXT.md), [dossier](../../../docs/research_dossiers/A20.md); [current result/amendment](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/extensions/extension_v1/RESULTS.md).
+- **A19:** [README](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/README.md), [literature context](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/LITERATURE_CONTEXT.md), [dossier](../../../docs/research_dossiers/A19.md); [current result/amendment](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/RESULTS.md).
+- **A4:** [README](../../../RQ_Specified/Retired/A4_wnt_history_il1_response/README.md), [literature context](../../../RQ_Specified/Retired/A4_wnt_history_il1_response/LITERATURE_CONTEXT.md), [dossier](../../../docs/research_dossiers/A4.md); [current result/amendment](../../../Research%20Article/gate1_02_choi_2020/axin2_il1r1/ROUTE_B_OUTCOME.md).
+- **A29:** [README](../../../RQ_Specified/Retired/A29_pgam_effector_mechanism/README.md), [literature context](../../../RQ_Specified/Retired/A29_pgam_effector_mechanism/LITERATURE_CONTEXT.md), [dossier](../../../docs/research_dossiers/A29.md); [current result/amendment](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/CORRECTIONS_2026-10-07.md).
 
 A15 also uses the 27 September interpretation clarification before the original
 side-branch report; its historical algorithmic label is not a causal conclusion.
@@ -65,9 +65,9 @@ readability/meaning checks. Existing measured displays were also inspected:
 - [A32 complete contrast panel](../../../analysis/research/runs/A32_resolution_context_v1_20261103/rna_contrasts.png)
   retains every unsupported gray cell and composition-sensitive AM_all context.
   Its caption distinguishes AM2/AM3 observed BLM RNA from unestimated contrasts.
-- [A20 source-sample support/matrix panel](../../../RQ_Specified/A20_fibroblast_fzd_context/figures/A20_F2_support_matrix.png)
+- [A20 source-sample support/matrix panel](../../../RQ_Specified/Retired/A20_fibroblast_fzd_context/figures/A20_F2_support_matrix.png)
   retains the opposing Hgf result, all paired source samples and observed ranges.
-- [A19 bulk and SFTPC-discordance panel](../../../RQ_Specified/A19_fzd_response_reversibility/figures/exploratory_v1/A19_F3_bulk_response_context.png)
+- [A19 bulk and SFTPC-discordance panel](../../../RQ_Specified/Retired/A19_fzd_response_reversibility/figures/exploratory_v1/A19_F3_bulk_response_context.png)
   keeps the assay disagreement and two-source-block limitation visible.
 
 The selected measured figure appears once in each current README; a duplicated

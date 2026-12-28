@@ -7,7 +7,7 @@ import unittest
 import zipfile
 from pathlib import Path
 
-BASE=Path(__file__).resolve().parents[2]/'RQ_Specified/A0_conserved_epithelial_transition_program'
+BASE=Path(__file__).resolve().parents[2]/'RQ_Specified/Retired/A0_conserved_epithelial_transition_program'
 TABLES=BASE/'tables/exploratory'
 
 
@@ -36,7 +36,12 @@ class A0ExploratoryContract(unittest.TestCase):
             for name,info in record['artifacts'].items():
                 if name in publication['archived_original_artifacts']:
                     actual=hashlib.sha256(archive.read(name)).hexdigest()
-                else:actual=digest(BASE/name)
+                elif name == 'reports/P0_ELIGIBILITY_REPORT.md':
+                    # The receipt binds the text before relative links were updated.
+                    original = BASE / 'reports/history/before_retirement/P0_ELIGIBILITY_REPORT.md.txt'
+                    actual = digest(original)
+                else:
+                    actual = digest(BASE / name)
                 self.assertEqual(actual,info['sha256'],name)
         self.assertFalse(publication['analytical_estimator_or_result_changes'])
 

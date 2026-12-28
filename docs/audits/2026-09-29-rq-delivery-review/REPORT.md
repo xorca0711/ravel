@@ -62,7 +62,7 @@ is missing." Do not run a replacement RNA-only analysis.
 
 ### R2 — P2: A16 still turns attenuation into positional attribution
 
-The amendment in [RATIONALE.md](../../../RQ_Specified/A16_cd177_state_attribution/RATIONALE.md),
+The amendment in [RATIONALE.md](../../../RQ_Specified/Retired/A16_cd177_state_attribution/RATIONALE.md),
 line 201, concludes that "position as measured explains much, not all." Its own
 boundary at lines 239–242 says attenuation is not an explained causal fraction and
 substantial imbalance remains. At k = 10, the priming raw contrast changes from
@@ -112,7 +112,7 @@ erase the genetic lineage-labelled endpoints explicitly present in O2/O3.
 
 ### R4 — P2: A8 silently narrows association-or-prediction to prospective prediction
 
-[PLAN.md](../../../RQ_Specified/A8_maturation_component_at1_contribution/PLAN.md),
+[PLAN.md](../../../RQ_Specified/Retired/A8_maturation_component_at1_contribution/PLAN.md),
 lines 46–65, requires the predictor to precede the endpoint and excludes every
 concurrent design. However, the [A8 register card](../../../RESEARCH_QUESTIONS.md#a8),
 lines 487–495, permits incremental **association or prediction**; the proposal
@@ -132,11 +132,11 @@ independent biological units in either branch.
 
 ### R5 — P2: A14's H1 decision accepts the opposite of its directional hypothesis
 
-[RATIONALE.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/RATIONALE.md),
+[RATIONALE.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/RATIONALE.md),
 lines 25–26, hypothesizes that longer exposure **reduces** mature recovery.
 Lines 52–54 accept "a recovery difference" as support. The same rule is encoded in
-[PLAN.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/PLAN.md), line 42,
-and [a14_question_contract.json](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/config/a14_question_contract.json),
+[PLAN.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/PLAN.md), line 42,
+and [a14_question_contract.json](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/config/a14_question_contract.json),
 line 42.
 
 As written, greater recovery after longer exposure would also be counted as
@@ -150,7 +150,7 @@ interpretation checks.
 
 ### R6 — P2: Separate A14 decisions do not require a blanket ban on joint designs
 
-[RATIONALE.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/RATIONALE.md),
+[RATIONALE.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/RATIONALE.md),
 lines 90–98, says a single factorial would confound the two questions.
 The JSON contract, line 66, prohibits combining them into one experiment.
 
@@ -166,9 +166,9 @@ assess any proposed joint design for its actual identifiability and replication.
 
 ### R7 — P2: A14 rules out existing data without establishing their absence
 
-[README.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/README.md),
+[README.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/README.md),
 lines 78–79, says the gap is not a dataset that might exist somewhere, and
-[PLAN.md](../../../RQ_Specified/A14_withdrawal_recovery_and_reception/PLAN.md),
+[PLAN.md](../../../RQ_Specified/Retired/A14_withdrawal_recovery_and_reception/PLAN.md),
 lines 112–114, makes the next step a capability question rather than a data-search
 question. The same plan explicitly states that no public-archive search under the
 eligibility conditions has been performed.

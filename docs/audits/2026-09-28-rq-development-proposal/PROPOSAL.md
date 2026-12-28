@@ -74,7 +74,7 @@ context, specified starting/intermediate/destination populations and a prospecti
 falsifier. Preserve the current stop; do not search tissues merely for a positive
 transfer or equate RNA enrichment with fate control.
 
-Evidence: [pilot result](../../../RQ_Specified/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md).
+Evidence: [pilot result](../../../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/PILOT_V1_RESULTS.md).
 
 <a id="a1"></a>
 ### A1 — choose one decisive comparison within the umbrella
@@ -108,7 +108,7 @@ the nominated supply/presentation explanations. Another RNA correlation cannot
 count as a delivery test. Retain descriptive findings if that distinction remains
 unmeasured.
 
-Evidence: [current interpretation](../../../RQ_Specified/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md).
+Evidence: [current interpretation](../../../RQ_Specified/Retired/A2_areg_source_delivery/reports/INTERPRETATION_AUDIT_2026-09-27.md).
 
 <a id="a3"></a>
 ### A3 — distinguish injury history from age and memory
@@ -158,7 +158,7 @@ library-to-animal discrepancy and raw-input alignment before freezing independen
 cohort scoring. Preserve the instrument. Replicated recruitment would still leave
 common ancestry and repair function unresolved.
 
-Evidence: [plan](../../../RQ_Specified/A5_developmental_programme_reuse/PLAN.md) and [recovery gate](../../../RQ_Specified/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md).
+Evidence: [plan](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/PLAN.md) and [recovery gate](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md).
 
 <a id="a6"></a>
 ### A6 — defer a generic disease-expression question
@@ -241,7 +241,7 @@ evidence. Future prediction requires earlier predictors, an appropriate baseline
 and specified absolute-performance evaluation. Do not expand models or promote
 repair prediction while unit and endpoint interpretation remain unresolved.
 
-Evidence: [rationale](../../../RQ_Specified/A10_organoid_growth_outcome/RATIONALE.md) and [follow-up](../../../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md).
+Evidence: [rationale](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/RATIONALE.md) and [follow-up](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md).
 
 <a id="a11"></a>
 ### A11 — choose which stronger claim is next
@@ -349,7 +349,7 @@ A nonseparating epithelial RNA panel does not exclude mediation. Do not expand
 that side-branch as a substitute for the parent mechanism; retain proposed/blocked
 status when its inputs are absent.
 
-Evidence: [rationale](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/RATIONALE.md) and [erratum](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md).
+Evidence: [rationale](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/RATIONALE.md) and [erratum](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md).
 
 <a id="a16"></a>
 ### A16 — repair the explanatory argument first
@@ -368,7 +368,7 @@ matching effects do not prove intrinsic biology, and attenuation is not an expla
 causal fraction. Corrected C1 retains substantial imbalance; another parameter
 sweep cannot supply biological attribution.
 
-Evidence: [integration review](../../../RQ_Specified/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md) and [corrected C1](../../../RQ_Specified/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md).
+Evidence: [integration review](../../../RQ_Specified/Retired/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md) and [corrected C1](../../../RQ_Specified/Retired/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md).
 
 <a id="a17"></a>
 ### A17 — specify the model question before refitting

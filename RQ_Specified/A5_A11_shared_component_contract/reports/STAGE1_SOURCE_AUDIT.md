@@ -106,8 +106,10 @@ Strunz 2020's discussion: both developmental signatures, including Guo (referenc
 53), corresponded poorly to the injury-induced ADI signature in the authors'
 preliminary analysis. A5 therefore tests partial transcriptional recruitment,
 not assumed global state equivalence. The new primary and external identity
-controls are specified in [A5's plan](../../A5_developmental_programme_reuse/PLAN.md).
+controls are specified in [A5's plan](../../Retired/A5_developmental_programme_reuse/PLAN.md).
 
 Guo's own PLISH co-detection supplies biological context beyond the top-list
 argument against a simple doublet union. It does not establish a single ancestry
 or fate for every sequenced mixed-identity cell. See [biological logic](../BIOLOGICAL_LOGIC.md).
+
+[Original text cited in the historical review](history/before_retirement/STAGE1_SOURCE_AUDIT.md.txt)

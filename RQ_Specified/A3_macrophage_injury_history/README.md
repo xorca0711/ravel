@@ -37,6 +37,8 @@ The existing result figure is reused unchanged. Its owning report records the un
 
 ## Current interpretation and next decision
 
+[Literature update](../../docs/research_reviews/2026-12-27-waiting-literature/README.md#a3) · The six RNA libraries come from a subseries of Daniel et al.’s study. The evidence for maintenance in a particular lung macrophage population must be evaluated separately.
+
 Preparation/batch sharing and time-matched control harvest remain unresolved. Library suffixes do not establish pairing or six independent animals. This source is distinct from the original NAM context and does not resolve same-cell RNA–ATAC coupling or a withdrawal effect.
 
 Use the existing temporal/source qualification to decide what a matched post-exposure contrast could estimate. Consistent transcript persistence after qualified cessation would narrow a temporal explanation; dependence on current input, timing or composition would restrict it. Regulator activity and effector consequences are separate questions. No additional unlinked enrichment score or intervention is selected by this display.

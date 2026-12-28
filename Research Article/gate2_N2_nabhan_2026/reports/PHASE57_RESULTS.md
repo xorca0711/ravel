@@ -86,6 +86,15 @@ With one young section per day an age interaction is unresolved. Taken together,
 
 ## Q1 · Does the gastric response generalize across perturbations?
 
+[Nabhan et al. (2026), Fig. 3G](https://doi.org/10.1073/pnas.2606113123)
+already report the *Becn1* and *Keap1* responses in these wells. The comparison
+below examines whether other perturbations share them. The authors describe
+*Trp53* as a growth comparator without gastric induction. Its positive median
+here (+1.272) uses a descriptive four-gene score. The scoring and statistical
+criteria need reconciliation before interpreting this difference as a conflict.
+[Source and measurement comparison](../../../docs/research_reviews/2026-12-27-question-rationale/README.md#a39).
+
+
 [Figure 19](../../../analysis/research/runs/nb3_gallery57_v1/Nb3_F19_autophagy.pdf) · [All targets and control choices](../../../analysis/research/runs/nb3_autophagy_v1/summary.tsv) · [Coverage](../../../analysis/research/runs/nb3_autophagy_v1/coverage.tsv) · [Gene-level results](../../../analysis/research/runs/nb3_autophagy_v1/markers.tsv)
 
 The [GSE307112](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307112) screen measures whole wells. The endpoint is the median log₂ change of *Hnf4a, Onecut2, Vsig1* and *Tff1* relative to same-plate TIGIT controls. Plate 1 had 22 reference wells and plate 4 had 24. *Slc34a2* had eight eligible RNA wells. The earlier image-matched analysis used seven.

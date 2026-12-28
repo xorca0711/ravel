@@ -6,9 +6,13 @@ import json
 import math
 from collections import defaultdict
 from pathlib import Path
+import sys
 ROOT=Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "analysis"))
+from lib.research_governance import within
+
 A22=ROOT/"RQ_Specified/A22_epithelial_identity_niche_response"
-A23=ROOT/"RQ_Specified/A23_slc34a2_transition_homeostasis"
+A23=ROOT/"RQ_Specified/Retired/A23_slc34a2_transition_homeostasis"
 
 
 def rows(p):
@@ -33,7 +37,7 @@ def verify(with_raw=False):
                 if r["path"].startswith("raw_data/") and not with_raw:continue
                 if r["path"] not in checked:
                     h=hashlib.sha256()
-                    with (ROOT/r["path"]).open("rb") as f:
+                    with within(ROOT, r["path"]).open("rb") as f:
                         for b in iter(lambda:f.read(1048576),b""):h.update(b)
                     checked[r["path"]]=h.hexdigest()
                 if checked[r["path"]]!=r["sha256"]:raise AssertionError("Changed "+r["path"])

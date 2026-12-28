@@ -54,7 +54,7 @@ within donor. The image depicts neither an acute-response result nor sensory,
 electrical or repair function. Identity and viability remain qualification and
 outcome measurements, not automatic survivor-selection gates.
 
-**Authority checked:** [current context](../../../RQ_Specified/A31_gria1_fibroblast_response/LITERATURE_CONTEXT.md),
+**Authority checked:** [current context](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/LITERATURE_CONTEXT.md),
 [dossier](../../research_dossiers/A31.md), [current Nb4-P09 evidence](../../portfolio_extensions/2026-10-07/g2_niche/RESULTS.md).
 The context retains source-specific RNA findings separately from this proposal.
 
@@ -73,7 +73,7 @@ Chronology must not imply survival of identical individual cells or an observed
 effect. Use the [manifest](PRODUCTION_MANIFEST_V1.json) and
 [A3 review note](A3_DRAFT_REVIEW_2026-11-02.md).
 
-The registered [A32 illustration](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/schematics/hypothesis_v2.svg)
+The registered [A32 illustration](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/schematics/hypothesis_v2.svg)
 is a reference for biological focus, compact control and separate readouts only;
 its ARG1/metabolite biology does not transfer to A3. Prior prompt/layout
 revisions 1 and 2 remain in the manifest. The original pilot storyboard below
@@ -141,7 +141,7 @@ measurements with division assessment use mouse as unit, cells nested. Marker
 changes do not establish suppressive function, secretion or independent
 functional competence; a null contrast is not equivalence.
 
-**Authority checked:** [current context](../../../RQ_Specified/A28_th17_arm_asymmetry/LITERATURE_CONTEXT.md),
+**Authority checked:** [current context](../../../RQ_Specified/Retired/A28_th17_arm_asymmetry/LITERATURE_CONTEXT.md),
 [dossier](../../research_dossiers/A28.md), [current Wp correction](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/CORRECTIONS_2026-10-07.md).
 
 **Candidate asset/layout lead:** [TH17 differentiation](https://app.biorender.com/biorender-templates/details/t-62cc8ea18806ce7ea9da8323?source=mcp),

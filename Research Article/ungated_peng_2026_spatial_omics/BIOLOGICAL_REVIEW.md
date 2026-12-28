@@ -115,7 +115,7 @@ unfavorable capacity-control diagnostic. The three MP families are not
 interchangeable, and no Peng MP6 replaces that feature. For
 [A12](../../RQ_Specified/A12_recipient_context/README.md), high IL1R1 in an author
 state and LUAD-minus-normal in transferred AT2 candidates are different contrasts.
-For [A13](../../RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/README.md),
+For [A13](../../RQ_Specified/Retired/A13_fibroblast_beyond_macrophage_il1b/README.md),
 preserve the worsened held-out MSE and absence of a nominated source product.
 New measurement context does not rescue prior unfavorable tests.
 

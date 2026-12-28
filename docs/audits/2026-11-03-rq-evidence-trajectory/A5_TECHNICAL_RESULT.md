@@ -17,7 +17,7 @@ or a per-cell metadata export. The public Shiny entry HTML exposed no download
 control; its live websocket functionality was not audited. The bioRxiv metadata
 response is unchanged from the prior recovery. No author contact was made.
 
-[Original source report](../../../RQ_Specified/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md)
+[Original source report](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md)
 retains the 55-mouse paper statement, 56-library crosswalk and exact missing
 `230111_Bleo_Ageing_annotated_final.h5ad` fields. Author vocabulary includes
 Krt8-ADI, AT2_activated and AT2; these names are not a barcode assignment.

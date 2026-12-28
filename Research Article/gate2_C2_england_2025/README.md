@@ -69,11 +69,11 @@ These are execution stages, not independent replication cohorts.
 | First batch | Library contrasts, clone distributions and pooled spatial descriptions | [Batch 1](RESULTS_BATCH1.md) | [Evidence review](EVIDENCE_REVIEW.md) |
 | Continuation, EN0–EN7 | State gates, CD177 contrasts, model implementation and repair transfer | [Continuation](RESULTS_CONTINUATION.md) | [Source/claim audit](../../docs/audits/2026-09-28-england-paper-rqs/REPORT.md) |
 | Follow-up, FU blocks | Depth, gate, neighbourhood, topology and spatial sensitivities | [Follow-up](RESULTS_FOLLOWUP.md) | [Source/claim audit](../../docs/audits/2026-09-28-england-paper-rqs/REPORT.md) |
-| A16 Stage 1 | Marker attribution sensitivities in the question-specific workspace | [A16 original results](../../RQ_Specified/A16_cd177_state_attribution/reports/STAGE1_RESULTS.md) | [A16 integration review](../../RQ_Specified/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md) |
+| A16 Stage 1 | Marker attribution sensitivities in the question-specific workspace | [A16 original results](../../RQ_Specified/Retired/A16_cd177_state_attribution/reports/STAGE1_RESULTS.md) | [A16 integration review](../../RQ_Specified/Retired/A16_cd177_state_attribution/reports/INTEGRATION_REVIEW.md) |
 
 Two later computational tasks have their own versioned records:
 
-- [Corrected A16 C1](../../RQ_Specified/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md): fixed populations and gene-excluded local matching; no full attribution claim.
+- [Corrected A16 C1](../../RQ_Specified/Retired/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md): fixed populations and gene-excluded local matching; no full attribution claim.
 - [A17 source accounting](../../docs/roadmap_runs/2026-09-28-gap-fill/a17_source_accounting/REPORT.md): all 58 saved count rows reproduced, 11 primary source-indexed mice; no stochastic refit.
 
 </details>
@@ -89,7 +89,7 @@ A mixed RNA identity can describe sampled cells. It does not identify which foun
 
 ### Outstanding research questions
 
-**A16** remains biologically inconclusive. Its [corrected C1 comparison](../../RQ_Specified/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
+**A16** remains biologically inconclusive. Its [corrected C1 comparison](../../RQ_Specified/Retired/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
 now retains fixed populations in separate libraries and excludes tested genes
 before neighbourhood construction; priming attenuates, with substantial residual
 imbalance. **A17** now has [verified raw-source counts and code mapping](../../docs/roadmap_runs/2026-09-28-gap-fill/a17_source_accounting/REPORT.md).

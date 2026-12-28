@@ -5,7 +5,7 @@
 > for active sources and navigation.
 
 **Status synchronized, 28 September 2026:** the first candidate's A10 joins,
-revised models and [design follow-up](../../../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
+revised models and [design follow-up](../../../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md)
 are complete. Later [source-design recovery](../../roadmap_runs/2026-09-27/P1_SCREEN_DESIGN.md)
 identifies repeats split from a starting mixture; independent biological
 preparation identities remain unresolved. Use the

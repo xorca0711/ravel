@@ -18,7 +18,7 @@ The technical chat owns versioned code, contracts, source-intake evidence, run o
 
 ## A31 prospective review
 
-The [conditional specification](prerequisites/A31_CONDITIONING_SPEC_V1.md) is cleared before execution. Primary log2-depth width 0.5 and fixed coarse sensitivity width 1.0 use common bins with at least five cells per label; original and retained label counts must each meet the existing 20-cell support floor. The metadata table retains 29 attempted strata, with 14 primary and 15 coarse eligible. A coarse-only result cannot rescue primary failure.
+The [conditional specification](prerequisites/A31_CONDITIONING_SPEC_V1_LINKS.md) is cleared before execution. Primary log2-depth width 0.5 and fixed coarse sensitivity width 1.0 use common bins with at least five cells per label; original and retained label counts must each meet the existing 20-cell support floor. The metadata table retains 29 attempted strata, with 14 primary and 15 coarse eligible. A coarse-only result cannot rescue primary failure.
 
 Observed joint detection minus the product of within-label marginals is a descriptive fixed-margin association. Shared minimum-count overlap weights provide the same depth distribution for both labels. Equal-stratum donor/assay summaries preserve repeated donor identities; no cell-level significance or cross-assay independence follows. All eight partners and unsupported strata remain.
 
@@ -33,7 +33,7 @@ from the original cell primitives: 81,500 checks passed, maximum arithmetic
 difference 1.3877787807814457e-17. This is numerical verification of the same
 data, not biological replication.
 
-The [biological report](../../../RQ_Specified/A31_gria1_fibroblast_response/reports/DEPTH_CONDITIONED_PARTNER_V1_RESULTS.md)
+The [biological report](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/reports/DEPTH_CONDITIONED_PARTNER_V1_RESULTS.md)
 and both PNGs were reviewed. All eight partners, sparse/zero results, opposing
 contexts and the selected common-depth population remain explicit. No uniform
 partner configuration follows. CNIH3 is an exposed exploratory context lead,
@@ -97,7 +97,7 @@ modules or mutually exclusive mechanisms. Absence of a defensible nomination is
 an informative outcome. No contribution recalculation is cleared yet; all
 previous exposed effects and fixed 99/57/53 memberships remain preserved.
 
-The subsequent [candidate-process proposal](prerequisites/A5_CANDIDATE_PROCESS_COMPARISON_V1.md)
+The subsequent [candidate-process proposal](prerequisites/A5_CANDIDATE_PROCESS_COMPARISON_V1_LINKS.md)
 is biologically cleared in principle: assess junction/basement-membrane-associated
 RNA against signaling-context or heterogeneous recruitment, keeping specified
 transport features separate and allowing coexistence. The coordinator independently
@@ -145,7 +145,7 @@ competes; source searches remain bounded to the named linked records.
 ## A5 exact display review and execution clearance — 4 November 2026
 
 After the owner-authorized restart and merged guidance PR #164, reviewed
-[the exact specification](prerequisites/A5_FEATURE_CONTEXT_DISPLAY_SPEC_V1.md),
+[the exact specification](prerequisites/A5_FEATURE_CONTEXT_DISPLAY_SPEC_V1_LINKS.md),
 [99-gene map](prerequisites/A5_FEATURE_DISPLAY_MAP_V1.tsv) and
 [input manifest](prerequisites/A5_FEATURE_DISPLAY_INPUTS_V1.json) against the
 current attribution result and previously reviewed biological proposal.
@@ -268,7 +268,7 @@ A5 README/context/dossier with the narrowed question and remaining discriminator
 
 ## A5 final report and corrected-figure clearance — 4 November 2026
 
-The [technical report](../../../RQ_Specified/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md)
+The [technical report](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md)
 and rendering-only v2 passed coordinator review. The corrected candidate image
 has no caption/x-axis collision; all labels and the shared scale remain legible.
 The v2 receipt verifies. The full 99-member image is byte-identical to v1, and

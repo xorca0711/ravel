@@ -76,7 +76,7 @@ All required checks passed against fetched `origin/main` at `4df267d3f5035b249df
 | `python analysis/scripts/claim_contract.py --check` | 18 numeric bindings verified |
 | `python "Research Article/gate1_03_nabhan_2018/nb1/verify_outputs.py"` | 17 output hashes and required provenance checks passed |
 | `python "Research Article/gate2_N3_travaglini_nabhan_lung_atlas_2020/scripts/verify_archive.py"` | 20 run records and 164 output hashes passed |
-| `python RQ_Specified/A16_cd177_state_attribution/scripts/verify_stage1_evidence.py` | 1,867 checks passed |
+| `python analysis/scripts/verify_retired_a16.py` | 1,867 checks passed |
 | `python RQ_Specified/A23_slc34a2_transition_homeostasis/scripts/08_verify_external_current.py` | Passed |
 | `python analysis/scripts/verify_a22_a23_extensions.py` | Passed |
 

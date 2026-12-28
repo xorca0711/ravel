@@ -12,11 +12,11 @@ Prior PROGRESS and literature work are preserved. No push, PR, merge or governan
 | PS2 A12 | Reading complete; numerical reproduction held: Lin Fig. 6 CHIR versus Fig. 7 NRG1/receptor conditions | [Owning result](../../../RQ_Specified/A12_recipient_context/reports/LIN_REFERENCE_READ_V1.md). Current Fig. 6-7 and supplements read; preparation-level source values/map unrecovered. HRA009633 landing failed; inspected supplements contain no value workbook. No synthetic reproduction. |
 | PS3 A3 / DY1-P02 | Completed: fixed six-target view of immutable non-infectious reference effects | Freeze `94f6efb`; [receipt](../../../analysis/research/runs/PS3_DY1_identity_targets_v1_20261103/receipt.json). WT IL4 Irf4 +4.310 and Pparg +1.655; not a simple inverse switch. All 18 RNA and 462 region/mapping rows retained; conditional inference only. |
 | PS4 A31 | Existing RNA nomination reused | No new adult-lung glutamate-response source in the bounded literature pass; acute receptor function remains unmeasured. |
-| PS5 A32 | Temporal screen held at verified source-access contradiction | [Owning hold](../../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_SCREEN_HOLD_V1.md). VOR calls GSE328925 public; live GEO says private until 1 May 2027. Supplement has figures, not matrix/unit values. Pooled sexes do not provide independent mice. |
+| PS5 A32 | Temporal screen held at verified source-access contradiction | [Owning hold](../../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/reports/RESOLUTION_SCREEN_HOLD_V1.md). VOR calls GSE328925 public; live GEO says private until 1 May 2027. Supplement has figures, not matrix/unit values. Pooled sexes do not provide independent mice. |
 | PS6 Wg-P06 | Existing Hamanaka/Yadav reconstructions reused | No new linked source/recipient exposure and collagen measurement; no extraction rerun or flux-from-RNA substitute. |
 
 Both governed runs executed successfully; scientific acceptance remains unassessed.
-[A5 complete feature results/figure](../../../RQ_Specified/A5_developmental_programme_reuse/reports/DESTINATION_SCREEN_V1_RESULTS.md) ·
+[A5 complete feature results/figure](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/DESTINATION_SCREEN_V1_RESULTS.md) ·
 [DY1 complete target results/figure](../../../Research%20Article/gate4M_04_damani_yokota_2026/rq_discordance/IDENTITY_TARGETS_V1_RESULTS.md) ·
 [Exact source reads, hashes and non-execution evidence](SOURCE_READS_AND_HOLDS.md).
 

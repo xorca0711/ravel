@@ -31,13 +31,29 @@ def safe_path(root: Path, relative: str) -> Path:
     return path
 
 
-def entries(root: Path) -> list[dict]:
+def read_manifest(root: Path) -> dict:
     path = root / MANIFEST
     if not path.exists():
-        return []
-    value = json.loads(path.read_text(encoding='utf-8-sig'))
-    if (not isinstance(value, dict) or set(value) != {'schema_version', 'files'}
-            or value['schema_version'] != 1 or not isinstance(value['files'], list)):
+        return {'schema_version': 1, 'files': []}
+    return json.loads(path.read_text(encoding='utf-8-sig'))
+
+
+def entries(root: Path) -> list[dict]:
+    return checked_entries(read_manifest(root))
+
+
+def question_digest(records: list[dict]) -> str:
+    """Pin the complete set of original file witnesses for one returned home."""
+    canonical = json.dumps(sorted(records, key=lambda row: row['from']),
+                           sort_keys=True, separators=(',', ':'), ensure_ascii=False)
+    return hashlib.sha256(canonical.encode('utf-8')).hexdigest()
+
+
+def checked_entries(value: dict) -> list[dict]:
+    """Keep the ledger append-only. Orient each verified route toward today's file."""
+    if (not isinstance(value, dict) or set(value) - {'restored_questions'} != {'schema_version', 'files'}
+            or value['schema_version'] != 1 or not isinstance(value['files'], list)
+            or not isinstance(value.get('restored_questions', {}), dict)):
         raise ValueError('Invalid path migration manifest')
     old, new = set(), set()
     for item in value['files']:
@@ -67,7 +83,26 @@ def entries(root: Path) -> list[dict]:
                 or item['to'] != last + item['from'][len(middle):]
                 or parent['sha256'] != item['sha256']):
             raise ValueError('Unverified, chained or self-referencing migration')
-    return value['files']
+    restored = set()
+    for home, digest in value.get('restored_questions', {}).items():
+        if not re.fullmatch(r'RQ_Specified/A(?:0|[1-9][0-9]*)_[a-z0-9_]+', home):
+            raise ValueError(f'Invalid restored question home: {home}')
+        group = [row for row in value['files'] if row['from'].startswith(home + '/')]
+        if not group or question_digest(group) != digest:
+            raise ValueError(f'Incomplete or changed restoration record: {home}')
+        for row in group:
+            source = row['from']
+            target = PurePosixPath(source.replace('RQ_Specified/', 'RQ_Specified/Retired/', 1))
+            allowed = {target.as_posix()}
+            if target.suffix == '.md':
+                # A live reader page may have accompanied a frozen Markdown snapshot.
+                snapshot = target.parent / 'history' / 'before_retirement' / (target.name + '.txt')
+                allowed.add(snapshot.as_posix())
+            if row['to'] not in allowed or source in new or row['to'] in old:
+                raise ValueError(f'Invalid retirement route for restoration: {source}')
+            restored.add(source)
+    return [dict(row, **{'from': row['to'], 'to': row['from'], 'restored': True})
+            if row['from'] in restored else row for row in value['files']]
 
 
 def final_destinations(records: list[dict]) -> dict[str, dict]:
@@ -100,7 +135,8 @@ def migration_errors(root: Path, base: str | None = None) -> list[str]:
     """Bind relocations to Git history and retain every previously accepted map."""
     errors = []
     try:
-        records = entries(root)
+        value = read_manifest(root)
+        records = checked_entries(value)
         def git(*args):
             return subprocess.run(['git', '-C', str(root), *args], check=True,
                                   stdout=subprocess.PIPE, stderr=subprocess.PIPE).stdout
@@ -115,12 +151,13 @@ def migration_errors(root: Path, base: str | None = None) -> list[str]:
                 if revision not in revisions:
                     git('merge-base', '--is-ancestor', revision, base or 'HEAD')
                     revisions.add(revision)
-                saved = git('show', revision+':'+item['from'])
+                original = item['to'] if item.get('restored') else item['from']
+                saved = git('show', revision+':'+original)
                 if 'source_eol' in item:
                     # Some frozen contracts hash an explicitly selected CRLF checkout.
                     # Verify the old revision's attributes before reconstructing those bytes.
                     attrs = git('check-attr', '--source='+revision, '-z', 'text', 'eol',
-                                '--', item['from']).split(b'\0')
+                                '--', original).split(b'\0')
                     if attrs[1:3] != [b'text', b'set'] or attrs[4:6] != [b'eol', b'crlf']:
                         raise ValueError(f'Unverified historical checkout attributes: {item["from"]}')
                     if b'\r' in saved or b'\0' in saved:
@@ -148,8 +185,12 @@ def migration_errors(root: Path, base: str | None = None) -> list[str]:
             tree = git('ls-tree', '--name-only', base, '--', MANIFEST).decode().strip()
             if tree:
                 prior = json.loads(git('show', base+':'+MANIFEST))
-                if any(item not in records for item in prior['files']):
+                checked_entries(prior)
+                if any(item not in value['files'] for item in prior['files']):
                     errors.append('Accepted path migrations are immutable; retain every prior entry')
+                if any(value.get('restored_questions', {}).get(home) != digest
+                       for home, digest in prior.get('restored_questions', {}).items()):
+                    errors.append('Accepted question restoration records are immutable')
     except (ValueError, KeyError, TypeError, OSError, subprocess.CalledProcessError) as exc:
         errors.append(f'Invalid migration manifest: {exc}')
     return errors

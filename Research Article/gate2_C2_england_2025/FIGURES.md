@@ -1,7 +1,7 @@
 # England 2025: complete figure gallery
 
 [Study overview](README.md) · [Claims and evidence](EVIDENCE_REVIEW.md) ·
-[A16 current results](../../RQ_Specified/A16_cd177_state_attribution/README.md)
+[A16 current results](../../RQ_Specified/Retired/A16_cd177_state_attribution/README.md)
 
 All **15 generated figures** are retained: four first-batch figures, six
 continuation figures and five follow-up figures. The first-batch IDs deliberately

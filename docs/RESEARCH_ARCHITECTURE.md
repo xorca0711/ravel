@@ -5,7 +5,7 @@ packages while retaining their existing evidence owners and stable paths.
 
 The [registry](../analysis/research/registry.json) locates all current questions.
 Read [PROGRESS](../PROGRESS.md) and the
-[current question arguments](../RQ_Specified/README.md#current-questions) for
+[question dossiers](research_dossiers/README.md) for
 current contributions and limits. The [4 November rationale review](research_reviews/2026-11-04-portfolio-reasoning-restructure/RATIONALE_ASSESSMENT.md)
 covers A0–A32 at that checkpoint. The [October portfolio synthesis](portfolio_extensions/2026-10-07/SYNTHESIS.md)
 and September execution checkpoints retain their original scope.
@@ -20,7 +20,7 @@ changes do not rewrite earlier measurements.
 
 The [roadmap execution record](roadmap_runs/2026-09-27/README.md) supplies the P1 source facts and P4 accounting evidence recorded at that checkpoint. Completed feasibility work does not imply its biological gate has passed.
 
-Architecture baseline: 27 September 2026 after the [A0–A15 rationale audit](audits/2026-09-27-rq-rationale/REPORT.md); execution pointers synchronized 28 September. The subsequent September question scope was A0–A21 plus A12-S1. A19–A21 were proposed from the [Nb2 synthesis](../Research%20Article/gate2_N1_nabhan_2023/RQ_DERIVATION.md) on 29 September. A19 now has an [exploratory RNA/context analysis](../RQ_Specified/A19_fzd_response_reversibility/RESULTS.md), completed 30 September; A20 also has an [exploratory fibroblast context analysis](../RQ_Specified/A20_fibroblast_fzd_context/RESULTS.md). A21 now has an [independent capillary context analysis](../RQ_Specified/A21_fzd4_capillary_function/RESULTS.md). Their direct functional tests remain unexecuted. The dated ledgers above retain their original scope.
+Architecture baseline: 27 September 2026 after the [A0–A15 rationale audit](audits/2026-09-27-rq-rationale/REPORT.md); execution pointers synchronized 28 September. The subsequent September question scope was A0–A21 plus A12-S1. A19–A21 were proposed from the [Nb2 synthesis](../Research%20Article/gate2_N1_nabhan_2023/RQ_DERIVATION.md) on 29 September. A19 now has an [exploratory RNA/context analysis](../RQ_Specified/Retired/A19_fzd_response_reversibility/RESULTS.md), completed 30 September; A20 also has an [exploratory fibroblast context analysis](../RQ_Specified/Retired/A20_fibroblast_fzd_context/RESULTS.md). A21 now has an [independent capillary context analysis](../RQ_Specified/Retired/A21_fzd4_capillary_function/RESULTS.md). Their direct functional tests remain unexecuted. The dated ledgers above retain their original scope.
 
 **Project scope, updated 7 October 2026:** Ravel develops and discriminates
 biological hypotheses through paper reading and public-data reanalysis across
@@ -111,7 +111,7 @@ the dated roadmap does not restart completed fits or authorize a new run.
 
 ## A21 extension boundary, 30 September 2026
 
-[Source reconstruction and family mapping](../RQ_Specified/A21_fzd4_capillary_function/extensions/extension_v1/RESULTS.md)
+[Source reconstruction and family mapping](../RQ_Specified/Retired/A21_fzd4_capillary_function/extensions/extension_v1/RESULTS.md)
 refine vascular maintenance versus capillary lineage specificity. Tumor structural
 rescue, upstream Foxf1-loss perfusion and adult atlas RNA remain separate evidence
 layers. The extension adds no adult-lung causal join, compensation claim or

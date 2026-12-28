@@ -5,7 +5,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-PATH = (Path(__file__).resolve().parents[2] / "RQ_Specified" /
+PATH = (Path(__file__).resolve().parents[2] / "RQ_Specified" / "Retired" /
         "A15_epithelial_integrin_tgfb_activation/scripts/04_rival2_normalization_correction.py")
 SPEC = importlib.util.spec_from_file_location("a15_correction", PATH)
 correction = importlib.util.module_from_spec(SPEC)

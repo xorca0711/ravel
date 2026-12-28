@@ -8,7 +8,7 @@ from pathlib import Path
 import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
-HERE = ROOT / 'RQ_Specified/A10_organoid_growth_outcome'
+HERE = ROOT / 'RQ_Specified/Retired/A10_organoid_growth_outcome'
 OUT = HERE / 'tables/followup_v1'
 
 

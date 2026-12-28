@@ -96,7 +96,7 @@ decision is created here. Private PI/placement planning remains outside Git.
 and [three-plan follow-up workspace](../../RQ_Specified/Yadav_followups_20261031/README.md)
 now carry completed bounded source work and precise remaining substrate/routing
 holds. Earlier P06 specification-only statements are historical. This does not
-complete Wg R2/R4/R5 or make the separately registered [A32](../../RQ_Specified/A32_myeloid_arg1_matrix_epithelial_recovery/README.md)
+complete Wg R2/R4/R5 or make the separately registered [A32](../../RQ_Specified/Retired/A32_myeloid_arg1_matrix_epithelial_recovery/README.md)
 epithelial question a Wagner reproduction.
 
 **4 October 2026: six provisional derivation cards drafted and checked against

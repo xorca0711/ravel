@@ -56,7 +56,7 @@ recomputation or independently replicated experiments:
 
 | Evidence inspected | Values used in this assessment |
 |---|---|
-| [A5 inference](../../../RQ_Specified/A5_developmental_programme_reuse/tables/test_v1/inference.tsv) | 24 primary mice, +0.735466 pp; fixed exclusions +0.557463/+0.602406 pp. |
+| [A5 inference](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/tables/test_v1/inference.tsv) | 24 primary mice, +0.735466 pp; fixed exclusions +0.557463/+0.602406 pp. |
 | [A12 model metrics](../../roadmap_runs/2026-09-27-followthrough/A12_model_metrics.csv) | Primary AT2 source+TNF versus joint RMSE 0.427139/0.324373; the report preserves the opposite fibroblast result. |
 | [A11 paired comparisons](../../../analysis/research/runs/g1_a11_paired_prediction_v1/comparisons.tsv) and [capacity comparisons](../../../analysis/research/runs/g1_a11_capacity_qualification_v1/capacity_comparisons.tsv) | Primary lesion mean loss 0.191987 versus 0.190882 for a duplicated p53 feature; the duplicate adds no predictor information. |
 | [A30 saved summary](../../../analysis/research/runs/a30_common_support_v1/summary.csv) | Activation-standardized floor-20 median +0.038105 in seven donors; floor-five interval −0.003083 to +0.044199. |

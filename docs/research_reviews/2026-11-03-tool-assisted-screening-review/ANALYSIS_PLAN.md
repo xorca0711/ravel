@@ -32,7 +32,7 @@ CELLxGENE aggregation can contain duplicate cells; preserve source accessions/do
 
 ## 1. A5 — what biological process accounts for the fixed component?
 
-**Existing evidence:** [script](../../../RQ_Specified/A5_developmental_programme_reuse/scripts/component_attribution_v1.py), especially role loading and contribution aggregation; [report](../../../RQ_Specified/A5_developmental_programme_reuse/reports/COMPONENT_ATTRIBUTION_V1_RESULTS.md). The fixed 99/57/53 memberships and 24 paired mice are already reconstructed. The six annotated regulatory members have a negative net contribution to the full component; the remaining 81 are unreviewed, not nonfunctional. This does not warrant replacing the component with favorable genes.
+**Existing evidence:** [script](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/scripts/component_attribution_v1.py), especially role loading and contribution aggregation; [report](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/COMPONENT_ATTRIBUTION_V1_RESULTS.md). The fixed 99/57/53 memberships and 24 paired mice are already reconstructed. The six annotated regulatory members have a negative net contribution to the full component; the remaining 81 are unreviewed, not nonfunctional. This does not warrant replacing the component with favorable genes.
 
 **Biological question:** is the retained developmental-associated signal distributed across a coherent signaling/structural/regulatory process, or mostly a mixture of unrelated state markers? The leading threat is uneven annotation plus selecting a coherent-looking subset after seeing outcomes.
 
@@ -45,7 +45,7 @@ CELLxGENE aggregation can contain duplicate cells; preserve source accessions/do
 
 ## 2. A31 — coordinated partner context or marginal detection?
 
-**Existing evidence:** [script](../../../RQ_Specified/A31_gria1_fibroblast_response/scripts/partner_context_v1.py), lines 49–62 and 76–84; [report](../../../RQ_Specified/A31_gria1_fibroblast_response/reports/PARTNER_CONTEXT_V1_RESULTS.md). GRIA1 enrichment persists, partner directions differ, and ten donor/assay rows include repeated people. The script already retains all-cell denominators and matched region/protocol comparisons; those do not need rebuilding.
+**Existing evidence:** [script](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/scripts/partner_context_v1.py), lines 49–62 and 76–84; [report](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/reports/PARTNER_CONTEXT_V1_RESULTS.md). GRIA1 enrichment persists, partner directions differ, and ten donor/assay rows include repeated people. The script already retains all-cell denominators and matched region/protocol comparisons; those do not need rebuilding.
 
 **Biological question:** does any fixed partner share a GRIA1-associated cellular context beyond what marginal abundance and RNA depth predict? Leading threats are detection depth, correlated cell state and source/assay composition, not just missing p-values.
 
@@ -58,7 +58,7 @@ CELLxGENE aggregation can contain duplicate cells; preserve source accessions/do
 
 ## 3. A8 — separate sampling instability from mixed biology
 
-**Existing evidence:** [script](../../../RQ_Specified/A8_maturation_component_at1_contribution/scripts/panel_attribution_v1.py), lines 21–39; [report](../../../RQ_Specified/A8_maturation_component_at1_contribution/reports/PANEL_ATTRIBUTION_V1_RESULTS.md). The joint 2,000-count draw assigns Cldn4/Krt8 and Sftpc groups and scores the selected three/four-gene panels. Only 34/140 original contrasts qualify. Opposing members and seed-sensitive totals are already documented.
+**Existing evidence:** [script](../../../RQ_Specified/Retired/A8_maturation_component_at1_contribution/scripts/panel_attribution_v1.py), lines 21–39; [report](../../../RQ_Specified/Retired/A8_maturation_component_at1_contribution/reports/PANEL_ATTRIBUTION_V1_RESULTS.md). The joint 2,000-count draw assigns Cldn4/Krt8 and Sftpc groups and scores the selected three/four-gene panels. Only 34/140 original contrasts qualify. Opposing members and seed-sensitive totals are already documented.
 
 **Question:** how much of the unstable late-panel total comes from stochastic group assignment/detection rather than stable opposing member contributions?
 
@@ -71,7 +71,7 @@ CELLxGENE aggregation can contain duplicate cells; preserve source accessions/do
 
 ## 4. A9 — receptor and negative-regulator RNA in the same recipient cells
 
-**Existing evidence:** [script](../../../RQ_Specified/A9_areg_recipient_competence/scripts/receptor_context_v1.py), lines 37–65; [report](../../../RQ_Specified/A9_areg_recipient_competence/reports/RECEPTOR_CONTEXT_V1_RESULTS.md). The cell primitives retain donor, disease, label, depth and six targets. EGFR and ERRFI1 are lower in all 19 supported myofibroblast-minus-fibroblast comparisons. The existing co-detection endpoint covers only EGFR/ERBB2.
+**Existing evidence:** [script](../../../RQ_Specified/Retired/A9_areg_recipient_competence/scripts/receptor_context_v1.py), lines 37–65; [report](../../../RQ_Specified/Retired/A9_areg_recipient_competence/reports/RECEPTOR_CONTEXT_V1_RESULTS.md). The cell primitives retain donor, disease, label, depth and six targets. EGFR and ERRFI1 are lower in all 19 supported myofibroblast-minus-fibroblast comparisons. The existing co-detection endpoint covers only EGFR/ERBB2.
 
 1. Retain all six genes and existing donors; fix the receptor/feedback pair questions from literature, including EGFR–ERRFI1 and EGFR–LRIG1, before the new pair results. Keep ERBB3/4 as family context, not direct AREG receptors.
 2. Describe whether the marginal receptor/negative-regulator patterns coexist within cells, using depth-conditioned joint versus marginal expectations and donor-level summaries. Avoid a new receptor-minus-feedback score or arbitrary ratio.

@@ -79,7 +79,7 @@ The register has since rewritten A2 around delivery rather than abundance, so th
 panel below is a source-abundance diagnostic for a question that no longer turns
 on abundance. It is retained because the abundance measurement is still what it
 was; the current question, its two executed legs and the unresolved verdict are
-at [A2_areg_source_delivery](../../../RQ_Specified/A2_areg_source_delivery/README.md),
+at [A2_areg_source_delivery](../../../RQ_Specified/Retired/A2_areg_source_delivery/README.md),
 which produced tables and no figure.
 
 ![AREG donor-paired detection and resource-dependent ranks](../../../analysis/figures/rq/rq_a2_source_rank.png)
@@ -357,7 +357,7 @@ no tumour sample carries a type 2 label, and admitting the tumour epithelial
 states gives three, both far below the ten-patient floor. The binding constraint
 then moves to fibroblast capture, whose largest label reaches 50 cells in 10 of
 22 samples with a median of 32.5. See the
-[coverage result](../../../RQ_Specified/A13_fibroblast_beyond_macrophage_il1b/reports/COVERAGE_RESULTS.md).
+[coverage result](../../../RQ_Specified/Retired/A13_fibroblast_beyond_macrophage_il1b/reports/COVERAGE_RESULTS.md).
 So 23 cohort patients did not mean 23 complete triads, and a coverage panel is
 what these data support. A floor is not a power guarantee. Weak coverage produces
 a coverage panel, not a mediation fit. Replicated association would prioritize

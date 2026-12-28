@@ -2,7 +2,7 @@
 
 ## Current technical delivery - 4 November 2026
 
-A5 and A31 remain complete and reviewed; no further rerun. [A5 report](../../../RQ_Specified/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md) and its current synthesis preserve the narrowed RNA nomination and independent localization/state discriminator.
+A5 and A31 remain complete and reviewed; no further rerun. [A5 report](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md) and its current synthesis preserve the narrowed RNA nomination and independent localization/state discriminator.
 
 A3's six-library fixed-target RNA display executed under freeze43f633f after exact source/count semantics review. The receipt verifies; all36 library rows,18 raw-CPM summaries,52 source totals and a legible six-facet figure are preserved. [Bounded A3 report](../../../RQ_Specified/A3_macrophage_injury_history/reports/RNA_CONTEXT_DISPLAY_V1_RESULTS.md) retains heterogeneous Egr2/Irf4/Pparg/Stat6/Rxra and separate Arg1 context, with no withdrawal/biologicalN/regulator-activity claim. A fixture-label formatting error and Windows-style preflight argument were corrected before freeze; no failed biological execution or gate relaxation.
 

@@ -4,7 +4,7 @@
 
 ## Biological purpose and source
 
-The bounded question is whether this preparation supplies measurable ERBB4/ERBB2 RNA context relevant to the published NRG1 receptor/identity comparison. It does not reproduce Lin's perturbation or explain A12's closed IL-1 pilot. [Prospective question, comparison, validity threats, search and source-access record](ERBB_SORTED_SPEC_V1.md) · [Lin primary-source reading](LIN_REFERENCE_READ_V1.md) · [A19 reused source intake](../../A19_fzd_response_reversibility/EXTERNAL_EVIDENCE.md).
+The bounded question is whether this preparation supplies measurable ERBB4/ERBB2 RNA context relevant to the published NRG1 receptor/identity comparison. It does not reproduce Lin's perturbation or explain A12's closed IL-1 pilot. [Prospective question, comparison, validity threats, search and source-access record](ERBB_SORTED_SPEC_V1.md) · [Lin primary-source reading](LIN_REFERENCE_READ_V1.md) · [A19 reused source intake](../../Retired/A19_fzd_response_reversibility/EXTERNAL_EVIDENCE.md).
 
 GEO describes [GSM4522986](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4522986) as fresh HTII-280-positive mature AEC2s; we retain **HTII-280-sorted origin**, without certifying a homogeneous AT2 state. Kathiriya's original Fig. 1a/Extended Data Fig. 1a-c and methods define that origin. Gomez/Koyama's 2026 primary finding cautions against assuming purity; its GSE150068 reanalysis shares this source. Exact versions, dates, locators, direct repository checks and access limits are in the specification. No new cell annotation was manufactured.
 

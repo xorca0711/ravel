@@ -18,9 +18,9 @@ historical plans, and no old conditional plan becomes an execution queue.
 | Owner and edited documents | Before | Current argument and bounded rationale verdict |
 |---|---|---|
 | A12: [README](../../../RQ_Specified/A12_recipient_context/README.md), [context](../../../RQ_Specified/A12_recipient_context/LITERATURE_CONTEXT.md), [dossier](../../research_dossiers/A12.md) | Broad recipient proposal plus appended predictive/component and adjacent ERBB records; unresolved mechanistic compartment wording could obscure a completed predictive decision. | Published recipient effects → 12-patient general inflammatory-RNA prediction → epithelial gain and unfavorable fibroblast result → mixed signed-index components → independent epithelial validation question. **Supported exploratory predictive narrowing**, with causal receptor/IL-1 interpretation incomplete. |
-| A21: [README](../../../RQ_Specified/A21_fzd4_capillary_function/README.md), [context](../../../RQ_Specified/A21_fzd4_capillary_function/LITERATURE_CONTEXT.md), [dossier](../../research_dossiers/A21.md) | Registered function-to-lineage route and separate follow-through records could imply that weakened cycling selected maintenance. | Animal-level gCap enrichment → lower transitional Fzd4 and inconsistent cycling → no robust family replacement → exact separation of Bian contrasts → a specified future effect question. **Useful negative/diagnostic boundary**; maintenance is an exploratory possibility, not the selected mechanism. |
-| A28: [README](../../../RQ_Specified/A28_th17_arm_asymmetry/README.md), [context](../../../RQ_Specified/A28_th17_arm_asymmetry/LITERATURE_CONTEXT.md), [dossier](../../research_dossiers/A28.md) | Two-competence proposal dominated the entry; corrected human/Compass interpretation and limits of decomposition were less visible. | Published modules → two-animal glucose arm changes → corrected ten-donor compartment pattern → definition/composition sensitivity → marker-level versus functional discriminator. **Supported measurement decomposition and diagnostic boundary**; separate functional competences remain an incomplete inference. |
-| A31: [README](../../../RQ_Specified/A31_gria1_fibroblast_response/README.md), [context](../../../RQ_Specified/A31_gria1_fibroblast_response/LITERATURE_CONTEXT.md), [dossier](../../research_dossiers/A31.md) | Acute-response proposal and successive expression/partner reports could invite a stable-complex story or a mandatory localization-first sequence. | Published and local enrichment → heterogeneous marginal partners → common-depth conditional endpoint with nine repeated-donor/assay contexts → conditional CNIH3 lead → context, localization or qualified direct function as useful options. **Exploratory context lead and diagnostic boundary**; a stable complex is unsupported. |
+| A21: [README](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/README.md), [context](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/LITERATURE_CONTEXT.md), [dossier](../../research_dossiers/A21.md) | Registered function-to-lineage route and separate follow-through records could imply that weakened cycling selected maintenance. | Animal-level gCap enrichment → lower transitional Fzd4 and inconsistent cycling → no robust family replacement → exact separation of Bian contrasts → a specified future effect question. **Useful negative/diagnostic boundary**; maintenance is an exploratory possibility, not the selected mechanism. |
+| A28: [README](../../../RQ_Specified/Retired/A28_th17_arm_asymmetry/README.md), [context](../../../RQ_Specified/Retired/A28_th17_arm_asymmetry/LITERATURE_CONTEXT.md), [dossier](../../research_dossiers/A28.md) | Two-competence proposal dominated the entry; corrected human/Compass interpretation and limits of decomposition were less visible. | Published modules → two-animal glucose arm changes → corrected ten-donor compartment pattern → definition/composition sensitivity → marker-level versus functional discriminator. **Supported measurement decomposition and diagnostic boundary**; separate functional competences remain an incomplete inference. |
+| A31: [README](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/README.md), [context](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/LITERATURE_CONTEXT.md), [dossier](../../research_dossiers/A31.md) | Acute-response proposal and successive expression/partner reports could invite a stable-complex story or a mandatory localization-first sequence. | Published and local enrichment → heterogeneous marginal partners → common-depth conditional endpoint with nine repeated-donor/assay contexts → conditional CNIH3 lead → context, localization or qualified direct function as useful options. **Exploratory context lead and diagnostic boundary**; a stable complex is unsupported. |
 
 ## Rationale audit and exact evidence
 
@@ -39,10 +39,10 @@ called random noise. Failure of one explanation does not select a replacement.
   normalization and general inflammation remain alternatives. The source map's
   roughly 52–72% values are medians of patient-level recovered-count fractions
   across histologies, not pooled tissue fractions or secretion. ERBB is separate.
-- **A21:** [parent result](../../../RQ_Specified/A21_fzd4_capillary_function/RESULTS.md)
-  and [methods](../../../RQ_Specified/A21_fzd4_capillary_function/METHODS.md),
-  [extension result](../../../RQ_Specified/A21_fzd4_capillary_function/extensions/extension_v1/RESULTS.md)
-  and [methods](../../../RQ_Specified/A21_fzd4_capillary_function/extensions/extension_v1/METHODS.md),
+- **A21:** [parent result](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/RESULTS.md)
+  and [methods](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/METHODS.md),
+  [extension result](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/extensions/extension_v1/RESULTS.md)
+  and [methods](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/extensions/extension_v1/METHODS.md),
   [recent source refresh](../2026-11-03-full-priority-screening/A21_SOURCE_REFRESH.md).
   New estimates were frozen after prior narrative/result exposure; the family
   extension reuses 12 animals. Sparse state coverage and original round/sex/
@@ -60,9 +60,9 @@ called random noise. Failure of one explanation does not select a replacement.
   P03's opposing within-state terms and stop, module/HVG sensitivity and the
   corrected Compass non-reproduction remain visible. A deficient composite
   description does not disprove a shared biological axis.
-- **A31:** [latest conditional report](../../../RQ_Specified/A31_gria1_fibroblast_response/reports/DEPTH_CONDITIONED_PARTNER_V1_RESULTS.md),
-  [prior marginal report](../../../RQ_Specified/A31_gria1_fibroblast_response/reports/PARTNER_CONTEXT_V1_RESULTS.md),
-  [conditional specification](../2026-11-03-tool-assisted-screening-review/prerequisites/A31_CONDITIONING_SPEC_V1.md)
+- **A31:** [latest conditional report](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/reports/DEPTH_CONDITIONED_PARTNER_V1_RESULTS.md),
+  [prior marginal report](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/reports/PARTNER_CONTEXT_V1_RESULTS.md),
+  [conditional specification](../2026-11-03-tool-assisted-screening-review/prerequisites/A31_CONDITIONING_SPEC_V1_LINKS.md)
   and [Nb4-P09 result](../../portfolio_extensions/2026-10-07/g2_niche/RESULTS.md).
   The new conditional endpoint was prospective on an exposed source; CNIH3 is
   highlighted after the results. All eight fixed partners remain. Its 4 positive,
@@ -87,7 +87,7 @@ actually measured; no new generated asset or registry edit was necessary.
 | Owner | Existing measured figure | Caption/interpretation safeguard |
 |---|---|---|
 | A12 | [Held-out model ladder](../../../RQ_Specified/A12_recipient_context/figures/A12_F01_heldout_model_ladder.png) | First two columns are A12; the third is A13. Same 12 held-out patients and overlapping training sets are explicit. The registered two-recipient sketch does not imply equal predictive support. |
-| A21 | [Substate/cycling comparison](../../../RQ_Specified/A21_fzd4_capillary_function/figures/A21_F2_substate_and_cycling.png) | Animal points, means/ranges, sparse cycling coverage and annotated rather than traced states. The schematic's function/lineage arrows remain proposed. |
+| A21 | [Substate/cycling comparison](../../../RQ_Specified/Retired/A21_fzd4_capillary_function/figures/A21_F2_substate_and_cycling.png) | Animal points, means/ranges, sparse cycling coverage and annotated rather than traced states. The schematic's function/lineage arrows remain proposed. |
 | A28 | [Mouse glucose-arm comparison](../../../analysis/research/runs/wp_figures_v2/figure_3_glucose_arms.png) | This mouse plate remains current under the article figure record. Four pairs represent two animals. Superseded human/Compass v2 plates are not displayed. |
 | A31 | [All-partner conditional contexts](../../../analysis/research/runs/A31_depth_conditioned_partner_v1_20261103/donor_context_all_partners.png) | All eight fixed partners, differing panel scales, repeated donors and arithmetic-zero meaning are explicit. No complex/activity interpretation. |
 

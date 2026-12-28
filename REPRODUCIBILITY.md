@@ -64,7 +64,7 @@ python analysis/scripts/validate_repository.py
 python analysis/scripts/claim_contract.py --check
 python analysis/scripts/research_gate.py check
 python "Research Article/gate1_03_nabhan_2018/nb1/verify_outputs.py"
-python RQ_Specified/A16_cd177_state_attribution/scripts/verify_stage1_evidence.py
+python analysis/scripts/verify_retired_a16.py
 python -m unittest discover -s analysis/tests -q
 python tools/check_python_sources.py
 ```
@@ -77,9 +77,10 @@ lineage-tracing range from the tracked CSV tables. The two GitHub Actions workfl
 also check the registered evidence and the governance rules. The generated claim manifest binds
 selected values to explicit artifacts, filters and aggregation rules. Its
 coverage is stated per row; CI does not reproduce all biological claims.
-The archived A16 verifier checks the original Stage 1 artifacts. Later
-[A16 corrections](RQ_Specified/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
-and [A15 normalization corrections](RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md)
+The A16 check restores the recorded directory layout in a temporary folder, then
+runs the original Stage 1 verifier against the archived evidence. Later
+[A16 corrections](RQ_Specified/Retired/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md)
+and [A15 normalization corrections](RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md)
 have separate verification records; passing an archive check does not endorse
 superseded interpretations.
 

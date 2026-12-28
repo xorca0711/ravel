@@ -43,7 +43,7 @@ continuation has not opened a new PR.
 - **A5 annotation preparation:** all 99 original genes are mapped to source
   annotations; the earlier roles remain separate from broad GO associations.
   The extraction recipe reproduced the saved tables/crosswalk exactly. The
-  [process proposal](prerequisites/A5_CANDIDATE_PROCESS_COMPARISON_V1.md) was
+  [process proposal](prerequisites/A5_CANDIDATE_PROCESS_COMPARISON_V1_LINKS.md) was
   reviewed in principle, not frozen for execution. No new contribution or
   expression calculation occurred. The technical chat wrote
   `prerequisites/A5_FEATURE_DISPLAY_MAP_V1.tsv` immediately before the halt;

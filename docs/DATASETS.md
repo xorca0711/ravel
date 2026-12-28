@@ -50,7 +50,7 @@ individual files and versions remain in linked run/source records.
 | [GSE144468](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144468) | mouse, AT2 organoids with and without IL-1beta, 2 libraries | Choi et al., *Cell Stem Cell* 2020 | [trials D5, D5b](../Research%20Article/gate1_02_choi_2020/ANALYSIS_TRIAL_PLAN.md) | one library per arm |
 | [GSE316241](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316241), [GSE316243](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316243), [GSE316244](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316244) | mouse, Confetti against Red2Kras mesenchyme and niche, and the Areg-flox arm; 8 libraries, 3 mice pooled each | Cardoso, Lee et al., *Nature* 2026 | [trials C0 to C2b, C5 to C11, C13](../Research%20Article/gate2_05_cardoso_2026/trials/README.md) | one pooled library per genotype/sort; descriptive comparisons do not supply independently replicated genotype inference |
 | [GSE310335](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE310335) | human, KRAS G12D alveolar organoids, 2 libraries | Cardoso, Lee et al., *Nature* 2026 | [trial C0](../Research%20Article/gate2_05_cardoso_2026/trials/README.md) | one library per arm |
-| [GSE247505](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247505), with GSE247503/GSE247504 records | mouse epithelial scRNA; 20 pooled-lung libraries across genotype/time contexts | England et al., Cell Stem Cell 2025 | [England analyses](../Research%20Article/gate2_C2_england_2025/README.md); [corrected A16 C1](../RQ_Specified/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md); earlier Cardoso/Choi reuse including GSE247504 | library; animal/pool identities remain unresolved. Clone arrays are a separate source below; the [series-linkage caveat](../Research%20Article/gate2_C2_england_2025/ANALYSIS_OPPORTUNITIES.md#blocked-with-the-specific-missing-item) remains |
+| [GSE247505](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247505), with GSE247503/GSE247504 records | mouse epithelial scRNA; 20 pooled-lung libraries across genotype/time contexts | England et al., Cell Stem Cell 2025 | [England analyses](../Research%20Article/gate2_C2_england_2025/README.md); [corrected A16 C1](../RQ_Specified/Retired/A16_cd177_state_attribution/correction_20260928/reports/CORRECTED_C1_REPORT.md); earlier Cardoso/Choi reuse including GSE247504 | library; animal/pool identities remain unresolved. Clone arrays are a separate source below; the [series-linkage caveat](../Research%20Article/gate2_C2_england_2025/ANALYSIS_OPPORTUNITIES.md#blocked-with-the-specific-missing-item) remains |
 | [GSE131907](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131907) | human LUAD and normal lung; 10 verified primary-lung patient pairs | Kim et al., Nature Communications 2020 | [Ligand correction](../analysis/corrections/ligand/README.md); [A11](../RQ_Specified/A11_lesion_programme_addition/README.md); [A12 gate](../RQ_Specified/A12_recipient_context/external_validation_20260928/reports/RECOVERY_REPORT.md) | patient; 8 eligible A11 pairs. All 10 A12 tumour arms have zero author-labelled AT2 cells, so none passes that unchanged comparison |
 | [GSE136831](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136831) | human, idiopathic pulmonary fibrosis and control, 312,928 cells | Adams et al., *Science Advances* 2020 | [trials E2, E6, C12, C14](../Research%20Article/gate2_05_cardoso_2026/trials/README.md) | donor; 26 in the resource scans, 22 in the coupling test, 7 and 3 in the rare-state comparisons |
 | [GSE135893](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135893) | human, pulmonary fibrosis and control, 114,396 cells | Habermann et al., *Science Advances* 2020 | [trial E3](../Research%20Article/gate2_05_cardoso_2026/trials/README.md) | donor |
@@ -58,9 +58,9 @@ individual files and versions remain in linked run/source records.
 | [GSE310539](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE310539) | mouse, 10x multiome, sorted epithelium 14 days after Sendai virus or PBS, wildtype and AP-1 mutant, 4 wells, 39,849 nuclei | Lynch et al., *Am J Respir Cell Mol Biol* 2026 | [trials M0 to M4](../Research%20Article/gate1_02_choi_2020/datp_epigenetics/trials/README.md), [A1 to A1c](../Research%20Article/gate1_02_choi_2020/axin2_il1r1/trials/README.md) | one well per condition, two mice pooled |
 | [GSE247130](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247130) | mouse, 10x multiome, AT2 lineage, Cebpa mutant against control at P9, 7 weeks and after Sendai virus, 6 wells, 64,294 nuclei | Hassan and Chen, *Nature Communications* 2024 | [trials M0 to M4](../Research%20Article/gate1_02_choi_2020/datp_epigenetics/trials/README.md), [A1 to A1c](../Research%20Article/gate1_02_choi_2020/axin2_il1r1/trials/README.md) | one well per condition; **deposited suffix order inverted** |
 | [GSE308103](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE308103) | human precursor lesions/LUAD with normal tissue; 75 libraries, 23 patients | Peng et al., Cancer Cell 2026 | [Human niche analyses](../Research%20Article/gate2_C3_yu_lee_choi_min_2026/EVIDENCE_REVIEW.md); A11 discovery; [A12](roadmap_runs/2026-09-27-followthrough/A12_PILOT.md) and [A13 pilots](roadmap_runs/2026-09-27-followthrough/A13_PILOT_AND_COVERAGE.md) | patient; repeated histologies/tissue pieces are dependent. A12/A13 use 12 eligible paired units under their amended definitions |
-| [GSE141259](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141259) | mouse bleomycin time course; selected 32 epithelial samples within a 60-record series containing multiple experiments | Strunz et al., Nature Communications 2020 | [A5](../RQ_Specified/A5_developmental_programme_reuse/README.md); [A0](../RQ_Specified/A0_conserved_epithelial_transition_program/README.md); [specificity](../Research%20Article/epithelial_state_specificity/README.md) | mouse for the verified selected subset; 24 in A5 primary and 9 in A0. Do not interpret all series records as independent mice |
-| [GSE92332](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92332) | mouse, small intestinal epithelium atlas | Haber et al., *Nature* 2017 | [A0 transfer arm](../RQ_Specified/A0_conserved_epithelial_transition_program/README.md) | mouse; 3 |
-| [GSE307112](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307112) | mixed-species alveolosphere knockout screen; 886 well libraries and day-7/day-14 imaging | [Nabhan 2026](../Research%20Article/gate2_N2_nabhan_2026/README.md), roadmap paper 14. The [reading record](../Research%20Article/README.md#order-and-status) reports completion on 1 October 2026. | [A10 growth results](../RQ_Specified/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md); [A2 synthesis](../RQ_Specified/A2_areg_source_delivery/reports/STAGE5_SYNTHESIS.md); [P1 design recovery](roadmap_runs/2026-09-27/P1_SCREEN_DESIGN.md) | well, not independent preparation; repeats share a starting mixture. Preparation/guide/position and image-calibration limits remain |
+| [GSE141259](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141259) | mouse bleomycin time course; selected 32 epithelial samples within a 60-record series containing multiple experiments | Strunz et al., Nature Communications 2020 | [A5](../RQ_Specified/Retired/A5_developmental_programme_reuse/README.md); [A0](../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/README.md); [specificity](../Research%20Article/epithelial_state_specificity/README.md) | mouse for the verified selected subset; 24 in A5 primary and 9 in A0. Do not interpret all series records as independent mice |
+| [GSE92332](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92332) | mouse, small intestinal epithelium atlas | Haber et al., *Nature* 2017 | [A0 transfer arm](../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/README.md) | mouse; 3 |
+| [GSE307112](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307112) | mixed-species alveolosphere knockout screen; 886 well libraries and day-7/day-14 imaging | [Nabhan 2026](../Research%20Article/gate2_N2_nabhan_2026/README.md), roadmap paper 14. The [reading record](../Research%20Article/README.md#order-and-status) reports completion on 1 October 2026. | [A10 growth results](../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/FOLLOWUP_RESULTS.md); [A2 synthesis](../RQ_Specified/Retired/A2_areg_source_delivery/reports/STAGE5_SYNTHESIS.md); [P1 design recovery](roadmap_runs/2026-09-27/P1_SCREEN_DESIGN.md) | well, not independent preparation; repeats share a starting mixture. Preparation/guide/position and image-calibration limits remain |
 
 **Public RNA follow-through, 8 November 2026:** [New bounded descriptions](../Research%20Article/ungated_peng_2026_spatial_omics/PUBLIC_DATA_RESULTS.md) reuse the GSE308103 cell caches and GSE307534 Visium masks/coordinates. Exact source files are hash-bound and reused without matrix copies. Candidate-cell configuration and lattice RNA association are distinct from the still-held author-state/pathology comparisons; neither is external validation. Zenodo access is owner-reported requested, pending and unverified.
 
@@ -76,9 +76,9 @@ derived author assets. They should not all be called independent scRNA cohorts.
 | Input | Material and repository use | Unit or limit | Evidence |
 |---|---|---|---|
 | [GSE109444](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109444) | Nabhan 2018 source mesenchymal FPKM; Wnt expression-panel reproduction | Deposited normalized expression, not UMI counts; exact published percentage remains unresolved | [Source reproduction](../Research%20Article/gate1_03_nabhan_2018/source_reproduction/README.md) |
-| [GSE190821](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE190821) | Auyeung 2022 bulk/enriched epithelial counts; distinct A1 intervention and A15 antibody contrasts | Biological mice; enriched epithelium is not a pure fixed cell state. A15 retains 4 versus 4 mice in its selected comparison | [A1 map](../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md); [A15 corrected normalization](../RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md) |
+| [GSE190821](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE190821) | Auyeung 2022 bulk/enriched epithelial counts; distinct A1 intervention and A15 antibody contrasts | Biological mice; enriched epithelium is not a pure fixed cell state. A15 retains 4 versus 4 mice in its selected comparison | [A1 map](../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md); [A15 corrected normalization](../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md) |
 | [GSE198864](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198864) | Mixed lung/explant/organoid collection; restricted A11 acute-injury RNA comparison | Current identity-concordant primary comparison has 3 paired donors; does not establish tumour specificity | [A11 current results](../RQ_Specified/A11_lesion_programme_addition/reports/ACUTE_INJURY_RESULTS.md) |
-| [GSE215898](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215898), scRNA child [GSE215895](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215895); UCSC lung-dev | Sountoulidis 2023 developmental airway data used in A0 | Donor-labelled developmental arm; different species and lineage axis from adult mouse alveolar repair | [Source recovery](../RQ_Specified/A0_conserved_epithelial_transition_program/reports/SOURCE_RECOVERY.md) |
+| [GSE215898](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215898), scRNA child [GSE215895](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215895); UCSC lung-dev | Sountoulidis 2023 developmental airway data used in A0 | Donor-labelled developmental arm; different species and lineage axis from adult mouse alveolar repair | [Source recovery](../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/SOURCE_RECOVERY.md) |
 | [GSE289683](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE289683) / [GSE291333](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291333); PRJDB37980 / PRJDB37983 | Tsutsui regulatory data: deposited CUT&Tag tracks, library metadata and source endpoints used by A1 | One iPSC line; CPM and figure-specific spike-in scaling cannot be interchanged; source preparation/endpoint definitions remain distinct | [A1 reference and outcome map](../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md) |
 | [GSE150527](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150527) | Normal AT2-to-AT1 culture methylation context in A1 | One-donor domain comparison; mixed differentiating culture is not purified DATP | [A1 evidence map](../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md) |
 | [GSE273123](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273123) | CD44-associated bulk RNA; A1 paired WT/mutant and interaction analysis | 16 columns from 8 mice; same-cohort extension, not independent replication | [A1 reference map](../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md) |
@@ -87,7 +87,7 @@ derived author assets. They should not all be called independent scRNA cohorts.
 | [GSE307534](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307534) | 56 human spatial sections, companion to the human lesion study | Sections nest within patients; not independent replication of GSE308103; independent pathology-region labels remain a gate | [Spatial/context evidence](../Research%20Article/gate2_C3_yu_lee_choi_min_2026/EVIDENCE_REVIEW.md) |
 | [GSE267226](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267226) / [GSE267228](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267228) | Nine human/mouse post-viral spatial matrices processed for context | 3 human disease/2 controls; mouse arms 2/2. The deposited mouse perturbation is anti-CD8, not an IL-1 intervention | [Source-design inventory](../Research%20Article/gate2_C3_yu_lee_choi_min_2026/DATASETS.md); [completed packages](../Research%20Article/gate2_C3_yu_lee_choi_min_2026/WORK_PACKAGES.md) |
 | [Zenodo 14673088, v1.1](https://doi.org/10.5281/zenodo.14673088) | England MATLAB source, nested clone measurements and pooled spatial arrays | Nonspatial data retain 44 source-indexed mice; A17 primary uses 11. Spatial pair rows lack mouse/clone identifiers | [Raw-source reconciliation](roadmap_runs/2026-09-28-gap-fill/a17_source_accounting/REPORT.md); [England overview](../Research%20Article/gate2_C2_england_2025/README.md) |
-| Published source workbooks and frozen gene lists | A1 PATS/HPCS/AP-1/iATC outcome reconstructions; Guo developmental lists used in A5 | Microscopy/culture units and published lists are distinct from sequencing cohorts; list reuse does not add independent observations | [A1 source map](../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md); [A5 instrument](../RQ_Specified/A5_developmental_programme_reuse/PLAN.md) |
+| Published source workbooks and frozen gene lists | A1 PATS/HPCS/AP-1/iATC outcome reconstructions; Guo developmental lists used in A5 | Microscopy/culture units and published lists are distinct from sequencing cohorts; list reuse does not add independent observations | [A1 source map](../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/ANALYSIS_REFERENCE_MAP.md); [A5 instrument](../RQ_Specified/Retired/A5_developmental_programme_reuse/PLAN.md) |
 
 ### Saxton source uses merged on 8 November
 
@@ -101,9 +101,9 @@ derived author assets. They should not all be called independent scRNA cohorts.
 
 | Public source / deposit | Repository use | Evidence and important limit |
 |---|---|---|
-| [GSE160876](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160876), [GSE165063](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165063), author developmental viewer | A0 developmental transfer description | [Exposed pilot](../RQ_Specified/A0_conserved_epithelial_transition_program/reports/EXPLORATORY_PILOT_REPORT.md); viewer/barcode groups do not supply independent animal replication |
+| [GSE160876](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160876), [GSE165063](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165063), author developmental viewer | A0 developmental transfer description | [Exposed pilot](../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/EXPLORATORY_PILOT_REPORT.md); viewer/barcode groups do not supply independent animal replication |
 | [GSE154966](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154966) | A1 HPCS bulk-ATAC count audit and sample PCA | [First batch](../RQ_Specified/A1_transitional_epithelial_state_distinction/reports/FIRST_BATCH_REPORT.md); eight libraries/four source aliases, animal/pool independence unresolved |
-| [GSE199329](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199329) | A23 human pulmonary alveolar microlithiasis external pilot | [Current pilot](../RQ_Specified/A23_slc34a2_transition_homeostasis/reports/external_pilot_v2/RESULTS.md); one disease subject and one control, disease/donor/age inseparable |
+| [GSE199329](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199329) | A23 human pulmonary alveolar microlithiasis external pilot | [Current pilot](../RQ_Specified/Retired/A23_slc34a2_transition_homeostasis/reports/external_pilot_v2/RESULTS.md); one disease subject and one control, disease/donor/age inseparable |
 | [GSE306184](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306184) | Nb3 external epithelial-response description, fourteen library workbooks | [E5 report](../Research%20Article/gate2_N2_nabhan_2026/reports/E5_EXTERNAL_FEASIBILITY.md); seven source groups, unresolved protocol and donor independence |
 | [GSE307351](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307351), organoid child GSE307112; source datasets S1–S7 | Nb3/A22/A23 organoid counts, plate/imaging joins and source summaries; extends previously listed A10 use | [Nb3 register](../Research%20Article/gate2_N2_nabhan_2026/DATASETS.md); parent is not another cohort; wells share source preparations. Spatial child GSE307128 is separately qualified |
 | [Tabula Muris Senis, Figshare 8273102 v2](https://doi.org/10.6084/m9.figshare.8273102.v2), author Figure 4 brain object and supplementary/receptor products | Nb5/A24–A27 tissue composition, RNA, microglial occupancy and repertoire descriptions | [Results](../Research%20Article/gate2_N4_nabhan_aging_atlas_2020/RESULTS.md), [extensions](../Research%20Article/gate2_N4_nabhan_aging_atlas_2020/EXTENSION_RESULTS.md), [source register](../Research%20Article/gate2_N4_nabhan_aging_atlas_2020/DATASETS.md); overlapping releases, noninteger normalized layers, pooled lung labels and repeated tissues are not independent raw-count cohorts |
@@ -173,8 +173,8 @@ provides 143 extracted qPCR rows across five differentiation sheets, with exact
 donor-code pairing and non-detects retained. These public source observations
 support A19's lineage-context question; they do not measure Fzd withdrawal,
 traced mature output or retained reserve. This is secondary analysis, not an
-independent replication of Nb2. [Sources and hashes](../RQ_Specified/A19_fzd_response_reversibility/SOURCES.md) ·
-[Results](../RQ_Specified/A19_fzd_response_reversibility/RESULTS.md).
+independent replication of Nb2. [Sources and hashes](../RQ_Specified/Retired/A19_fzd_response_reversibility/SOURCES.md) ·
+[Results](../RQ_Specified/Retired/A19_fzd_response_reversibility/RESULTS.md).
 
 ### A20 atlas reuse and context eligibility
 
@@ -182,14 +182,14 @@ A20 reuses the GSE262927 author-annotated count object for 21 predefined genes,
 with five paired AF1/AF2 day42 source samples at the primary 50-cell floor.
 This is the previously exposed Nb2 atlas, not independent replication. Additional
 identity probes and individual support/collagen measurements are reported under
-[A20 results](../RQ_Specified/A20_fibroblast_fzd_context/RESULTS.md).
+[A20 results](../RQ_Specified/Retired/A20_fibroblast_fzd_context/RESULTS.md).
 
 Zhou2025 supplies published Fzd2 perturbation evidence but no accession-linked
 Fzd1/Fzd2 functional outcome join in the inspected article/supplement. Jones2024
 GSE249931 supplies 17 public library records, including one named library each
 for the Notch genotype contrast; animal replication remains unresolved. CellRef
 LMEX0000004397/GSE122332 and human GSE135893 are reference/context candidates,
-not newly executed intervention analyses. [Eligibility and identifiers](../RQ_Specified/A20_fibroblast_fzd_context/SOURCES.md).
+not newly executed intervention analyses. [Eligibility and identifiers](../RQ_Specified/Retired/A20_fibroblast_fzd_context/SOURCES.md).
 
 ### A20 matched fibroblast input cohort
 
@@ -199,7 +199,7 @@ not newly executed intervention analyses. [Eligibility and identifiers](../RQ_Sp
 per donor (16 libraries). A20 extension_v1 uses all-gene TMM normalization and
 44 of 45 frozen requested genes; FZD10 is absent and explicitly unavailable.
 The source count SHA256, frozen Ensembl mapping and retrieval metadata are
-under [extension metadata](../RQ_Specified/A20_fibroblast_fzd_context/extensions/extension_v1/metadata/intake.json).
+under [extension metadata](../RQ_Specified/Retired/A20_fibroblast_fzd_context/extensions/extension_v1/metadata/intake.json).
 All four donors are retained with donor contrasts, leave-one-donor means and
 total-count sensitivity; no inferential model was fit.
 
@@ -207,7 +207,7 @@ The source's functional cohort comprises eight different donors. RNA and
 function cannot be donor-joined. CHIR is downstream of FZD; simultaneous TGF
 does not define prior state. Jones GEO/BioSample and Riccetti GEO metadata were
 audited for units, with no additional numerical fits.
-[Assay-level eligibility](../RQ_Specified/A20_fibroblast_fzd_context/extensions/extension_v1/metadata/assay_evidence.tsv)
+[Assay-level eligibility](../RQ_Specified/Retired/A20_fibroblast_fzd_context/extensions/extension_v1/metadata/assay_evidence.tsv)
 preserves these boundaries.
 
 ### A21 capillary RNA context
@@ -217,19 +217,19 @@ preserves these boundaries.
 12 animal barcodes, three per condition, across three technical library pools.
 A21 aggregates raw counts for 26 predefined genes over the 5,423 deposited
 endothelial cells and preserves source-defined clusters. All-gene raw denominators
-are used; a [documented discrepancy](../RQ_Specified/A21_fzd4_capillary_function/reports/denominator_amendment.json)
+are used; a [documented discrepancy](../RQ_Specified/Retired/A21_fzd4_capillary_function/reports/denominator_amendment.json)
 with deposited QC totals prompted a recorded sensitivity, not exclusions.
 This is independent expression context for the prior GSE262927 lead, not Fzd4
 perturbation or traced lineage evidence. No cell/pool is treated as an animal.
 
-The [source eligibility inventory](../RQ_Specified/A21_fzd4_capillary_function/SOURCES.md)
+The [source eligibility inventory](../RQ_Specified/Retired/A21_fzd4_capillary_function/SOURCES.md)
 also distinguishes Gillich's lineage rationale, Bian's tumor endothelial FZD4
 restoration and epithelial FZD4 repair evidence. Failed source-table downloads
 remain in the intake record; those studies were not numerically reanalyzed.
 
 ### A21 functional source workbooks
 
-[Extension sources](../RQ_Specified/A21_fzd4_capillary_function/extensions/extension_v1/SOURCES.md)
+[Extension sources](../RQ_Specified/Retired/A21_fzd4_capillary_function/extensions/extension_v1/SOURCES.md)
 add numerical reconstruction from Bian 2024 Figure 3F and Figure 7D-G workbooks.
 The 88 observations are panel records, not 88 distinct animals; anonymous rows
 cannot be joined across outcomes. Fzd4 restoration occurs in tumor endothelium;
@@ -271,7 +271,7 @@ gate does not mean a dataset has no scientific value or does not exist.
 | Candidate | Material inspected and current decision | Exact remaining gate / evidence |
 |---|---|---|
 | [PRJNA1365936](https://www.ebi.ac.uk/ena/browser/view/PRJNA1365936); [Zenodo 17594828](https://doi.org/10.5281/zenodo.17594828); [code 18174039](https://doi.org/10.5281/zenodo.18174039) | Nn26-P01 ungated: sources and 16 animal panels audited; main RDS checksum-qualified in cloud (51,176 cells, 31,053 genes). Pooled RNA description complete: 306 summaries, 357 contrasts, 4,245 independent scalar checks | One library/pool per condition; no donor attribution or young treatment arms. Eight aliases exceed six reported main libraries; WT1/Mut1 numeric dose unverified and WT50/Mut50 expression held. No FASTQ/optional object acquired. [Animal results](../Research%20Article/gate3_12_navarro_negredo_2026/RESULTS.md), [RNA results](../Research%20Article/gate3_12_navarro_negredo_2026/RNA_RESULTS.md), [stage ledger](../Research%20Article/gate3_12_navarro_negredo_2026/STAGE_STATUS.md) |
-| [GSE303646](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE303646) | A5 author code, GEO and library metadata; no new expression score | 56 matched libraries and relevant author labels recovered, but barcode-to-state/mouse map and 55-mice/56-libraries reconciliation remain missing. [Recovery](../RQ_Specified/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md) |
+| [GSE303646](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE303646) | A5 author code, GEO and library metadata; no new expression score | 56 matched libraries and relevant author labels recovered, but barcode-to-state/mouse map and 55-mice/56-libraries reconciliation remain missing. [Recovery](../RQ_Specified/Retired/A5_developmental_programme_reuse/replication_gate_20260928/REPORT.md) |
 | [GSE123902](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE123902) | A12 metadata-only gate fails; no matrix opened | Three title-matched normal/tumour pairs, at most four possible pairs; below unchanged ten-pair floor. [Recovery](../RQ_Specified/A12_recipient_context/external_validation_20260928/reports/RECOVERY_REPORT.md) |
 | [GSE148071](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148071) | A12 metadata/source gate fails; no matrix opened | 42 tumour biopsies, no separate matched normal arm. [Recovery](../RQ_Specified/A12_recipient_context/external_validation_20260928/reports/RECOVERY_REPORT.md) |
 | [GSE129605](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129605) | Eight samples acquired for Wnt feasibility; A5 candidate also inspected | No admitted expression test without supported animal provenance, state labels and compartment coverage. [Nb1 gate](../Research%20Article/gate1_03_nabhan_2018/external_feasibility/README.md); [A5 audit](roadmap_runs/2026-09-27-followthrough/EXPANDED_CANDIDATE_AUDIT.md) |
@@ -294,7 +294,7 @@ gate does not mean a dataset has no scientific value or does not exist.
 | GSE145230/GSE145231; GSE188288 | Yd1 neutrophil source records, assay and sample joins. [Checkpoint C](../Research%20Article/gate2_W3_yadav_2025/extensions_20261031/CHECKPOINT_C_RESULTS.md); no donor-independent numerical biological comparison admitted |
 | GSE110465; GSE115085; GSE115502; GSE115505; GSE151015 | DY1-P02 temporal source audit. [Source review](../Research%20Article/gate4M_04_damani_yokota_2026/rq_discordance/E6_SOURCE_REVIEW.md); no qualified matched temporal RNA-ATAC panel |
 | GSE169125; GSE304587/E-MTAB-13526; GSE306194/GSE306714 | A2, A12 and A8 source qualification respectively; exact registered analysis IDs/receipts in the [census](audits/2026-11-07-public-data-inventory/snapshot_v2/accession_references.csv). A metadata input is not a newly executed expression contrast |
-| GSE67602 | A0 skin fallback feasibility only; [original feasibility report](../RQ_Specified/A0_conserved_epithelial_transition_program/reports/PILOT_REPORT.md), superseded for broader A0 execution by its later reports |
+| GSE67602 | A0 skin fallback feasibility only; [original feasibility report](../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/PILOT_REPORT.md), superseded for broader A0 execution by its later reports |
 
 ### A5 unchanged replication screen
 
@@ -317,7 +317,7 @@ The day 2–21 window, three-mouse floor and fixed measurement apply to this A5 
 
 ### A0 developmental and cross-epithelium recovery
 
-Source recovery distinguishes rejected discovery roles, access holds and selected alternatives. Completed Sountoulidis/Haber analyses are listed above. [Recorded assessment](../RQ_Specified/A0_conserved_epithelial_transition_program/reports/SOURCE_RECOVERY.md).
+Source recovery distinguishes rejected discovery roles, access holds and selected alternatives. Completed Sountoulidis/Haber analyses are listed above. [Recorded assessment](../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/SOURCE_RECOVERY.md).
 
 | Candidate | New check | Decision |
 |---|---|---|
@@ -333,7 +333,7 @@ Source recovery distinguishes rejected discovery roles, access holds and selecte
 
 ### A15 activation-versus-ligand comparison
 
-These candidates do not provide the required integrin perturbation / recipient activation comparison. GSE190821 nevertheless supports the separately recorded expression contrast. [Recorded assessment](../RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/PUBLIC_DATA_SEARCH.md).
+These candidates do not provide the required integrin perturbation / recipient activation comparison. GSE190821 nevertheless supports the separately recorded expression contrast. [Recorded assessment](../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/PUBLIC_DATA_SEARCH.md).
 
 | Deposit | Size | What it is | Why it cannot test A15 |
 |---|--:|---|---|
@@ -346,7 +346,7 @@ These candidates do not provide the required integrin perturbation / recipient a
 
 ### A10 independent growth-screen replication
 
-These inspected candidates do not replicate the fibroblast-supported growth screen. [Recorded assessment](../RQ_Specified/A10_organoid_growth_outcome/reports/PUBLIC_DATA_SEARCH.md).
+These inspected candidates do not replicate the fibroblast-supported growth screen. [Recorded assessment](../RQ_Specified/Retired/A10_organoid_growth_outcome/reports/PUBLIC_DATA_SEARCH.md).
 
 | Series | Samples | Why it is not a replication cohort |
 |---|--:|---|
@@ -361,14 +361,14 @@ These inspected candidates do not replicate the fibroblast-supported growth scre
 | A3 / GSE303646 | Inspected; age-by-postinjury association is definable, but elapsed aging/harvest and persistent injury are not isolated; no same-cell memory inference. | [evidence](roadmap_runs/2026-09-27-followthrough/EXPANDED_CANDIDATE_AUDIT.md) |
 | A5 / GSE113049 | Rejected for unchanged replication: injured samples are split sorted fractions rather than sufficient independent mice. | [evidence](roadmap_runs/2026-09-27/P2_REPLICATION_ELIGIBILITY.md) |
 | P3/P5 / GSE215824, GSE286986, GSE295566 | Inspected; no qualified replicated early-mark/descendant linkage or IL1-withdrawal crossed with a post-entry recipient intervention. | [evidence](roadmap_runs/2026-09-27-followthrough/EXPANDED_CANDIDATE_AUDIT.md) |
-| A0 / GSE215896 | Rejected mistaken identity: an initial guessed accession had an unrelated title; the authoritative parent is GSE215898 and the scRNA child GSE215895. | [evidence](../RQ_Specified/A0_conserved_epithelial_transition_program/reports/SOURCE_RECOVERY.md) |
+| A0 / GSE215896 | Rejected mistaken identity: an initial guessed accession had an unrelated title; the authoritative parent is GSE215898 and the scRNA child GSE215895. | [evidence](../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/reports/SOURCE_RECOVERY.md) |
 | A16 / GSE260762, GSE155166 | Rejected hits in the dated Cd177/lung metadata search: unrelated subjects; no evidence of source-wide absence. | [evidence](research_dossiers/followup_2026-10-03/SOURCES.md) |
 | A27 / GSE154935 | Inspected and unsuitable as the proposed young/old paired scRNA/TCR source: sorted bulk RNA from four old mice. | [evidence](research_reviews/2026-11-03-tool-assisted-screening-review/A27_SOURCE_INTAKE_V1.md) |
 | A27 / GSE145562, GSE155006 | Inspected; pooled organ/age data, not independently resolved animals. GSE155006 is a source locator; descriptive source-product qualification remains possible. | [evidence](research_reviews/2026-11-03-tool-assisted-screening-review/A27_SOURCE_INTAKE_V1.md) |
 | A27 / GSE155005, GSE275967 | Inspected; transfer/genotype contrasts do not replace an unperturbed age comparison. | [evidence](research_reviews/2026-11-03-tool-assisted-screening-review/A27_SOURCE_INTAKE_V1.md) |
 | DY1 E6 / GSE115502 | Excluded from repeated-IL4 cultured-macrophage history comparison: muscle-injury populations and time points are a different design. | [evidence](../Research%20Article/gate4M_04_damani_yokota_2026/rq_discordance/E6_SOURCE_REVIEW.md) |
-| A20 / GSE171812 | Metadata/assay context only; neonatal hyperoxia fibroblast data do not supply a donor-joined FZD response/function comparison. | [evidence](../RQ_Specified/A20_fibroblast_fzd_context/extensions/extension_v1/SOURCES.md) |
-| A19 / GSE221343, GSE246243, GSE150068 | Inspected external reference candidates, not numerical A19 extension inputs. GSE150068 is used separately by A12 above. | [evidence](../RQ_Specified/A19_fzd_response_reversibility/EXTERNAL_EVIDENCE.md) |
+| A20 / GSE171812 | Metadata/assay context only; neonatal hyperoxia fibroblast data do not supply a donor-joined FZD response/function comparison. | [evidence](../RQ_Specified/Retired/A20_fibroblast_fzd_context/extensions/extension_v1/SOURCES.md) |
+| A19 / GSE221343, GSE246243, GSE150068 | Inspected external reference candidates, not numerical A19 extension inputs. GSE150068 is used separately by A12 above. | [evidence](../RQ_Specified/Retired/A19_fzd_response_reversibility/EXTERNAL_EVIDENCE.md) |
 
 ## Pending sources and unresolved access
 
@@ -845,15 +845,15 @@ scan, not a count of independent cohorts or every sample/file accession.
 | [GSE131252](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131252) | Prior-art source citation for macrophage history; no new numerical reuse recorded here | [Recorded mention](../Research%20Article/gate1_01_niethamer_2025/ANALYSIS_TRIAL_PLAN.md) |
 | [GSE132040](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132040) | Tabula Muris/Senis release locator; not an additional independent cohort | [Recorded mention](../Research%20Article/gate2_N4_nabhan_aging_atlas_2020/DATASETS.md) |
 | [GSE145033](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145033) | Gupta source-relation/metadata reference; not the qualified single-cell series GSE145230 | [Recorded mention](../Research%20Article/gate2_W3_yadav_2025/extensions_20261031/REVIEW_B.md) |
-| [GSE148992](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148992) | A19 external reference-map locator; no numerical A19 extension admitted | [Recorded mention](../RQ_Specified/A19_fzd_response_reversibility/metadata/external_reference_map.json) |
-| [GSE149563](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149563) | A0 inspected, not selected: matching intermediate-state annotations were not recovered | [Recorded mention](../RQ_Specified/A0_conserved_epithelial_transition_program/DATASET_CANDIDATES.md) |
+| [GSE148992](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148992) | A19 external reference-map locator; no numerical A19 extension admitted | [Recorded mention](../RQ_Specified/Retired/A19_fzd_response_reversibility/metadata/external_reference_map.json) |
+| [GSE149563](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149563) | A0 inspected, not selected: matching intermediate-state annotations were not recovered | [Recorded mention](../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/DATASET_CANDIDATES.md) |
 | [GSE152607](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152607) | Parent/source relation for the HPCS subseries; not an additional cohort | [Recorded mention](../RQ_Specified/A1_transitional_epithelial_state_distinction/metadata/GSE154965.json) |
 | [GSE169127](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE169127) | GEO sample membership/alias recorded during A2 metadata qualification | [Recorded mention](../analysis/research/runs/a2_source_qualification_v1/samples.tsv) |
 | [GSE178405](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178405) | A19 source inspection: engineered-tissue sequencing locator; no recovered unit-level Figure 6/7 outcome join | [Recorded mention](research_dossiers/followup_2026-10-03/OUTCOMES.md) |
 | [GSE193093](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193093) | Nb5 companion/release locator; no additional executed cohort inferred | [Recorded mention](../Research%20Article/gate2_N4_nabhan_aging_atlas_2020/DATASETS.md) |
 | [GSE210347](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210347) | Reanalysis relation in GSE131907 metadata; not an independent source cohort | [Recorded mention](../RQ_Specified/A12_recipient_context/external_validation_20260928/sources/GSE131907_metadata.json) |
-| [GSE221342](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221342) | A19 related source locator; no admitted A19 numerical extension | [Recorded mention](../RQ_Specified/A19_fzd_response_reversibility/metadata/external_reference_map.json) |
-| [GSE221344](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221344) | A19 related source locator; no admitted A19 numerical extension | [Recorded mention](../RQ_Specified/A19_fzd_response_reversibility/metadata/external_reference_map.json) |
+| [GSE221342](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221342) | A19 related source locator; no admitted A19 numerical extension | [Recorded mention](../RQ_Specified/Retired/A19_fzd_response_reversibility/metadata/external_reference_map.json) |
+| [GSE221344](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221344) | A19 related source locator; no admitted A19 numerical extension | [Recorded mention](../RQ_Specified/Retired/A19_fzd_response_reversibility/metadata/external_reference_map.json) |
 | [GSE227719](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227719) | Inspected EN10 lead: no qualified genotype/background-matched causal comparison | [Recorded mention](../Research%20Article/gate2_C2_england_2025/CANDIDATE_CHECKS.md) |
 | [GSE243129](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243129) | Parent/companion metadata for the GSE243124 pooled-library screen | [Recorded mention](../DEVELOPMENT.md) |
 | [GSE247272](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247272) | GEO sample membership/alias recorded during A7 metadata qualification | [Recorded mention](../analysis/research/runs/a7_source_qualification_v1/samples.tsv) |
@@ -865,8 +865,8 @@ scan, not a count of independent cohorts or every sample/file accession.
 | [GSE253461](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253461) | Inspected A16/EN10 candidate; no qualified CD177 protein-sorted outcome or matched genotype comparison | [Recorded mention](../RESEARCH_QUESTIONS.md) |
 | [GSE261696](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261696) | Search-return locator; no individual eligibility decision recorded in the linked search summary | [Recorded mention](research_reviews/2026-11-03-tool-assisted-screening-review/prerequisites/A3_SEARCH_SUMMARIES_V1.json) |
 | [GSE261697](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261697) | Search-return locator; no individual eligibility decision recorded in the linked search summary | [Recorded mention](research_reviews/2026-11-03-tool-assisted-screening-review/prerequisites/A3_SEARCH_SUMMARIES_V1.json) |
-| [GSE264398](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264398) | A0 metadata retrieval/source locator; no selected developmental contrast | [Recorded mention](../RQ_Specified/A0_conserved_epithelial_transition_program/continuation_source_manifest.json) |
-| [GSE264407](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264407) | A0 metadata retrieval/source locator; developmental eligibility remains unresolved | [Recorded mention](../RQ_Specified/A0_conserved_epithelial_transition_program/continuation_source_manifest.json) |
+| [GSE264398](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264398) | A0 metadata retrieval/source locator; no selected developmental contrast | [Recorded mention](../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/continuation_source_manifest.json) |
+| [GSE264407](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264407) | A0 metadata retrieval/source locator; developmental eligibility remains unresolved | [Recorded mention](../RQ_Specified/Retired/A0_conserved_epithelial_transition_program/continuation_source_manifest.json) |
 | [GSE267731](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267731) | England cell-of-origin source lead; no new qualified outcome analysis | [Recorded mention](../Research%20Article/gate2_C2_england_2025/ANALYSIS_OPPORTUNITIES.md) |
 | [GSE270704](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270704) | Search-return locator; no individual eligibility decision recorded in the linked search summary | [Recorded mention](research_reviews/2026-11-03-tool-assisted-screening-review/prerequisites/A27_SEARCH_SUMMARIES_V1.json) |
 | [GSE278048](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278048) | Search-return locator; no individual eligibility decision recorded in the linked search summary | [Recorded mention](research_reviews/2026-11-03-tool-assisted-screening-review/prerequisites/A3_SEARCH_SUMMARIES_V1.json) |

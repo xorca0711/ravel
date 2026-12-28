@@ -1,5 +1,7 @@
 # Shared epithelial component contract (A5 and A11)
 
+[A5](../Retired/A5_developmental_programme_reuse/README.md) is retired. [A11](../A11_lesion_programme_addition/README.md) remains on the working agenda. Both analyses refer to the same component definitions below.
+
 <!-- current-rq-framing:start -->
 ## Current shared scope — 3 October 2026
 
@@ -8,7 +10,7 @@ contracts. A5 and A11 retain separate questions, units, comparisons and decision
 
 | Owner | Current discriminator and evidence limit | Development links |
 |---|---|---|
-| A5 | Independent replication of the exact developmental component beyond fixed identity/stress comparators. The original 24-mouse result remains positive; the external mouse/state mapping remains held at M02. | [RQ entrypoint](../A5_developmental_programme_reuse/README.md), [dossier](../../docs/research_dossiers/A5.md), [package](../../docs/research_dossiers/packages_2026-10-03/A5.md) |
+| A5 | Independent replication of the exact developmental component beyond fixed identity/stress comparators. The original 24-mouse result remains positive; the external mouse/state mapping remains held at M02. | [RQ entrypoint](../Retired/A5_developmental_programme_reuse/README.md), [dossier](../../docs/research_dossiers/A5.md), [package](../../docs/research_dossiers/packages_2026-10-03/A5.md) |
 | A11 | Patient-level incremental information from the fixed disjoint residual beyond shared/stress components. Lesion association remains supported, while the beyond-shared result and injury specificity remain unresolved. | [RQ entrypoint](../A11_lesion_programme_addition/README.md), [dossier](../../docs/research_dossiers/A11.md), [package](../../docs/research_dossiers/packages_2026-10-03/A11.md) |
 
 Read the [revised result](reports/REVISED_TEST_RESULTS.md) before earlier plans.
@@ -48,7 +50,7 @@ own units, comparison and decision.
 retained the original partition on 25 September 2026 (DEVELOPMENT decision 37).
 It remains a provenance reference. The revised A5 primary instead uses additional
 external Guo modules because the original Strunz-filtered variants are descriptive.
-Results live in [A5's folder](../A5_developmental_programme_reuse/README.md) and
+Results live in [A5's folder](../Retired/A5_developmental_programme_reuse/README.md) and
 [A11's folder](../A11_lesion_programme_addition/README.md); their interpretation and
 verification are collected here. Historical claim grades are unchanged.
 
@@ -129,5 +131,5 @@ Every number below is read from existing tracked evidence, not recomputed here.
 
 ## Question literature and visual companions
 
-- [A5: published premises, proposed increment and hypothesis schematic](../A5_developmental_programme_reuse/LITERATURE_CONTEXT.md)
+- [A5: published premises, proposed increment and hypothesis schematic](../Retired/A5_developmental_programme_reuse/LITERATURE_CONTEXT.md)
 - [A11: published premises, proposed increment and hypothesis schematic](../A11_lesion_programme_addition/LITERATURE_CONTEXT.md)

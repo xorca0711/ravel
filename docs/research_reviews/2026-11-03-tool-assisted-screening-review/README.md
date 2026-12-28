@@ -5,7 +5,7 @@
 both CI workflows passed. The owner-authorized restart supersedes the execution
 halt; the [halt handoff](HALT_HANDOFF_2026-11-04.md) remains the preserved checkpoint.
 A5's exact-map review, numerical display, corrected figures and owner-context
-synthesis are complete and coordinator-reviewed. [Result](../../../RQ_Specified/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md).
+synthesis are complete and coordinator-reviewed. [Result](../../../RQ_Specified/Retired/A5_developmental_programme_reuse/reports/FEATURE_CONTEXT_DISPLAY_V1_RESULTS.md).
 Both A3 (`43f633f`) and A27 (`0b67a80`) pass independent numerical, visual and
 biological report review, with owner-context synthesis now complete and reviewed.
 [A3 result](../../../RQ_Specified/A3_macrophage_injury_history/reports/RNA_CONTEXT_DISPLAY_V1_RESULTS.md)
@@ -32,7 +32,7 @@ A5 source review/display is now complete; bounded A3/A27 source intake continues
 A31's new conditional RNA-context run has passed arithmetic, biological-report
 and figure review. It finds source-dependent partner context, with CNIH3 only
 an exploratory lead; it does not establish a uniform functional receptor
-configuration. [Result](../../../RQ_Specified/A31_gria1_fibroblast_response/reports/DEPTH_CONDITIONED_PARTNER_V1_RESULTS.md).
+configuration. [Result](../../../RQ_Specified/Retired/A31_gria1_fibroblast_response/reports/DEPTH_CONDITIONED_PARTNER_V1_RESULTS.md).
 [A12 source intake](A12_SOURCE_INTAKE.md) recovered existing cell-level stores;
 the unresolved issue is the intended biological comparison and label evidence,
 not absence of all cell-level data.

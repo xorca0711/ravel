@@ -29,10 +29,10 @@ single prespecified test it does not imply that one was missing.
 
 | Where | Values | Test family on record |
 |---|---|---|
-| [A15, blocking integrin beta6](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/config/a15_rival2_freeze_v3.json): C334, C336, C338, C342 and the question register | 14 | Four-member decision family. The freeze sets no adjustment across it. C336, C338 and C342 report sensitivities and secondary scores |
+| [A15, blocking integrin beta6](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/config/a15_rival2_freeze_v3.json): C334, C336, C338, C342 and the question register | 14 | Four-member decision family. The freeze sets no adjustment across it. C336, C338 and C342 report sensitivities and secondary scores |
 | [A11, lesion primary](../../../RQ_Specified/A5_A11_shared_component_contract/reports/REVISED_TEST_RESULTS.md) in the question register; C206 | 2 | The primary test stands alone. C206 is one of three secondary tests, and its BH value stands beside it |
 | [A11, acute injury](../../../RQ_Specified/A11_lesion_programme_addition/reports/ACUTE_INJURY_RESULTS.md): C208 and the question register | 3 | Exact paired tests in three or four donors, unadjusted |
-| [A2, common molecule budget](../../../RQ_Specified/A2_areg_source_delivery/tables/leg2_depth_correlations.tsv): C330 and the question register | 2 | Correlations across several strata and budgets, unadjusted |
+| [A2, common molecule budget](../../../RQ_Specified/Retired/A2_areg_source_delivery/tables/leg2_depth_correlations.tsv): C330 and the question register | 2 | Correlations across several strata and budgets, unadjusted |
 | [Trial E6](../../../Research%20Article/gate2_05_cardoso_2026/trials/e6_donor_level_axis_coupling/e6_summary.md): C49 | 2 | Ten correlations, unadjusted |
 | [Trial E2](../../../Research%20Article/gate2_05_cardoso_2026/trials/e2_human_fibrosis_ligand_sources/e2_paired_comparisons.csv): C44 | 1 | The only planned comparison that met the donor floor |
 | [Trial D7](../../../Research%20Article/gate1_02_choi_2020/trials/d7_attack_claims/d7_a4_codetection.csv): C103 | 1 | One permutation test. 0.005 is the smallest value that 200 permutations can give |
@@ -83,7 +83,7 @@ values only.
 | Wp-R2, [Compass sensitivity](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/R2_RESULTS.md) | 9 | 83 reactions. The BH value stands beside each one |
 | Wp-R3, [module shift](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/R3_RESULTS.md) | 4 | Four post hoc Mann-Whitney tests, unadjusted |
 | Wagner [reproduction scope](../../../Research%20Article/gate2_W2_wagner_Th17_PGAM/REPRODUCTION_SCOPE.md) | 7 | Three of the Wp-R3 tests again, and four versions of one test on the published incidence table |
-| A15, [question home](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/README.md), [dossier](../../research_dossiers/A15.md) and [normalization erratum](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md) | 14 | Two panels under each scoring version, unadjusted |
+| A15, [question home](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/README.md), [dossier](../../research_dossiers/A15.md) and [normalization erratum](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/NORMALIZATION_ERRATUM_2026-09-28.md) | 14 | Two panels under each scoring version, unadjusted |
 | A11, [question home](../../../RQ_Specified/A11_lesion_programme_addition/README.md) and [acute injury](../../../RQ_Specified/A11_lesion_programme_addition/reports/ACUTE_INJURY_RESULTS.md) | 9 | The primary test, and six exact paired tests across two viruses |
 | [Fos follow-up](../../../Research%20Article/gate4M_02_nagaraja_2026/post_s5/RESULTS.md) | 8 | Lower-tail values in a 50-reporter panel. The panel's BH decision uses the two-sided test |
 | AREG source, [ligand corrections](../../../analysis/corrections/ligand/RESULTS.md) and [article page](../../../Research%20Article/gate2_05_cardoso_2026/README.md) | 5 | The unstandardized comparison and three molecule budgets, correlated and unadjusted |
@@ -122,7 +122,7 @@ evidence index, so it was not edited. Read these values as nominal.
 
 | Page | Values without a label |
 |---|---|
-| A15 [RIVAL2_RESULTS](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_RESULTS.md) | Every exact rank-sum p, from 0.028571 to 0.8857 |
+| A15 [RIVAL2_RESULTS](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/reports/RIVAL2_RESULTS.md) | Every exact rank-sum p, from 0.028571 to 0.8857 |
 | Cardoso [retrospective review](../../../Research%20Article/gate2_05_cardoso_2026/RQ_RETROSPECTIVE_REVIEW.md) and [trial index](../../../Research%20Article/gate2_05_cardoso_2026/trials/README.md) | E6: 0.112 and 0.506. C37: 0.131. E1: 0.0020 |
 | Navarro [RESULTS](../../../Research%20Article/gate3_12_navarro_negredo_2026/RESULTS.md) and [follow-up](../../../Research%20Article/gate3_12_navarro_negredo_2026/followup_20261110/README.md) | Cognition, nesting, open-field and IFITM3 tests. The neural-marker table is already described as unadjusted |
 | Nagaraja [S2](../../../Research%20Article/gate4M_02_nagaraja_2026/s2/RESULTS.md), [S3](../../../Research%20Article/gate4M_02_nagaraja_2026/s3/RESULTS.md), [S5](../../../Research%20Article/gate4M_02_nagaraja_2026/s5/RESULTS.md) and [synthesis](../../../Research%20Article/gate4M_02_nagaraja_2026/SYNTHESIS.md) | Clone-level and line-level Welch or pooled tests, and the S5 permutation values |
@@ -139,18 +139,18 @@ quotations and the three A29 programme values. The other 104 received a check
 for changes to numbers in the edited text. Their individual test families
 were outside this second inspection.
 
-**A15.** The [freeze](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/config/a15_rival2_freeze_v3.json)
+**A15.** The [freeze](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/config/a15_rival2_freeze_v3.json)
 names two panels, the omnibus distance and the engagement control in one
 decision family. It specifies BH for per-gene results only. The reported
 panel values are nominal two-sided exact tests. The omnibus p uses the upper
 tail of a distance, which has no biological direction.
 
-- The [original run](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/tables/rival2/stage3_execute_run.json)
+- The [original run](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/tables/rival2/stage3_execute_run.json)
   contains the standardized and unstandardized panels, the two omnibus
   measures, the handling and injury comparisons and the original normalization
   sensitivity. The last pair (0.342857, 0.885714) occurs in the erratum
   as a withdrawn calculation.
-- The [corrected sensitivity](../../../RQ_Specified/A15_epithelial_integrin_tgfb_activation/tables/rival2_normalization_correction_v1/correction_run.json)
+- The [corrected sensitivity](../../../RQ_Specified/Retired/A15_epithelial_integrin_tgfb_activation/tables/rival2_normalization_correction_v1/correction_run.json)
   gives 0.685714 and 0.885714. The corrected and withdrawn identity values
   happen to coincide. Both versions matched their respective records.
 - The 28 quotations comprise 11 in the claim register, three in the question
